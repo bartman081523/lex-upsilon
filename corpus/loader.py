@@ -35,6 +35,18 @@ ECHR_MANIFEST_PATH = os.path.join(CORPUS_DIR, "echr_manifest.json")
 SUPPLEMENTAL_JSON_DIR = os.path.join(CORPUS_DIR, "supplemental_json")
 SUPPLEMENTAL_MANIFEST_PATH = os.path.join(CORPUS_DIR, "supplemental_manifest.json")
 
+#: Optional overlay for private case material. Empty in a public checkout.
+#:
+#: The corpus is the law; a case is an application of it. Keeping a case's
+#: curated case-law selection in the published tree would publish the selection,
+#: so it lives outside it and is layered on only when present. The directory
+#: mirrors `corpus/`: `<overlay>/appellate_caselaw_json/*.json` plus
+#: `<overlay>/appellate_caselaw_manifest.json`.
+CASE_OVERLAY_DIR = os.environ.get(
+    "LEX_CASE_OVERLAY",
+    os.path.join(os.path.dirname(CORPUS_DIR), "examples_no_upload", "corpus_fall"),
+)
+
 
 class CorpusIntegrityError(Exception):
     """Raised when a normalized JSON corpus file fails SHA-256 verification."""
@@ -97,6 +109,48 @@ def verify_appellate_statutory_integrity() -> Dict[str, Any]:
             count_key="total_articles",
         ).items()
     }
+
+
+def _index_case_overlay() -> tuple[Dict[str, Any], Dict[str, Any]]:
+    """Load the private case overlay, if this checkout has one.
+
+    Returns `({}, {})` when the overlay is absent, so a public clone composes the
+    public corpus only. When present, each bucket is SHA-256-verified against the
+    overlay's own manifest before use: a tampered overlay must fail loudly, not
+    silently contribute cases.
+    """
+    manifest_path = os.path.join(CASE_OVERLAY_DIR, "appellate_caselaw_manifest.json")
+    if not os.path.exists(manifest_path):
+        return {}, {}
+
+    with open(manifest_path, "r", encoding="utf-8") as fh:
+        manifest = json.load(fh)
+
+    buckets: Dict[str, Any] = {}
+    cases: Dict[str, Any] = {}
+    for slug, entry in manifest.get("normalized_json", {}).items():
+        path = os.path.join(CASE_OVERLAY_DIR, entry["path"])
+        if not os.path.exists(path):
+            raise CorpusIntegrityError(
+                f"Case overlay manifest names {entry['path']}, but the file is missing"
+            )
+        with open(path, "rb") as fh:
+            digest = hashlib.sha256(fh.read()).hexdigest()
+        if digest != entry["sha256"]:
+            raise CorpusIntegrityError(
+                f"Case overlay SHA-256 mismatch for {slug} ({path}): "
+                f"expected {entry['sha256']}, got {digest}"
+            )
+        with open(path, "r", encoding="utf-8") as fh:
+            data = json.load(fh)
+        buckets[data["bucket"]] = {
+            "total_cases": data["total_cases"],
+            "sha256": digest,
+            "source": "case_overlay",
+        }
+        for case in data["cases"]:
+            cases[case["id"]] = case
+    return buckets, cases
 
 
 def verify_appellate_caselaw_integrity() -> Dict[str, Any]:
@@ -396,6 +450,15 @@ def build_full_legal_context() -> Dict[str, Any]:
             for c in data["cases"]:
                 appellate_cases[c["id"]] = c
     all_cases = {**cases_by_id, **appellate_cases}
+
+    # Private overlay: case-curated case law, verified by its own manifest and
+    # layered on top of the public corpus. Absent in a public checkout, which is
+    # why every read is guarded rather than required.
+    overlay_buckets, overlay_cases = _index_case_overlay()
+    for slug, info in overlay_buckets.items():
+        appellate_buckets.setdefault(slug, info)
+    all_cases.update(overlay_cases)
+
     if os.path.exists(ECHR_MANIFEST_PATH):
         for slug, info in _verify_manifest(
             ECHR_MANIFEST_PATH, section_key="normalized_caselaw_json", count_key="total_cases"
