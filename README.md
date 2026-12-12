@@ -19,7 +19,9 @@ Kein Template-Generator. Jede Stufe kann **scheitern** — und sagt dann, woran.
 | `lex_upsilon.py` | Die Ausführungsmaschine für `.p2law` |
 | `reproduce.py` | Korpus-Lock prüfen, neu schreiben, alles verifizieren |
 | `update_corpus.py` | Korpus aus den öffentlichen Quellen aktualisieren |
+| `requirements.txt` | Die eine externe Abhängigkeit (PyYAML), geprüft von `scripts/check_deps.py` |
 | `scripts/privacy_guard.py` | Bricht den Build, wenn Falldaten in den Baum geraten |
+| `scripts/check_deps.py` | Bricht den Build, wenn Code ein Modul importiert, das nicht deklariert ist |
 
 ---
 
@@ -56,6 +58,20 @@ Test-Fixture oder ein kopiertes Berichtsfragment den Fall wieder hereinholt.
 
 ```bash
 python3 scripts/privacy_guard.py --verbose
+```
+
+### Die Abhängigkeit
+
+Genau eine: PyYAML, deklariert in `requirements.txt`. Sie steht dort, weil sie
+beim ersten CI-Lauf fehlte — lokal war sie installiert, und acht Tests scheiterten
+mit `ModuleNotFoundError: No module named 'yaml'`. Eine Abhängigkeit, die nur in
+jemandes `site-packages` existiert, ist nicht deklariert. `scripts/check_deps.py`
+liest die Importe aus dem AST und bricht ab, wenn ein externes Modul benutzt wird,
+das nicht in `requirements.txt` steht.
+
+```bash
+python3 -m pip install -r requirements.txt
+python3 scripts/check_deps.py
 ```
 
 ---

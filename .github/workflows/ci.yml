@@ -37,9 +37,19 @@ jobs:
           python-version: "3.12"
 
       - name: Abhängigkeiten
+        # requirements.txt is not optional. `if [ -f ... ]` used to guard this
+        # step, and that guard hid a real gap: `yaml` was installed on the
+        # author's machine and nowhere else, so the suite passed locally and
+        # eight tests errored here. A file that may be absent is not a
+        # declaration.
         run: |
+          test -s requirements.txt
           python3 -m pip install --upgrade pip
-          if [ -f requirements.txt ]; then python3 -m pip install -r requirements.txt; fi
+          python3 -m pip install -r requirements.txt
+
+      - name: Deklarierte Abhängigkeiten
+        # Catches the same class of mistake before the test run explains it.
+        run: python3 scripts/check_deps.py
 
       - name: Korpus-Lock prüfen
         # Fails if the committed data does not match the committed lock. That is

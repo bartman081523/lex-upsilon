@@ -1,0 +1,11 @@
+# Runtime dependencies.
+#
+# Exactly one, and it is checked: `scripts/check_deps.py` parses every module's
+# imports and fails if an external module is used that is not listed here. A
+# dependency that only exists on the author's machine is a green local test run
+# and a red CI run -- which is how this file came to exist.
+#
+# Standard library only, otherwise. No numpy, no pandas, no network client: the
+# corpus fetchers use urllib, and the whole point of the lock is that a checkout
+# reproduces its own reports without a toolchain.
+PyYAML>=6.0
