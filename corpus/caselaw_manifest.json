@@ -152,28 +152,28 @@
       "instrument_id": "BVerfG_Rechtsprechung",
       "abbreviation": "BVerfG",
       "total_cases": 9,
-      "sha256": "73d9c35a8c54bf36fd4e7e097f1d7801fba99cdbd3d105e59d0a2f5d460ddcf8"
+      "sha256": "8cd911678123622a688ca965a82682240b6e51731a74620b5173e501e9649698"
     },
     "bgh": {
       "path": "caselaw_json/bgh.json",
       "instrument_id": "BGH_Rechtsprechung",
       "abbreviation": "BGH",
       "total_cases": 3,
-      "sha256": "c348a831c01d1b190544510379d10a73542739c9b383b41c28da3d54bcc4338e"
+      "sha256": "bd0f116ae7dbcfbe47b245ccdd1115271b503638d3be1c5cec86d9495a7908f1"
     },
     "bverwg_bsg": {
       "path": "caselaw_json/bverwg_bsg.json",
       "instrument_id": "BVerwG_BSG_Rechtsprechung",
       "abbreviation": "BVerwG/BSG",
       "total_cases": 4,
-      "sha256": "578274e411767e550c4ee2286c994443fd69acd8d4f812b365a10bd8b5f8bf46"
+      "sha256": "fbb2769effac98e5c4fbfcbf4a761d31f4894dbe30524265b679059d37cfb4ca"
     },
     "appellate_ai_fam": {
       "path": "caselaw_json/appellate_ai_fam.json",
       "instrument_id": "EuGH_OVG_OLG_Rechtsprechung",
       "abbreviation": "EuGH/OVG/OLG",
       "total_cases": 5,
-      "sha256": "329ef25384ef83f9b12c151eedc431d5ffba5b759002abb8fe821e40189ac936"
+      "sha256": "eebfa10f9a456b6b54eb2bccb74faf62cdfc1cf66cfb5b643c95dbc421165a48"
     },
     "bmj_rii_official": {
       "path": "caselaw_json/bmj_rii_official.json",

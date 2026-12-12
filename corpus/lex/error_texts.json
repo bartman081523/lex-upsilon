@@ -1501,6 +1501,11 @@
       "en": "",
       "kind": "legislative",
       "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERHEBLICHKEITSSCHWELLE_NICHT_ERREICHT": {
+      "de": "die Erheblichkeitsschwelle ist nicht erreicht",
+      "en": "the threshold of substantive relevance is not met",
+      "kind": "verfahren"
     }
   }
 }

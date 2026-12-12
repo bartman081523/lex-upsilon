@@ -1,7 +1,7 @@
 """
 CLI: gibt ein `.p2law`-Modul in deutscher Prosa aus.
 
-    python3 -m examples.describe_module corpus/lex/rechtsherleitung_umgangsrecht.p2law
+    python3 -m examples.describe_module corpus/lex/rechtsherleitung_grundrechte.p2law
     python3 -m examples.describe_module --all corpus/lex
     python3 -m examples.describe_module --all --out docs/beschreibungen
 

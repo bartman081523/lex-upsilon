@@ -1,16 +1,15 @@
 #!/usr/bin/env python3
-"""Fail the build if case data reaches a tracked file.
+"""Fail the build if personal data reaches a tracked file.
 
-This is the safety net, not the fix. The fix was removing the case from the
-source and rewriting the history. A guard is still needed, because the failure
-mode is quiet: a helpful test fixture, a pasted report excerpt, a comment that
-explains a parser with a real file number. None of that breaks a test.
+A guard is needed because the failure mode is quiet: a helpful test fixture, a
+pasted report excerpt, a comment that explains a parser with a real file number.
+None of that breaks a test.
 
 What it checks
 --------------
 Every file `git ls-files` reports, against the patterns in
 `scripts/privacy_patterns.txt`. Untracked and ignored files are out of scope --
-`examples_no_upload/` is *supposed* to contain the case.
+the private working directory is *supposed* to hold them.
 
 Why patterns live in a text file
 --------------------------------
@@ -18,7 +17,7 @@ So that extending the guard does not require editing code, and so the pattern
 list is reviewable on its own. A guard whose rules are buried in a script gets
 weakened to make it pass; a guard whose rules are a list gets a new entry.
 
-Exit codes: 0 clean, 1 leak found, 2 the guard could not run.
+Exit codes: 0 clean, 1 finding, 2 the guard could not run.
 """
 
 from __future__ import annotations
@@ -120,7 +119,7 @@ def scan(paths: List[str], patterns: List[Pattern]) -> List[Tuple[str, int, str,
     """(file, line number, pattern, line excerpt) for every hit.
 
     Paths are tested as well as content, because some findings *are* the path:
-    a tracked file under the private case directory is a leak even if its
+    a tracked file under the private data directory is a finding even if its
     contents are innocuous.
     """
     hits: List[Tuple[str, int, str, str]] = []
@@ -165,7 +164,7 @@ def main(argv: List[str]) -> int:
         return 0
 
     files = sorted({rel for rel, _, _, _ in hits})
-    print(f"LEAK  {len(hits)} Treffer in {len(files)} Dateien\n")
+    print(f"BEFUND  {len(hits)} Treffer in {len(files)} Dateien\n")
     for rel in files:
         file_hits = [h for h in hits if h[0] == rel]
         print(f"  {rel}  ({len(file_hits)} Treffer)")

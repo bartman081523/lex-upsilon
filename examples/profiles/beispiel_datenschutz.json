@@ -1,0 +1,76 @@
+{
+  "_comment": "Synthetisches Beispielprofil. Alle Gerichte, Aktenzeichen und Namen sind erfunden. Zweck: die Coverage-Engine end-to-end prüfbar halten. Zeigt die Klasse von Fragen, für die das Werkzeug gedacht ist: formelle und materielle Mängel eines Verwaltungsakts im Datenschutzrecht.",
+  "id": "beispiel_datenschutz",
+  "case": {
+    "label": "Beispielakte Datenschutzaufsicht (synthetisch)",
+    "behoerde": "Landesbeauftragte fuer Datenschutz Musterland",
+    "az_behoerde": "DS-2026-0815",
+    "gericht": "Verwaltungsgericht Musterstadt",
+    "az_gericht": "5 K 1442/26",
+    "betroffener": "Beispielbetroffene",
+    "synthetic": true
+  },
+  "filings": {
+    "widerspruch": "Beispiel-Widerspruchsschrift",
+    "klage": "Beispiel-Klageschrift",
+    "ergaenzung": "Beispiel-Ergaenzungsschriftsatz"
+  },
+  "gaps": [
+    {
+      "id": "D1",
+      "title": "Anordnung ohne hinreichende Bestimmtheit (§ 37 Abs. 1 VwVfG)",
+      "authority": "Bestimmtheitsgebot",
+      "probes": ["hinreichend bestimmt", "unbestimmt", "Konkretisierung"],
+      "requires": ["hinreichend bestimmt|unbestimmt", "Konkretisierung|Vollstreckung"],
+      "defect_in_decision": true
+    },
+    {
+      "id": "D2",
+      "title": "Ermessensausfall: Rechtsfolge ohne Ermessenserwaegung (§ 40 VwVfG)",
+      "authority": "Ermessensnorm",
+      "probes": ["Ermessen", "pflichtgemaess", "Intendierung"],
+      "requires": ["Ermessen|ermessensfehlerhaft", "pflichtgemaess|Intendierung"],
+      "defect_in_decision": true
+    },
+    {
+      "id": "D3",
+      "title": "Begruendung traegt die Rechtsfolge nicht (§ 39 Abs. 1 VwVfG)",
+      "authority": "Begruendungspflicht",
+      "probes": ["Begruendung", "tragend", "wesentliche Erwaegungen"],
+      "requires": ["Begruendung|begruendet", "tragend|wesentlich"],
+      "defect_in_decision": true
+    },
+    {
+      "id": "D4",
+      "title": "Rechtsgrundlage nur behauptet, nicht benannt (Art. 6 Abs. 1 DSGVO)",
+      "authority": "Rechtsgrundlagennorm",
+      "probes": ["Art\\.\\s*6", "Einwilligung", "berechtigtes Interesse", "Rechtsgrundlage"],
+      "requires": ["Art\\.\\s*6\\s+Abs\\.\\s*1\\s+DSGVO", "Einwilligung|berechtigtes\\s+Interesse|Vertrag"],
+      "defect_in_decision": true
+    },
+    {
+      "id": "D5",
+      "title": "Auskunftsanspruch verweigert ohne Begruendung (Art. 15 Abs. 1 DSGVO)",
+      "authority": "Auskunftsnorrm",
+      "probes": ["Auskunft", "Art\\.\\s*15", "unverhaeltnismaessig"],
+      "requires": ["Art\\.\\s*15", "Auskunft|Auskunftsanspruch"],
+      "defect_in_decision": true
+    },
+    {
+      "id": "D6",
+      "title": "Frist des Widerspruchsverfahrens nicht beachtet (§ 70 VwGO)",
+      "authority": "Verfahrensnorm",
+      "probes": ["Widerspruchsfrist", "Frist", "unschaedlich"],
+      "requires": ["Frist|binnen", "Monat|Woche"],
+      "defect_in_decision": false
+    },
+    {
+      "id": "D7",
+      "title": "Anhoerung unterblieben und nicht geheilt (§ 28 Abs. 1 VwVfG)",
+      "authority": "Anhoerungsnorm",
+      "probes": ["Anhoerung", "geheilt", "Gelegenheit zur Stellungnahme"],
+      "requires": ["Anhoerung|Stellungnahme", "geheilt|nachgeholt"],
+      "defect_in_decision": true
+    }
+  ]
+}

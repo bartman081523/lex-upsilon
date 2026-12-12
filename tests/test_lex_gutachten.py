@@ -110,7 +110,7 @@ class GutachtenTest(unittest.TestCase):
     def test_missing_ask_yields_no_obersatz_rather_than_a_wrong_one(self) -> None:
         """Ein handgeschriebenes Modul ohne Schema-Eintrag bekommt keinen Obersatz."""
         ast = lu.parse((ROOT_DIR / "corpus" / "lex" /
-                        "rechtsherleitung_umgangsrecht.p2law").read_text(encoding="utf-8"))
+                        "rechtsherleitung_grundrechte.p2law").read_text(encoding="utf-8"))
         context = {"lex": {"dignity_inviolable": True}, "evidence": {},
                    "audit": {"gamma_max": 0, "flags": []}, "trace": {}}
         text = render_gutachten(ast, run_gutachten(ast, context), context)

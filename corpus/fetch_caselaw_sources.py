@@ -34,30 +34,30 @@ CASELAW_MANIFEST_PATH = os.path.join(CORPUS_DIR, "caselaw_manifest.json")
 
 OLD_CURATED_CASES: List[Dict[str, Any]] = [
     # Bucket 1: BVerfG (Parental rights Art. 6 GG, §§ 1666/1666a BGB, UN-BRK / CRPD)
-    {"id": 401853, "bucket": "bverfg", "topic": "Art. 6 GG / § 1666 BGB Elternrecht & Kindeswohl"},
-    {"id": 402072, "bucket": "bverfg", "topic": "Art. 6 GG Elternrecht Trennungsgrundsatz"},
-    {"id": 340894, "bucket": "bverfg", "topic": "Art. 6 GG Kindeswohlgefährdung & Verhältnismäßigkeit"},
-    {"id": 481891, "bucket": "bverfg", "topic": "Art. 6 GG / Familiengerichtliche Aufklärungspflicht"},
-    {"id": 64761, "bucket": "bverfg", "topic": "Art. 6 Abs. 3 GG Trennung von Eltern und Kind"},
-    {"id": 61013, "bucket": "bverfg", "topic": "Art. 6 GG / Jugendamt & Umgangsrecht"},
+    {"id": 401853, "bucket": "bverfg", "topic": "Art. 6 GG / § 1666 BGB"},
+    {"id": 402072, "bucket": "bverfg", "topic": "Art. 6 GG / §§ 1632, 1671 BGB"},
+    {"id": 340894, "bucket": "bverfg", "topic": "Art. 6 GG / § 1666 BGB — Verhältnismäßigkeit"},
+    {"id": 481891, "bucket": "bverfg", "topic": "Art. 6 GG / § 26 FamFG"},
+    {"id": 64761, "bucket": "bverfg", "topic": "Art. 6 Abs. 3 GG / § 1671 BGB"},
+    {"id": 61013, "bucket": "bverfg", "topic": "Art. 6 GG — elterliche Sorge"},
     {"id": 63948, "bucket": "bverfg", "topic": "UN-BRK Art. 12 / BVerfG 1 BvL 8/15 Zwangsbehandlung"},
     {"id": 215860, "bucket": "bverfg", "topic": "UN-BRK Art. 29 / BVerfG 2 BvC 62/14 Inklusion & Wahlrecht"},
     {"id": 325800, "bucket": "bverfg", "topic": "UN-BRK / BVerfG 2 BvR 1005/18"},
     # Bucket 2: BGH (Family Senate XII ZB & State Liability III ZR)
-    {"id": 85013, "bucket": "bgh", "topic": "BGH XII ZB 149/16 (§ 1666 BGB / Jugendamt Beteiligung)"},
-    {"id": 87332, "bucket": "bgh", "topic": "BGH XII ZB 251/16 (§ 162 FamFG / Jugendamt & FamFG)"},
-    {"id": 522942, "bucket": "bgh", "topic": "BGH III ZR 34/25 (Inobhutnahme § 42 SGB VIII & Amtshaftung)"},
+    {"id": 85013, "bucket": "bgh", "topic": "BGH XII ZB 149/16 (§ 1666 BGB)"},
+    {"id": 87332, "bucket": "bgh", "topic": "BGH XII ZB 251/16 (§ 162 FamFG)"},
+    {"id": 522942, "bucket": "bgh", "topic": "BGH III ZR 34/25 (§ 42 SGB VIII / § 839 BGB)"},
     # Bucket 3: BVerwG & BSG (SGB VIII § 42 Inobhutnahme & UN-BRK Social Law)
-    {"id": 525450, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 3/24 (§ 42 SGB VIII Inobhutnahme)"},
-    {"id": 60578, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 11/17 (§ 42 SGB VIII Zuständigkeit)"},
-    {"id": 93618, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 24/12 (§ 42 SGB VIII Jugendhilfe)"},
+    {"id": 525450, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 3/24 (§§ 42, 88a SGB VIII)"},
+    {"id": 60578, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 11/17 (§ 42a SGB VIII)"},
+    {"id": 93618, "bucket": "bverwg_bsg", "topic": "BVerwG 5 C 24/12 (§ 42 SGB VIII)"},
     {"id": 68108, "bucket": "bverwg_bsg", "topic": "BSG B 12 KR 17/12 R (UN-BRK / Sozialrecht)"},
     # Bucket 4: EuGH, VGH/OVG & OLG (Art. 22 GDPR, § 35a VwVfG, § 162/26 FamFG, § 1666 BGB)
     {"id": 522513, "bucket": "appellate_ai_fam", "topic": "EuGH C-568/25 (Art. 22 DSGVO automatisierte Entscheidung)"},
     {"id": 418583, "bucket": "appellate_ai_fam", "topic": "VGH BW 14 S 2054/24 (§ 35a VwVfG automatisierter Verwaltungsakt)"},
     {"id": 342168, "bucket": "appellate_ai_fam", "topic": "OVG NRW 2 A 51/21 (§ 35a VwVfG & Verfahrensgarantien)"},
-    {"id": 428065, "bucket": "appellate_ai_fam", "topic": "OLG Hessen 6 UF 242/25 (§§ 26, 162 FamFG Jugendamt)"},
-    {"id": 368407, "bucket": "appellate_ai_fam", "topic": "OLG Düsseldorf 3 UF 50/25 (§§ 1666, 1666a BGB)"},
+    {"id": 428065, "bucket": "appellate_ai_fam", "topic": "OLG Hessen 6 UF 242/25 (§§ 26, 162 FamFG)"},
+    {"id": 368407, "bucket": "appellate_ai_fam", "topic": "OLG Düsseldorf 3 UF 50/25 (§ 1674 BGB)"},
 ]
 
 BMJ_RII_OFFICIAL_ZIPS: List[Dict[str, str]] = [

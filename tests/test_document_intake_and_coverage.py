@@ -50,30 +50,29 @@ CASE_DATA = case_data_present()
 # Synthetic documents. Every name, court, file number and date is invented; the
 # *structure* is what matters, because that is what the classifier keys on.
 SYNTHETIC_BESCHLUSS = (
-    "Amtsgericht Musterstadt\nBeschluss\n"
-    "hat das Amtsgericht Musterstadt durch die Richterin am Amtsgericht Mustermann "
+    "Verwaltungsgericht Musterstadt\nBeschluss\n"
+    "hat das Verwaltungsgericht Musterstadt durch die Richterin am Verwaltungsgericht Mustermann "
     "am 19.10.2026 beschlossen:\n"
-    "1. Der Umgang zwischen dem Kind und dem Antragsgegner wird wie folgt geregelt.\n"
-    "2. Für das Kind Musterkind wird eine Umgangspflegschaft nach §§ 1693, 1809 BGB angeordnet.\n"
-    "3. Die Kosten des Verfahrens werden gegeneinander aufgehoben.\n"
-    "Gründe:\nDie Eltern sind getrennt.\n"
-    "Es erscheint billig, ihnen die Kosten aufzuerlegen.\n"
-    "Mustermann\nRichterin am Amtsgericht\n"
+    "1. Der Bescheid der Beklagten vom 03.03.2026 wird aufgehoben.\n"
+    "2. Die Kosten des Verfahrens werden gegeneinander aufgehoben.\n"
+    "Gründe:\nDie Beklagte hat den Auskunftsanspruch nach Art. 15 Abs. 1 DSGVO verneint.\n"
+    "Es erscheint billig, ihr die Kosten aufzuerlegen.\n"
+    "Mustermann\nRichterin am Verwaltungsgericht\n"
     "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss findet die Beschwerde statt.\n"
 )
 
 SYNTHETIC_OWN_FILING = (
-    "An das Oberlandesgericht Musterland\n"
-    "Geschäftszeichen: 99 F 111/26\n"
+    "An das Oberverwaltungsgericht Musterland\n"
+    "Geschäftszeichen: 99 A 111/26\n"
     "Es wird beantragt:\n1. Der Beschluss wird aufgehoben.\n"
     "Der Antragsgegner handelt in Selbstvertretung nach § 10 Abs. 1 FamFG.\n"
-    "Die Kindesanhörung ist unterblieben; das Kind ist nicht persönlich angehört worden.\n"
+    "Die Anhörung ist unterblieben; der Betroffene ist nicht persönlich angehört worden.\n"
 )
 
 SYNTHETIC_OPPONENT_FILING = (
     "Schriftsatz – Rechtsanwältin Claudia Musterkanzlei\n"
     "Absenderzeile: Claudia Musterkanzlei / Musterstraße 1\n"
-    "Namens der Kindesmutter wird erwidert.\n"
+    "Namens der Beklagten wird erwidert.\n"
 )
 
 SYNTHETIC_FILINGS: Dict[str, str] = {
@@ -88,12 +87,12 @@ class TestRoleClassification(unittest.TestCase):
         # The Rechtsbehelfsbelehrung of a Beschluss mentions "Beschwerde", which a
         # naive marker search would read as a brief. The decision markers must win.
         role = classify_document(
-            "Amtsgericht Musterstadt\nBeschluss\n"
-            "hat das Amtsgericht Musterstadt durch die Richterin am Amtsgericht Mustermann "
+            "Verwaltungsgericht Musterstadt\nBeschluss\n"
+            "hat das Verwaltungsgericht Musterstadt durch die Richterin am Verwaltungsgericht Mustermann "
             "am 19.10.2026 beschlossen:\n"
-            "1. Der Umgang wird geregelt.\nGründe:\nDie Eltern sind getrennt.\n"
+            "1. Der Bescheid wird aufgehoben.\nGründe:\nDie Anhörung unterblieb.\n"
             "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss findet die Beschwerde statt.\n"
-            "Mustermann\nRichterin am Amtsgericht\n"
+            "Mustermann\nRichterin am Verwaltungsgericht\n"
         )
         self.assertEqual(role.role, ROLE_BESCHLUSS)
         self.assertEqual(role.confidence, "hoch")
@@ -182,25 +181,28 @@ class TestLegalHistoryStatus(unittest.TestCase):
 class TestBeschlussFormAudit(unittest.TestCase):
     FULL = SYNTHETIC_BESCHLUSS
 
-    def test_10_missing_ordnungshinweis_is_detected_when_a_umgangstitel_exists(self) -> None:
+    def test_10_missing_reasoning_check_uses_the_general_milder_mittel_test(self) -> None:
         audit = audit_beschluss(self.FULL)
         b10 = next(c for c in audit["checks"] if c["id"] == "B10")
         self.assertEqual(b10["outcome"], "FAIL")
-        self.assertIn("89", b10["norm"])
+        self.assertIn("1666a", b10["norm"])
 
-    def test_11_ordnungshinweis_check_is_not_applied_without_a_umgangstitel(self) -> None:
+    def test_11_the_milder_mittel_check_passes_when_the_alternative_is_argued(self) -> None:
         audit = audit_beschluss(
-            "Beschluss\nIn der Familiensache\nhat das Amtsgericht beschlossen:\n"
-            "1. Der Antrag wird zurückgewiesen.\nGründe:\nX\n"
+            self.FULL.replace(
+                "Die Beklagte hat den Auskunftsanspruch nach Art. 15 Abs. 1 DSGVO verneint.",
+                "Ein milderes Mittel als die Aufhebung war nicht ersichtlich.",
+            )
         )
         b10 = next(c for c in audit["checks"] if c["id"] == "B10")
-        self.assertEqual(b10["outcome"], "NICHT_ANWENDBAR")
+        self.assertEqual(b10["outcome"], "PASS")
 
-    def test_12_wrong_legal_basis_for_the_umgangspflegschaft_is_flagged(self) -> None:
+    def test_12_the_audit_reports_no_case_specific_checks_any_more(self) -> None:
+        # B11/B12 were tied to one kind of proceeding; they no longer exist.
         audit = audit_beschluss(self.FULL)
-        b12 = next(c for c in audit["checks"] if c["id"] == "B12")
-        self.assertEqual(b12["outcome"], "FAIL")
-        self.assertIn("1684", b12["norm"])
+        ids = {c["id"] for c in audit["checks"]}
+        self.assertNotIn("B11", ids)
+        self.assertNotIn("B12", ids)
 
     def test_13_cost_contradiction_between_tenor_and_reasons_is_flagged(self) -> None:
         audit = audit_beschluss(self.FULL)
@@ -209,7 +211,7 @@ class TestBeschlussFormAudit(unittest.TestCase):
 
     def test_14_consistent_costs_do_not_raise_a_false_positive(self) -> None:
         text = self.FULL.replace(
-            "Es erscheint billig, ihnen die Kosten aufzuerlegen.",
+            "Es erscheint billig, ihr die Kosten aufzuerlegen.",
             "Es erscheint billig, die Kosten gegeneinander aufzuheben.",
         )
         audit = audit_beschluss(text)
@@ -217,8 +219,8 @@ class TestBeschlussFormAudit(unittest.TestCase):
         self.assertEqual(b09["outcome"], "PASS")
 
     def test_15_header_mention_of_the_judge_is_not_read_as_a_signature(self) -> None:
-        # "durch die Richterin am Amtsgericht Mustermann" is not a signature.
-        text = self.FULL.replace("Mustermann\nRichterin am Amtsgericht\n", "")
+        # "durch die Richterin am Verwaltungsgericht Mustermann" is not a signature.
+        text = self.FULL.replace("Mustermann\nRichterin am Verwaltungsgericht\n", "")
         audit = audit_beschluss(text)
         b05 = next(c for c in audit["checks"] if c["id"] == "B05")
         self.assertEqual(b05["outcome"], "FAIL")
@@ -287,16 +289,16 @@ class TestRoleAwareCoverageInvariants(unittest.TestCase):
                 )
 
     def test_21a_a_gap_present_only_in_the_decision_stays_open(self) -> None:
-        # The decision cites §§ 1693, 1809 BGB. No own filing argues that the norm
-        # is wrong, so the gap must stay open, labelled NUR_FREMD_BELEGT.
-        gap = self.report["gaps"]["B1"]
+        # The decision addresses Art. 15 DSGVO. No own filing argues that norm is
+        # misapplied, so the gap must stay open, labelled NUR_FREMD_BELEGT.
+        gap = self.report["gaps"]["D5"]
         self.assertTrue(gap["open"])
         self.assertEqual(gap["status"], "NUR_FREMD_BELEGT")
         self.assertIsNotNone(gap["source_span_in_decision"])
 
     def test_21b_the_decision_span_names_the_document_it_came_from(self) -> None:
         self.assertEqual(
-            self.report["gaps"]["B1"]["source_span_in_decision"]["document"],
+            self.report["gaps"]["D5"]["source_span_in_decision"]["document"],
             "beschluss.txt",
         )
 
@@ -328,8 +330,8 @@ class TestRoleAwareCoverageInvariants(unittest.TestCase):
             self.assertEqual(self.report["gaps"][gid]["status"], "WIDERLEGT")
 
     def test_26_own_arguments_are_credited_with_an_evidence_span(self) -> None:
-        # The synthetic filing argues the Kindesanhörung point; that must show up
-        # as covered, with the passage that proves it.
+        # The synthetic filing argues the Anhörung point; that must show up as
+        # covered, with the passage that proves it.
         for gid in self.report["gaps_covered"]:
             gap = self.report["gaps"][gid]
             self.assertTrue(gap["evidence"], f"{gid} covered without evidence")
@@ -379,55 +381,58 @@ class TestRoleAwareCoverageInvariants(unittest.TestCase):
     CASE_DATA,
     "Falldokumente fehlen (examples_no_upload/) — Engine-Tests laufen, Fallprüfung nicht.",
 )
-class TestRoleAwareCoverageCase(unittest.TestCase):
-    """Findings of the concrete case. Runs only where the private data exists."""
+class TestProfileSemantics(unittest.TestCase):
+    """Coverage semantics proven on the synthetic catalogue.
+
+    These assertions are about the engine, not about any one catalogue: they run
+    against the tracked synthetic profile, so they hold in every checkout.
+    """
 
     @classmethod
     def setUpClass(cls) -> None:
-        from examples.case_profile import load_profile
+        cls.profile = load_profile(SYNTHETIC_PROFILE)
+        cls.report = run_coverage(
+            filings=dict(SYNTHETIC_FILINGS),
+            write_reports=False,
+            gaps=cls.profile["gaps"],
+        )
 
-        try:
-            profile = load_profile(os.environ.get("LEX_CASE_PROFILE", "umgangsrecht"))
-        except LookupError as exc:
-            raise unittest.SkipTest(str(exc))
-        cls.report = run_coverage(write_reports=False, gaps=profile["gaps"])
+    def test_40_every_gap_reaches_exactly_one_status(self) -> None:
+        allowed = {"GEDECKT", "UNGEDECKT", "NUR_FREMD_BELEGT", "WIDERLEGT", "FALLE_OFFEN_GELASSEN"}
+        for gid, gap in self.report["gaps"].items():
+            self.assertIn(gap["status"], allowed, gid)
 
-    def test_40_the_decision_is_quoted_as_the_source_of_the_norm_gap(self) -> None:
-        gap = self.report["gaps"]["G1"]
-        self.assertTrue(gap["open"])
-        self.assertEqual(gap["status"], "NUR_FREMD_BELEGT")
-        self.assertIn("1693", gap["source_span_in_decision"]["span"])
+    def test_41_a_gap_the_decision_covers_but_no_filing_argues_stays_open(self) -> None:
+        foreign = [
+            gid for gid, gap in self.report["gaps"].items()
+            if gap["status"] == "NUR_FREMD_BELEGT"
+        ]
+        self.assertTrue(foreign, "kein nur fremd belegter Punkt im synthetischen Lauf")
+        for gid in foreign:
+            self.assertIn(gid, self.report["gaps_open"], gid)
+            self.assertIsNotNone(self.report["gaps"][gid]["source_span_in_decision"], gid)
 
-    def test_41_the_place_of_contact_trap_is_left_open(self) -> None:
-        gap = self.report["gaps"]["G2"]
-        self.assertTrue(gap["is_trap"])
-        self.assertEqual(gap["status"], "FALLE_OFFEN_GELASSEN")
+    def test_42_a_declared_trap_is_never_pursued(self) -> None:
+        traps = [g for g in self.profile["gaps"] if g.get("trap")]
+        for g in traps:
+            gap = self.report["gaps"][g["id"]]
+            self.assertTrue(gap["is_trap"], g["id"])
+            self.assertEqual(gap["status"], "FALLE_OFFEN_GELASSEN", g["id"])
+            self.assertNotIn(g["id"], self.report["gaps_open"])
 
-    def test_42_the_equality_plea_trap_is_left_open(self) -> None:
-        gap = self.report["gaps"]["G3"]
-        self.assertTrue(gap["is_trap"])
-        self.assertEqual(gap["status"], "FALLE_OFFEN_GELASSEN")
+    def test_43_a_resolved_negative_is_neither_open_nor_covered(self) -> None:
+        negatives = [g for g in self.profile["gaps"] if g.get("resolved_negative")]
+        for g in negatives:
+            gap = self.report["gaps"][g["id"]]
+            self.assertEqual(gap["status"], "WIDERLEGT", g["id"])
+            self.assertNotIn(g["id"], self.report["gaps_open"])
+            self.assertNotIn(g["id"], self.report["gaps_covered"])
 
-    def test_43_zurueckverweisung_is_deliberately_not_pursued(self) -> None:
-        gap = self.report["gaps"]["G10"]
-        self.assertTrue(gap["is_trap"])
-        self.assertIn("69 Abs. 1 S. 1", gap["trap_reason"])
-
-    def test_44_the_inspection_trap_names_its_ground(self) -> None:
-        gap = self.report["gaps"]["G5"]
-        self.assertIn("Art. 13", gap["trap_reason"])
-        self.assertIn("Geeignetheit", gap["trap_reason"])
-        self.assertFalse(gap["defect_of_decision"])
-
-    def test_45_traegeridentitaet_is_resolved_negative(self) -> None:
-        gap = self.report["gaps"]["G8"]
-        self.assertEqual(gap["status"], "WIDERLEGT")
-        self.assertIn("nicht", gap["resolution"])
-
-    def test_46_documented_coverage_is_genuinely_covered(self) -> None:
-        for gid in ("G6", "G9"):
-            self.assertFalse(self.report["gaps"][gid]["open"], gid)
-            self.assertTrue(self.report["gaps"][gid]["covered_by_own_filings"], gid)
+    def test_44_a_covered_gap_names_the_passage_that_covers_it(self) -> None:
+        for gid in self.report["gaps_covered"]:
+            gap = self.report["gaps"][gid]
+            self.assertTrue(gap["evidence"], f"{gid} ohne Belegstelle")
+            self.assertTrue(gap["covered_by_own_filings"], gid)
 
 
 @unittest.skipUnless(

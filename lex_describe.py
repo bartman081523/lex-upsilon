@@ -59,7 +59,7 @@ STAGE_NAMES_DE = {
 # Deshalb: numerische Stufennamen nur für die ausdrücklich gelisteten Leitern,
 # sonst der Modulname. Die Liste ist kurz und belegt; sie wächst nicht mit.
 PROPORTIONALITY_CONSTRUCTS = frozenset({
-    "RechtsherleitungUmgangsrecht",
+    "RechtsherleitungGrundrechte",
     "SozialDatenschutzGrundrechte",
     "GewaltenteilungJugendamt",
     "ConstitutionalUnBridge",
@@ -90,13 +90,13 @@ def load_error_texts(path: str = ERROR_TEXTS_PATH) -> Dict[str, Any]:
 
 
 def _humanise(ident: str) -> str:
-    """`umgang_gelebte_bindung` -> `umgang gelebte bindung`."""
+    """`schutzbereich_eroeffnet` -> `schutzbereich eroeffnet`."""
     parts = [p for p in ident.replace("-", "_").split("_") if p]
     return " ".join(parts) if parts else ident
 
 
 def _path_de(parts: Sequence[str]) -> str:
-    """`('℧','evidence','umgang_eingeschraenkt')` -> `Nachweis „umgang eingeschraenkt“`."""
+    """`('℧','evidence','eingriff_festgestellt')` -> `Nachweis „eingriff festgestellt“`."""
     if not parts:
         return "Wert"
     if parts[0] in ("℧", "U"):
@@ -159,7 +159,7 @@ def _expr_de(expr: Any, depth: int = 0) -> str:
 def stage_label(construct_name: str, module: Any) -> str:
     """Wie eine Stufe zu benennen ist, ohne eine Leiter zu erfinden.
 
-    `RechtsherleitungUmgangsrecht` bildet die Verhältnismäßigkeitsleiter ab — dort
+    `RechtsherleitungGrundrechte` bildet die Verhältnismäßigkeitsleiter ab — dort
     ist „Stufe 4: Erforderlichkeit" richtig. Ein generiertes Modul prüft dagegen
     § 39 VwVfG in Stufe 2; „Legitimer Zweck" wäre dort eine falsche Aussage.
     """

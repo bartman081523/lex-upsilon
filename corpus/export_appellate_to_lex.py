@@ -71,9 +71,9 @@ def export_appellate_to_lex() -> Dict[str, Any]:
             "instrument_id": data["bucket"],
             "abbreviation": data["bucket"],
             "title_de": {
-                "bverfg_umgang_appellate": "BVerfG Rechtsprechung Umgangsrecht & Art. 6 GG (Appellationsinstanz)",
-                "bgh_umgang_appellate": "BGH Rechtsprechung Umgangsrecht (Konkretisierungsgebot)",
-                "egmr_art8_appellate": "EGMR Rechtsprechung Art. 8 EMRK (Umgangs- und Familienleben)",
+                "bverfg_art6_appellate": "BVerfG Rechtsprechung Art. 6 GG (Appellationsinstanz)",
+                "bgh_fam_appellate": "BGH Rechtsprechung Familiensenat (Konkretisierungsgebot)",
+                "egmr_art8_appellate": "EGMR Rechtsprechung Art. 8 EMRK (Familienleben)",
             }.get(data["bucket"], data["bucket"]),
         }
         src = build_single_caselaw_bucket_p2law(slug, data, info)

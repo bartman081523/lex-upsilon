@@ -1,0 +1,87 @@
+℧ RechtsherleitungGrundrechte @ "p2-stable/1.2" epoch 1 {
+    law "Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG" : "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit, soweit er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige Ordnung oder das Sittengesetz verstößt.";
+    law "Art. 3 Abs. 1 GG" : "Alle Menschen sind vor dem Gesetz gleich.";
+    law "Art. 8 Abs. 1 GRCh" : "Jede Person hat das Recht auf Schutz der sie betreffenden personenbezogenen Daten.";
+    law "Art. 52 Abs. 1 GRCh" : "Einschränkungen müssen gesetzlich vorgesehen sein, den Wesensgehalt achten und dem Verhältnismäßigkeitsgrundsatz entsprechen.";
+    law "Art. 8 Abs. 2 EMRK" : "Eingriffe in das Privatleben müssen gesetzlich vorgesehen, notwendig und verhältnismäßig sein.";
+    law "Art. 19 Abs. 4 GG" : "Gegen jede Rechtsverletzung durch die öffentliche Gewalt ist der Rechtsweg eröffnet.";
+    law "§ 28 Abs. 1 VwVfG" : "Bevor ein Verwaltungsakt erlassen wird, ist dem Beteiligten Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern.";
+    law "§ 39 Abs. 1 VwVfG" : "Ein schriftlicher Verwaltungsakt ist zu begründen; die Begründung muss die wesentlichen tatsächlichen und rechtlichen Gründe mitteilen.";
+    law "§ 40 VwVfG" : "Ist die Behörde ermächtigt, nach Ermessen zu handeln, hat sie ihr Ermessen entsprechend dem Zweck der Ermächtigung auszuüben und die gesetzlichen Grenzen des Ermessens einzuhalten.";
+
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::schutzbereich() : Bool stage 0 ↦ {
+        ⊢ ℧.evidence.grundrecht_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "kein Grundrechtseingriff dargelegt");
+        ℧.trace.schutzbereich_norm ⇾ "Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG";
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        ⊢ ℧.evidence.eingriff_festgestellt else ⊥(KEIN_EINGRIFF, "kein hoheitlicher Eingriff festgestellt");
+        ℧.trace.eingriff_norm ⇾ "Art. 8 Abs. 2 EMRK";
+        ℧.trace.eingriff_intensitaet ⇾ ℧.evidence.eingriff_intensitaet;
+        if ℧.evidence.eingriff_langfristig {
+            ℧.trace.massstab ⇾ "STRENG";
+        } else {
+            ℧.trace.massstab ⇾ "EINFACH";
+        }
+        return true;
+    }
+
+    ::legitimer_zweck() : Bool stage 2 ↦ {
+        ⊢ ℧.evidence.legitimer_zweck_dargetan else ⊥(LEGITIMER_ZWEK_FEHLT, "kein legitimer Zweck dargetan");
+        ℧.trace.zweck ⇾ "Schutz eines Verfassungsguts";
+        return true;
+    }
+
+    ::geeignetheit() : Bool stage 3 ↦ {
+        ⊢ ℧.evidence.massnahme_geeignet else ⊥(GEEIGNETHEIT_FEHLT, "Maßnahme zur Zweckerreichung ungeeignet");
+        ℧.trace.geeignetheit ⇾ true;
+        return true;
+    }
+
+    ::erforderlichkeit() : Bool stage 4 ↦ {
+        ⊢ ℧.evidence.milderes_mittel_geprueft else ⊥(ERFORDERLICHKEIT_NICHT_GEPRUEFT, "Behörde hat milderes Mittel nicht erwogen");
+        if ℧.evidence.milderes_mittel_verfuegbar {
+            ℧.trace.erforderlichkeit ⇾ "VERLETZT";
+        } else {
+            ℧.trace.erforderlichkeit ⇾ "TRAGBAR";
+        }
+        return true;
+    }
+
+    ::angemessenheit() : Bool stage 5 ↦ {
+        ⊢ ℧.evidence.sachverhalt_aufgeklaert else ⊥(AUFKLAERUNG_UNZUREICHEND, "Sachverhalt nicht ausreichend aufgeklärt");
+        ⊢ ℧.evidence.sachverhalt_tatsachenbasiert else ⊥(VERMUTUNG_STATT_TATSACHE, "Verdachtshypothese als Feststellung behandelt");
+        if ℧.evidence.fachgutachten_erforderlich {
+            ⊢ ℧.evidence.fachgutachten_vorhanden else ⊥(ANGEMESSENHEIT_NICHT_BELEGT, "erforderliches Fachgutachten fehlt");
+            ℧.trace.angemessenheit ⇾ "VERLETZT";
+        } else {
+            ℧.trace.angemessenheit ⇾ "TRAGBAR";
+        }
+        return true;
+    }
+
+    ::entscheidungserheblichkeit() : Bool stage 6 ↦ {
+        ⊢ ℧.evidence.anlass_der_pruefung else ⊥(NICHT_ERHEBLICH, "kein Anlass der Prüfung dargelegt");
+        ⊢ ℧.evidence.erhebliche_gruende else ⊥(ERHEBLICHKEITSSCHWELLE_NICHT_ERREICHT, "erhebliche Gründe fehlen");
+        ℧.trace.erheblichkeit ⇾ "Art. 19 Abs. 4 GG";
+        return true;
+    }
+
+    pipeline {
+        schutzbereich,
+        eingriff,
+        legitimer_zweck,
+        geeignetheit,
+        erforderlichkeit,
+        angemessenheit,
+        entscheidungserheblichkeit
+    }
+}

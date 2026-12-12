@@ -122,7 +122,7 @@ def load_appellate_statutory_instrument(slug: str) -> Dict[str, Any]:
 
 
 def load_appellate_caselaw_bucket(slug: str) -> Dict[str, Any]:
-    """Load one appellate jurisprudence bucket (`bverfg_umgang_appellate`, `bgh_umgang_appellate`, `egmr_art8_appellate`)."""
+    """Load one higher-court jurisprudence bucket by slug."""
     verify_appellate_caselaw_integrity()
     path = os.path.join(APPELLATE_CASELAW_JSON_DIR, f"{slug}.json")
     with open(path, "r", encoding="utf-8") as fh:

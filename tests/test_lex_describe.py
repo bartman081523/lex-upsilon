@@ -38,7 +38,7 @@ REGEL_MODULE = (
     "stdlib_verhaeltnismaessigkeit",
     "judicial_precedent_bridge",
     "eu_ai_act_framework",
-    "rechtsherleitung_umgangsrecht",
+    "rechtsherleitung_grundrechte",
     "sozialrecht_datenschutz_grundrechte",
 )
 
@@ -99,7 +99,7 @@ class StageLabelTest(unittest.TestCase):
 
     def test_handwritten_ladder_module_keeps_its_stage_names(self) -> None:
         ast = lu.parse(
-            (pathlib.Path(ROOT_DIR) / "corpus/lex/rechtsherleitung_umgangsrecht.p2law")
+            (pathlib.Path(ROOT_DIR) / "corpus/lex/rechtsherleitung_grundrechte.p2law")
             .read_text(encoding="utf-8")
         )
         text = describe(ast)
@@ -183,8 +183,8 @@ class DeterminismTest(unittest.TestCase):
                 self.assertEqual(describe_file(_path(slug)), describe_file(_path(slug)))
 
     def test_english_variant_differs_and_keeps_structure(self) -> None:
-        de = describe_file(_path("rechtsherleitung_umgangsrecht"), lang="de")
-        en = describe_file(_path("rechtsherleitung_umgangsrecht"), lang="en")
+        de = describe_file(_path("rechtsherleitung_grundrechte"), lang="de")
+        en = describe_file(_path("rechtsherleitung_grundrechte"), lang="en")
         self.assertNotEqual(de, en)
         # Die Struktur bleibt: derselbe Prüfpfad, dieselben Module.
         self.assertIn("schutzbereich", en)

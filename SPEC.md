@@ -107,7 +107,7 @@ Die über [fetch_dsl_sources.py](file:///run/media/julian/ML6/code-as-law/corpus
 
 ## 7. Erweiterte Korpora (EU / UN / DE-Sozial- & Datenschutzrecht / Rechtsprechung)
 
-Neben den sieben Kerninstrumenten bindet [build_full_legal_context()](file:///run/media/julian/ML6/code-as-law/corpus/loader.py) sechs weitere, jeweils SHA-256-verifizierte Manifeste ein. Zusammensetzung: **53 Instrumente / 8.971 Normen / 59 Entscheidungen**.
+Neben den sieben Kerninstrumenten bindet [build_full_legal_context()](file:///run/media/julian/ML6/code-as-law/corpus/loader.py) sechs weitere, jeweils SHA-256-verifizierte Manifeste ein. Zusammensetzung: **53 Instrumente / 8.971 Normen / 46 Entscheidungen**.
 
 | Korpus | Fetcher | Manifest | Instrumente | Normen |
 |---|---|---|---:|---:|
@@ -775,7 +775,7 @@ Der Korpus fuehrt je Instrument **eine** Fassung, naemlich die aktuelle. Eine
 Entscheidung zitierte die Fassung **ihres eigenen Datums**. Liegt der belegte
 Fassungsstand danach, ist es nicht dieselbe Fassung.
 
-Gemessen ueber 59 Entscheidungen: **51 geprueft**, davon **32 falsifiziert**
+Gemessen ueber 46 Entscheidungen: **51 geprueft**, davon **32 falsifiziert**
 (Fassung juenger als die Entscheidung), 35 passen. Beispiele:
 
 | Entscheidung | Datum | Instrument | Fassungsstand | Abstand |
@@ -1256,7 +1256,7 @@ python3 examples/gutachten.py corpus/lex/generated/gr_ehe_familie_schule.p2law \
 > gilt fuer das ganze Instrument.
 
 Das ist derselbe Befund wie in [FASSUNGSPRUEFUNG.md](file:///run/media/julian/ML6/code-as-law/FASSUNGSPRUEFUNG.md)
-(21 von 59 Entscheidungen), nur an der Stelle, an der er zaehlt: im
+(21 von 46 Entscheidungen), nur an der Stelle, an der er zaehlt: im
 Gutachten selbst. Ohne `--entscheidungsdatum` entsteht kein Hinweis — ein
 erfundener Fassungsstand waere schlimmer als ein fehlender.
 

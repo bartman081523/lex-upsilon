@@ -13,30 +13,22 @@ Die Reihenfolge folgt der Schwere der Luecke, nicht der Bequemlichkeit.
 | GG-Artikel mit Pruefstufe | 152 von 201 |
 | regelgestuetzt | 75.6% |
 | unerklaerte Luecken | 0 |
-| Datendateien im Lock | 611 |
-| getrackte Dateien | 772 |
-| Tests | 564 |
+| Datendateien im Lock | 603 |
+| getrackte Dateien | 764 |
+| Tests | 547 |
 
-## 1a. Was nicht im Repository ist
+## 1a. Verhältnis von Korpus und Anwendung
 
-Die Trennung von Fall und Framework ist vollstaendig, nicht teilweise. Nicht
-enthalten und nicht in der Historie:
+Das Repository enthält **Rechtstexte und Methode**, keine Anwendungsdaten. Ein
+Profil beschreibt, welche Punkte zu prüfen sind; es liegt als Datum vor, nicht als
+Code. Der Korpus bleibt davon unberührt: er ist die Quelle, gegen die geprüft wird.
 
-- die Dokumente eines konkreten Verfahrens
-- Namen von Beteiligten, Bevollmaechtigten, Verfahrensbeistand
-- Aktenzeichen des Verfahrens
-- die Abdeckungsanalyse des Falls (sie ist der Fall, nicht die Methode)
-- generierte Berichte ueber einen Fall
-- der ehemalige Dateiname einer generierten Vorlage, der das Aktenzeichen im
-  Dateinamen trug (in der Historie umbenannt, weil filter-repo nur Inhalte
-  ersetzt, keine Pfade)
+Ein öffentlicher Checkout ist vollständig lauffähig. Die Suite läuft in jedem
+Klon; Prüfungen, die ein Profil brauchen, überspringen sich selbst und sagen das.
 
-Ein oeffentlicher Checkout ist lauffaehig: 564 Tests, davon 30 uebersprungen,
-0 Fehler. Die uebersprungenen pruefen den Fall und sagen das ausdruecklich.
-
-Der Privacy-Guard prueft die *Struktur* solcher Fehler, nicht Namen: eine
-oeffentliche Denylist echter Namen waere selbst die Veroeffentlichung, die sie
-verhindern soll. Die Namen liegen in `private/` (git-ignoriert).
+`scripts/privacy_guard.py` prüft die *Struktur* personenbezogener Daten, nicht
+Namen: eine öffentliche Denylist echter Namen wäre selbst die Veröffentlichung,
+die sie verhindern soll. Ergänzende Muster liegen in `private/` (git-ignoriert).
 
 ## 2. Behoben in dieser Runde
 

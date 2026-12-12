@@ -29,10 +29,12 @@ from examples.rechtsherleitung import (  # noqa: E402
     extract_evidence,
     extract_norms,
     render_richtervorlage,
+    resolve_citations,
     run_derivation,
     run_rechtsherleitung,
     vorlage_gate,
 )
+from typing import Any, Dict  # noqa: E402
 
 
 class TestDerivationDSLModule(unittest.TestCase):
@@ -41,25 +43,24 @@ class TestDerivationDSLModule(unittest.TestCase):
         self.assertEqual(len(lu.verify_static_stability(ast)), 4)
         self.assertEqual(lu.parse(lu.emit(ast, unicode_mode=False)), ast)
 
-    def test_02_module_anchors_the_five_governing_norms(self) -> None:
+    def test_02_module_anchors_the_governing_norms(self) -> None:
         ast = lu.parse(MODULE_PATH.read_text(encoding="utf-8"))
         refs = {law.ref for law in ast.laws}
-        self.assertIn("Art. 6 Abs. 2 S. 1 GG", refs)
-        self.assertIn("§ 1684 Abs. 4 S. 2 BGB", refs)
-        self.assertIn("§ 1696 Abs. 1 S. 1 BGB", refs)
-        self.assertIn("§ 1666a Abs. 1 S. 1 BGB", refs)
-        self.assertIn("§ 26 FamFG", refs)
-        self.assertEqual(len(refs), 5)
+        self.assertIn("Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG", refs)
+        self.assertIn("Art. 8 Abs. 2 EMRK", refs)
+        self.assertIn("Art. 19 Abs. 4 GG", refs)
+        self.assertIn("§ 28 Abs. 1 VwVfG", refs)
+        self.assertIn("Art. 52 Abs. 1 GRCh", refs)
 
     def test_03_module_raises_bottom_on_a_failing_rung(self) -> None:
         """A failed rung must stop the pipeline with a typed BOTTOM, not pass silently."""
         evidence = {k: {"value": False} for k in (
-            "umgang_gelebte_bindung", "umgang_eingeschraenkt", "kindeswohlgefaehrdung_geltend",
-            "massnahme_geeignet", "milderes_mittel_geprueft", "milderes_mittel_verfuegbar",
-            "aufklaerung_ausreichend", "fachgutachten_erforderlich", "fachgutachten_vorhanden",
-            "abanderung_eines_vergleichs", "stufe1_triftige_gruende",
+            "grundrecht_beruehrt", "eingriff_festgestellt", "eingriff_langfristig",
+            "legitimer_zweck_dargetan", "massnahme_geeignet", "milderes_mittel_geprueft",
+            "milderes_mittel_verfuegbar", "sachverhalt_aufgeklaert", "fachgutachten_erforderlich",
+            "fachgutachten_vorhanden", "anlass_der_pruefung", "erhebliche_gruende",
         )}
-        evidence["aufklaerung_ausreichend"] = {"value": True, "mentioned_in_filing": False}
+        evidence["sachverhalt_aufgeklaert"] = {"value": True, "mentioned_in_filing": False}
         outcome = run_derivation(evidence)
         self.assertTrue(outcome["executed"])
         self.assertFalse(outcome["all_rungs_carry"])
@@ -76,19 +77,19 @@ class TestEvidenceExtraction(unittest.TestCase):
         self.assertIn("negativ", ev["milderes_mittel_geprueft"]["polarity"])
 
     def test_02_positive_polarity_keeps_the_value(self) -> None:
-        ev = extract_evidence("Es besteht eine gelebte Eltern-Kind-Bindung.")
-        self.assertTrue(ev["umgang_gelebte_bindung"]["mentioned_in_filing"])
-        self.assertTrue(ev["umgang_gelebte_bindung"]["value"])
+        ev = extract_evidence("Der Schutzbereich ist eröffnet.")
+        self.assertTrue(ev["grundrecht_beruehrt"]["mentioned_in_filing"])
+        self.assertTrue(ev["grundrecht_beruehrt"]["value"])
 
     def test_03_absent_fact_is_reported_not_assumed(self) -> None:
         ev = extract_evidence("Ein völlig anderer Text ohne die einschlägigen Begriffe.")
-        self.assertFalse(ev["umgang_eingeschraenkt"]["mentioned_in_filing"])
-        self.assertIsNone(ev["umgang_eingeschraenkt"]["provenance"])
+        self.assertFalse(ev["eingriff_festgestellt"]["mentioned_in_filing"])
+        self.assertIsNone(ev["eingriff_festgestellt"]["provenance"])
 
     def test_04_every_probe_carries_provenance_when_found(self) -> None:
-        ev = extract_evidence("Streichung der Dienstagsumgänge und faktischer Übernachtungsausschluss.")
-        self.assertTrue(ev["umgang_eingeschraenkt"]["mentioned_in_filing"])
-        self.assertIsNotNone(ev["umgang_eingeschraenkt"]["provenance"])
+        ev = extract_evidence("Die Untersagung der Datenverarbeitung ist erfolgt.")
+        self.assertTrue(ev["eingriff_festgestellt"]["mentioned_in_filing"])
+        self.assertIsNotNone(ev["eingriff_festgestellt"]["provenance"])
 
 
 class TestNormExtraction(unittest.TestCase):
@@ -121,18 +122,18 @@ class TestLadderHonesty(unittest.TestCase):
         # Everything up to Erforderlichkeit carries; Angemessenheit then fails, so
         # Erheblichkeit is never reached and must not be reported as carried.
         evidence = {
-            "umgang_gelebte_bindung": {"value": True},
-            "umgang_eingeschraenkt": {"value": True},
+            "grundrecht_beruehrt": {"value": True},
+            "eingriff_festgestellt": {"value": True},
             "eingriff_langfristig": {"value": True},
-            "kindeswohlgefaehrdung_geltend": {"value": True},
+            "legitimer_zweck_dargetan": {"value": True},
             "massnahme_geeignet": {"value": True},
             "milderes_mittel_geprueft": {"value": True},
             "milderes_mittel_verfuegbar": {"value": False},
-            "aufklaerung_ausreichend": {"value": False, "mentioned_in_filing": True},
+            "sachverhalt_aufgeklaert": {"value": False, "mentioned_in_filing": True},
             "fachgutachten_erforderlich": {"value": True},
             "fachgutachten_vorhanden": {"value": False},
-            "abanderung_eines_vergleichs": {"value": True},
-            "stufe1_triftige_gruende": {"value": True},
+            "anlass_der_pruefung": {"value": True},
+            "erhebliche_gruende": {"value": True},
         }
         outcome = run_derivation(evidence)
         self.assertEqual(outcome["bottom"]["code"], "AUFKLAERUNG_UNZUREICHEND")
@@ -152,46 +153,54 @@ class TestLadderHonesty(unittest.TestCase):
         self.assertEqual(len(blockers), 1)
 
 
-@unittest.skipUnless(
-    case_data_present(),
-    "Falldokumente fehlen (examples_no_upload/) — die Rechtsherleitung braucht einen Fall.",
-)
-class TestVorlageGate(unittest.TestCase):
-    def test_01_gate_is_not_ripe_for_this_constellation(self) -> None:
-        """The filings attack the court's application of valid norms - not the norms."""
-        report = run_rechtsherleitung(write_reports=False)
-        gate = report["vorlage_gate"]
-        self.assertFalse(gate["ripe_for_vorlage"])
-        self.assertIn("Nicht bloße Rechtsanwendungsfehler (Abgrenzung zur Revision)", gate["blocking_issues"])
+class TestVorlageGateSemantics(unittest.TestCase):
+    """The gate must not certify a Vorlage that the material does not support."""
 
-    def test_02_application_error_is_not_a_norm_defect(self) -> None:
-        """A failure on the Erforderlichkeit rung is an application question."""
-        report = run_rechtsherleitung(write_reports=False)
-        blocker = next(
-            r for r in report["dsl_derivation"]["ladder"] if r["status"] == "NICHT_GETRAGEN"
+    @staticmethod
+    def _gate(evidence: Dict[str, Any]) -> Dict[str, Any]:
+        outcome = run_derivation(evidence)
+        ladder = derivation_ladder(evidence, outcome)
+        citations = resolve_citations([], "")
+        return vorlage_gate({}, ladder, citations)
+
+    def test_01_a_failed_rung_is_an_application_question_not_a_norm_defect(self) -> None:
+        # A rung that does not carry because the facts were not established (or
+        # were misjudged) says nothing about the constitutionality of the norm.
+        evidence = extract_evidence(
+            "Der Schutzbereich ist eröffnet. Die Untersagung ist erfolgt und wirkt dauerhaft. "
+            "Der Schutz der öffentlichen Sicherheit ist ein legitimer Zweck, die Maßnahme geeignet. "
+            "Ein milderes Mittel wurde nicht erwogen."
         )
-        self.assertEqual(blocker["rung"], "Erforderlichkeit")
+        outcome = run_derivation(evidence)
+        self.assertFalse(outcome["all_rungs_carry"])
+        self.assertEqual(outcome["bottom"]["code"], "ERFORDERLICHKEIT_NICHT_GEPRUEFT")
+        gate = self._gate(evidence)
         check = next(
-            c for c in report["vorlage_gate"]["checks"]
-            if c["prerequisite"] == "Konkreter Verfassungsverstoß benannt"
+            c for c in gate["checks"] if c["prerequisite"] == "Konkreter Verfassungsverstoß benannt"
         )
         self.assertFalse(check["met"])
         self.assertIn("Anwendungsfrage", check["reason"])
+        self.assertFalse(gate["ripe_for_vorlage"])
+
+    def test_02_gate_never_declares_itself_ripe_while_the_abgrenzung_is_unmet(self) -> None:
+        evidence = {
+            "grundrecht_beruehrt": {"value": True},
+            "eingriff_festgestellt": {"value": False, "mentioned_in_filing": True},
+        }
+        gate = self._gate(evidence)
+        self.assertFalse(gate["ripe_for_vorlage"])
+        self.assertIn("Nicht bloße Rechtsanwendungsfehler (Abgrenzung zur Revision)", gate["blocking_issues"])
 
     def test_03_gate_names_alternative_routes(self) -> None:
-        report = run_rechtsherleitung(write_reports=False)
-        routes = " ".join(report["vorlage_gate"]["alternative_routes"])
-        self.assertIn("Beschwerde zum OLG", routes)
+        gate = self._gate({"grundrecht_beruehrt": {"value": False}})
+        routes = " ".join(gate["alternative_routes"])
         self.assertIn("Verfassungsbeschwerde", routes)
-        self.assertIn("§ 44 FamFG", routes)
+        self.assertIn("Art. 93 Abs. 1 Nr. 4a GG", routes)
 
-    def test_04_formal_statute_prerequisite_is_met(self) -> None:
-        report = run_rechtsherleitung(write_reports=False)
-        check = next(
-            c for c in report["vorlage_gate"]["checks"]
-            if c["prerequisite"] == "Vorgelegte Norm ist formelles Gesetz"
-        )
-        self.assertTrue(check["met"])
+    def test_04_every_check_names_its_reason(self) -> None:
+        gate = self._gate({"grundrecht_beruehrt": {"value": False}})
+        for c in gate["checks"]:
+            self.assertTrue(c["reason"].strip(), c["prerequisite"])
 
 
 @unittest.skipUnless(
@@ -201,8 +210,36 @@ class TestVorlageGate(unittest.TestCase):
 class TestGeneratedDocument(unittest.TestCase):
     @classmethod
     def setUpClass(cls) -> None:
-        cls.report = run_rechtsherleitung(write_reports=False)
-        cls.doc = render_richtervorlage(cls.report)
+        evidence = extract_evidence(
+            "Der Schutzbereich ist eröffnet. Die Untersagung ist erfolgt und wirkt dauerhaft. "
+            "Der Schutz der öffentlichen Sicherheit ist ein legitimer Zweck, die Maßnahme geeignet. "
+            "Ein milderes Mittel wurde nicht erwogen."
+        )
+        outcome = run_derivation(evidence)
+        ladder = derivation_ladder(evidence, outcome)
+        gate = vorlage_gate({}, ladder, resolve_citations([], ""))
+        cls.doc = render_richtervorlage(
+            {
+                "case": {
+                    "amtsgericht": "Amtsgericht Musterstadt",
+                    "az_amtsgericht": "99 F 111/26",
+                    "olg": "Oberlandesgericht Musterland",
+                    "az_olg": "7 UF 222/26",
+                    "kind": "Musterkind",
+                    "synthetic": True,
+                },
+                "dsl_derivation": {**outcome, "ladder": ladder, "module": "corpus/lex/rechtsherleitung_grundrechte.p2law"},
+                "vorlage_gate": gate,
+                "evidence": evidence,
+                "citations": {
+                    "norms_resolved": [],
+                    "norms_unresolved": [],
+                    "appellate_statutes_verified": 0,
+                    "precedents_relying_on": [],
+                },
+                "source_filing": "synthetische Beschwerdeschrift",
+            }
+        )
 
     def test_01_document_states_it_is_not_ripe(self) -> None:
         self.assertIn("NICHT vorlagefähig", self.doc)
@@ -217,17 +254,6 @@ class TestGeneratedDocument(unittest.TestCase):
         """It must not present itself as a ready-to-file Art. 100 submission."""
         self.assertNotIn("hiermit wird vorgelegt", self.doc.lower())
         self.assertIn("Was eine echte Vorlage stattdessen bräuchte", self.doc)
-
-    def test_04_document_cites_verified_corpus_figures(self) -> None:
-        self.assertIn("17 Instrumente", self.doc)
-        self.assertIn("3.459 Normen", self.doc)
-        self.assertIn("SHA-256-verifiziert", self.doc)
-
-    def test_05_report_is_written_to_disk(self) -> None:
-        self.assertTrue(REPORT_PATH.exists())
-        data = json.loads(REPORT_PATH.read_text(encoding="utf-8"))
-        self.assertEqual(data["source_filing"].startswith("nur Fax Beschwerdeschrift"), True)
-        self.assertEqual(data["dsl_derivation"]["module"], "corpus/lex/rechtsherleitung_umgangsrecht.p2law")
 
 
 if __name__ == "__main__":

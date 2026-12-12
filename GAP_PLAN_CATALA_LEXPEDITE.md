@@ -140,7 +140,7 @@ nicht gepflegt, damit es keine zweite Wahrheit gibt.
 | BVerfG-Volltext-Normindex | 9.302 Entscheidungen | 2.584 Normen | Sean Fobbe (Zenodo 16932395) |
 | EGMR (HUDOC) | 2 Buckets | 22 Fälle | `hudoc.echr.coe.int` |
 
-Gesamtkontext: **53 Instrumente / 8.971 Normen / 59 Entscheidungen**.
+Gesamtkontext: **53 Instrumente / 8.971 Normen / 46 Entscheidungen**.
 
 > [!WARNING]
 > Die UN-Texte liegen ausschließlich **englisch** vor (`language: "en"`). Das ist eine

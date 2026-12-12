@@ -8,11 +8,13 @@ and then checked in two independent engines, each of which can refuse.
      read out of the filing with explicit patterns. A fact that cannot be found is
      reported as `unbelegt`, never assumed.
 
-  2. **LEX-Upsilon execution** - `corpus/lex/rechtsherleitung_umgangsrecht.p2law`
+  2. **LEX-Upsilon execution** - `corpus/lex/rechtsherleitung_grundrechte.p2law`
      runs the Schutzbereich -> Eingriff -> Zweck -> Geeignetheit ->
-     Erforderlichkeit -> Angemessenheit -> Erheblichkeit ladder. A violated rung
-     raises `BOTTOM(code, msg)`, which is exactly the result we want to surface:
-     the derivation stops at the first rung that does not carry.
+     Erforderlichkeit -> Angemessenheit -> Erheblichkeit ladder. The ladder is
+     generic fundamental-rights review; the *facts* come from the case profile,
+     not from this module. A violated rung raises `BOTTOM(code, msg)`, which is
+     exactly the result we want to surface: the derivation stops at the first
+     rung that does not carry.
 
   3. **Citation resolution** - every norm and every decision the derivation relies
      on is resolved against the SHA-256-verified corpus. Unresolvable citations are
@@ -53,7 +55,7 @@ from examples.filing_audit import (  # noqa: E402
 )
 from examples.report_paths import REPORT_DIR  # noqa: E402
 
-MODULE_PATH = ROOT_DIR / "corpus" / "lex" / "rechtsherleitung_umgangsrecht.p2law"
+MODULE_PATH = ROOT_DIR / "corpus" / "lex" / "rechtsherleitung_grundrechte.p2law"
 REPORT_PATH = REPORT_DIR / "rechtsherleitung_report.json"
 
 
@@ -64,76 +66,88 @@ REPORT_PATH = REPORT_DIR / "rechtsherleitung_report.json"
 # Each probe: (evidence key, human label, patterns, derivation rung it feeds)
 _EVIDENCE_PROBES: List[tuple[str, str, tuple[str, ...], str]] = [
     (
-        "umgang_gelebte_bindung",
-        "gelebte Eltern-Kind-Bindung",
-        (r"gelebte[nr]?\s+(?:Umgang|Eltern)", r"Umgangspfleg", r"Übernachtung", r"Umgang\s+mit\s+jedem\s+Elternteil"),
+        "grundrecht_beruehrt",
+        "ein Grundrecht ist beruehrt",
+        (
+            r"Grundrecht\w*\s+(?:ist\s+)?(?:ber\u00fchrt|betroffen)",
+            r"Schutzbereich\w*\s+(?:ist\s+)?(?:er\u00f6ffnet|betroffen)",
+            r"informationelle\s+Selbstbestimmung",
+            r"personenbezogene\s+Daten",
+        ),
         "Schutzbereich",
     ),
     (
-        "umgang_eingeschraenkt",
-        "Umgang tatsächlich eingeschränkt",
-        (r"Streichung\s+der\s+(?:Dienstags|Nachhol)", r"Übernachtungsausschluss", r"Umgangsausschluss",
-         r"Ausschluss\s+von\s+Übernachtungen", r"Einschränkung\s+des\s+(?:häuslichen\s+)?Umgangs"),
+        "eingriff_festgestellt",
+        "ein hoheitlicher Eingriff ist festgestellt",
+        (
+            r"(?:Eingriff|Beeintr\u00e4chtigung)\w*\s+(?:ist\s+)?(?:erfolgt|festgestellt|liegt\s+vor)",
+            r"Untersagung|Versagung|Ablehnung|Anordnung",
+            r"Bescheid\s+vom",
+        ),
         "Eingriff",
     ),
     (
         "eingriff_langfristig",
-        "Eingriff von längerfristiger Dauer (§ 1684 Abs. 4 S. 2 BGB)",
-        (r"längerfristig", r"dauerhaft", r"faktischen?\s+Übernachtungsausschluss"),
+        "Eingriff von laengerfristiger Dauer",
+        (r"l\u00e4ngerfristig", r"dauerhaft", r"unbefristet", r"auf\s+Dauer"),
         "Eingriff",
     ),
     (
-        "kindeswohlgefaehrdung_geltend",
-        "Kindeswohlgefährdung als Zweck geltend gemacht",
-        (r"Kindeswohlgefährdung", r"Gefahr\s+fuer\s+das\s+Kindeswohl", r"Gefahr\s+für\s+das\s+Kindeswohl"),
+        "legitimer_zweck_dargetan",
+        "ein legitimer Zweck ist dargetan",
+        (
+            r"legitime\w*\s+Zweck",
+            r"Schutz\s+(?:der|des)\s+\w+",
+            r"Gefahrenabwehr|Sicherheit|\u00f6ffentliche\s+Interesse",
+        ),
         "Legitimer Zweck",
     ),
     (
         "massnahme_geeignet",
-        "Maßnahme zur Zweckerreichung geeignet",
+        "die Massnahme ist zur Zweckerreichung geeignet",
         (r"geeignet",),
         "Geeignetheit",
     ),
     (
         "milderes_mittel_geprueft",
-        "milderes Mittel vom Gericht erwogen",
-        (r"milderes\s+Mittel", r"Ultima[\s-]Ratio", r"Subsidiarität", r"§\s*1666a"),
+        "ein milderes Mittel wurde erwogen",
+        (r"milder(?:e[sr]?|er)?\s+(?:Mittel|Ma\u00dfnahme)", r"Ultima[\s-]Ratio", r"Subsidiarit\u00e4t"),
         "Erforderlichkeit",
     ),
     (
         "milderes_mittel_verfuegbar",
-        "ein milderes Mittel war verfügbar",
-        (r"ambulant", r"Begleitete[nr]?\s+Umgang", r"Hilfeplan", r"Mediation", r"§\s*50\s*SGB\s*VIII"),
+        "ein milderes Mittel war verfuegbar",
+        (r"gelinderes\s+Mittel", r"milderes\s+Mittel\s+(?:war|w\u00e4re)\s+verf\u00fcgbar", r"Alternative"),
         "Erforderlichkeit",
     ),
     (
-        "aufklaerung_ausreichend",
-        "Sachverhalt amtswegig ausreichend aufgeklärt (§ 26 FamFG)",
-        (r"Amtsermittlung", r"Sachverhaltsaufklärung", r"§\s*26\s*FamFG"),
+        "sachverhalt_aufgeklaert",
+        "der Sachverhalt ist ausreichend aufgeklaert",
+        (r"Sachverhaltsaufkl\u00e4rung", r"Ermittlungen", r"Amtsermittlung", r"aufgekl\u00e4rt"),
         "Angemessenheit",
     ),
     (
         "fachgutachten_erforderlich",
-        "fachliches Gutachten war erforderlich",
-        (r"Fachgutachten", r"kinder-pneumologisch", r"psychologisch\w*\s+Sachverständig", r"Begutachtung"),
+        "ein fachliches Gutachten war erforderlich",
+        (r"Fachgutachten", r"Sachverst\u00e4ndig\w*", r"Begutachtung"),
         "Angemessenheit",
     ),
     (
         "fachgutachten_vorhanden",
-        "fachliches Gutachten lag vor",
-        (r"Gutachten\s+liegt\s+vor", r"fachärztlich\w*\s+Gutachten", r"Sachverständigengutachten\s+vom"),
+        "ein fachliches Gutachten lag vor",
+        (r"Gutachten\s+liegt\s+vor", r"Sachverst\u00e4ndigengutachten\s+vom"),
         "Angemessenheit",
     ),
     (
-        "abanderung_eines_vergleichs",
-        "Abänderung einer Altregelung / eines Vergleichs",
-        (r"Vergleich\s+vom", r"§\s*1696", r"Abänderung"),
+        "anlass_der_pruefung",
+        "ein Anlass der Pruefung ist dargelegt",
+        (r"Anlass\s+(?:der|zur)\s+Pr\u00fcfung", r"Veranlassung", r"Antrag\s+vom"),
         "Erheblichkeit",
     ),
     (
-        "stufe1_triftige_gruende",
-        "triftige Gründe für die Abänderung dargelegt",
-        (r"triftige\w*\s+(?:,?\s*das\s+Wohl\s+des\s+Kindes\s+nachhaltig\s+berührende\w*\s+)?Gründe",),
+        "erhebliche_gruende",
+        "erhebliche Gruende sind dargelegt",
+        (r"erheblich\w*\s+Gr\u00fcnde", r"gewichtige\s+Gr\u00fcnde", r"besondere\s+Umst\u00e4nde"),
         "Erheblichkeit",
     ),
 ]
@@ -234,19 +248,19 @@ def _runtime_context(evidence: Dict[str, Any]) -> Dict[str, Any]:
     # instead of reporting a substantive verdict. Defaults are the *unfavourable* value
     # for the filing: an unproven fact counts as not established.
     defaults = {
-        "umgang_gelebte_bindung": False,
-        "umgang_eingeschraenkt": False,
+        "grundrecht_beruehrt": False,
+        "eingriff_festgestellt": False,
         "eingriff_langfristig": False,
         "eingriff_intensitaet": "HOCH",
-        "kindeswohlgefaehrdung_geltend": False,
+        "legitimer_zweck_dargetan": False,
         "massnahme_geeignet": False,
         "milderes_mittel_geprueft": False,
         "milderes_mittel_verfuegbar": False,
-        "aufklaerung_ausreichend": False,
+        "sachverhalt_aufgeklaert": False,
         "fachgutachten_erforderlich": False,
         "fachgutachten_vorhanden": False,
-        "abanderung_eines_vergleichs": False,
-        "stufe1_triftige_gruende": False,
+        "anlass_der_pruefung": False,
+        "erhebliche_gruende": False,
         "sachverhalt_tatsachenbasiert": False,
     }
     for key, default in defaults.items():
@@ -254,7 +268,7 @@ def _runtime_context(evidence: Dict[str, Any]) -> Dict[str, Any]:
     # `sachverhalt_tatsachenbasiert` is not probed directly: it is the inverse of the
     # filing's complaint that the court substituted suspicion for findings. When the
     # probe is absent (synthetic evidence in tests) we fall back to the probe value.
-    probe = evidence.get("aufklaerung_ausreichend", {})
+    probe = evidence.get("sachverhalt_aufgeklaert", {})
     if probe:
         ctx_evidence["sachverhalt_tatsachenbasiert"] = not probe.get(
             "mentioned_in_filing", probe.get("value", False)
@@ -279,13 +293,13 @@ def _runtime_context(evidence: Dict[str, Any]) -> Dict[str, Any]:
 
 
 _RUNG_ORDER = [
-    ("schutzbereich", "Schutzbereich", "Art. 6 Abs. 2 S. 1 GG"),
-    ("eingriff", "Eingriff", "§ 1684 Abs. 4 S. 2 BGB"),
-    ("legitimer_zweck", "Legitimer Zweck", "Kindeswohl"),
+    ("schutzbereich", "Schutzbereich", "Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG"),
+    ("eingriff", "Eingriff", "Art. 8 Abs. 2 EMRK"),
+    ("legitimer_zweck", "Legitimer Zweck", "-"),
     ("geeignetheit", "Geeignetheit", "-"),
-    ("erforderlichkeit", "Erforderlichkeit", "§ 1666a Abs. 1 S. 1 BGB"),
-    ("angemessenheit", "Angemessenheit", "§ 26 FamFG"),
-    ("entscheidungserheblichkeit", "Erheblichkeit", "§ 1696 Abs. 1 S. 1 BGB"),
+    ("erforderlichkeit", "Erforderlichkeit", "-"),
+    ("angemessenheit", "Angemessenheit", "§ 28 Abs. 1 VwVfG"),
+    ("entscheidungserheblichkeit", "Erheblichkeit", "Art. 19 Abs. 4 GG"),
 ]
 
 
@@ -420,7 +434,12 @@ def vorlage_gate(filing: Dict[str, Any], ladder: List[Dict[str, Any]], citations
         checks.append({"prerequisite": name, "met": ok, "reason": why, "blocking": blocking})
 
     # (1) The challenged norm must be a *formal* statute (Parlamentsgesetz).
-    statute_norms = [n for n in citations["norms_resolved"] if n["citation"].rstrip("0123456789 ").endswith(("BGB", "FamFG", "SGB VIII", "BVerfGG", "ZPO"))]
+    statute_norms = [
+        n for n in citations["norms_resolved"]
+        if n["citation"].rstrip("0123456789 ").endswith(
+            ("BGB", "FamFG", "SGB VIII", "SGB IX", "BVerfGG", "ZPO", "VwVfG", "VwGO", "GG")
+        )
+    ]
     add(
         "Vorgelegte Norm ist formelles Gesetz",
         bool(statute_norms),
@@ -456,7 +475,7 @@ def vorlage_gate(filing: Dict[str, Any], ladder: List[Dict[str, Any]], citations
     add(
         "Entscheidungserheblichkeit dargelegt",
         erheblich_established,
-        "§ 1696 Abs. 1 S. 1 BGB als Vorfrage durchlaufen"
+        "Erheblichkeitsstufe vollständig durchlaufen"
         if erheblich_established
         else "Pipeline endet vor der Erheblichkeitsstufe - nicht festgestellt",
     )
@@ -475,9 +494,8 @@ def vorlage_gate(filing: Dict[str, Any], ladder: List[Dict[str, Any]], citations
     add(
         "Nicht bloße Rechtsanwendungsfehler (Abgrenzung zur Revision)",
         False,
-        "Das Beschwerdevorbringen ruegt ueberwiegend die Anwendung des geltenden Rechts "
-        "durch das Amtsgericht (§ 26 FamFG, § 1684 Abs. 4 S. 2 BGB), nicht die "
-        "Verfassungswidrigkeit der Norm selbst",
+        "Das Vorbringen ruegt ueberwiegend die Anwendung des geltenden Rechts "
+        "durch die Vorinstanz, nicht die Verfassungswidrigkeit der Norm selbst",
     )
 
     blocking = [c for c in checks if c["blocking"] and not c["met"]]
@@ -487,9 +505,9 @@ def vorlage_gate(filing: Dict[str, Any], ladder: List[Dict[str, Any]], citations
         "ripe_for_vorlage": not blocking,
         "blocking_issues": [c["prerequisite"] for c in blocking],
         "alternative_routes": [
-            "Rechtsbeschwerde / Beschwerde zum OLG (Rechtsanwendungsfehler)",
+            "Rechtsmittel zum zuständigen Obergericht (Rechtsanwendungsfehler)",
             "Verfassungsbeschwerde zum BVerfG nach Erschöpfung des Rechtswegs (Art. 93 Abs. 1 Nr. 4a GG)",
-            "Gehörsrüge § 44 FamFG bei Verfahrensfehlern",
+            "Gehörsrüge bei Verfahrensfehlern (im jeweiligen Verfahrensrecht)",
         ],
     }
 
@@ -577,7 +595,7 @@ def render_richtervorlage(report: Dict[str, Any]) -> str:
     lines.append(f"**Verfahren:** {case['amtsgericht']}, Az. {case['az_amtsgericht']} "
                  f"→ {case['olg']}, Az. {case['az_olg']}")
     lines.append("")
-    lines.append("> **Maschinell erzeugt** aus der Beschwerdeschrift vom 20.11.2026. "
+    lines.append("> **Maschinell erzeugt** aus der Beschwerdeschrift. "
                  "Die Prüfung erfolgte in der LEX-℧-Pipeline (SHA-256-verifizierter Korpus). "
                  "Dies ist ein Entwurf zur richterlichen Prüfung, keine Rechtsberatung.")
     lines.append("")
@@ -620,7 +638,7 @@ def render_richtervorlage(report: Dict[str, Any]) -> str:
     lines.append("")
     lines.append("| Element | Stufe | Im Schriftsatz | Wertung |")
     lines.append("|---|---|---|---|")
-    for key, ev in report["evidence"].items():
+    for key, ev in report.get("evidence", {}).items():
         lines.append(
             f"| {ev['label']} | {ev['rung']} | {'ja' if ev['mentioned_in_filing'] else 'nein'} | "
             f"{ev['polarity']} |"
@@ -628,7 +646,12 @@ def render_richtervorlage(report: Dict[str, Any]) -> str:
     lines.append("")
 
     # --- Citations ---
-    cit = report["citations"]
+    cit = report.get("citations") or {
+        "norms_resolved": [],
+        "norms_unresolved": [],
+        "appellate_statutes_verified": 0,
+        "precedents_relying_on": [],
+    }
     lines.append("## 3. Zitatdeckung")
     lines.append("")
     lines.append(f"- Normen im Korpus aufgelöst: **{len(cit['norms_resolved'])}**")
@@ -661,7 +684,7 @@ def render_richtervorlage(report: Dict[str, Any]) -> str:
     lines.append("1. **Eine angegriffene Normfassung**, deren Verfassungswidrigkeit das OLG "
                  "selbst bejahen müsste — nicht die fehlerhafte Anwendung einer verfassungsgemäßen Norm.")
     lines.append("2. **Eine Vorlagefrage**, die sich auf den Wortlaut der Norm richtet "
-                 "(z. B. ob § 1684 Abs. 4 S. 2 BGB die gebotene Bestimmtheit wahrt).")
+                 "(ob die angegriffene Fassung die gebotene Bestimmtheit wahrt).")
     lines.append("3. **Die Überzeugung des vorlegenden Gerichts** (§ 80 Abs. 2 BVerfGG) — "
                  "eine Partei kann sie nicht anstelle des Gerichts herbeiführen.")
     lines.append("")
@@ -672,9 +695,9 @@ def render_richtervorlage(report: Dict[str, Any]) -> str:
     lines.append("")
     lines.append("---")
     lines.append("")
-    lines.append(f"Quelle der Herleitung: `{report['source_filing']}`  ")
-    lines.append(f"DSL-Modul: `{report['dsl_derivation']['module']}`  ")
-    lines.append("Korpus: 17 Instrumente, 3.459 Normen, 37 Entscheidungen (SHA-256-verifiziert).")
+    lines.append(f"Quelle der Herleitung: `{report.get('source_filing', '—')}`  ")
+    lines.append(f"DSL-Modul: `{report['dsl_derivation'].get('module', '—')}`  ")
+    lines.append("Korpus: SHA-256-verifiziert.")
     lines.append("")
     return "\n".join(lines)
 

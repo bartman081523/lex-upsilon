@@ -413,28 +413,6 @@ def _span(text: str, pattern: str, width: int = 140) -> Optional[str]:
     return " ".join(text[max(0, m.start() - 20) : m.end() + width].split())
 
 
-def _mentions_umgangspflegschaft(text: str) -> bool:
-    return bool(re.search(r"Umgangspfleg(?:er|erin|schaft)", text, re.IGNORECASE))
-
-
-def _titles_umgang(text: str) -> bool:
-    """Does the Entscheidungsformel impose a contact/return obligation?
-
-    § 89 Abs. 2 FamFG only applies to titles on Herausgabe von Personen or
-    Regelung des Umgangs. The test is the presence of a substantive Umgangs-
-    ordering, not the word "Umgang" anywhere in the document.
-    """
-    return bool(
-        re.search(
-            r"(?:berechtigt\s+und\s+verpflichtet\s+zu\s+Umg(?:ä|ae)ngen)"
-            r"|(?:Umgang\s+zwischen[^.]{0,120}?wird\s+wie\s+folgt\s+geregelt)"
-            r"|(?:regelt\s+den\s+Umgang)",
-            text,
-            re.IGNORECASE,
-        )
-    )
-
-
 def audit_beschluss(text: str) -> Dict[str, Any]:
     """Formal and structural checks that are decidable from the decision's text."""
     checks: List[Dict[str, Any]] = []
@@ -452,8 +430,17 @@ def audit_beschluss(text: str) -> Dict[str, Any]:
     )
 
     # § 38 Abs. 2 Nr. 2 FamFG -- court and judges
-    court = re.search(r"Amtsgericht\s+\w[\w\-]*(?:\s*-\s*Familiengericht\s*-)?", text)
-    judge = re.search(r"durch\s+die\s+Richterin\s+am\s+Amtsgericht\s+([A-ZÄÖÜ][\w\-]+)", text)
+    # The check is that the decision names the court and the judge who took part.
+    # Which court that is follows from the proceeding, not from this module.
+    court = re.search(
+        r"(?:Amtsgericht|Verwaltungsgericht|Oberverwaltungsgericht|Landgericht|Oberlandesgericht|Sozialgericht|Finanzgericht)"
+        r"\s+\w[\w\-]*(?:\s*-\s*\w[\w\-]*\s*-\s*\w[\w\-]*)?",
+        text,
+    )
+    judge = re.search(
+        r"durch\s+(?:die|den)\s+(?:Richterin|Richter)\s+am\s+\w+\s+([A-ZÄÖÜ][\w\-]+)",
+        text,
+    )
     checks.append(
         _check(
             "B02", "§ 38 Abs. 2 Nr. 2 FamFG",
@@ -494,13 +481,15 @@ def audit_beschluss(text: str) -> Dict[str, Any]:
 
     # § 38 Abs. 3 S. 2 FamFG -- signature.
     # The function title occurs twice: once in the header ("durch die Richterin
-    # am Amtsgericht Musterstadt") and once as the signature block at the foot. Only
-    # the last occurrence, with the name on its own line above it, is a signature.
+    # am Verwaltungsgericht Musterstadt") and once as the signature block at the
+    # foot. Only the last occurrence, with the name on its own line above it, is
+    # a signature.
     sig_matches = []
     if judge:
         sig_matches = list(
             re.finditer(
-                r"\n[ \t]*" + re.escape(judge.group(1)) + r"[ \t]*\n[ \t]*Richterin\s+am\s+Amtsgericht",
+                r"\n[ \t]*" + re.escape(judge.group(1))
+                + r"[ \t]*\n[ \t]*(?:Richterin|Richter)\s+am\s+\w+",
                 text,
             )
         )
@@ -575,87 +564,11 @@ def audit_beschluss(text: str) -> Dict[str, Any]:
             )
         )
 
-    # § 89 Abs. 2 FamFG -- mandatory warning about the consequences of breach.
-    # Applies only if the decision actually titles Umgang/Herausgabe.
-    is_umgangstitel = _titles_umgang(text)
-    warning = re.search(
-        r"(?:Folgen\s+einer\s+Zuwiderhandlung|Ordnungsgeld\s+(?:bis|von)|Ordnungshaft|Zwangsgeld)",
-        text,
-        re.IGNORECASE,
-    )
-    if is_umgangstitel:
-        checks.append(
-            _check(
-                "B10", "§ 89 Abs. 2 FamFG",
-                "Weist der Umgangstitel auf die Folgen einer Zuwiderhandlung hin?",
-                PASS if warning else FAIL,
-                (
-                    "Hinweis auf Zuwiderhandlungsfolgen vorhanden."
-                    if warning
-                    else "Kein Hinweis auf die Folgen einer Zuwiderhandlung (§ 89 Abs. 2 FamFG) im Beschluss."
-                ),
-                warning.group(0) if warning else None,
-            )
-        )
-    else:
-        checks.append(
-            _check(
-                "B10", "§ 89 Abs. 2 FamFG",
-                "Weist der Umgangstitel auf die Folgen einer Zuwiderhandlung hin?",
-                NOT_APPLICABLE,
-                "Kein Umgangs-/Herausgabetitel im Entscheidungssatz erkannt.",
-                None,
-            )
-        )
-
-    # § 1684 Abs. 3 S. 5 BGB -- a Umgangspflegschaft must be time-limited.
-    if _mentions_umgangspflegschaft(text):
-        befristet = re.search(r"befristet\s+bis\s+(?:zum\s+)?(\d{2}\.\d{2}\.\d{4})", text, re.IGNORECASE)
-        checks.append(
-            _check(
-                "B11", "§ 1684 Abs. 3 S. 5 BGB",
-                "Ist die Umgangspflegschaft befristet?",
-                PASS if befristet else FAIL,
-                f"Befristung bis {befristet.group(1)}." if befristet else "Keine Befristung der Umgangspflegschaft gefunden.",
-                befristet.group(0) if befristet else None,
-            )
-        )
-
-        # Norm-plausibility: which legal basis does the tenor itself invoke?
-        basis_1684 = bool(re.search(r"1684\s+Abs\.?\s*3", text))
-        basis_1693 = bool(re.search(r"1693", text))
-        basis_1809 = bool(re.search(r"1809", text))
-        if (basis_1693 or basis_1809) and not basis_1684:
-            checks.append(
-                _check(
-                    "B12", "§ 1684 Abs. 3 S. 3 BGB",
-                    "Stützt der Tenor die Umgangspflegschaft auf die einschlägige Norm?",
-                    FAIL,
-                    (
-                        "Der Tenor bestellt eine Umgangspflegerin, nennt als Grundlage aber "
-                        "§§ 1693, 1809 Abs. 1 BGB (Ergänzungspflegschaft) und nicht § 1684 Abs. 3 S. 3 BGB. "
-                        "Die Voraussetzung dort — dauerhafte oder wiederholt erhebliche Verletzung der "
-                        "Wohlverhaltenspflicht — ist damit nicht der Prüfungsmaßstab des Tenors."
-                    ),
-                    _span(text, r"gem(?:ä|ae)(?:ß|ss)\s+§§?\s*1693", 220),
-                )
-            )
-        else:
-            checks.append(
-                _check(
-                    "B12", "§ 1684 Abs. 3 S. 3 BGB",
-                    "Stützt der Tenor die Umgangspflegschaft auf die einschlägige Norm?",
-                    PASS,
-                    "Tenor nennt § 1684 Abs. 3 BGB oder keine abweichende Grundlage.",
-                    None,
-                )
-            )
-
-    # Erforderlichkeit: was a milder means even mentioned? Purely lexical.
+    # Verhältnismäßigkeit: was a milder means even mentioned? Purely lexical.
     milder = re.search(r"milder(?:e[sr]?|er)?\s+(?:Mittel|Ma(?:ß|ss)nahme)", text, re.IGNORECASE)
     checks.append(
         _check(
-            "B13", "§ 1666a Abs. 1 S. 1 BGB / Art. 6 Abs. 2 S. 1 GG",
+            "B10", "§ 1666a Abs. 1 S. 1 BGB / Art. 6 Abs. 2 S. 1 GG",
             "Wird ein milderes Mittel als Alternative erwogen?",
             PASS if milder else FAIL,
             "Milderes Mittel ausdrücklich erörtert." if milder else "Kein milderes Mittel im Beschluss erwogen oder benannt.",

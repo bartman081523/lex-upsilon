@@ -42,7 +42,7 @@ CASE_DIR = pathlib.Path(
 )
 
 #: Name used when a checkout has no case profile (public clone).
-SYNTHETIC_PROFILE = "beispiel_umgangsrecht"
+SYNTHETIC_PROFILE = "beispiel_datenschutz"
 
 
 def resolve_default_profile() -> str:

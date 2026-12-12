@@ -1,27 +1,5 @@
 # Privacy patterns for scripts/privacy_guard.py -- STRUCTURAL rules only.
 #
-# Why there are no names in this file
-# -----------------------------------
-# An earlier version listed the case's actual names and file numbers. That was a
-# mistake on two counts:
-#
-#   1. A public denylist of real names *is* a publication of those names. The
-#      guard would have been the leak it was meant to prevent. (The history
-#      rewrite proves the point: every name in this file was replaced, because
-#      filter-repo cannot tell a guard from a leak.)
-#   2. It was brittle. Names change, spellings vary, and a rule that misses one
-#      form gives false confidence.
-#
-# So this file guards the *structure* of the mistake: case data reaching a
-# tracked path, generated reports being committed, private configuration being
-# force-added. Those are checkable in a public clone and they are what actually
-# happens when someone is helpful in a hurry.
-#
-# The case's own names, if you want them checked locally, belong in
-# `examples_no_upload/privacy_patterns.local.txt` (git-ignored). The guard loads
-# it when it exists. A local run therefore checks more than CI does -- and that
-# is the honest direction for a guard to differ.
-#
 # Syntax
 # ------
 #   path:<regex>     matched against the file path (repo-relative)
@@ -30,12 +8,13 @@
 #
 # Blank lines and lines starting with '#' are ignored.
 
-# --- Case data must not be tracked ------------------------------------------
+# --- Private working data must not be tracked -----------------------------
 # The directory may exist; a *tracked file* inside it is the finding.
 path:^examples_no_upload/
+path:^private/
 
-# The case-analysis document that names the file numbers in its own filename.
-path:^LUECKENANALYSE
+# Local analyses and reports live beside the repository, never inside it.
+path:^[A-Z_]*ANALYSE
 
 # --- Reports are outputs, never sources -------------------------------------
 path:^reports/

@@ -1,19 +1,21 @@
 """
-Download, normalize, and SHA-256-verify the appellate & constitutional primary sources
-cited across the case filings, all from German open
-providers / official federal sources:
+Download, normalize, and SHA-256-verify the higher-court primary sources, all from
+German open providers and official federal sources:
 
 Statutes & Conventions (4):
   - EMRK: Council of Europe official German text PDF (`echr.coe.int`)
   - UN-BRK: Bundesgesetzblatt 2008 II 1419, official German translation (UN PDF)
   - SGB I, ZPO, BVerfGG: official BMJ `gesetze-im-internet.de` gii-norm XML
 
-Jurisprudence (up to 13 decisions):
-  - OpenLegalData REST API (`de.openlegaldata.io`): BVerfG 1 BvR 810/25, 1 BvR 1931/23,
-    1 BvR 1192/24, 1 BvR 1178/14 and BGH XII ZB 238/15
-  - Official Bundesverfassungsgericht site: 2 BvR 1481/04 (Goerguelue)
-  - Official EGMR HUDOC: Kutzner, Goerguelue, Sahin [GC], Sommerfeld [GC], Zaunegger
-  - DFR academic archive: BVerfGE 31, 194 and BVerfGE 60, 79 (not in online BVerfG archive)
+Jurisprudence:
+  - OpenLegalData REST API (`de.openlegaldata.io`): constitutional-complaint and
+    family-senate decisions on Art. 6 GG and Art. 8 EMRK
+  - Official Bundesverfassungsgericht site: decisions not mirrored by the API
+  - Official EGMR HUDOC: Art. 8 EMRK case law on family life
+  - DFR academic archive: older BVerfGE volumes absent from the online archive
+
+The bucket names describe the review programme (a fundamental-rights ladder on
+Art. 6 GG, an Art. 8 EMRK family-life strand), not a particular proceeding.
 """
 
 from __future__ import annotations
@@ -386,18 +388,18 @@ def fetch_and_normalize_appellate_caselaw() -> Dict[str, Any]:
     os.makedirs(APPELLATE_CASE_JSON_DIR, exist_ok=True)
 
     buckets: Dict[str, List[Dict[str, Any]]] = {
-        "bverfg_umgang_appellate": [],
-        "bgh_umgang_appellate": [],
+        "bverfg_art6_appellate": [],
+        "bgh_fam_appellate": [],
         "egmr_art8_appellate": [],
     }
 
     # 1) OpenLegalData (German open case-law API)
     old_specs = [
-        (356168, "bverfg_umgang_appellate", "BVerfG 1 BvR 810/25 (Aufklärungspflicht & Umgangsbeschränkung)"),
-        (357124, "bverfg_umgang_appellate", "BVerfG 1 BvR 1931/23 (Kindeswohlgefährdung & Eingriffsschwellen)"),
-        (361709, "bverfg_umgang_appellate", "BVerfG 1 BvR 1192/24 (Längerfristiger Umgangsausschluss / Ultima Ratio)"),
-        (65287, "bverfg_umgang_appellate", "BVerfG 1 BvR 1178/14 (Wohnungsordnung & Elternrecht Art. 6 GG)"),
-        (94105, "bgh_umgang_appellate", "BGH XII ZB 238/15 (Umfassendes Konkretisierungsgebot beim Umgang)"),
+        (356168, "bverfg_art6_appellate", "BVerfG 1 BvR 810/25 (Aufklärungspflicht & Verhältnismäßigkeit)"),
+        (357124, "bverfg_art6_appellate", "BVerfG 1 BvR 1931/23 (Eingriffsschwellen & Begründungstiefe)"),
+        (361709, "bverfg_art6_appellate", "BVerfG 1 BvR 1192/24 (Ultima Ratio & Begründungsanforderungen)"),
+        (65287, "bverfg_art6_appellate", "BVerfG 1 BvR 1178/14 (Wohnungsordnung & Elternrecht Art. 6 GG)"),
+        (94105, "bgh_fam_appellate", "BGH XII ZB 238/15 (Konkretisierungsgebot § 1684 BGB)"),
     ]
     for old_id, bucket, topic in old_specs:
         url = f"https://de.openlegaldata.io/api/cases/{old_id}/"
@@ -411,15 +413,15 @@ def fetch_and_normalize_appellate_caselaw() -> Dict[str, Any]:
         time.sleep(1.0)
 
     # 2) Official Federal Constitutional Court
-    buckets["bverfg_umgang_appellate"].append(
+    buckets["bverfg_art6_appellate"].append(
         _case_from_html(
             case_id="CASE_BVERFG_2004_10_14_2_BVR_148104",
-            bucket="bverfg_umgang_appellate",
+            bucket="bverfg_art6_appellate",
             court="Bundesverfassungsgericht",
             court_slug="bverfg",
             decision_date="2004-10-14",
             file_number="2 BvR 1481/04",
-            topic="BVerfG Görgülü (Bindung an EMRK und EGMR-Urteile im Umgangsrecht)",
+            topic="BVerfG 2 BvR 1481/04 (Bindung an EMRK und EGMR-Urteile, Art. 6 GG)",
             url="https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2004/10/rs20041014_2bvr148104.html",
             raw_filename="bverfg_2bvr148104.html",
             trim_header=True,
@@ -428,13 +430,13 @@ def fetch_and_normalize_appellate_caselaw() -> Dict[str, Any]:
 
     # 3) DFR academic archive (decisions absent from the online BVerfG archive)
     for cid, date, az, topic, slug in [
-        ("CASE_BVERFGE_31_194", "1971-05-04", "BVerfGE 31, 194", "BVerfGE 31, 194 (Umgangsrecht als Bestandteil von Art. 6 Abs. 2 S. 1 GG)", "bv031194"),
+        ("CASE_BVERFGE_31_194", "1971-05-04", "BVerfGE 31, 194", "BVerfGE 31, 194 (Art. 6 Abs. 2 S. 1 GG schützt die elterliche Sorge)", "bv031194"),
         ("CASE_BVERFGE_60_79", "1982-02-17", "BVerfGE 60, 79", "BVerfGE 60, 79 (Unverschuldetes Elternversagen & Schutz der Familie)", "bv060079"),
     ]:
-        buckets["bverfg_umgang_appellate"].append(
+        buckets["bverfg_art6_appellate"].append(
             _case_from_html(
                 case_id=cid,
-                bucket="bverfg_umgang_appellate",
+                bucket="bverfg_art6_appellate",
                 court="Bundesverfassungsgericht",
                 court_slug="bverfg",
                 decision_date=date,
@@ -450,8 +452,8 @@ def fetch_and_normalize_appellate_caselaw() -> Dict[str, Any]:
     # 4) Official EGMR HUDOC
     egmr_specs = [
         ("CASE_EGMR_46544_99_KUTZNER", "001-139165", "46544/99", "Kutzner ./. Deutschland", "2002-02-26", "GER", "Behinderung, Vorrang ambulanter Hilfen & Art. 8 EMRK"),
-        ("CASE_EGMR_74969_01_GOERGUELUE", "001-114933", "74969/01", "Görgülü ./. Deutschland", "2004-02-26", "GER", "Tatsächliches Familienband & Umgangsschutz Art. 8 EMRK"),
-        ("CASE_EGMR_30943_96_SAHIN", "001-139232", "30943/96", "Sahin ./. Deutschland [GC]", "2003-07-08", "GER", "Anforderungen an gerichtliche Aufklärung & Kindesanhörung"),
+        ("CASE_EGMR_74969_01_GOERGUELUE", "001-114933", "74969/01", "Görgülü ./. Deutschland", "2004-02-26", "GER", "Tatsächliches Familienband & Art. 8 EMRK"),
+        ("CASE_EGMR_30943_96_SAHIN", "001-139232", "30943/96", "Sahin ./. Deutschland [GC]", "2003-07-08", "GER", "Anforderungen an gerichtliche Aufklärung & Anhörung"),
         ("CASE_EGMR_31871_96_SOMMERFELD", "001-61195", "31871/96", "Sommerfeld ./. Deutschland [GC]", "2003-07-08", "ENG", "Sufficient evidentiary basis & psychological expertise Art. 8/14 ECHR"),
         ("CASE_EGMR_22028_04_ZAUNEGGER", "001-139529", "22028/04", "Zaunegger ./. Deutschland", "2009-12-03", "GER", "Elterliche Sorge / Diskriminierungsverbot Art. 14 i.V.m. Art. 8 EMRK"),
     ]

@@ -666,7 +666,7 @@ def build_judicial_precedent_bridge_p2law(caselaw_manifest: Dict[str, Any]) -> s
                 "BGH XII ZB 149/16 (§ 1666 BGB / § 26 FamFG Amtsermittlung)",
                 "BGH XII ZB 251/16 (§ 162 FamFG Beteiligtenstellung)",
                 "BGH III ZR 34/25 (§ 42 SGB VIII / Amtshaftung)",
-                "BVerwG 5 C 3/24 (§ 42 SGB VIII Inobhutnahme)",
+                "BVerwG 5 C 3/24 (§§ 42, 88a SGB VIII)",
                 "EuGH C-568/25 (Art. 22 DSGVO automatisierte Entscheidung)",
                 "VGH BW 14 S 2054/24 (§ 35a VwVfG)"
             ]

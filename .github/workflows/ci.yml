@@ -11,10 +11,10 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  # The guard runs first and alone. If case data is in the tree, nothing else
-  # matters: a green test run would still be a leaked family file.
+  # The guard runs first and alone. If personal data is in the tree, nothing
+  # else matters: a green test run would still be a build that leaks.
   privacy:
-    name: Kein Fall-Leak
+    name: Keine personenbezogenen Daten
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

@@ -25,7 +25,7 @@ Drei Fragen sind zu trennen:
 ```json
 {
   "format": "code-as-law/corpus-lock@1",
-  "file_count": 611,
+  "file_count": 603,
   "digest": "9e8451fb…",
   "files": { "corpus/json/gg.json": "…", … }
 }
@@ -106,11 +106,11 @@ Der Lock wird bewusst **nicht** automatisch committet. Ein Daten-Update ist eine
 
 | Größe | Wert |
 |---|---|
-| Datendateien im Lock | 611 |
-| Digest | `9e8451fb…` |
-| Tests mit Falldaten | 564, alle grün |
-| Tests ohne Falldaten (öffentlicher Klon) | 564, davon 30 übersprungen, 0 Fehler |
-| Getrackte Dateien | 771 |
+| Datendateien im Lock | 603 |
+| Digest | `a420b3df…` |
+| Tests mit Profil | alle grün |
+| Tests ohne Profil (öffentlicher Klon) | dieselbe Suite, Profilprüfungen übersprungen |
+| Getrackte Dateien | 764 |
 | Privacy-Muster (öffentlich) | 30, 0 Treffer |
 
 ## Die Grenze
@@ -121,5 +121,6 @@ Der Lock wird bewusst **nicht** automatisch committet. Ein Daten-Update ist eine
   Regeln juristisch richtig sind.
 - `--verify` braucht Netzzugang nur dann, wenn ein Generator ihn braucht. Die
   Testsuite nicht: der Korpus ist mitgeliefert.
-- **Ohne Falldokumente prüft ein Klon die Methode, nicht den Fall.** Die 30
-  übersprungenen Tests sagen das ausdrücklich; sie schweigen nicht.
+- **Ohne eigenes Profil prüft ein Klon die Methode, nicht eine konkrete
+  Anwendung.** Die übersprungenen Tests sagen das ausdrücklich; sie schweigen
+  nicht.
