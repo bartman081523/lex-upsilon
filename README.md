@@ -20,7 +20,8 @@ Kein Template-Generator. Jede Stufe kann **scheitern** — und sagt dann, woran.
 | **Fristberechnung** | § 187/188 BGB inklusive Monatsend-Klemmung, § 63 FamFG, § 70 VwGO — als reine Arithmetik, nicht als Prosa. |
 | **Gutachtenstil** | Die Engine erzeugt Prüfvermerke mit Stufenleiter; jede Stufe trägt `getragen`, `nicht getragen` oder `nicht erreicht`. |
 | **Reproduzierbarkeit** | Der Lock registriert SHA-256 je Datendatei. Zwei Checkouts desselben Commits erzeugen byte-identische Locks. |
-| **Abdeckungsbilanz Staat** | 201 Grundgesetz-Artikel gegen 52 Regelmodule: 152 mit ausführbarer Stufe, 1 Anker, 48 nur Text. |
+| **Fremdsprachen-Adapter** | Catala, s(CASP)/Blawx, Rego, Cedar, CLEAN, L4 und Akoma Ntoso werden gelesen und auf eine gemeinsame IR abgebildet — mit typisiertem Ausdrucksauswerter statt Textdurchreichung. |
+| **Abdeckungsbilanz Staat** | 201 Grundgesetz-Artikel gegen 54 Regelmodule: 152 mit ausführbarer Stufe, 1 Anker, 48 nur Text. |
 
 ---
 
@@ -55,16 +56,25 @@ vor?", sondern „welche Stufe trägt nicht, und welcher Code benennt das?".
 
 ### Steuerrecht und Sozialrecht
 
-Dieselbe Mechanik trägt andere Rechtsgebiete, sobald der Korpus sie enthält:
+Dieselbe Mechanik trägt andere Rechtsgebiete, sobald der Korpus sie enthält. Beide
+Pfade liegen als generierte Module vor:
 
-- **Steuerrecht** — AO-Verfahrensfehler (Anhörung § 91 AO, Begründung § 121 AO,
-  Bestimmtheit § 119 AO), Fristen (§§ 355, 356 AO), Schätzungsbefugnis (§ 162 AO).
-- **Sozialrecht** — § 24 SGB X (Anhörung), § 33 SGB X (Begründung), § 35 SGB X
-  (Bestimmtheit), § 37 SGB X (Rücknahme), § 44 SGB X (Überprüfung). Der Korpus
-  enthält SGB I, II, V, VI, VII, VIII, IX, X, XI, XII.
+- **Steuerrecht** — `corpus/lex/generated/ao_steuerbescheid.p2law`, sechs Stufen:
+  Anhörung (§ 91 AO), Bestimmtheit (§ 119 AO), Begründung (§ 121 AO),
+  Schätzungsbefugnis (§ 162 AO), Einspruchsfrist (§ 355 AO),
+  Rechtsbehelfsbelehrung (§ 356 AO). Korpus: `corpus/statutory_json/ao.json`
+  (501 Paragraphen).
+- **Sozialrecht** — `corpus/lex/generated/sgb_x_verwaltungsakt.p2law`, sechs Stufen:
+  Amtsermittlung (§ 20 SGB X), Anhörung (§ 24 SGB X), Bestimmtheit (§ 33 SGB X),
+  Begründung (§ 35 SGB X), Bekanntgabe (§ 37 SGB X), Rücknahme/Aufhebung
+  (§§ 44, 45, 48 SGB X). Der Korpus enthält SGB I, II, III, IV, V, VI, VII, VIII,
+  IX, X, XI, XII.
 - **Europarecht** — Art. 22 DSGVO (automatisierte Entscheidung), Art. 15 DSGVO
   (Auskunft), Art. 52 GRCh (Schranken), § 35a VwVfG (automatisierter
   Verwaltungsakt).
+
+Beide Module werden aus `corpus/norm_rule_schema.json` erzeugt; die Zitate daneben
+sind Auszüge aus dem verifizierten Volltext, keine Paraphrase.
 
 Ein neues Rechtsgebiet braucht keinen neuen Code, sondern einen neuen Korpus und
 ein Profil. Genau dafür ist der Lock da.
@@ -169,6 +179,32 @@ abwehrt.
 
 ---
 
+## Grenzen der Adapter
+
+Die Adapter lesen fremde Regelsprachen, sie sind keine Compiler. Was gemessen ist,
+steht hier; was nicht geht, wird als Lücke gemeldet statt als Ergebnis ausgegeben.
+
+| Sprache | Gelesen | Nicht modelliert |
+|---|---|---|
+| Catala | Scopes, Strukturen, Enumerationen, Prioritäten (`label`/`exception`), typisierte Ausdrücke: Geld, Datum + Dauer mit Monatsend-Klemmung, Prozent, `if`, `match … with pattern -- V : e`, Quantoren, `number of`/`sum of`, `soit … dans`, Scope-Aufruf `(S with x = a).y` | Scope-Applikation auf ein Argument (`X.output de arg`), Modul-Includes über Dateigrenzen |
+| s(CASP)/Blawx | Klauseln, NAF inkl. nicht-stratifizierter Zyklen, `#abducible`, `#const`, `#pred`-NLG, Kopfränder-Constraints, Variablen-Grounding über die Herbrand-Universum | Aggregate (`#sum`, `#count`, `#max`), `#minimize`-Optimierung |
+| Rego, Cedar, CLEAN, L4, Akoma Ntoso, LegalRuleML | Struktur, Regeln, Deklarationen | sprachspezifische Auswertungssemantik |
+
+Zwei Fehlerklassen sind bewusst geschlossen, weil sie wie Ergebnisse aussahen:
+
+- **Direktiven als Fakten.** `#show grant/1` wurde als Klausel gespeichert und war
+  damit in jedem Answer Set ableitbar. Direktiven sind jetzt Metasyntax
+  (`metadata["directives"]`), keine Atome.
+- **Rohtext als Wert.** Ein nicht auswertbarer Catala-Rumpf wurde mit Status `OK`
+  und dem Quelltext als Wert zurückgegeben. Jetzt: `CATALA_UNEVALUATED_EXPRESSION`
+  mit `expression` und `reason`.
+
+Die Messung über den Catala-Korpus (78 Regeln in fünf Dateien) ergibt 53,8 %
+typisierte Ausdrücke; die Restfehler sind überwiegend nicht synthetisierbare
+Scope-Eingaben der Sonde, nicht Parser-Lücken.
+
+---
+
 ## CI
 
 `.github/workflows/ci.yml` läuft drei Jobs:
@@ -189,6 +225,7 @@ abwehrt.
 |---|---|
 | `corpus/` | Der Rechtskorpus: normalisierte JSON-Dateien, SHA-256-Manifeste, DSL-Quellen (`.p2law`), Fetcher und Compiler |
 | `examples/` | Die Engines: Dokumenten-Intake, Formprüfung, Abdeckungsanalyse, Rechtsherleitung, Kollisionsdiagnose |
+| `dsl_adapters/` | Adapter für fremde Regelsprachen: Catala (mit typisiertem Ausdrucksauswerter), s(CASP)/Blawx, Rego, Cedar, CLEAN, L4, Akoma Ntoso, LegalRuleML |
 | `tests/` | Die Suite; Engine-Invarianten laufen überall, Fallprüfungen nur mit privatem Profil |
 | `lex_upsilon.py` | Die Ausführungsmaschine für `.p2law` |
 | `reproduce.py` | Korpus-Lock prüfen, neu schreiben, alles verifizieren |

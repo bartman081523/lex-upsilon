@@ -1,0 +1,78 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "ao_steuerbescheid", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ AoSteuerbescheid @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "§ 91 AO" : "[Auszug] (1) Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, soll diesem Gelegenheit gegeben werden, …";
+    law "§ 119 AO" : "[Auszug] (1) Ein Verwaltungsakt muss inhaltlich hinreichend bestimmt sein. (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. …";
+    law "§ 121 AO" : "[Auszug] (1) Ein schriftlicher, elektronischer sowie ein schriftlich oder elektronisch bestätigter Verwaltungsakt ist mit einer Begründung zu versehen, …";
+    law "§ 162 AO" : "[Auszug] (1) Soweit die Finanzbehörde die Besteuerungsgrundlagen nicht ermitteln oder berechnen kann, hat sie sie zu schätzen. …";
+    law "§ 355 AO" : "[Auszug] (1) Der Einspruch nach § 347 Absatz 1 Satz 1 ist innerhalb eines Monats nach Bekanntgabe des Verwaltungsakts einzulegen. …";
+    law "§ 356 AO" : "[Auszug] (1) Ergeht ein Verwaltungsakt schriftlich oder elektronisch, so beginnt die Frist für die Einlegung des Einspruchs nur, wenn der Beteiligte über den Einspruch und die Finanzbehörde, …";
+
+    ::normanker() : Bool ↦ {
+        // Steuerbescheid: formelle und materielle Rechtmaessigkeit (AO)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["AO_Sec_91", "AO_Sec_119", "AO_Sec_121", "AO_Sec_162", "AO_Sec_355", "AO_Sec_356"];
+        return true;
+    }
+
+    ::anhoerung() : Bool stage 0 ↦ {
+        // Vor dem belastenden Verwaltungsakt wurde angehoert (AO_Sec_91)
+        ⊢ ℧.evidence.anhoerung_gewaehrt else ⊥(ANHOERUNG_UNTERLASSEN, "§ 91 Abs. 1 AO: Anhoerung vor belastendem Verwaltungsakt unterlassen");
+        ℧.trace.anhoerung ⇾ true;
+        return true;
+    }
+
+    ::bestimmtheit() : Bool stage 1 ↦ {
+        // Der Verwaltungsakt ist hinreichend bestimmt (AO_Sec_119)
+        ⊢ ℧.evidence.hinreichend_bestimmt else ⊥(BESTIMMTHEIT_FEHLT, "§ 119 Abs. 1 AO: Inhalt nicht hinreichend bestimmt");
+        ℧.trace.bestimmtheit ⇾ true;
+        return true;
+    }
+
+    ::begruendung() : Bool stage 2 ↦ {
+        // Der Verwaltungsakt ist schriftlich begruendet (AO_Sec_121)
+        ⊢ ℧.evidence.schriftlich_begruendet else ⊥(BEGRUENDUNG_FEHLT, "§ 121 Abs. 1 AO: schriftliche Begruendung fehlt");
+        ℧.trace.begruendung ⇾ true;
+        return true;
+    }
+
+    ::schaetzung() : Bool stage 3 ↦ {
+        // Eine Schaetzung war zulaessig und ist begruendet (AO_Sec_162)
+        ⊢ ℧.evidence.schaetzung_zulaessig_und_begruendet else ⊥(SCHAETZUNG_UNZULAESSIG, "§ 162 AO: Schaetzung ohne zureichende tatsaechliche Anhaltspunkte");
+        ℧.trace.schaetzung ⇾ true;
+        return true;
+    }
+
+    ::rechtsbehelfsfrist() : Bool stage 4 ↦ {
+        // Die Einspruchsfrist ist gewahrt (AO_Sec_355)
+        ⊢ ℧.evidence.einspruchsfrist_gewahrt else ⊥(EINSPRUCHSFRIST_VERSAGT, "§ 355 Abs. 1 AO: Einspruch nicht innerhalb der Frist erhoben");
+        ℧.trace.rechtsbehelfsfrist ⇾ true;
+        return true;
+    }
+
+    ::rechtsbehelfsbelehrung() : Bool stage 5 ↦ {
+        // Die Rechtsbehelfsbelehrung ist ordnungsgemaess (AO_Sec_356)
+        ⊢ ℧.evidence.rechtsbehelfsbelehrung_ordnungsgemaess else ⊥(BELEHRUNG_FEHLERHAFT, "§ 356 Abs. 1 AO: Rechtsbehelfsbelehrung fehlt oder ist unrichtig");
+        ℧.trace.rechtsbehelfsbelehrung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        anhoerung,
+        bestimmtheit,
+        begruendung,
+        schaetzung,
+        rechtsbehelfsfrist,
+        rechtsbehelfsbelehrung
+    }
+}

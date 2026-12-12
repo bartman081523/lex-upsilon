@@ -1,0 +1,79 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "sgb_x_verwaltungsakt", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ SgbXVerwaltungsakt @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "§ 20 SGB X" : "[Auszug] (1) Die Behörde ermittelt den Sachverhalt von Amts wegen. Sie bestimmt Art und Umfang der Ermittlungen; an das Vorbringen und an die Beweisanträge der Beteiligten ist sie nicht gebunden. …";
+    law "§ 24 SGB X" : "[Auszug] (1) Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern. …";
+    law "§ 33 SGB X" : "[Auszug] (1) Ein Verwaltungsakt muss inhaltlich hinreichend bestimmt sein. (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. …";
+    law "§ 35 SGB X" : "[Auszug] (1) Ein schriftlicher oder elektronischer sowie ein schriftlich oder elektronisch bestätigter Verwaltungsakt ist mit einer Begründung zu versehen. …";
+    law "§ 37 SGB X" : "[Auszug] (1) Ein Verwaltungsakt ist demjenigen Beteiligten bekannt zu geben, für den er bestimmt ist oder der von ihm betroffen wird. …";
+    law "§ 44 SGB X" : "[Auszug] (1) Soweit sich im Einzelfall ergibt, dass bei Erlass eines Verwaltungsaktes das Recht unrichtig angewandt oder von einem Sachverhalt ausgegangen worden ist, der sich als unrichtig erweist, …";
+    law "§ 48 SGB X" : "[Auszug] (1) Soweit in den tatsächlichen oder rechtlichen Verhältnissen, die beim Erlass eines Verwaltungsaktes mit Dauerwirkung vorgelegen haben, eine wesentliche Änderung eintritt, …";
+
+    ::normanker() : Bool ↦ {
+        // Sozialverwaltungsakt: formelle und materielle Rechtmaessigkeit (SGB X)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["SGB_X_Sec_20", "SGB_X_Sec_24", "SGB_X_Sec_33", "SGB_X_Sec_35", "SGB_X_Sec_37", "SGB_X_Sec_44", "SGB_X_Sec_48"];
+        return true;
+    }
+
+    ::amtsermittlung() : Bool stage 0 ↦ {
+        // Der Sachverhalt wurde von Amts wegen ermittelt (SGB_X_Sec_20)
+        ⊢ ℧.evidence.sachverhalt_von_amts_wegen_ermittelt else ⊥(AMTSERMITTLUNG_UNVOLLSTAENDIG, "§ 20 SGB X: Ermittlung des Sachverhalts von Amts wegen fehlt oder ist unvollstaendig");
+        ℧.trace.amtsermittlung ⇾ true;
+        return true;
+    }
+
+    ::anhoerung() : Bool stage 1 ↦ {
+        // Vor dem Eingriff wurde Gelegenheit zur Aeusserung gegeben (SGB_X_Sec_24)
+        ⊢ ℧.evidence.anhoerung_gewaehrt else ⊥(ANHOERUNG_UNTERLASSEN, "§ 24 Abs. 1 SGB X: Anhoerung vor belastendem Verwaltungsakt unterlassen");
+        ℧.trace.anhoerung ⇾ true;
+        return true;
+    }
+
+    ::bestimmtheit() : Bool stage 2 ↦ {
+        // Der Verwaltungsakt ist inhaltlich hinreichend bestimmt (SGB_X_Sec_33)
+        ⊢ ℧.evidence.inhaltlich_hinreichend_bestimmt else ⊥(BESTIMMTHEIT_FEHLT, "§ 33 Abs. 1 SGB X: Inhalt nicht hinreichend bestimmt");
+        ℧.trace.bestimmtheit ⇾ true;
+        return true;
+    }
+
+    ::begruendung() : Bool stage 3 ↦ {
+        // Der Verwaltungsakt ist begruendet (SGB_X_Sec_35)
+        ⊢ ℧.evidence.begruendet_mit_erwaegungen else ⊥(BEGRUENDUNG_FEHLT, "§ 35 Abs. 1 SGB X: schriftliche oder elektronische Begruendung fehlt");
+        ℧.trace.begruendung ⇾ true;
+        return true;
+    }
+
+    ::bekanntgabe() : Bool stage 4 ↦ {
+        // Der Verwaltungsakt wurde wirksam bekannt gegeben (SGB_X_Sec_37)
+        ⊢ ℧.evidence.wirksam_bekannt_gegeben else ⊥(BEKANNTGABE_UNWIRKSAM, "§ 37 SGB X: Bekanntgabe an den richtigen Beteiligten fehlt");
+        ℧.trace.bekanntgabe ⇾ true;
+        return true;
+    }
+
+    ::ruecknahme() : Bool stage 5 ↦ {
+        // Ruecknahme oder Aufhebung wahrt Vertrauensschutz und Fristen (SGB_X_Sec_44)
+        ⊢ ℧.evidence.vertrauensschutz_und_frist_gewahrt else ⊥(AUFHEBUNG_RECHTSWIDRIG, "§§ 44, 45, 48 SGB X: Ruecknahme/Aufhebung ohne Vertrauensschutz- oder Fristpruefung");
+        ℧.trace.ruecknahme ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        amtsermittlung,
+        anhoerung,
+        bestimmtheit,
+        begruendung,
+        bekanntgabe,
+        ruecknahme
+    }
+}

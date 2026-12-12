@@ -13,7 +13,11 @@ import yaml
 
 from dsl_adapters.ir import DslDeclaration, DslDocument, DslParseError, DslRule
 from dsl_adapters.scasp_solver import (
+    classify_directive,
     enumerate_stable_answer_sets,
+    extract_directives,
+    parse_abducible_directives,
+    parse_const_directives,
     parse_pred_templates,
     solve_scasp_query,
 )
@@ -134,6 +138,7 @@ def parse_blawx(source: str, title: str = "BlawxProject") -> DslDocument:
     articles: List[Dict[str, Any]] = []
     tests: List[Dict[str, Any]] = []
     scasp_clauses_all: List[Dict[str, str]] = []
+    directive_texts: List[str] = []
     pred_templates: Dict[str, Tuple[Tuple[str, ...], str]] = {}
     rule_idx = 0
 
@@ -162,7 +167,11 @@ def parse_blawx(source: str, title: str = "BlawxProject") -> DslDocument:
             raw_clauses = _split_prolog_clauses(scasp)
             pred_templates.update(parse_pred_templates(raw_clauses))
             for clause in raw_clauses:
-                if clause.startswith("#pred "):
+                # Directives are meta syntax (`#show`, `#const`, `#abducible`, `#minimize`).
+                # Storing them as clauses turns them into derivable facts and corrupts
+                # every Answer Set; they belong in `metadata["directives"]`.
+                if classify_directive(clause) is not None:
+                    directive_texts.append(clause)
                     continue
                 if clause.startswith("blawx_category(") and clause.endswith(")"):
                     cat = clause[len("blawx_category(") : -1].strip()
@@ -224,6 +233,10 @@ def parse_blawx(source: str, title: str = "BlawxProject") -> DslDocument:
     if not declarations and not rules and not articles:
         raise DslParseError("Empty Blawx document.")
 
+    directives = extract_directives(directive_texts)
+    abducibles = parse_abducible_directives(directives.get("abducible", []))
+    consts = parse_const_directives(directives.get("const", []))
+
     return DslDocument(
         dsl="blawx",
         title=doc_title,
@@ -232,7 +245,13 @@ def parse_blawx(source: str, title: str = "BlawxProject") -> DslDocument:
         rules=rules,
         articles=articles,
         tests=tests,
-        metadata={"scasp_clauses": scasp_clauses_all, "pred_templates": pred_templates},
+        metadata={
+            "scasp_clauses": scasp_clauses_all,
+            "pred_templates": pred_templates,
+            "directives": directives,
+            "abducibles": sorted(abducibles),
+            "consts": consts,
+        },
     )
 
 

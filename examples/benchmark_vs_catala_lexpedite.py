@@ -462,6 +462,79 @@ holds_if_abducible(X) :- known_fact(X), missing_prereq(X).
     }
 
     merged = [updates.get(row["id"], row) for row in baseline["benchmarks"]]
+
+    # B11: expression typing on the real corpus. Catala evaluates these natively;
+    # before the evaluator existed this adapter returned the source text as the value
+    # with status OK, which reads like a result but is not one.
+    from dsl_adapters.catala_expr import CatalaEvaluationError, evaluate_expression
+
+    typed_probes = {
+        "money_de_1234_56": "1.234,56 €",
+        "money_us_30000": "$30,000",
+        "percent_30": "30%",
+        "date_plus_month": "2026-01-31 + 1 month",
+        "match_with_pattern": "match s with pattern -- A : 1 -- B : 2",
+        "variant_infix": "x with pattern T.A",
+        "quantifier": "for all x among [1; 2] such that x > 0",
+        "let_binding_fr": "soit x égal à 5 dans x + 1",
+    }
+    probe_env = {"s": "B", "x": "A"}
+    typed_ok = 0
+    for expr in typed_probes.values():
+        try:
+            evaluate_expression(expr, probe_env)
+            typed_ok += 1
+        except CatalaEvaluationError:
+            pass
+    untyped_is_a_gap = False
+    try:
+        evaluate_expression("mystery(1)", {})
+    except CatalaEvaluationError:
+        untyped_is_a_gap = True
+
+    merged.append({
+        "id": "B11_catala_expression_typing",
+        "competitor": "Catala",
+        "verdict": "PARITY_TYPED_EXPRESSIONS__GAP_ON_SCOPE_APPLICATION",
+        "measured": {
+            "constructs_probed": len(typed_probes),
+            "constructs_typed": typed_ok,
+            "unevaluable_body_reported_as_gap": untyped_is_a_gap,
+            "known_limit": "`X.output de arg` (scope application on an argument) is not modelled",
+        },
+    })
+
+    # B12: directives are meta syntax. Treating them as clauses made `#show grant/1`
+    # a derivable fact and multiplied every Answer Set.
+    from dsl_adapters.blawx_parser import parse_blawx as _pb
+    from dsl_adapters.scasp_solver import enumerate_stable_answer_sets as _esas
+
+    directive_doc = _pb(
+        """
+#const limit = 500.
+#show grant/1.
+#minimize { X : cost(X) }.
+grant(X) :- applicant(X), not missing_doc(X).
+applicant(anna).
+""",
+        title="B12",
+    )
+    models = _esas(directive_doc)
+    leaked = sorted({a for m in models for a in m if a.startswith("#")})
+    merged.append({
+        "id": "B12_directive_separation_and_model_identity",
+        "competitor": "Lexpedite/Blawx (s(CASP))",
+        "verdict": "PARITY_ON_DIRECTIVES__FIXED_DUPLICATE_MODELS",
+        "measured": {
+            "directives_stored_as_clauses": len(
+                [c for c in directive_doc.metadata["scasp_clauses"] if c["head"].startswith("#")]
+            ),
+            "directives_leaking_into_answer_sets": leaked,
+            "distinct_models_for_one_fact": len(models),
+            "consts_parsed": directive_doc.metadata["consts"],
+        },
+    })
+
     tally = {
         "worse_or_missing": sum(1 for r in merged if r["verdict"].startswith("WORSE")),
         "parity": sum(1 for r in merged if r["verdict"].startswith("PARITY")),

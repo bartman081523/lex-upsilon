@@ -7,6 +7,7 @@ Goal-Directed Top-Down s(CASP) Solver with:
 
 from __future__ import annotations
 
+import itertools
 import re
 from dataclasses import dataclass
 from typing import Any, Dict, FrozenSet, List, Optional, Sequence, Set, Tuple
@@ -86,6 +87,79 @@ def _is_evaluable_goal(pred: str, args: Sequence[str]) -> bool:
         if "(" in arg or ")" in arg:
             return False
     return True
+
+
+# s(CASP) / ASP directives are *meta* syntax: they configure the solver or the
+# presentation layer, and they never denote atoms of the program. Treating them as
+# clauses makes `#show grant/1` a derivable fact and inflates every Answer Set.
+_DIRECTIVE_KINDS: Tuple[Tuple[str, str], ...] = (
+    ("#abducible", "abducible"),
+    ("#show", "show"),
+    ("#hide", "hide"),
+    ("#minimize", "minimize"),
+    ("#maximize", "maximize"),
+    ("#const", "const"),
+    ("#include", "include"),
+    ("#pred", "pred_template"),
+    ("#query", "query"),
+    ("#end", "end"),
+)
+
+# Aggregate heads (`S #sum { ... }`) and comparison goals (`A #< limit`) are
+# expressions, not atoms: `#` is an operator there, not a directive sigil.
+_AGGREGATE_OPS = ("#sum", "#count", "#max", "#min", "#avg", "#div", "#abs")
+_OPERATOR_PREFIXES = ("#=", "#<", "#>", "#\\=", "#=<", "#>=")
+
+
+def classify_directive(text: str) -> Optional[str]:
+    """Return the directive kind for a `#`-prefixed expression, else None.
+
+    A directive must start with the sigil at position 0 and be followed by a
+    known keyword. `S #sum { ... }` and `A #< limit` therefore classify as None:
+    they carry `#` as an infix operator, not as a leading directive.
+    """
+    s = text.strip()
+    if not s.startswith("#"):
+        return None
+    for prefix, kind in _DIRECTIVE_KINDS:
+        if s.startswith(prefix):
+            rest = s[len(prefix) : len(prefix) + 1]
+            # Guard against `#showcase(...)`: a directive keyword must end at a boundary.
+            if rest and (rest.isalnum() or rest == "_"):
+                continue
+            return kind
+    return None
+
+
+def extract_directives(scasp_clauses: Sequence[str]) -> Dict[str, List[str]]:
+    """Group raw directive strings by kind, preserving source order per kind."""
+    out: Dict[str, List[str]] = {}
+    for raw in scasp_clauses:
+        kind = classify_directive(raw)
+        if kind is None:
+            continue
+        out.setdefault(kind, []).append(raw.strip())
+    return out
+
+
+def parse_const_directives(directives: Sequence[str]) -> Dict[str, str]:
+    """Parse `#const name = value` into a name -> literal mapping."""
+    consts: Dict[str, str] = {}
+    for raw in directives:
+        m = re.match(r"^#const\s+([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.+)$", raw.strip())
+        if m:
+            consts[m.group(1)] = m.group(2).strip().rstrip(".")
+    return consts
+
+
+def parse_abducible_directives(directives: Sequence[str]) -> Set[str]:
+    """Parse `#abducible pred(X, Y).` into the set of abducible predicate names."""
+    names: Set[str] = set()
+    for raw in directives:
+        m = re.match(r"^#abducible\s+([A-Za-z_][A-Za-z0-9_-]*)\s*(?:\(|$|\.)", raw.strip())
+        if m:
+            names.add(m.group(1))
+    return names
 
 
 def parse_pred_templates(scasp_clauses: Sequence[str]) -> Dict[str, Tuple[Tuple[str, ...], str]]:
@@ -231,11 +305,16 @@ def solve_scasp_query(
     """
     clauses_raw = doc.metadata.get("scasp_clauses", [])
     templates = dict(doc.metadata.get("pred_templates", {}))
+    declared_abducibles = set(doc.metadata.get("abducibles") or [])
     parsed_clauses: List[Tuple[Atom, List[Atom]]] = []
     constraints: List[List[Atom]] = []
     defined_preds: Set[str] = set()
 
     for c in clauses_raw:
+        if classify_directive(c.get("head", "")) is not None:
+            # Meta syntax leaked into the clause space (older corpus exports, hand
+            # written documents). It must not become a fact of the model.
+            continue
         head_a = _parse_atom(c["head"])
         body_as = _split_body(c.get("body", "true"))
         if not c["head"].strip():
@@ -370,6 +449,7 @@ def solve_scasp_query(
         # 3. Abduction fallback for undefined / open prerequisites (when no fact or clause matches)
         is_abducible = can_abduce and (
             (abducibles is not None and pred in abducibles)
+            or pred in declared_abducibles
             or (
                 allow_open_abduction
                 and pred not in defined_preds
@@ -479,30 +559,103 @@ def solve_scasp_query(
     }
 
 
+def _is_variable(term: str) -> bool:
+    """True for a Prolog variable (`X`, `Fall`) — an uppercase or `_`-leading term."""
+    return bool(term) and (term[0].isupper() or term[0] == "_")
+
+
+def _ground_program(
+    parsed: Sequence[Tuple[Atom, List[Atom]]],
+    universe: Sequence[str],
+    max_instances: int = 20000,
+) -> List[Tuple[Atom, List[Atom]]]:
+    """Instantiate variable-bearing clauses over the Herbrand universe.
+
+    A stable-model enumeration over ungrounded clauses silently drops every rule
+    whose head carries a variable: `municipal_lead(F) :- conflict(F), not
+    judicial_stay(F).` never becomes `municipal_lead(fall_42)`, so the deadlock
+    between two non-stratified rules collapses into a single empty model.
+    """
+    if not universe:
+        return [(h, b) for h, b in parsed]
+
+    out: List[Tuple[Atom, List[Atom]]] = []
+    for h_a, b_as in parsed:
+        variables: List[str] = []
+        for _, _, args in [h_a] + list(b_as):
+            for arg in args:
+                if _is_variable(arg) and arg not in variables:
+                    variables.append(arg)
+        if not variables:
+            out.append((h_a, b_as))
+            continue
+        if len(universe) ** len(variables) > max_instances:
+            # Refuse to explode: keep the clause ungrounded rather than truncate
+            # the model space and report a false "single model".
+            out.append((h_a, b_as))
+            continue
+        for assignment in itertools.product(universe, repeat=len(variables)):
+            subst = dict(zip(variables, assignment))
+            g_head: Atom = (
+                h_a[0],
+                h_a[1],
+                tuple(subst.get(a, a) for a in h_a[2]),
+            )
+            g_body: List[Atom] = [
+                (b[0], b[1], tuple(subst.get(a, a) for a in b[2])) for b in b_as
+            ]
+            out.append((g_head, g_body))
+    return out
+
+
 def enumerate_stable_answer_sets(
     doc: DslDocument,
     ground_facts: Optional[Sequence[GroundAtom]] = None,
 ) -> List[Set[str]]:
     """
-    Enumerate stable Answer Sets across non-stratified ground rules (including symmetric
+    Enumerate stable Answer Sets across non-stratified rules (including symmetric
     even NAF cycles like `p(a) :- not q(a). q(a) :- not p(a).`) independent of clause order.
+
+    Variable-bearing clauses are grounded first over the constants of the program,
+    so a rule with a variable head contributes its instances instead of vanishing.
     """
     clauses_raw = doc.metadata.get("scasp_clauses", [])
     parsed: List[Tuple[Atom, List[Atom]]] = []
     constraints: List[List[Atom]] = []
     for c in clauses_raw:
+        if classify_directive(c.get("head", "")) is not None:
+            continue
         if not c["head"].strip():
             constraints.append(_split_body(c.get("body", "true")))
             continue
         parsed.append((_parse_atom(c["head"]), _split_body(c.get("body", "true"))))
     # Collect all ground predicates mentioned in clauses + facts
     facts_base: Set[GroundAtom] = set(ground_facts or [])
+    for h_a, b_as in parsed:
+        if not b_as and not h_a[0]:
+            facts_base.add((h_a[1], h_a[2]))
+    # Herbrand universe: every constant that occurs anywhere in the program.
+    universe: Set[str] = set()
+    for _, _, args in [a for h, b in parsed for a in [h] + list(b)]:
+        for arg in args:
+            if not _is_variable(arg):
+                universe.add(arg)
+    for _, f_args in facts_base:
+        for arg in f_args:
+            if not _is_variable(arg):
+                universe.add(arg)
+
+    parsed = _ground_program(parsed, sorted(universe))
+
     head_preds: Set[GroundAtom] = set()
     for h_a, b_as in parsed:
-        if all(not (arg and arg[0].isupper()) for arg in h_a[2]):
+        if all(not _is_variable(arg) for arg in h_a[2]):
             head_preds.add((h_a[1], h_a[2]))
         if not b_as and not h_a[0]:
             facts_base.add((h_a[1], h_a[2]))
+    # A fact is not a choice point: it holds in every model. Counting it as a
+    # candidate enumerates the same model 2^n times (n = number of facts).
+    head_preds -= facts_base
 
     # Reconstruct candidate stable models for propositional / ground cyclic subsets via Gelfond-Lifschitz reduct
     reduct_preds = sorted(head_preds)
@@ -567,4 +720,15 @@ def enumerate_stable_answer_sets(
 
         stable_models = [m for m in stable_models if not _violates(m)]
 
-    return stable_models
+    # Distinct models only: `p(a) :- not q(a).` over one fact used to yield the same
+    # Answer Set repeatedly because each redundant mask produced an identical set.
+    seen: Set[FrozenSet[str]] = set()
+    unique: List[Set[str]] = []
+    for m in stable_models:
+        key = frozenset(m)
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(m)
+    return unique
+

@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T00:59:31.588494+00:00",
+  "generated_at_utc": "2026-12-12T11:30:37.516971+00:00",
   "raw_sources": {
     "sgb_8_xml_zip": {
       "url": "https://www.gesetze-im-internet.de/sgb_8/xml.zip",
@@ -42,6 +42,12 @@
       "path": "raw/bgg_xml.zip",
       "bytes": 15667,
       "sha256": "aa723d7e2da07df2c64b65c5e44a1dd79a12a572adc77377e78b54a9ff0d4caa"
+    },
+    "ao_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/ao_1977/xml.zip",
+      "path": "raw/ao_xml.zip",
+      "bytes": 209525,
+      "sha256": "7b08b9f88162a47908bc528dc280c49a84b609da49d303cebd84605839eaad0b"
     },
     "eu_ai_act_schema_json": {
       "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/schemas/ai-system.schema.json",
@@ -91,7 +97,14 @@
       "abbreviation": "BGG",
       "total_articles": 31,
       "sha256": "0ff5662c1d3d4bcf62b7927cb322318747c1c3971c9ebdd54c036062500c6ae6"
+    },
+    "ao": {
+      "path": "statutory_json/ao.json",
+      "instrument_id": "AO",
+      "abbreviation": "AO",
+      "total_articles": 501,
+      "sha256": "deeede054c371e6cdec170a512f5fde1e8357d23baeb5d7689fc514ca7f8d9a9"
     }
   },
-  "total_sections_all_statutes": 1466
+  "total_sections_all_statutes": 1967
 }

@@ -277,7 +277,8 @@ class TestP2TranspilerAndExplorer(unittest.TestCase):
 
     def test_scenario_explorer_and_post_p0_p2_benchmark(self) -> None:
         trace = run_explorer(check_remote_sync=False)
-        self.assertEqual(trace["corpus"]["statutory_count"], 12)
+        # 12 Kern-Instrumente + AO (Abgabenordnung) als allgemeine Steuerrechtsquelle.
+        self.assertEqual(trace["corpus"]["statutory_count"], 13)
         # StPO/RVG/GKG kamen als eigene Population hinzu, damit die Kern-KPI
         # „Normtexte" vergleichbar bleibt statt stillschweigend zu wachsen.
         self.assertEqual(trace["corpus"]["statutory_supplemental_count"], 3)
@@ -294,7 +295,8 @@ class TestP2TranspilerAndExplorer(unittest.TestCase):
 
         score = run_post_p0_p2_benchmark()
         self.assertEqual(score["post_p0_p2_tally"]["worse_or_missing"], 0)
-        self.assertEqual(score["post_p0_p2_tally"]["parity"], 4)
+        # 4 original parity rows + B11 (expression typing) + B12 (directive separation).
+        self.assertEqual(score["post_p0_p2_tally"]["parity"], 6)
         self.assertEqual(score["post_p0_p2_tally"]["better"], 6)
 
 

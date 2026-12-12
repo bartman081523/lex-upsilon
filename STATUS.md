@@ -7,15 +7,15 @@ Die Reihenfolge folgt der Schwere der Luecke, nicht der Bequemlichkeit.
 
 | Groesse | Wert |
 |---|---:|
-| Normen im Korpus | 8971 |
-| Instrumente | 59 |
-| Regelmodule | 45 |
+| Normen im Korpus | 9472 |
+| Instrumente | 54 |
+| Regelmodule | 47 |
 | GG-Artikel mit Pruefstufe | 152 von 201 |
 | regelgestuetzt | 75.6% |
 | unerklaerte Luecken | 0 |
-| Datendateien im Lock | 603 |
-| getrackte Dateien | 764 |
-| Tests | 547 |
+| Datendateien im Lock | 606 |
+| getrackte Dateien | 766 |
+| Tests | 575 |
 
 ## 1a. Verhältnis von Korpus und Anwendung
 

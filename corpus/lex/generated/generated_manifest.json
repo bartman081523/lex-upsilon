@@ -1,11 +1,26 @@
 {
   "schema": "norm_rule_schema.json",
-  "schema_sha256": "d3124a5c75f0f80e3cd4abf0d9e2316c4ee162933534e010073801a4d7717b67",
+  "schema_sha256": "1cc0b34e40d87ce66ec0cb54655c82278990e477ddbec08a49e5f811cfb2a72b",
   "schema_version": "1.0.0",
-  "total_modules": 45,
-  "total_stages": 282,
-  "total_target_norms": 192,
+  "total_modules": 47,
+  "total_stages": 294,
+  "total_target_norms": 205,
   "modules": {
+    "ao_steuerbescheid": {
+      "path": "lex/generated/ao_steuerbescheid.p2law",
+      "sha256": "d53598a4d11fc9f072c88dfb0ab6a4b8736de0d3407f649fe73b660247423423",
+      "bytes": 4049,
+      "stages": 6,
+      "target_norms": [
+        "AO_Sec_91",
+        "AO_Sec_119",
+        "AO_Sec_121",
+        "AO_Sec_162",
+        "AO_Sec_355",
+        "AO_Sec_356"
+      ],
+      "priorities": 0
+    },
     "auswaertige_gewalt": {
       "path": "lex/generated/auswaertige_gewalt.p2law",
       "sha256": "83ae2b6a1e822493542d75902ce17ab71a5d8953ad7c6e8362f21b3b8c6e5247",
@@ -552,6 +567,22 @@
       "target_norms": [
         "GG_Art_65a",
         "GG_Art_69"
+      ],
+      "priorities": 0
+    },
+    "sgb_x_verwaltungsakt": {
+      "path": "lex/generated/sgb_x_verwaltungsakt.p2law",
+      "sha256": "cada22d1cf3143dc9ac402e907889f4b2700c23e60bfbf5ae8aacb9689836bc6",
+      "bytes": 4551,
+      "stages": 6,
+      "target_norms": [
+        "SGB_X_Sec_20",
+        "SGB_X_Sec_24",
+        "SGB_X_Sec_33",
+        "SGB_X_Sec_35",
+        "SGB_X_Sec_37",
+        "SGB_X_Sec_44",
+        "SGB_X_Sec_48"
       ],
       "priorities": 0
     },

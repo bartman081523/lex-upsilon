@@ -11,6 +11,11 @@ from __future__ import annotations
 import re
 from typing import Any, Dict, List, Optional, Tuple
 
+from dsl_adapters.catala_expr import (
+    CatalaEvaluationError,
+    ScopeResolver,
+    evaluate_expression,
+)
 from dsl_adapters.ir import DslDeclaration, DslDocument, DslParseError, DslRule
 
 
@@ -234,8 +239,10 @@ def parse_catala(source: str, title: str = "CatalaDocument") -> DslDocument:
                 m_eq = re.search(r"\b(?:equals|égal à)\s+(.+)$", full_clause)
                 if m_eq:
                     body = m_eq.group(1).strip()
-                elif re.search(r"\b(?:consequence\s+fulfilled|conséquence\s+remplie)\b", full_clause):
+                elif re.search(r"\b(?:consequence\s+fulfilled|conséquence\s+remplie?)\b", full_clause):
                     body = "true"
+                elif re.search(r"\b(?:consequence\s+not\s+fulfilled|conséquence\s+non\s+remplie?)\b", full_clause):
+                    body = "false"
                 elif r_kind == "assert":
                     body = stripped[len("assertion"):].strip()
 
@@ -275,10 +282,13 @@ def parse_catala(source: str, title: str = "CatalaDocument") -> DslDocument:
 def _eval_simple_cond(expr: str, env: Dict[str, Any]) -> bool:
     """Safely evaluate boolean Catala conditions without arbitrary code execution."""
     text = expr.strip()
-    if text in ("true", "fulfilled", "vrai"):
+    if text in ("true", "fulfilled", "vrai", "rempli"):
         return True
     if text in ("false", "faux"):
         return False
+
+    env = dict(env)
+    env.setdefault("_variant", lambda base, want: True)
 
     py_expr = text
     # Convert single-`=` Catala equality checks to Python `==` without touching <=, >=, !=, ==
@@ -293,6 +303,17 @@ def _eval_simple_cond(expr: str, env: Dict[str, Any]) -> bool:
     py_expr = re.sub(r"(?<=\d)\.(?=\d{3}(?!\d))", "", py_expr)
     py_expr = re.sub(r"(?<=\d),(?=\d)", ".", py_expr)
     py_expr = re.sub(r"\bcontains\s*\(\s*([^,]+),\s*([^)]+)\)", r"(\2 in \1)", py_expr)
+    # Variant test: `<expr> sous forme Type.Variant` / `<expr> with pattern Type.Variant`
+    # becomes an equality against the variant name. Catala enum values are modelled as
+    # plain strings, so `x sous forme T.A` holds iff x == "A".
+    py_expr = re.sub(
+        r"(?P<expr>[A-Za-z_][A-Za-z0-9_.\u00C0-\u024F]*(?:\([^()]*\))?)"
+        r"\s+(?:sous\s+forme|with\s+pattern)\s+"
+        r"(?P<type>[A-Za-z_\u00C0-\u024F][A-Za-z0-9_.\u00C0-\u024F]*)\s*\.\s*"
+        r"(?P<variant>[A-Za-z_\u00C0-\u024F][A-Za-z0-9_\u00C0-\u024F]*)",
+        r"(_variant(\g<expr>, '\g<variant>'))",
+        py_expr,
+    )
     # Map dotted lookups `a.b` or flat keys into env via helper
     import ast as _ast
 
@@ -314,6 +335,8 @@ def _eval_simple_cond(expr: str, env: Dict[str, Any]) -> bool:
         if isinstance(node, _ast.Constant):
             return node.value
         if isinstance(node, _ast.Name):
+            if node.id == "_variant":
+                return env.get("_variant")
             return env.get(node.id, False)
         if isinstance(node, _ast.Attribute):
             base = _eval_node(node.value)
@@ -330,6 +353,13 @@ def _eval_simple_cond(expr: str, env: Dict[str, Any]) -> bool:
             return [_eval_node(x) for x in node.elts]
         if isinstance(node, _ast.Tuple):
             return tuple(_eval_node(x) for x in node.elts)
+        if isinstance(node, _ast.Call) and isinstance(node.func, _ast.Name) and node.func.id == "_variant":
+            base = _eval_node(node.args[0])
+            want = _eval_node(node.args[1])
+            if isinstance(base, dict):
+                base = base.get("value", base)
+            # Compare only the variant name, so `T.A` matches the value `A`.
+            return str(base).rsplit(".", 1)[-1] == str(want).rsplit(".", 1)[-1]
         if isinstance(node, _ast.Call) and isinstance(node.func, _ast.Attribute):
             target = _eval_node(node.func.value)
             arg = _eval_node(node.args[0]) if node.args else None
@@ -379,6 +409,9 @@ def evaluate_catala_default_logic(
     scope: str,
     target: str,
     env: Dict[str, Any],
+    scope_resolver: Optional["ScopeResolver"] = None,
+    resolve_nested_scopes: bool = True,
+    _depth: int = 0,
 ) -> Dict[str, Any]:
     """
     Evaluate prioritized Catala default logic for a scope/target variable.
@@ -387,7 +420,39 @@ def evaluate_catala_default_logic(
       - Single active winner after exception overriding base labeled rules.
       - `CATALA_DEFAULT_CONFLICT`: two unprioritized definitions fire simultaneously.
       - `CATALA_NO_APPLICABLE_DEFAULT`: zero definitions match current facts.
+      - `CATALA_UNEVALUATED_EXPRESSION`: the winning body is a real expression the
+        evaluator cannot type (unknown function, cycle). The raw source is returned
+        under `expression`, never silently as `value`.
+
+    When `resolve_nested_scopes` is set, `(Base with x = a).y` is resolved by
+    recursively evaluating scope `Base` with the supplied bindings, so a scope call
+    is a computation and not an opaque string.
     """
+    if _depth > 16:
+        return {
+            "status": "CATALA_UNEVALUATED_EXPRESSION",
+            "value": None,
+            "expression": "",
+            "reason": "scope call recursion depth exceeded",
+        }
+
+    if scope_resolver is None and resolve_nested_scopes:
+        def scope_resolver(nested_scope: str, bindings: Dict[str, Any], output: str) -> Any:  # type: ignore[misc]
+            res = evaluate_catala_default_logic(
+                doc,
+                nested_scope,
+                output,
+                bindings,
+                scope_resolver=None,
+                resolve_nested_scopes=True,
+                _depth=_depth + 1,
+            )
+            if res["status"] != "OK":
+                raise CatalaEvaluationError(
+                    f"scope call {nested_scope}.{output} did not resolve: {res['status']}"
+                )
+            return res["value"]
+
     candidates = [
         r for r in doc.rules
         if r.scope_or_pkg == scope and r.target == target
@@ -405,11 +470,21 @@ def evaluate_catala_default_logic(
 
     if len(survivors) == 1:
         win = survivors[0]
-        val: Any = win.body
-        if val in ("true", "false"):
-            val = val == "true"
-        elif re.fullmatch(r"-?\d+(\.\d+)?", str(val)):
-            val = float(val) if "." in str(val) else int(val)
+        raw = win.body
+        try:
+            val: Any = evaluate_expression(raw, env, scope_resolver)
+        except CatalaEvaluationError as exc:
+            # A body that is not evaluable is a gap, not a value. Saying "OK" with the
+            # source text as the result would let a caller print `match s with ...`
+            # where a legal amount belongs.
+            return {
+                "status": "CATALA_UNEVALUATED_EXPRESSION",
+                "value": None,
+                "expression": raw,
+                "reason": str(exc),
+                "winner_rule": win.rule_id,
+                "overridden_labels": sorted(overridden_labels),
+            }
         return {
             "status": "OK",
             "value": val,

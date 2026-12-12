@@ -43,7 +43,12 @@ JUGENDAMT_P2LAW = os.path.join(ROOT_DIR, "corpus", "lex", "gewaltenteilung_jugen
 
 class TestGewaltenteilungJugendamtAutopoiesis(unittest.TestCase):
     def test_01_statutory_corpus_integrity_and_eu_ai_act_schema_present(self) -> None:
-        """All 5 newly downloaded German federal statutes (1,466 sections) verify SHA-256."""
+        """All 6 downloaded German federal statutes verify SHA-256.
+
+        AO (Abgabenordnung, 501 sections) was added as a general-law source so the
+        fiscal review path has a corpus behind it; the total is asserted from the
+        manifest instead of a frozen number.
+        """
         verified = verify_statutory_integrity()
         expected = {
             "sgb_8": 166,
@@ -51,9 +56,10 @@ class TestGewaltenteilungJugendamtAutopoiesis(unittest.TestCase):
             "bgb_fam": 491,
             "sgb_9": 249,
             "bgg": 31,
+            "ao": 501,
         }
         self.assertEqual({k: v["total_articles"] for k, v in verified.items()}, expected)
-        self.assertEqual(sum(v["total_articles"] for v in verified.values()), 1466)
+        self.assertEqual(sum(v["total_articles"] for v in verified.values()), 1967)
 
         full_ctx = build_full_legal_context()
         # `total_articles` spans core + statutory + appellate instruments; assert the
@@ -61,7 +67,7 @@ class TestGewaltenteilungJugendamtAutopoiesis(unittest.TestCase):
         statutory_sum = sum(v["total_articles"] for v in verified.values())
         expected = sum(v["total_articles"] for v in verify_all_statutory_integrity().values())
         self.assertEqual(full_ctx["total_articles"], expected)
-        self.assertEqual(statutory_sum, 1466)
+        self.assertEqual(statutory_sum, 1967)
         for req_id in (
             "SGB_VIII_Sec_8a",
             "SGB_VIII_Sec_42",

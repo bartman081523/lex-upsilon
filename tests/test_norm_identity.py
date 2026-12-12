@@ -274,7 +274,8 @@ class SupplementalStatutesTest(unittest.TestCase):
         supplemental_only = sum(
             doc["total_articles"] for doc in (loader.load_supplemental_instrument(s) for s in self.EXPECTED)
         )
-        self.assertEqual(ctx["total_articles"] - supplemental_only, 8127)
+        # 8127 core sections + 501 AO sections added as a general fiscal source.
+        self.assertEqual(ctx["total_articles"] - supplemental_only, 8628)
 
 
 class GrundgesetzArticleSetTest(unittest.TestCase):

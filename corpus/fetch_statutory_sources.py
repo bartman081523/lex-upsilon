@@ -32,6 +32,7 @@ STATUTORY_SOURCES = {
     "bgb_xml_zip": "https://www.gesetze-im-internet.de/bgb/xml.zip",
     "sgb_9_xml_zip": "https://www.gesetze-im-internet.de/sgb_9_2018/xml.zip",
     "bgg_xml_zip": "https://www.gesetze-im-internet.de/bgg/xml.zip",
+    "ao_xml_zip": "https://www.gesetze-im-internet.de/ao_1977/xml.zip",
     "eu_ai_act_schema_json": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/schemas/ai-system.schema.json",
     "eu_ai_act_gopal_coverage": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/docs/coverage/eu-ai-act.md",
 }
@@ -132,6 +133,7 @@ def main() -> Dict[str, Any]:
         "bgb_xml_zip": os.path.join(RAW_DIR, "bgb_xml.zip"),
         "sgb_9_xml_zip": os.path.join(RAW_DIR, "sgb_9_xml.zip"),
         "bgg_xml_zip": os.path.join(RAW_DIR, "bgg_xml.zip"),
+        "ao_xml_zip": os.path.join(RAW_DIR, "ao_xml.zip"),
         "eu_ai_act_schema_json": os.path.join(RAW_DIR, "eu_ai_act_schema.json"),
         "eu_ai_act_gopal_coverage": os.path.join(RAW_DIR, "eu_ai_act_gopal_coverage.md"),
     }
@@ -184,6 +186,14 @@ def main() -> Dict[str, Any]:
             "Gesetz zur Gleichstellung von Menschen mit Behinderungen",
             "German Act on Equal Opportunities for Persons with Disabilities",
             raw_meta["bgg_xml_zip"],
+        ),
+        "ao": parse_gii_paragraphs(
+            raw_paths["ao_xml_zip"],
+            "AO",
+            "AO",
+            "Abgabenordnung",
+            "German Fiscal Code",
+            raw_meta["ao_xml_zip"],
         ),
     }
 
