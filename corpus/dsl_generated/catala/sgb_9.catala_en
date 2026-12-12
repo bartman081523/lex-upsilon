@@ -1,0 +1,1148 @@
+# Sozialgesetzbuch (SGB) Neuntes Buch - Rehabilitation und Teilhabe von Menschen mit Behinderungen (SGB IX)
+
+> Module SGB_IX_DSL
+
+```catala-metadata
+declaration scope SGB_IXGovernanceCheck:
+  input state_or_system_is_party content boolean
+  input dignity_inviolable content boolean
+  input reasonable_accommodation_provided content boolean
+  input discrimination_detected content boolean
+  output permitted condition
+```
+
+## § 1 (SGB_IX_Sec_1)
+
+Menschen mit Behinderungen oder von Behinderung bedrohte Menschen erhalten Leistungen nach diesem Buch und den für die Rehabilitationsträger geltenden Leistungsgesetzen, um ihre Selbstbestimmung und ihre volle, wirksame und gleichberechtigte Teilhabe am Leben in der Gesellschaft zu fördern, Benachteiligungen zu vermeiden oder ihnen entgegenzuwirken. Dabei wird den besonderen Bedürfnissen von Frauen und Kindern mit Behinderungen und von Behinderung bedrohter Frauen und Kinder sowie Menschen mit s
+
+## § 2 (SGB_IX_Sec_2)
+
+(1) Menschen mit Behinderungen sind Menschen, die körperliche, seelische, geistige oder Sinnesbeeinträchtigungen haben, die sie in Wechselwirkung mit einstellungs- und umweltbedingten Barrieren an der gleichberechtigten Teilhabe an der Gesellschaft mit hoher Wahrscheinlichkeit länger als sechs Monate hindern können. Eine Beeinträchtigung nach Satz 1 liegt vor, wenn der Körper- und Gesundheitszustand von dem für das Lebensalter typischen Zustand abweicht. Menschen sind von Behinderung bedroht, we
+
+## § 3 (SGB_IX_Sec_3)
+
+(1) Die Rehabilitationsträger und die Integrationsämter wirken bei der Aufklärung, Beratung, Auskunft und Ausführung von Leistungen im Sinne des Ersten Buches sowie im Rahmen der Zusammenarbeit mit den Arbeitgebern nach § 167 darauf hin, dass der Eintritt einer Behinderung einschließlich einer chronischen Krankheit vermieden wird.
+(2) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 4 und 6 und ihre Verbände wirken bei der Entwicklung und Umsetzung der Nationalen Präventionsstrategie nac
+
+## § 4 (SGB_IX_Sec_4)
+
+(1) Die Leistungen zur Teilhabe umfassen die notwendigen Sozialleistungen, um unabhängig von der Ursache der Behinderung 1.die Behinderung abzuwenden, zu beseitigen, zu mindern, ihre Verschlimmerung zu verhüten oder ihre Folgen zu mildern,2.Einschränkungen der Erwerbsfähigkeit oder Pflegebedürftigkeit zu vermeiden, zu überwinden, zu mindern oder eine Verschlimmerung zu verhüten sowie den vorzeitigen Bezug anderer Sozialleistungen zu vermeiden oder laufende Sozialleistungen zu mindern,3.die Teilh
+
+## § 5 (SGB_IX_Sec_5)
+
+Zur Teilhabe am Leben in der Gesellschaft werden erbracht: 1.Leistungen zur medizinischen Rehabilitation,2.Leistungen zur Teilhabe am Arbeitsleben,3.unterhaltssichernde und andere ergänzende Leistungen,4.Leistungen zur Teilhabe an Bildung und5.Leistungen zur sozialen Teilhabe.
+
+## § 6 (SGB_IX_Sec_6)
+
+(1) Träger der Leistungen zur Teilhabe (Rehabilitationsträger) können sein: 1.die gesetzlichen Krankenkassen für Leistungen nach § 5 Nummer 1 und 3,2.die Bundesagentur für Arbeit für Leistungen nach § 5 Nummer 2 und 3,3.die Träger der gesetzlichen Unfallversicherung für Leistungen nach § 5 Nummer 1 bis 3 und 5; für Versicherte nach § 2 Absatz 1 Nummer 8 des Siebten Buches die für diese zuständigen Unfallversicherungsträger für Leistungen nach § 5 Nummer 1 bis 5,4.die Träger der gesetzlichen Rent
+
+## § 7 (SGB_IX_Sec_7)
+
+(1) Die Vorschriften im Teil 1 gelten für die Leistungen zur Teilhabe, soweit sich aus den für den jeweiligen Rehabilitationsträger geltenden Leistungsgesetzen nichts Abweichendes ergibt. Die Zuständigkeit und die Voraussetzungen für die Leistungen zur Teilhabe richten sich nach den für den jeweiligen Rehabilitationsträger geltenden Leistungsgesetzen. Das Recht der Eingliederungshilfe im Teil 2 ist ein Leistungsgesetz im Sinne der Sätze 1 und 2.
+(2) Abweichend von Absatz 1 gehen die Vorschriften
+
+## § 8 (SGB_IX_Sec_8)
+
+(1) Bei der Entscheidung über die Leistungen und bei der Ausführung der Leistungen zur Teilhabe wird berechtigten Wünschen der Leistungsberechtigten entsprochen. Dabei wird auch auf die persönliche Lebenssituation, das Alter, das Geschlecht, die Familie sowie die religiösen und weltanschaulichen Bedürfnisse der Leistungsberechtigten Rücksicht genommen; im Übrigen gilt § 33 des Ersten Buches. Den besonderen Bedürfnissen von Müttern und Vätern mit Behinderungen bei der Erfüllung ihres Erziehungsau
+
+## § 9 (SGB_IX_Sec_9)
+
+(1) Werden bei einem Rehabilitationsträger Sozialleistungen wegen oder unter Berücksichtigung einer Behinderung oder einer drohenden Behinderung beantragt oder erbracht, prüft dieser unabhängig von der Entscheidung über diese Leistungen, ob Leistungen zur Teilhabe voraussichtlich zur Erreichung der Ziele nach den §§ 1 und 4 erfolgreich sein können. Er prüft auch, ob hierfür weitere Rehabilitationsträger im Rahmen ihrer Zuständigkeit zur Koordinierung der Leistungen zu beteiligen sind. Werden Lei
+
+## § 10 (SGB_IX_Sec_10)
+
+(1) Soweit es im Einzelfall geboten ist, prüft der zuständige Rehabilitationsträger gleichzeitig mit der Einleitung einer Leistung zur medizinischen Rehabilitation, während ihrer Ausführung und nach ihrem Abschluss, ob durch geeignete Leistungen zur Teilhabe am Arbeitsleben die Erwerbsfähigkeit von Menschen mit Behinderungen oder von Behinderung bedrohten Menschen erhalten, gebessert oder wiederhergestellt werden kann. Er beteiligt die Bundesagentur für Arbeit nach § 54.
+(2) Wird während einer L
+
+## § 11 (SGB_IX_Sec_11)
+
+(1) Das Bundesministerium für Arbeit und Soziales fördert im Rahmen der für diesen Zweck zur Verfügung stehenden Haushaltsmittel im Aufgabenbereich der Grundsicherung für Arbeitsuchende und der gesetzlichen Rentenversicherung Modellvorhaben, die den Vorrang von Leistungen zur Teilhabe nach § 9 und die Sicherung der Erwerbsfähigkeit nach § 10 unterstützen.
+(2) Das Nähere regeln Förderrichtlinien des Bundesministeriums für Arbeit und Soziales. Die Förderdauer der Modellvorhaben beträgt fünf Jahre.
+
+## § 12 (SGB_IX_Sec_12)
+
+(1) Die Rehabilitationsträger stellen durch geeignete Maßnahmen sicher, dass ein Rehabilitationsbedarf frühzeitig erkannt und auf eine Antragstellung der Leistungsberechtigten hingewirkt wird. Die Rehabilitationsträger unterstützen die frühzeitige Erkennung des Rehabilitationsbedarfs insbesondere durch die Bereitstellung und Vermittlung von geeigneten barrierefreien Informationsangeboten über 1.Inhalte und Ziele von Leistungen zur Teilhabe,2.die Möglichkeit der Leistungsausführung als Persönlich
+
+## § 13 (SGB_IX_Sec_13)
+
+(1) Zur einheitlichen und überprüfbaren Ermittlung des individuellen Rehabilitationsbedarfs verwenden die Rehabilitationsträger systematische Arbeitsprozesse und standardisierte Arbeitsmittel (Instrumente) nach den für sie geltenden Leistungsgesetzen. Die Instrumente sollen den von den Rehabilitationsträgern vereinbarten Grundsätzen für Instrumente zur Bedarfsermittlung nach § 26 Absatz 2 Nummer 7 entsprechen. Die Rehabilitationsträger können die Entwicklung von Instrumenten durch ihre Verbände 
+
+## § 14 (SGB_IX_Sec_14)
+
+(1) Werden Leistungen zur Teilhabe beantragt, stellt der Rehabilitationsträger innerhalb von zwei Wochen nach Eingang des Antrages bei ihm fest, ob er nach dem für ihn geltenden Leistungsgesetz für die Leistung zuständig ist; bei den Krankenkassen umfasst die Prüfung auch die Leistungspflicht nach § 40 Absatz 4 des Fünften Buches. Stellt er bei der Prüfung fest, dass er für die Leistung insgesamt nicht zuständig ist, leitet er den Antrag unverzüglich dem nach seiner Auffassung zuständigen Rehabi
+
+## § 15 (SGB_IX_Sec_15)
+
+(1) Stellt der leistende Rehabilitationsträger fest, dass der Antrag neben den nach seinem Leistungsgesetz zu erbringenden Leistungen weitere Leistungen zur Teilhabe umfasst, für die er nicht Rehabilitationsträger nach § 6 Absatz 1 sein kann, leitet er den Antrag insoweit unverzüglich dem nach seiner Auffassung zuständigen Rehabilitationsträger zu. Dieser entscheidet über die weiteren Leistungen nach den für ihn geltenden Leistungsgesetzen in eigener Zuständigkeit und unterrichtet hierüber den A
+
+## § 16 (SGB_IX_Sec_16)
+
+(1) Hat ein leistender Rehabilitationsträger nach § 14 Absatz 2 Satz 4 Leistungen erbracht, für die ein anderer Rehabilitationsträger insgesamt zuständig ist, erstattet der zuständige Rehabilitationsträger die Aufwendungen des leistenden Rehabilitationsträgers nach den für den leistenden Rehabilitationsträger geltenden Rechtsvorschriften.
+(2) Hat ein leistender Rehabilitationsträger nach § 15 Absatz 3 Satz 2 Leistungen im eigenen Namen erbracht, für die ein beteiligter Rehabilitationsträger zust
+
+## § 17 (SGB_IX_Sec_17)
+
+(1) Ist für die Feststellung des Rehabilitationsbedarfs ein Gutachten erforderlich, beauftragt der leistende Rehabilitationsträger unverzüglich einen geeigneten Sachverständigen. Er benennt den Leistungsberechtigten in der Regel drei möglichst wohnortnahe Sachverständige, soweit nicht gesetzlich die Begutachtung durch einen sozialmedizinischen Dienst vorgesehen ist. Haben sich Leistungsberechtigte für einen benannten Sachverständigen entschieden, wird dem Wunsch Rechnung getragen.
+(2) Der Sachve
+
+## § 18 (SGB_IX_Sec_18)
+
+(1) Kann über den Antrag auf Leistungen zur Teilhabe nicht innerhalb einer Frist von zwei Monaten ab Antragseingang bei dem leistenden Rehabilitationsträger entschieden werden, teilt er den Leistungsberechtigten vor Ablauf der Frist die Gründe hierfür schriftlich mit (begründete Mitteilung).
+(2) In der begründeten Mitteilung ist auf den Tag genau zu bestimmen, bis wann über den Antrag entschieden wird. In der begründeten Mitteilung kann der leistende Rehabilitationsträger die Frist von zwei Mona
+
+## § 19 (SGB_IX_Sec_19)
+
+(1) Soweit Leistungen verschiedener Leistungsgruppen oder mehrerer Rehabilitationsträger erforderlich sind, ist der leistende Rehabilitationsträger dafür verantwortlich, dass er und die nach § 15 beteiligten Rehabilitationsträger im Benehmen miteinander und in Abstimmung mit den Leistungsberechtigten die nach dem individuellen Bedarf voraussichtlich erforderlichen Leistungen hinsichtlich Ziel, Art und Umfang funktionsbezogen feststellen und schriftlich oder elektronisch so zusammenstellen, dass 
+
+## § 20 (SGB_IX_Sec_20)
+
+(1) Mit Zustimmung der Leistungsberechtigten kann der für die Durchführung des Teilhabeplanverfahrens nach § 19 verantwortliche Rehabilitationsträger zur gemeinsamen Beratung der Feststellungen zum Rehabilitationsbedarf eine Teilhabeplankonferenz durchführen. Die Leistungsberechtigten, die beteiligten Rehabilitationsträger und die Jobcenter können dem nach § 19 verantwortlichen Rehabilitationsträger die Durchführung einer Teilhabeplankonferenz vorschlagen. Von dem Vorschlag auf Durchführung eine
+
+## § 21 (SGB_IX_Sec_21)
+
+Ist der Träger der Eingliederungshilfe der für die Durchführung des Teilhabeplanverfahrens verantwortliche Rehabilitationsträger, gelten für ihn die Vorschriften für die Gesamtplanung ergänzend; dabei ist das Gesamtplanverfahren ein Gegenstand des Teilhabeplanverfahrens. Ist der Träger der öffentlichen Jugendhilfe der für die Durchführung des Teilhabeplans verantwortliche Rehabilitationsträger, gelten für ihn die Vorschriften für den Hilfeplan nach den §§ 36, 36b und 37c des Achten Buches ergänz
+
+## § 22 (SGB_IX_Sec_22)
+
+(1) Der für die Durchführung des Teilhabeplanverfahrens verantwortliche Rehabilitationsträger bezieht unter Berücksichtigung der Interessen der Leistungsberechtigten andere öffentliche Stellen in die Erstellung des Teilhabeplans in geeigneter Art und Weise ein, soweit dies zur Feststellung des Rehabilitationsbedarfs erforderlich ist.
+(2) Bestehen im Einzelfall Anhaltspunkte für eine Pflegebedürftigkeit nach dem Elften Buch, wird die zuständige Pflegekasse mit Zustimmung des Leistungsberechtigten
+
+## § 23 (SGB_IX_Sec_23)
+
+(1) Der für die Durchführung des Teilhabeplanverfahrens verantwortliche Rehabilitationsträger ist bei der Erstellung des Teilhabeplans und bei der Durchführung der Teilhabeplankonferenz Verantwortlicher für die Verarbeitung von Sozialdaten nach § 67 Absatz 4 des Zehnten Buches sowie Stelle im Sinne von § 35 Absatz 1 des Ersten Buches.
+(2) Vor Durchführung einer Teilhabeplankonferenz hat der nach Absatz 1 Verantwortliche die Einwilligung der Leistungsberechtigten im Sinne von § 67b Absatz 2 des Z
+
+## § 24 (SGB_IX_Sec_24)
+
+Die Bestimmungen dieses Kapitels lassen die Verpflichtung der Rehabilitationsträger zur Erbringung vorläufiger Leistungen nach den für sie jeweils geltenden Leistungsgesetzen unberührt. Vorläufig erbrachte Leistungen binden die Rehabilitationsträger nicht bei der Feststellung des Rehabilitationsbedarfs nach diesem Kapitel. Werden Leistungen zur Teilhabe beantragt, ist § 43 des Ersten Buches nicht anzuwenden.
+
+## § 25 (SGB_IX_Sec_25)
+
+(1) Im Rahmen der durch Gesetz, Rechtsverordnung oder allgemeine Verwaltungsvorschrift getroffenen Regelungen sind die Rehabilitationsträger verantwortlich, dass 1.die im Einzelfall erforderlichen Leistungen zur Teilhabe nahtlos, zügig sowie nach Gegenstand, Umfang und Ausführung einheitlich erbracht werden,2.Abgrenzungsfragen einvernehmlich geklärt werden,3.Beratung entsprechend den in den §§ 1 und 4 genannten Zielen geleistet wird,4.Begutachtungen möglichst nach einheitlichen Grundsätzen durch
+
+## § 26 (SGB_IX_Sec_26)
+
+(1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5 vereinbaren zur Sicherung der Zusammenarbeit nach § 25 Absatz 1 gemeinsame Empfehlungen.
+(2) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5 vereinbaren darüber hinaus gemeinsame Empfehlungen, 1.welche Maßnahmen nach § 3 geeignet sind, um den Eintritt einer Behinderung zu vermeiden,2.in welchen Fällen und in welcher Weise rehabilitationsbedürftigen Menschen notwendige Leistungen zur Teilhabe angeboten werden, insbesondere,
+
+## § 27 (SGB_IX_Sec_27)
+
+Vereinbaren die Rehabilitationsträger nicht innerhalb von sechs Monaten, nachdem das Bundesministerium für Arbeit und Soziales sie dazu aufgefordert hat, gemeinsame Empfehlungen nach § 26 oder ändern sie unzureichend gewordene Empfehlungen nicht innerhalb dieser Frist, kann das Bundesministerium für Arbeit und Soziales mit dem Ziel der Vereinheitlichung des Verwaltungsvollzugs in dem Anwendungsbereich der §§ 25 und 26 Regelungen durch Rechtsverordnung mit Zustimmung des Bundesrates erlassen. Ric
+
+## § 28 (SGB_IX_Sec_28)
+
+(1) Der zuständige Rehabilitationsträger kann Leistungen zur Teilhabe 1.allein oder gemeinsam mit anderen Leistungsträgern,2.durch andere Leistungsträger oder3.unter Inanspruchnahme von geeigneten, insbesondere auch freien und gemeinnützigen oder privaten Rehabilitationsdiensten und -einrichtungen nach § 36ausführen. Der zuständige Rehabilitationsträger bleibt für die Ausführung der Leistungen verantwortlich. Satz 1 gilt insbesondere dann, wenn der Rehabilitationsträger die Leistung dadurch wirk
+
+## § 29 (SGB_IX_Sec_29)
+
+(1) Auf Antrag der Leistungsberechtigten werden Leistungen zur Teilhabe durch die Leistungsform eines Persönlichen Budgets ausgeführt, um den Leistungsberechtigten in eigener Verantwortung ein möglichst selbstbestimmtes Leben zu ermöglichen. Bei der Ausführung des Persönlichen Budgets sind nach Maßgabe des individuell festgestellten Bedarfs die Rehabilitationsträger, die Pflegekassen und die Integrationsämter beteiligt. Das Persönliche Budget wird von den beteiligten Leistungsträgern trägerüberg
+
+## § 30 (SGB_IX_Sec_30)
+
+Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Näheres zum Inhalt und zur Ausführung des Persönlichen Budgets, zum Verfahren sowie zur Zuständigkeit bei Beteiligung mehrerer Rehabilitationsträger zu regeln.
+
+## § 31 (SGB_IX_Sec_31)
+
+Sach- und Dienstleistungen können auch im Ausland erbracht werden, wenn sie dort bei zumindest gleicher Qualität und Wirksamkeit wirtschaftlicher ausgeführt werden können. Leistungen zur Teilhabe am Arbeitsleben können im grenznahen Ausland auch ausgeführt werden, wenn sie für die Aufnahme oder Ausübung einer Beschäftigung oder selbständigen Tätigkeit erforderlich sind.
+
+## § 32 (SGB_IX_Sec_32)
+
+(1) Zur Stärkung der Selbstbestimmung von Menschen mit Behinderungen und von Behinderung bedrohter Menschen fördert das Bundesministerium für Arbeit und Soziales eine von Leistungsträgern und Leistungserbringern unabhängige ergänzende Beratung als niedrigschwelliges Angebot, das bereits im Vorfeld der Beantragung konkreter Leistungen zur Verfügung steht. Dieses Angebot besteht neben dem Anspruch auf Beratung durch die Rehabilitationsträger.
+(2) Das ergänzende Angebot erstreckt sich auf die Infor
+
+## § 33 (SGB_IX_Sec_33)
+
+Eltern, Vormünder, Pfleger und Betreuer, die bei den ihnen anvertrauten Personen Beeinträchtigungen (§ 2 Absatz 1) wahrnehmen oder durch die in § 34 genannten Personen hierauf hingewiesen werden, sollen im Rahmen ihres Erziehungs- oder Betreuungsauftrags diese Personen einer Beratungsstelle nach § 32 oder einer sonstigen Beratungsstelle für Rehabilitation zur Beratung über die geeigneten Leistungen zur Teilhabe vorstellen.
+
+## § 34 (SGB_IX_Sec_34)
+
+(1) Die Beratung durch Ärzte, denen eine Person nach § 33 vorgestellt wird, erstreckt sich auf geeignete Leistungen zur Teilhabe. Dabei weisen sie auf die Möglichkeit der Beratung durch die Beratungsstellen der Rehabilitationsträger hin und informieren über wohnortnahe Angebote zur Beratung nach § 32. Werdende Eltern werden außerdem auf den Beratungsanspruch bei den Schwangerschaftsberatungsstellen hingewiesen.
+(2) Nehmen Hebammen, Entbindungspfleger, medizinisches Personal außer Ärzten, Lehrer,
+
+## § 35 (SGB_IX_Sec_35)
+
+(1) In den Ländern können Landesärzte bestellt werden, die über besondere Erfahrungen in der Hilfe für Menschen mit Behinderungen und von Behinderung bedrohte Menschen verfügen.
+(2) Die Landesärzte haben insbesondere folgende Aufgaben: 1.Gutachten für die Landesbehörden, die für das Gesundheitswesen, die Sozialhilfe und Eingliederungshilfe zuständig sind, sowie für die zuständigen Träger der Sozialhilfe und Eingliederungshilfe in besonders schwierig gelagerten Einzelfällen oder in Fällen von gru
+
+## § 36 (SGB_IX_Sec_36)
+
+(1) Die Rehabilitationsträger wirken gemeinsam unter Beteiligung der Bundesregierung und der Landesregierungen darauf hin, dass die fachlich und regional erforderlichen Rehabilitationsdienste und -einrichtungen in ausreichender Anzahl und Qualität zur Verfügung stehen. Dabei achten die Rehabilitationsträger darauf, dass für eine ausreichende Anzahl von Rehabilitationsdiensten und -einrichtungen keine Zugangs- und Kommunikationsbarrieren bestehen. Die Verbände von Menschen mit Behinderungen einsc
+
+## § 37 (SGB_IX_Sec_37)
+
+(1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5 vereinbaren gemeinsame Empfehlungen zur Sicherung und Weiterentwicklung der Qualität der Leistungen, insbesondere zur barrierefreien Leistungserbringung, sowie für die Durchführung vergleichender Qualitätsanalysen als Grundlage für ein effektives Qualitätsmanagement der Leistungserbringer. § 26 Absatz 4 ist entsprechend anzuwenden. Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 6 und 7 können den Empfehlungen beitreten.
+(2) Die E
+
+## § 37a (SGB_IX_Sec_37a)
+
+(1) Die Leistungserbringer treffen geeignete Maßnahmen zum Schutz vor Gewalt für Menschen mit Behinderungen und von Behinderung bedrohte Menschen, insbesondere für Frauen und Kinder mit Behinderung und von Behinderung bedrohte Frauen und Kinder. Zu den geeigneten Maßnahmen nach Satz 1 gehören insbesondere die Entwicklung und Umsetzung eines auf die Einrichtung oder Dienstleistungen zugeschnittenen Gewaltschutzkonzepts.
+(2) Die Rehabilitationsträger und die Integrationsämter wirken bei der Erfüll
+
+## § 38 (SGB_IX_Sec_38)
+
+(1) Verträge mit Leistungserbringern müssen insbesondere folgende Regelungen über die Ausführung von Leistungen durch Rehabilitationsdienste und -einrichtungen, die nicht in der Trägerschaft eines Rehabilitationsträgers stehen, enthalten: 1.Qualitätsanforderungen an die Ausführung der Leistungen, das beteiligte Personal und die begleitenden Fachdienste,2.die Übernahme von Grundsätzen der Rehabilitationsträger zur Vereinbarung von Vergütungen,3.Rechte und Pflichten der Teilnehmer, soweit sich die
+
+## § 39 (SGB_IX_Sec_39)
+
+(1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5 gestalten und organisieren die trägerübergreifende Zusammenarbeit zur einheitlichen personenzentrierten Gestaltung der Rehabilitation und der Leistungen zur Teilhabe im Rahmen einer Arbeitsgemeinschaft nach § 94 des Zehnten Buches. Sie trägt den Namen „Bundesarbeitsgemeinschaft für Rehabilitation“.
+(2) Die Aufgaben der Bundesarbeitsgemeinschaft für Rehabilitation sind insbesondere 1.die Beobachtung der Zusammenarbeit der Rehabilitati
+
+## § 40 (SGB_IX_Sec_40)
+
+Die Bundesarbeitsgemeinschaft für Rehabilitation untersteht der Rechtsaufsicht des Bundesministeriums für Arbeit und Soziales.
+
+## § 41 (SGB_IX_Sec_41)
+
+(1) Die Rehabilitationsträger nach § 6 Absatz 1 erfassen 1.die Anzahl der gestellten Anträge auf Leistungen zur Rehabilitation und Teilhabe differenziert nach Leistungsgruppen im Sinne von § 5 Nummer 1, 2, 4 und 5,2.die Anzahl der Weiterleitungen nach § 14 Absatz 1 Satz 2,3.in wie vielen Fällen a)die Zweiwochenfrist nach § 14 Absatz 1 Satz 1,b)die Dreiwochenfrist nach § 14 Absatz 2 Satz 2 sowiec)die Zweiwochenfrist nach § 14 Absatz 2 Satz 3nicht eingehalten wurde,4.die durchschnittliche Zeitdaue
+
+## § 42 (SGB_IX_Sec_42)
+
+(1) Zur medizinischen Rehabilitation von Menschen mit Behinderungen und von Behinderung bedrohter Menschen werden die erforderlichen Leistungen erbracht, um 1.Behinderungen einschließlich chronischer Krankheiten abzuwenden, zu beseitigen, zu mindern, auszugleichen, eine Verschlimmerung zu verhüten oder2.Einschränkungen der Erwerbsfähigkeit und Pflegebedürftigkeit zu vermeiden, zu überwinden, zu mindern, eine Verschlimmerung zu verhindern sowie den vorzeitigen Bezug von laufenden Sozialleistungen
+
+## § 43 (SGB_IX_Sec_43)
+
+Die in § 42 Absatz 1 genannten Ziele und § 12 Absatz 1 und 3 sowie § 19 gelten auch bei Leistungen der Krankenbehandlung.
+
+## § 44 (SGB_IX_Sec_44)
+
+Können arbeitsunfähige Leistungsberechtigte nach ärztlicher Feststellung ihre bisherige Tätigkeit teilweise ausüben und können sie durch eine stufenweise Wiederaufnahme ihrer Tätigkeit voraussichtlich besser wieder in das Erwerbsleben eingegliedert werden, sollen die medizinischen und die sie ergänzenden Leistungen mit dieser Zielrichtung erbracht werden.
+
+## § 45 (SGB_IX_Sec_45)
+
+Selbsthilfegruppen, Selbsthilfeorganisationen und Selbsthilfekontaktstellen, die sich die Prävention, Rehabilitation, Früherkennung, Beratung, Behandlung und Bewältigung von Krankheiten und Behinderungen zum Ziel gesetzt haben, sollen nach einheitlichen Grundsätzen gefördert werden. Die Daten der Rehabilitationsträger über Art und Höhe der Förderung der Selbsthilfe fließen in den Bericht der Bundesarbeitsgemeinschaft für Rehabilitation nach § 41 ein.
+
+## § 46 (SGB_IX_Sec_46)
+
+(1) Die medizinischen Leistungen zur Früherkennung und Frühförderung für Kinder mit Behinderungen und von Behinderung bedrohte Kinder nach § 42 Absatz 2 Nummer 2 umfassen auch 1.die medizinischen Leistungen der fachübergreifend arbeitenden Dienste und Einrichtungen sowie2.nichtärztliche sozialpädiatrische, psychologische, heilpädagogische, psychosoziale Leistungen und die Beratung der Erziehungsberechtigten, auch in fachübergreifend arbeitenden Diensten und Einrichtungen, wenn sie unter ärztlich
+
+## § 47 (SGB_IX_Sec_47)
+
+(1) Hilfsmittel (Körperersatzstücke sowie orthopädische und andere Hilfsmittel) nach § 42 Absatz 2 Nummer 6 umfassen die Hilfen, die von den Leistungsberechtigten getragen oder mitgeführt oder bei einem Wohnungswechsel mitgenommen werden können und unter Berücksichtigung der Umstände des Einzelfalles erforderlich sind, um 1.einer drohenden Behinderung vorzubeugen,2.den Erfolg einer Heilbehandlung zu sichern oder3.eine Behinderung bei der Befriedigung von Grundbedürfnissen des täglichen Lebens au
+
+## § 47a (SGB_IX_Sec_47a)
+
+(1) Digitale Gesundheitsanwendungen nach § 42 Absatz 2 Nummer 6a umfassen die in das Verzeichnis nach § 139e Absatz 1 des Fünften Buches aufgenommenen digitalen Gesundheitsanwendungen, sofern diese unter Berücksichtigung des Einzelfalles erforderlich sind, um 1.einer drohenden Behinderung vorzubeugen,2.den Erfolg einer Heilbehandlung zu sichern oder3.eine Behinderung bei der Befriedigung von Grundbedürfnissen des täglichen Lebens auszugleichen, sofern die digitalen Gesundheitsanwendungen nicht d
+
+## § 48 (SGB_IX_Sec_48)
+
+Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Näheres zu regeln 1.zur Abgrenzung der in § 46 genannten Leistungen und der weiteren Leistungen dieser Dienste und Einrichtungen und2.zur Auswahl der im Einzelfall geeigneten Hilfsmittel, insbesondere zum Verfahren, zur Eignungsprüfung, Dokumentation und leihweisen Überlassung der Hilfsmittel sowie zur Zusammenarbeit der and
+
+## § 49 (SGB_IX_Sec_49)
+
+(1) Zur Teilhabe am Arbeitsleben werden die erforderlichen Leistungen erbracht, um die Erwerbsfähigkeit von Menschen mit Behinderungen oder von Behinderung bedrohter Menschen entsprechend ihrer Leistungsfähigkeit zu erhalten, zu verbessern, herzustellen oder wiederherzustellen und ihre Teilhabe am Arbeitsleben möglichst auf Dauer zu sichern.
+(2) Frauen mit Behinderungen werden gleiche Chancen im Erwerbsleben zugesichert, insbesondere durch in der beruflichen Zielsetzung geeignete, wohnortnahe un
+
+## § 50 (SGB_IX_Sec_50)
+
+(1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 2 bis 5 können Leistungen zur Teilhabe am Arbeitsleben auch an Arbeitgeber erbringen, insbesondere als 1.Ausbildungszuschüsse zur betrieblichen Ausführung von Bildungsleistungen,2.Eingliederungszuschüsse,3.Zuschüsse für Arbeitshilfen im Betrieb und4.teilweise oder volle Kostenerstattung für eine befristete Probebeschäftigung.
+(2) Die Leistungen können unter Bedingungen und Auflagen erbracht werden.
+(3) Ausbildungszuschüsse nach Absatz 1 Numm
+
+## § 51 (SGB_IX_Sec_51)
+
+(1) Leistungen werden durch Berufsbildungswerke, Berufsförderungswerke und vergleichbare Einrichtungen der beruflichen Rehabilitation ausgeführt, wenn Art oder Schwere der Behinderung der Leistungsberechtigten oder die Sicherung des Erfolges die besonderen Hilfen dieser Einrichtungen erforderlich machen. Die Einrichtung muss 1.eine erfolgreiche Ausführung der Leistung erwarten lassen nach Dauer, Inhalt und Gestaltung der Leistungen, nach der Unterrichtsmethode, Ausbildung und Berufserfahrung der
+
+## § 52 (SGB_IX_Sec_52)
+
+Werden Leistungen in Einrichtungen der beruflichen Rehabilitation ausgeführt, werden die Teilnehmenden nicht in den Betrieb der Einrichtungen eingegliedert. Sie sind keine Arbeitnehmer im Sinne des Betriebsverfassungsgesetzes und wählen zu ihrer Mitwirkung besondere Vertreter. Bei der Ausführung werden die arbeitsrechtlichen Grundsätze über den Persönlichkeitsschutz, die Haftungsbeschränkung sowie die gesetzlichen Vorschriften über den Arbeitsschutz, den Schutz vor Diskriminierungen in Beschäfti
+
+## § 53 (SGB_IX_Sec_53)
+
+(1) Leistungen werden für die Zeit erbracht, die vorgeschrieben oder allgemein üblich ist, um das angestrebte Teilhabeziel zu erreichen. Eine Förderung kann darüber hinaus erfolgen, wenn besondere Umstände dies rechtfertigen.
+(2) Leistungen zur beruflichen Weiterbildung sollen in der Regel bei ganztägigem Unterricht nicht länger als zwei Jahre dauern, es sei denn, dass das Teilhabeziel nur über eine länger andauernde Leistung erreicht werden kann oder die Eingliederungsaussichten nur durch eine 
+
+## § 54 (SGB_IX_Sec_54)
+
+Die Bundesagentur für Arbeit nimmt auf Anforderung eines anderen Rehabilitationsträgers gutachterlich Stellung zu Notwendigkeit, Art und Umfang von Leistungen unter Berücksichtigung arbeitsmarktlicher Zweckmäßigkeit. Dies gilt auch, wenn sich die Leistungsberechtigten in einem Krankenhaus oder einer Einrichtung der medizinischen oder der medizinisch-beruflichen Rehabilitation aufhalten.
+
+## § 55 (SGB_IX_Sec_55)
+
+(1) Ziel der Unterstützten Beschäftigung ist es, Leistungsberechtigten mit besonderem Unterstützungsbedarf eine angemessene, geeignete und sozialversicherungspflichtige Beschäftigung zu ermöglichen und zu erhalten. Unterstützte Beschäftigung umfasst eine individuelle betriebliche Qualifizierung und bei Bedarf Berufsbegleitung.
+(2) Leistungen zur individuellen betrieblichen Qualifizierung erhalten Menschen mit Behinderungen insbesondere, um sie für geeignete betriebliche Tätigkeiten zu erproben, 
+
+## § 56 (SGB_IX_Sec_56)
+
+Leistungen in anerkannten Werkstätten für behinderte Menschen (§ 219) werden erbracht, um die Leistungs- oder Erwerbsfähigkeit der Menschen mit Behinderungen zu erhalten, zu entwickeln, zu verbessern oder wiederherzustellen, die Persönlichkeit dieser Menschen weiterzuentwickeln und ihre Beschäftigung zu ermöglichen oder zu sichern.
+
+## § 57 (SGB_IX_Sec_57)
+
+(1) Leistungen im Eingangsverfahren und im Berufsbildungsbereich einer anerkannten Werkstatt für behinderte Menschen erhalten Menschen mit Behinderungen 1.im Eingangsverfahren zur Feststellung, ob die Werkstatt die geeignete Einrichtung für die Teilhabe des Menschen mit Behinderungen am Arbeitsleben ist sowie welche Bereiche der Werkstatt und welche Leistungen zur Teilhabe am Arbeitsleben für die Menschen mit Behinderungen in Betracht kommen, und um einen Eingliederungsplan zu erstellen;2.im Ber
+
+## § 58 (SGB_IX_Sec_58)
+
+(1) Leistungen im Arbeitsbereich einer anerkannten Werkstatt für behinderte Menschen erhalten Menschen mit Behinderungen, bei denen wegen Art oder Schwere der Behinderung 1.eine Beschäftigung auf dem allgemeinen Arbeitsmarkt einschließlich einer Beschäftigung in einem Inklusionsbetrieb (§ 215) oder2.eine Berufsvorbereitung, eine individuelle betriebliche Qualifizierung im Rahmen Unterstützter Beschäftigung, eine berufliche Anpassung und Weiterbildung oder eine berufliche Ausbildung (§ 49 Absatz 
+
+## § 59 (SGB_IX_Sec_59)
+
+(1) Die Werkstätten für behinderte Menschen erhalten von dem zuständigen Rehabilitationsträger zur Auszahlung an die im Arbeitsbereich beschäftigten Menschen mit Behinderungen zusätzlich zu den Vergütungen nach § 58 Absatz 3 ein Arbeitsförderungsgeld. Das Arbeitsförderungsgeld beträgt monatlich 52 Euro für jeden im Arbeitsbereich beschäftigten Menschen mit Behinderungen, dessen Arbeitsentgelt zusammen mit dem Arbeitsförderungsgeld den Betrag von 351 Euro nicht übersteigt. Ist das Arbeitsentgelt 
+
+## § 60 (SGB_IX_Sec_60)
+
+(1) Menschen mit Behinderungen, die Anspruch auf Leistungen nach den §§ 57 und 58 haben, können diese auch bei einem anderen Leistungsanbieter in Anspruch nehmen.
+(2) Die Vorschriften für Werkstätten für behinderte Menschen gelten mit folgenden Maßgaben für andere Leistungsanbieter: 1.sie bedürfen nicht der förmlichen Anerkennung,2.sie müssen nicht über eine Mindestplatzzahl und die für die Erbringung der Leistungen in Werkstätten erforderliche räumliche und sächliche Ausstattung verfügen,3.sie 
+
+## § 61 (SGB_IX_Sec_61)
+
+(1) Menschen mit Behinderungen, die Anspruch auf Leistungen nach § 58 haben und denen von einem privaten oder öffentlichen Arbeitgeber ein sozialversicherungspflichtiges Arbeitsverhältnis mit einer tarifvertraglichen oder ortsüblichen Entlohnung angeboten wird, erhalten mit Abschluss dieses Arbeitsvertrages als Leistungen zur Teilhabe am Arbeitsleben ein Budget für Arbeit.
+(2) Das Budget für Arbeit umfasst einen Lohnkostenzuschuss an den Arbeitgeber zum Ausgleich der Leistungsminderung des Besch
+
+## § 61a (SGB_IX_Sec_61a)
+
+(1) Menschen mit Behinderungen, die Anspruch auf Leistungen nach § 57 oder § 58 haben und denen von einem privaten oder öffentlichen Arbeitgeber ein sozialversicherungspflichtiges Ausbildungsverhältnis in einem anerkannten Ausbildungsberuf oder in einem Ausbildungsgang nach § 66 des Berufsbildungsgesetzes oder § 42r der Handwerksordnung angeboten wird, erhalten mit Abschluss des Vertrages über dieses Ausbildungsverhältnis als Leistungen zur Teilhabe am Arbeitsleben ein Budget für Ausbildung.
+(2)
+
+## § 62 (SGB_IX_Sec_62)
+
+(1) Auf Wunsch des Menschen mit Behinderungen werden die Leistungen nach den §§ 57 und 58 von einer nach § 225 anerkannten Werkstatt für behinderte Menschen, von dieser zusammen mit einem oder mehreren anderen Leistungsanbietern oder von einem oder mehreren anderen Leistungsanbietern erbracht.
+(2) Werden Teile einer Leistung im Verantwortungsbereich einer Werkstatt für behinderte Menschen oder eines anderen Leistungsanbieters erbracht, so bedarf die Leistungserbringung der Zustimmung des unmitte
+
+## § 63 (SGB_IX_Sec_63)
+
+(1) Die Leistungen im Eingangsverfahren und im Berufsbildungsbereich einer anerkannten Werkstatt für behinderte Menschen erbringen 1.die Bundesagentur für Arbeit, soweit nicht einer der in den Nummern 2 bis 4 genannten Träger zuständig ist,2.die Träger der Unfallversicherung im Rahmen ihrer Zuständigkeit für durch Arbeitsunfälle Verletzte und von Berufskrankheiten Betroffene,3.die Träger der Rentenversicherung unter den Voraussetzungen der §§ 11 bis 13 des Sechsten Buches,4.die Träger der Sozial
+
+## § 64 (SGB_IX_Sec_64)
+
+(1) Die Leistungen zur medizinischen Rehabilitation und zur Teilhabe am Arbeitsleben der in § 6 Absatz 1 Nummer 1 bis 5 genannten Rehabilitationsträger werden ergänzt durch 1.Krankengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung, Verletztengeld, Übergangsgeld, Ausbildungsgeld oder Unterhaltsbeihilfe,2.Beiträge und Beitragszuschüsse a)zur Krankenversicherung nach Maßgabe des Fünften Buches, des Zweiten Gesetzes über die Krankenversicherung der Landwirte sowie 
+
+## § 65 (SGB_IX_Sec_65)
+
+(1) Im Zusammenhang mit Leistungen zur medizinischen Rehabilitation leisten 1.Krankengeld: die gesetzlichen Krankenkassen nach Maßgabe der §§ 44 und 46 bis 51 des Fünften Buches und des § 8 Absatz 2 in Verbindung mit den §§ 12 und 13 des Zweiten Gesetzes über die Krankenversicherung der Landwirte,2.Verletztengeld: die Träger der Unfallversicherung nach Maßgabe der §§ 45 bis 48, 52 und 55 des Siebten Buches,3.Übergangsgeld: die Träger der Rentenversicherung nach Maßgabe dieses Buches und der §§ 2
+
+## § 66 (SGB_IX_Sec_66)
+
+(1) Der Berechnung des Übergangsgelds werden 80 Prozent des erzielten regelmäßigen Arbeitsentgelts und Arbeitseinkommens, soweit es der Beitragsberechnung unterliegt (Regelentgelt), zugrunde gelegt, höchstens jedoch das in entsprechender Anwendung des § 67 berechnete Nettoarbeitsentgelt; als Obergrenze gilt die für den Rehabilitationsträger jeweils geltende Beitragsbemessungsgrenze. Bei der Berechnung des Regelentgelts und des Nettoarbeitsentgelts werden die für die jeweilige Beitragsbemessung u
+
+## § 67 (SGB_IX_Sec_67)
+
+(1) Für die Berechnung des Regelentgelts wird das von den Leistungsempfängern im letzten vor Beginn der Leistung oder einer vorangegangenen Arbeitsunfähigkeit oder Teilarbeitsunfähigkeit abgerechneten Entgeltabrechnungszeitraum, mindestens das während der letzten abgerechneten vier Wochen (Bemessungszeitraum) erzielte und um einmalig gezahltes Arbeitsentgelt verminderte Arbeitsentgelt durch die Zahl der Stunden geteilt, für die es gezahlt wurde. Das Ergebnis wird mit der Zahl der sich aus dem In
+
+## § 68 (SGB_IX_Sec_68)
+
+(1) Für die Berechnung des Übergangsgeldes während des Bezuges von Leistungen zur Teilhabe am Arbeitsleben werden 65 Prozent eines fiktiven Arbeitsentgelts zugrunde gelegt, wenn 1.die Berechnung nach den §§ 66, 67 und 69 zu einem geringeren Betrag führt,2.Arbeitsentgelt oder Arbeitseinkommen nicht erzielt worden ist oder3.der letzte Tag des Bemessungszeitraums bei Beginn der Leistungen länger als drei Jahre zurückliegt.
+(2) Für die Festsetzung des fiktiven Arbeitsentgelts ist der Leistungsempfän
+
+## § 69 (SGB_IX_Sec_69)
+
+Haben Leistungsempfänger Krankengeld, Verletztengeld, Krankengeld der Sozialen Entschädigung, Krankengeld der Soldatenentschädigung oder Übergangsgeld bezogen und wird im Anschluss daran eine Leistung zur medizinischen Rehabilitation oder zur Teilhabe am Arbeitsleben ausgeführt, so wird bei der Berechnung der diese Leistungen ergänzenden Leistung zum Lebensunterhalt von dem bisher zugrunde gelegten Arbeitsentgelt ausgegangen; es gilt die für den Rehabilitationsträger jeweils geltende Beitragsbem
+
+## § 70 (SGB_IX_Sec_70)
+
+(1) Die Berechnungsgrundlage, die dem Krankengeld, dem Krankengeld der Sozialen Entschädigung, dem Krankengeld der Soldatenentschädigung, dem Verletztengeld und dem Übergangsgeld zugrunde liegt, wird jeweils nach Ablauf eines Jahres ab dem Ende des Bemessungszeitraums an die Entwicklung der Bruttoarbeitsentgelte angepasst und zwar entsprechend der Veränderung der Bruttolöhne und -gehälter je Arbeitnehmer (§ 68 Absatz 2 Satz 1 des Sechsten Buches) vom vorvergangenen zum vergangenen Kalenderjahr.
+
+
+## § 71 (SGB_IX_Sec_71)
+
+(1) Sind nach Abschluss von Leistungen zur medizinischen Rehabilitation oder von Leistungen zur Teilhabe am Arbeitsleben weitere Leistungen zur Teilhabe am Arbeitsleben erforderlich, während derer dem Grunde nach Anspruch auf Übergangsgeld besteht, und können diese Leistungen aus Gründen, die die Leistungsempfänger nicht zu vertreten haben, nicht unmittelbar anschließend durchgeführt werden, werden das Verletztengeld, das Krankengeld der Sozialen Entschädigung, das Krankengeld der Soldatenentsch
+
+## § 72 (SGB_IX_Sec_72)
+
+(1) Auf das Übergangsgeld der Rehabilitationsträger nach § 6 Absatz 1 Nummer 2, 4 und 5 wird Folgendes angerechnet: 1.Erwerbseinkommen aus einer Beschäftigung oder einer während des Anspruchs auf Übergangsgeld ausgeübten Tätigkeit, das bei Beschäftigten um die gesetzlichen Abzüge und um einmalig gezahltes Arbeitsentgelt und bei sonstigen Leistungsempfängern um 20 Prozent zu vermindern ist,2.Leistungen des Arbeitgebers zum Übergangsgeld, soweit sie zusammen mit dem Übergangsgeld das vor Beginn de
+
+## § 73 (SGB_IX_Sec_73)
+
+(1) Als Reisekosten werden die erforderlichen Fahr-, Verpflegungs- und Übernachtungskosten übernommen, die im Zusammenhang mit der Ausführung einer Leistung zur medizinischen Rehabilitation oder zur Teilhabe am Arbeitsleben stehen. Zu den Reisekosten gehören auch die Kosten 1.für besondere Beförderungsmittel, deren Inanspruchnahme wegen der Art oder Schwere der Behinderung erforderlich ist,2.für eine wegen der Behinderung erforderliche Begleitperson einschließlich des für die Zeit der Begleitung
+
+## § 74 (SGB_IX_Sec_74)
+
+(1) Haushaltshilfe wird geleistet, wenn 1.den Leistungsempfängern wegen der Ausführung einer Leistung zur medizinischen Rehabilitation oder einer Leistung zur Teilhabe am Arbeitsleben die Weiterführung des Haushalts nicht möglich ist,2.eine andere im Haushalt lebende Person den Haushalt nicht weiterführen kann und3.im Haushalt ein Kind lebt, das bei Beginn der Haushaltshilfe noch nicht zwölf Jahre alt ist oder wenn das Kind eine Behinderung hat und auf Hilfe angewiesen ist.§ 38 Absatz 4 des Fünf
+
+## § 75 (SGB_IX_Sec_75)
+
+(1) Zur Teilhabe an Bildung werden unterstützende Leistungen erbracht, die erforderlich sind, damit Menschen mit Behinderungen Bildungsangebote gleichberechtigt wahrnehmen können.
+(2) Die Leistungen umfassen insbesondere 1.Hilfen zur Schulbildung, insbesondere im Rahmen der Schulpflicht einschließlich der Vorbereitung hierzu,2.Hilfen zur schulischen Berufsausbildung,3.Hilfen zur Hochschulbildung und4.Hilfen zur schulischen und hochschulischen beruflichen Weiterbildung.Die Rehabilitationsträger n
+
+## § 76 (SGB_IX_Sec_76)
+
+(1) Leistungen zur Sozialen Teilhabe werden erbracht, um eine gleichberechtigte Teilhabe am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern, soweit sie nicht nach den Kapiteln 9 bis 12 erbracht werden. Hierzu gehört, Leistungsberechtigte zu einer möglichst selbstbestimmten und eigenverantwortlichen Lebensführung im eigenen Wohnraum sowie in ihrem Sozialraum zu befähigen oder sie hierbei zu unterstützen. Maßgeblich sind die Ermittlungen und Feststellungen nach den Kapiteln 3 und 4.
+(
+
+## § 77 (SGB_IX_Sec_77)
+
+(1) Leistungen für Wohnraum werden erbracht, um Leistungsberechtigten zu Wohnraum zu verhelfen, der zur Führung eines möglichst selbstbestimmten, eigenverantwortlichen Lebens geeignet ist. Die Leistungen umfassen Leistungen für die Beschaffung, den Umbau, die Ausstattung und die Erhaltung von Wohnraum, der den besonderen Bedürfnissen von Menschen mit Behinderungen entspricht.
+(2) Aufwendungen für Wohnraum oberhalb der Angemessenheitsgrenze nach § 42a des Zwölften Buches sind zu erstatten, soweit
+
+## § 78 (SGB_IX_Sec_78)
+
+(1) Zur selbstbestimmten und eigenständigen Bewältigung des Alltages einschließlich der Tagesstrukturierung werden Leistungen für Assistenz erbracht. Sie umfassen insbesondere Leistungen für die allgemeinen Erledigungen des Alltags wie die Haushaltsführung, die Gestaltung sozialer Beziehungen, die persönliche Lebensplanung, die Teilhabe am gemeinschaftlichen und kulturellen Leben, die Freizeitgestaltung einschließlich sportlicher Aktivitäten sowie die Sicherstellung der Wirksamkeit der ärztliche
+
+## § 79 (SGB_IX_Sec_79)
+
+(1) Heilpädagogische Leistungen werden an noch nicht eingeschulte Kinder erbracht, wenn nach fachlicher Erkenntnis zu erwarten ist, dass hierdurch 1.eine drohende Behinderung abgewendet oder der fortschreitende Verlauf einer Behinderung verlangsamt wird oder2.die Folgen einer Behinderung beseitigt oder gemildert werden können.Heilpädagogische Leistungen werden immer an schwerstbehinderte und schwerstmehrfachbehinderte Kinder, die noch nicht eingeschult sind, erbracht.
+(2) Heilpädagogische Leistu
+
+## § 80 (SGB_IX_Sec_80)
+
+Leistungen zur Betreuung in einer Pflegefamilie werden erbracht, um Leistungsberechtigten die Betreuung in einer anderen Familie als der Herkunftsfamilie durch eine geeignete Pflegeperson zu ermöglichen. Bei minderjährigen Leistungsberechtigten bedarf die Pflegeperson der Erlaubnis nach § 44 des Achten Buches. Bei volljährigen Leistungsberechtigten gilt § 44 des Achten Buches entsprechend. Die Regelungen über Verträge mit Leistungserbringern bleiben unberührt.
+
+## § 81 (SGB_IX_Sec_81)
+
+Leistungen zum Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten werden erbracht, um Leistungsberechtigten die für sie erreichbare Teilhabe am Leben in der Gemeinschaft zu ermöglichen. Die Leistungen sind insbesondere darauf gerichtet, die Leistungsberechtigten in Fördergruppen und Schulungen oder ähnlichen Maßnahmen zur Vornahme lebenspraktischer Handlungen einschließlich hauswirtschaftlicher Tätigkeiten zu befähigen, sie auf die Teilhabe am Arbeitsleben vorzubereiten, ihre Sprache und K
+
+## § 82 (SGB_IX_Sec_82)
+
+Leistungen zur Förderung der Verständigung werden erbracht, um Leistungsberechtigten mit Hör- und Sprachbehinderungen die Verständigung mit der Umwelt aus besonderem Anlass zu ermöglichen oder zu erleichtern. Die Leistungen umfassen insbesondere Hilfen durch Gebärdensprachdolmetscher und andere geeignete Kommunikationshilfen. § 17 Absatz 2 des Ersten Buches bleibt unberührt.
+
+## § 83 (SGB_IX_Sec_83)
+
+(1) Leistungen zur Mobilität umfassen 1.Leistungen zur Beförderung, insbesondere durch einen Beförderungsdienst, und2.Leistungen für ein Kraftfahrzeug.
+(2) Leistungen nach Absatz 1 erhalten Leistungsberechtigte nach § 2, denen die Nutzung öffentlicher Verkehrsmittel auf Grund der Art und Schwere ihrer Behinderung nicht zumutbar ist. Leistungen nach Absatz 1 Nummer 2 werden nur erbracht, wenn die Leistungsberechtigten das Kraftfahrzeug führen können oder gewährleistet ist, dass ein Dritter das Kr
+
+## § 84 (SGB_IX_Sec_84)
+
+(1) Die Leistungen umfassen Hilfsmittel, die erforderlich sind, um eine durch die Behinderung bestehende Einschränkung einer gleichberechtigten Teilhabe am Leben in der Gemeinschaft auszugleichen. Hierzu gehören insbesondere barrierefreie Computer.
+(2) Die Leistungen umfassen auch eine notwendige Unterweisung im Gebrauch der Hilfsmittel sowie deren notwendige Instandhaltung oder Änderung.
+(3) Soweit es im Einzelfall erforderlich ist, werden Leistungen für eine Doppelausstattung erbracht.
+
+## § 85 (SGB_IX_Sec_85)
+
+Werden Menschen mit Behinderungen in ihren Rechten nach diesem Buch verletzt, können an ihrer Stelle und mit ihrem Einverständnis Verbände klagen, die nach ihrer Satzung Menschen mit Behinderungen auf Bundes- oder Landesebene vertreten und nicht selbst am Prozess beteiligt sind. In diesem Fall müssen alle Verfahrensvoraussetzungen wie bei einem Rechtsschutzersuchen durch den Menschen mit Behinderungen selbst vorliegen.
+
+## § 86 (SGB_IX_Sec_86)
+
+(1) Beim Bundesministerium für Arbeit und Soziales wird ein Beirat für die Teilhabe von Menschen mit Behinderungen gebildet, der das Bundesministerium für Arbeit und Soziales in Fragen der Teilhabe von Menschen mit Behinderungen berät und bei Aufgaben der Koordinierung unterstützt. Zu den Aufgaben des Beirats gehören insbesondere auch 1.die Unterstützung bei der Förderung von Rehabilitationseinrichtungen und die Mitwirkung bei der Vergabe der Mittel des Ausgleichsfonds sowie2.die Anregung und Ko
+
+## § 87 (SGB_IX_Sec_87)
+
+Der Beirat für die Teilhabe von Menschen mit Behinderungen wählt aus den ihm angehörenden Mitgliedern von Seiten der Arbeitnehmer, Arbeitgeber und Organisationen behinderter Menschen jeweils für die Dauer eines Jahres eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter. Im Übrigen gilt § 189 entsprechend.
+
+## § 88 (SGB_IX_Sec_88)
+
+(1) Die Bundesregierung berichtet den gesetzgebenden Körperschaften des Bundes einmal in der Legislaturperiode, mindestens jedoch alle vier Jahre, über die Lebenslagen der Menschen mit Behinderungen und der von Behinderung bedrohten Menschen sowie über die Entwicklung ihrer Teilhabe am Arbeitsleben und am Leben in der Gesellschaft. Die Berichterstattung zu den Lebenslagen umfasst Querschnittsthemen wie Gender Mainstreaming, Migration, Alter, Barrierefreiheit, Diskriminierung, Assistenzbedarf und
+
+## § 89 (SGB_IX_Sec_89)
+
+Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung mit Zustimmung des Bundesrates weitere Vorschriften über die Geschäftsführung und das Verfahren des Beirats nach § 87 erlassen.
+
+## § 90 (SGB_IX_Sec_90)
+
+(1) Aufgabe der Eingliederungshilfe ist es, Leistungsberechtigten eine individuelle Lebensführung zu ermöglichen, die der Würde des Menschen entspricht, und die volle, wirksame und gleichberechtigte Teilhabe am Leben in der Gesellschaft zu fördern. Die Leistung soll sie befähigen, ihre Lebensplanung und -führung möglichst selbstbestimmt und eigenverantwortlich wahrnehmen zu können.
+(2) Besondere Aufgabe der medizinischen Rehabilitation ist es, eine Beeinträchtigung nach § 99 Absatz 1 abzuwenden,
+
+## § 91 (SGB_IX_Sec_91)
+
+(1) Eingliederungshilfe erhält, wer die erforderliche Leistung nicht von anderen oder von Trägern anderer Sozialleistungen erhält.
+(2) Verpflichtungen anderer, insbesondere der Träger anderer Sozialleistungen, bleiben unberührt. Leistungen anderer dürfen nicht deshalb versagt werden, weil dieser Teil entsprechende Leistungen vorsieht; dies gilt insbesondere bei einer gesetzlichen Verpflichtung der Träger anderer Sozialleistungen oder anderer Stellen, in ihrem Verantwortungsbereich die Verwirklic
+
+## § 92 (SGB_IX_Sec_92)
+
+Zu den Leistungen der Eingliederungshilfe ist nach Maßgabe des Kapitels 9 ein Beitrag aufzubringen.
+
+## § 93 (SGB_IX_Sec_93)
+
+(1) Die Vorschriften über die Leistungen zur Sicherung des Lebensunterhalts nach dem Zweiten Buch sowie über die Hilfe zum Lebensunterhalt und die Grundsicherung im Alter und bei Erwerbsminderung nach dem Zwölften Buch bleiben unberührt.
+(2) Die Vorschriften über die Hilfe zur Überwindung besonderer sozialer Schwierigkeiten nach dem Achten Kapitel des Zwölften Buches, über die Altenhilfe nach § 71 des Zwölften Buches und über die Blindenhilfe nach § 72 des Zwölften Buches bleiben unberührt.
+(3) 
+
+## § 94 (SGB_IX_Sec_94)
+
+(1) Die Länder bestimmen die für die Durchführung dieses Teils zuständigen Träger der Eingliederungshilfe.
+(2) Bei der Bestimmung durch Landesrecht ist sicherzustellen, dass die Träger der Eingliederungshilfe nach ihrer Leistungsfähigkeit zur Erfüllung dieser Aufgaben geeignet sind. Sind in einem Land mehrere Träger der Eingliederungshilfe bestimmt worden, unterstützen die obersten Landessozialbehörden die Träger bei der Durchführung der Aufgaben nach diesem Teil. Dabei sollen sie insbesondere d
+
+## § 95 (SGB_IX_Sec_95)
+
+Die Träger der Eingliederungshilfe haben im Rahmen ihrer Leistungsverpflichtung eine personenzentrierte Leistung für Leistungsberechtigte unabhängig vom Ort der Leistungserbringung sicherzustellen (Sicherstellungsauftrag), soweit dieser Teil nichts Abweichendes bestimmt. Sie schließen hierzu Vereinbarungen mit den Leistungsanbietern nach den Vorschriften des Kapitels 8 ab. Im Rahmen der Strukturplanung sind die Erkenntnisse aus der Gesamtplanung nach Kapitel 7 zu berücksichtigen.
+
+## § 96 (SGB_IX_Sec_96)
+
+(1) Die Träger der Eingliederungshilfe arbeiten mit Leistungsanbietern und anderen Stellen, deren Aufgabe die Lebenssituation von Menschen mit Behinderungen betrifft, zusammen.
+(2) Die Stellung der Kirchen und Religionsgesellschaften des öffentlichen Rechts sowie der Verbände der Freien Wohlfahrtspflege als Träger eigener sozialer Aufgaben und ihre Tätigkeit zur Erfüllung dieser Aufgaben werden durch diesen Teil nicht berührt.
+(3) Ist die Beratung und Sicherung der gleichmäßigen, gemeinsamen ode
+
+## § 97 (SGB_IX_Sec_97)
+
+Bei der Durchführung der Aufgaben dieses Teils beschäftigen die Träger der Eingliederungshilfe eine dem Bedarf entsprechende Anzahl an Fachkräften aus unterschiedlichen Fachdisziplinen. Diese sollen 1.eine ihren Aufgaben entsprechende Ausbildung erhalten haben und insbesondere über umfassende Kenntnisse a)des Sozial- und Verwaltungsrechts,b)über Personen, die leistungsberechtigt im Sinne des § 99 Absatz 1 bis 3 sind, oderc)von Teilhabebedarfen und Teilhabebarrierenverfügen,2.umfassende Kenntniss
+
+## § 98 (SGB_IX_Sec_98)
+
+(1) Für die Eingliederungshilfe örtlich zuständig ist der Träger der Eingliederungshilfe, in dessen Bereich die leistungsberechtigte Person ihren gewöhnlichen Aufenthalt zum Zeitpunkt der ersten Antragstellung nach § 108 Absatz 1 hat oder in den zwei Monaten vor den Leistungen einer Betreuung über Tag und Nacht zuletzt gehabt hatte. Bedarf es nach § 108 Absatz 2 keines Antrags, ist der Beginn des Verfahrens nach Kapitel 7 maßgeblich. Diese Zuständigkeit bleibt bis zur Beendigung des Leistungsbez
+
+## § 99 (SGB_IX_Sec_99)
+
+(1) Leistungen der Eingliederungshilfe erhalten Menschen mit Behinderungen im Sinne von § 2 Absatz 1 Satz 1 und 2, die wesentlich in der gleichberechtigten Teilhabe an der Gesellschaft eingeschränkt sind (wesentliche Behinderung) oder von einer solchen wesentlichen Behinderung bedroht sind, wenn und solange nach der Besonderheit des Einzelfalles Aussicht besteht, dass die Aufgabe der Eingliederungshilfe nach § 90 erfüllt werden kann.
+(2) Von einer wesentlichen Behinderung bedroht sind Menschen, 
+
+## § 100 (SGB_IX_Sec_100)
+
+(1) Ausländer, die sich im Inland tatsächlich aufhalten, können Leistungen nach diesem Teil erhalten, soweit dies im Einzelfall gerechtfertigt ist. Die Einschränkung auf Ermessensleistungen nach Satz 1 gilt nicht für Ausländer, die im Besitz einer Niederlassungserlaubnis oder eines befristeten Aufenthaltstitels sind und sich voraussichtlich dauerhaft im Bundesgebiet aufhalten. Andere Rechtsvorschriften, nach denen Leistungen der Eingliederungshilfe zu erbringen sind, bleiben unberührt.
+(2) Leist
+
+## § 101 (SGB_IX_Sec_101)
+
+(1) Deutsche, die ihren gewöhnlichen Aufenthalt im Ausland haben, erhalten keine Leistungen der Eingliederungshilfe. Hiervon kann im Einzelfall nur abgewichen werden, soweit dies wegen einer außergewöhnlichen Notlage unabweisbar ist und zugleich nachgewiesen wird, dass eine Rückkehr in das Inland aus folgenden Gründen nicht möglich ist: 1.Pflege und Erziehung eines Kindes, das aus rechtlichen Gründen im Ausland bleiben muss,2.längerfristige stationäre Betreuung in einer Einrichtung oder Schwere 
+
+## § 102 (SGB_IX_Sec_102)
+
+(1) Die Leistungen der Eingliederungshilfe umfassen 1.Leistungen zur medizinischen Rehabilitation,2.Leistungen zur Teilhabe am Arbeitsleben,3.Leistungen zur Teilhabe an Bildung und4.Leistungen zur Sozialen Teilhabe.
+(2) Leistungen nach Absatz 1 Nummer 1 bis 3 gehen den Leistungen nach Absatz 1 Nummer 4 vor.
+
+## § 103 (SGB_IX_Sec_103)
+
+(1) Werden Leistungen der Eingliederungshilfe in Einrichtungen oder Räumlichkeiten im Sinne des § 43a des Elften Buches in Verbindung mit § 71 Absatz 4 des Elften Buches erbracht, umfasst die Leistung auch die Pflegeleistungen in diesen Einrichtungen oder Räumlichkeiten. Stellt der Leistungserbringer fest, dass der Mensch mit Behinderungen so pflegebedürftig ist, dass die Pflege in diesen Einrichtungen oder Räumlichkeiten nicht sichergestellt werden kann, vereinbaren der Träger der Eingliederung
+
+## § 104 (SGB_IX_Sec_104)
+
+(1) Die Leistungen der Eingliederungshilfe bestimmen sich nach der Besonderheit des Einzelfalles, insbesondere nach der Art des Bedarfes, den persönlichen Verhältnissen, dem Sozialraum und den eigenen Kräften und Mitteln; dabei ist auch die Wohnform zu würdigen. Sie werden so lange geleistet, wie die Teilhabeziele nach Maßgabe des Gesamtplanes (§ 121) erreichbar sind.
+(2) Wünschen der Leistungsberechtigten, die sich auf die Gestaltung der Leistung richten, ist zu entsprechen, soweit sie angemess
+
+## § 105 (SGB_IX_Sec_105)
+
+(1) Die Leistungen der Eingliederungshilfe werden als Sach-, Geld- oder Dienstleistung erbracht.
+(2) Zur Dienstleistung gehören insbesondere die Beratung und Unterstützung in Angelegenheiten der Leistungen der Eingliederungshilfe sowie in sonstigen sozialen Angelegenheiten.
+(3) Leistungen zur Sozialen Teilhabe können mit Zustimmung der Leistungsberechtigten auch in Form einer pauschalen Geldleistung erbracht werden, soweit es dieser Teil vorsieht. Die Träger der Eingliederungshilfe regeln das Nä
+
+## § 106 (SGB_IX_Sec_106)
+
+(1) Zur Erfüllung der Aufgaben dieses Teils werden die Leistungsberechtigten, auf ihren Wunsch auch im Beisein einer Person ihres Vertrauens, vom Träger der Eingliederungshilfe beraten und, soweit erforderlich, unterstützt. Die Beratung erfolgt in einer für den Leistungsberechtigten wahrnehmbaren Form.
+(2) Die Beratung umfasst insbesondere 1.die persönliche Situation des Leistungsberechtigten, den Bedarf, die eigenen Kräfte und Mittel sowie die mögliche Stärkung der Selbsthilfe zur Teilhabe am L
+
+## § 107 (SGB_IX_Sec_107)
+
+(1) Der Anspruch auf Leistungen der Eingliederungshilfe kann nicht übertragen, verpfändet oder gepfändet werden.
+(2) Über Art und Maß der Leistungserbringung ist nach pflichtgemäßem Ermessen zu entscheiden, soweit das Ermessen nicht ausgeschlossen ist.
+
+## § 108 (SGB_IX_Sec_108)
+
+(1) Die Leistungen der Eingliederungshilfe nach diesem Teil werden auf Antrag erbracht. Die Leistungen werden frühestens ab dem Ersten des Monats der Antragstellung erbracht, wenn zu diesem Zeitpunkt die Voraussetzungen bereits vorlagen.
+(2) Eines Antrages bedarf es nicht für Leistungen, deren Bedarf in dem Verfahren nach Kapitel 7 ermittelt worden ist.
+
+## § 109 (SGB_IX_Sec_109)
+
+(1) Leistungen zur medizinischen Rehabilitation sind insbesondere die in § 42 Absatz 2 und 3 und § 64 Absatz 1 Nummer 3 bis 6 genannten Leistungen.
+(2) Die Leistungen zur medizinischen Rehabilitation entsprechen den Rehabilitationsleistungen der gesetzlichen Krankenversicherung.
+
+## § 110 (SGB_IX_Sec_110)
+
+(1) Leistungsberechtigte haben entsprechend den Bestimmungen der gesetzlichen Krankenversicherung die freie Wahl unter den Ärzten und Zahnärzten sowie unter den Krankenhäusern und Vorsorge- und Rehabilitationseinrichtungen.
+(2) Bei der Erbringung von Leistungen zur medizinischen Rehabilitation sind die Regelungen, die für die gesetzlichen Krankenkassen nach dem Vierten Kapitel des Fünften Buches gelten, mit Ausnahme des Dritten Titels des Zweiten Abschnitts anzuwenden. Ärzte, Psychotherapeuten i
+
+## § 111 (SGB_IX_Sec_111)
+
+(1) Leistungen zur Beschäftigung umfassen 1.Leistungen im Arbeitsbereich anerkannter Werkstätten für behinderte Menschen nach den §§ 58 und 62,2.Leistungen bei anderen Leistungsanbietern nach den §§ 60 und 62,3.Leistungen bei privaten und öffentlichen Arbeitgebern nach § 61 sowie4.Leistungen für ein Budget für Ausbildung nach § 61a.
+(2) Leistungen nach Absatz 1 umfassen auch Gegenstände und Hilfsmittel, die wegen der gesundheitlichen Beeinträchtigung zur Aufnahme oder Fortsetzung der Beschäftigu
+
+## § 112 (SGB_IX_Sec_112)
+
+(1) Leistungen zur Teilhabe an Bildung umfassen 1.Hilfen zu einer Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu; die Bestimmungen über die Ermöglichung der Schulbildung im Rahmen der allgemeinen Schulpflicht bleiben unberührt, und2.Hilfen zur schulischen oder hochschulischen Ausbildung oder Weiterbildung für einen Beruf.Die Hilfen nach Satz 1 Nummer 1 schließen Leistungen zur Unterstützung schulisch
+
+## § 113 (SGB_IX_Sec_113)
+
+(1) Leistungen zur Sozialen Teilhabe werden erbracht, um eine gleichberechtigte Teilhabe am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern, soweit sie nicht nach den Kapiteln 3 bis 5 erbracht werden. Hierzu gehört, Leistungsberechtigte zu einer möglichst selbstbestimmten und eigenverantwortlichen Lebensführung im eigenen Wohnraum sowie in ihrem Sozialraum zu befähigen oder sie hierbei zu unterstützen. Maßgeblich sind die Ermittlungen und Feststellungen nach Kapitel 7.
+(2) Leistunge
+
+## § 114 (SGB_IX_Sec_114)
+
+Bei den Leistungen zur Mobilität nach § 113 Absatz 2 Nummer 7 gilt § 83 mit der Maßgabe, dass 1.die Leistungsberechtigten zusätzlich zu den in § 83 Absatz 2 genannten Voraussetzungen zur Teilhabe am Leben in der Gemeinschaft ständig auf die Nutzung eines Kraftfahrzeugs angewiesen sind und2.abweichend von § 83 Absatz 3 Satz 2 die Vorschriften der §§ 6 und 8 der Kraftfahrzeughilfe-Verordnung nicht maßgeblich sind.
+
+## § 115 (SGB_IX_Sec_115)
+
+Werden Leistungen bei einem oder mehreren Anbietern über Tag und Nacht erbracht, können den Leistungsberechtigten oder ihren Angehörigen zum gegenseitigen Besuch Beihilfen geleistet werden, soweit es im Einzelfall erforderlich ist.
+
+## § 116 (SGB_IX_Sec_116)
+
+(1) Die Leistungen 1.zur Assistenz zur Übernahme von Handlungen zur Alltagsbewältigung sowie Begleitung der Leistungsberechtigten (§ 113 Absatz 2 Nummer 2 in Verbindung mit § 78 Absatz 2 Nummer 1 und Absatz 5),2.zur Förderung der Verständigung (§ 113 Absatz 2 Nummer 6) und3.zur Beförderung im Rahmen der Leistungen zur Mobilität (§ 113 Absatz 2 Nummer 7 in Verbindung mit § 83 Absatz 1 Nummer 1)können mit Zustimmung der Leistungsberechtigten als pauschale Geldleistungen nach § 105 Absatz 3 erbrach
+
+## § 117 (SGB_IX_Sec_117)
+
+(1) Das Gesamtplanverfahren ist nach folgenden Maßstäben durchzuführen: 1.Beteiligung des Leistungsberechtigten in allen Verfahrensschritten, beginnend mit der Beratung,2.Dokumentation der Wünsche des Leistungsberechtigten zu Ziel und Art der Leistungen,3.Beachtung der Kriterien a)transparent,b)trägerübergreifend,c)interdisziplinär,d)konsensorientiert,e)individuell,f)lebensweltbezogen,g)sozialraumorientiert undh)zielorientiert,4.Ermittlung des individuellen Bedarfes,5.Durchführung einer Gesamtpl
+
+## § 118 (SGB_IX_Sec_118)
+
+(1) Der Träger der Eingliederungshilfe hat die Leistungen nach den Kapiteln 3 bis 6 unter Berücksichtigung der Wünsche des Leistungsberechtigten festzustellen. Die Ermittlung des individuellen Bedarfes des Leistungsberechtigten muss durch ein Instrument erfolgen, das sich an der Internationalen Klassifikation der Funktionsfähigkeit, Behinderung und Gesundheit orientiert. Das Instrument hat die Beschreibung einer nicht nur vorübergehenden Beeinträchtigung der Aktivität und Teilhabe in den folgend
+
+## § 119 (SGB_IX_Sec_119)
+
+(1) Mit Zustimmung des Leistungsberechtigten kann der Träger der Eingliederungshilfe eine Gesamtplankonferenz durchführen, um die Leistungen für den Leistungsberechtigten nach den Kapiteln 3 bis 6 sicherzustellen. Die Leistungsberechtigten, die beteiligten Rehabilitationsträger und bei minderjährigen Leistungsberechtigten der nach § 86 des Achten Buches zuständige örtliche Träger der öffentlichen Jugendhilfe können dem nach § 15 verantwortlichen Träger der Eingliederungshilfe die Durchführung ei
+
+## § 120 (SGB_IX_Sec_120)
+
+(1) Nach Abschluss der Gesamtplankonferenz stellen der Träger der Eingliederungshilfe und die beteiligten Leistungsträger ihre Leistungen nach den für sie geltenden Leistungsgesetzen innerhalb der Fristen nach den §§ 14 und 15 fest.
+(2) Der Träger der Eingliederungshilfe erlässt auf Grundlage des Gesamtplanes nach § 121 den Verwaltungsakt über die festgestellte Leistung nach den Kapiteln 3 bis 6. Der Verwaltungsakt enthält mindestens die bewilligten Leistungen und die jeweiligen Leistungsvorauss
+
+## § 121 (SGB_IX_Sec_121)
+
+(1) Der Träger der Eingliederungshilfe stellt unverzüglich nach der Feststellung der Leistungen einen Gesamtplan insbesondere zur Durchführung der einzelnen Leistungen oder einer Einzelleistung auf.
+(2) Der Gesamtplan dient der Steuerung, Wirkungskontrolle und Dokumentation des Teilhabeprozesses. Er bedarf der Schriftform und soll regelmäßig, spätestens nach zwei Jahren, überprüft und fortgeschrieben werden.
+(3) Bei der Aufstellung des Gesamtplanes wirkt der Träger der Eingliederungshilfe zusamm
+
+## § 122 (SGB_IX_Sec_122)
+
+Der Träger der Eingliederungshilfe kann mit dem Leistungsberechtigten eine Teilhabezielvereinbarung zur Umsetzung der Mindestinhalte des Gesamtplanes oder von Teilen der Mindestinhalte des Gesamtplanes abschließen. Die Vereinbarung wird für die Dauer des Bewilligungszeitraumes der Leistungen der Eingliederungshilfe abgeschlossen, soweit sich aus ihr nichts Abweichendes ergibt. Bestehen Anhaltspunkte dafür, dass die Vereinbarungsziele nicht oder nicht mehr erreicht werden, hat der Träger der Eing
+
+## § 123 (SGB_IX_Sec_123)
+
+(1) Der Träger der Eingliederungshilfe darf Leistungen der Eingliederungshilfe mit Ausnahme der Leistungen nach § 113 Absatz 2 Nummer 2 in Verbindung mit § 78 Absatz 5 und § 116 Absatz 1 durch Dritte (Leistungserbringer) nur bewilligen, soweit eine schriftliche Vereinbarung zwischen dem Träger des Leistungserbringers und dem für den Ort der Leistungserbringung zuständigen Träger der Eingliederungshilfe besteht. Die Vereinbarung kann auch zwischen dem Träger der Eingliederungshilfe und dem Verban
+
+## § 124 (SGB_IX_Sec_124)
+
+(1) Sind geeignete Leistungserbringer vorhanden, soll der Träger der Eingliederungshilfe zur Erfüllung seiner Aufgaben eigene Angebote nicht neu schaffen. Geeignet ist ein externer Leistungserbringer, der unter Sicherstellung der Grundsätze des § 104 die Leistungen wirtschaftlich und sparsam erbringen kann. Die durch den Leistungserbringer geforderte Vergütung ist wirtschaftlich angemessen, wenn sie im Vergleich mit der Vergütung vergleichbarer Leistungserbringer im unteren Drittel liegt (extern
+
+## § 125 (SGB_IX_Sec_125)
+
+(1) In der schriftlichen Vereinbarung zwischen dem Träger der Eingliederungshilfe und dem Leistungserbringer sind zu regeln: 1.Inhalt, Umfang und Qualität einschließlich der Wirksamkeit der Leistungen der Eingliederungshilfe (Leistungsvereinbarung) und2.die Vergütung der Leistungen der Eingliederungshilfe (Vergütungsvereinbarung).
+(2) In die Leistungsvereinbarung sind als wesentliche Leistungsmerkmale mindestens aufzunehmen: 1.der zu betreuende Personenkreis,2.die erforderliche sächliche Ausstat
+
+## § 126 (SGB_IX_Sec_126)
+
+(1) Der Leistungserbringer oder der Träger der Eingliederungshilfe hat die jeweils andere Partei schriftlich zu Verhandlungen über den Abschluss einer Vereinbarung gemäß § 125 aufzufordern. Bei einer Aufforderung zum Abschluss einer Folgevereinbarung sind die Verhandlungsgegenstände zu benennen. Die Aufforderung durch den Leistungsträger kann an einen unbestimmten Kreis von Leistungserbringern gerichtet werden. Auf Verlangen einer Partei sind geeignete Nachweise zu den Verhandlungsgegenständen v
+
+## § 127 (SGB_IX_Sec_127)
+
+(1) Mit der Zahlung der vereinbarten Vergütung gelten alle während des Vereinbarungszeitraumes entstandenen Ansprüche des Leistungserbringers auf Vergütung der Leistung der Eingliederungshilfe als abgegolten. Die im Einzelfall zu zahlende Vergütung bestimmt sich auf der Grundlage der jeweiligen Vereinbarung nach dem Betrag, der dem Leistungsberechtigten vom zuständigen Träger der Eingliederungshilfe bewilligt worden ist. Sind Leistungspauschalen nach Gruppen von Leistungsberechtigten kalkuliert 
+
+## § 128 (SGB_IX_Sec_128)
+
+(1) Soweit tatsächliche Anhaltspunkte dafür bestehen, dass ein Leistungserbringer seine vertraglichen oder gesetzlichen Pflichten nicht erfüllt, prüft der Träger der Eingliederungshilfe oder ein von diesem beauftragter Dritter die Wirtschaftlichkeit und Qualität einschließlich der Wirksamkeit der vereinbarten Leistungen des Leistungserbringers. Die Leistungserbringer sind verpflichtet, dem Träger der Eingliederungshilfe auf Verlangen die für die Prüfung erforderlichen Unterlagen vorzulegen und A
+
+## § 129 (SGB_IX_Sec_129)
+
+(1) Hält ein Leistungserbringer seine gesetzlichen oder vertraglichen Verpflichtungen ganz oder teilweise nicht ein, ist die vereinbarte Vergütung für die Dauer der Pflichtverletzung entsprechend zu kürzen. Über die Höhe des Kürzungsbetrags ist zwischen den Vertragsparteien Einvernehmen herzustellen. Kommt eine Einigung nicht zustande, entscheidet auf Antrag einer Vertragspartei die Schiedsstelle. Für das Verfahren bei Entscheidungen durch die Schiedsstelle gilt § 126 Absatz 2 und 3 entsprechend
+
+## § 130 (SGB_IX_Sec_130)
+
+Der Träger der Eingliederungshilfe kann die Vereinbarungen mit einem Leistungserbringer fristlos kündigen, wenn ihm ein Festhalten an den Vereinbarungen auf Grund einer groben Verletzung einer gesetzlichen oder vertraglichen Verpflichtung durch den Leistungserbringer nicht mehr zumutbar ist. Eine grobe Pflichtverletzung liegt insbesondere dann vor, wenn 1.Leistungsberechtigte infolge der Pflichtverletzung zu Schaden kommen,2.gravierende Mängel bei der Leistungserbringung vorhanden sind,3.dem Lei
+
+## § 131 (SGB_IX_Sec_131)
+
+(1) Die Träger der Eingliederungshilfe schließen auf Landesebene mit den Vereinigungen der Leistungserbringer gemeinsam und einheitlich Rahmenverträge zu den schriftlichen Vereinbarungen nach § 125 ab. Die Rahmenverträge bestimmen 1.die nähere Abgrenzung der den Vergütungspauschalen und -beträgen nach § 125 Absatz 1 zugrunde zu legenden Kostenarten und -bestandteile sowie die Zusammensetzung der Investitionsbeträge nach § 125 Absatz 2,2.den Inhalt und die Kriterien für die Ermittlung und Zusamme
+
+## § 132 (SGB_IX_Sec_132)
+
+(1) Leistungsträger und Träger der Leistungserbringer können Zielvereinbarungen zur Erprobung neuer und zur Weiterentwicklung der bestehenden Leistungs- und Finanzierungsstrukturen abschließen.
+(2) Die individuellen Leistungsansprüche der Leistungsberechtigten bleiben unberührt.
+(3) Absatz 1 gilt nicht, soweit auch Leistungen nach dem Siebten Kapitel des Zwölften Buches gewährt werden.
+
+## § 133 (SGB_IX_Sec_133)
+
+(1) Für jedes Land oder für Teile eines Landes wird eine Schiedsstelle gebildet.
+(2) Die Schiedsstelle besteht aus Vertretern der Leistungserbringer und Vertretern der Träger der Eingliederungshilfe in gleicher Zahl sowie einem unparteiischen Vorsitzenden.
+(3) Die Vertreter der Leistungserbringer und deren Stellvertreter werden von den Vereinigungen der Leistungserbringer bestellt. Bei der Bestellung ist die Trägervielfalt zu beachten. Die Vertreter der Träger der Eingliederungshilfe und deren S
+
+## § 134 (SGB_IX_Sec_134)
+
+(1) In der schriftlichen Vereinbarung zur Erbringung von Leistungen für minderjährige Leistungsberechtigte zwischen dem Träger der Eingliederungshilfe und dem Leistungserbringer sind zu regeln: 1.Inhalt, Umfang und Qualität einschließlich der Wirksamkeit der Leistungen (Leistungsvereinbarung) sowie2.die Vergütung der Leistung (Vergütungsvereinbarung).
+(2) In die Leistungsvereinbarung sind als wesentliche Leistungsmerkmale insbesondere aufzunehmen: 1.die betriebsnotwendigen Anlagen des Leistungse
+
+## § 135 (SGB_IX_Sec_135)
+
+(1) Maßgeblich für die Ermittlung des Beitrages nach § 136 ist die Summe der Einkünfte des Vorvorjahres nach § 2 Absatz 2 des Einkommensteuergesetzes sowie bei Renteneinkünften die Bruttorente des Vorvorjahres.
+(2) Wenn zum Zeitpunkt der Leistungsgewährung eine erhebliche Abweichung zu den Einkünften des Vorvorjahres besteht, sind die voraussichtlichen Jahreseinkünfte des laufenden Jahres im Sinne des Absatzes 1 zu ermitteln und zugrunde zu legen.
+
+## § 136 (SGB_IX_Sec_136)
+
+(1) Bei den Leistungen nach diesem Teil ist ein Beitrag zu den Aufwendungen aufzubringen, wenn das Einkommen im Sinne des § 135 der antragstellenden Person sowie bei minderjährigen Personen der im Haushalt lebenden Eltern oder des im Haushalt lebenden Elternteils die Beträge nach Absatz 2 übersteigt.
+(2) Ein Beitrag zu den Aufwendungen ist aufzubringen, wenn das Einkommen im Sinne des § 135 überwiegend 1.aus einer sozialversicherungspflichtigen Beschäftigung oder selbständigen Tätigkeit erzielt 
+
+## § 137 (SGB_IX_Sec_137)
+
+(1) Die antragstellende Person im Sinne des § 136 Absatz 1 hat aus dem Einkommen im Sinne des § 135 einen Beitrag zu den Aufwendungen nach Maßgabe der Absätze 2 und 3 aufzubringen.
+(2) Wenn das Einkommen die Beträge nach § 136 Absatz 2 übersteigt, ist ein monatlicher Beitrag in Höhe von 2 Prozent des den Betrag nach § 136 Absatz 2 bis 5 übersteigenden Betrages als monatlicher Beitrag aufzubringen. Der nach Satz 1 als monatlicher Beitrag aufzubringende Betrag ist auf volle 10 Euro abzurunden.
+(3)
+
+## § 138 (SGB_IX_Sec_138)
+
+(1) Ein Beitrag ist nicht aufzubringen bei 1.heilpädagogischen Leistungen nach § 113 Absatz 2 Nummer 3,2.Leistungen zur medizinischen Rehabilitation nach § 109,3.Leistungen zur Teilhabe am Arbeitsleben nach § 111 Absatz 1,4.Leistungen zur Teilhabe an Bildung nach § 112 Absatz 1 Nummer 1,5.Leistungen zur schulischen oder hochschulischen Ausbildung oder Weiterbildung für einen Beruf nach § 112 Absatz 1 Nummer 2, soweit diese Leistungen in besonderen Ausbildungsstätten über Tag und Nacht für Mensch
+
+## § 139 (SGB_IX_Sec_139)
+
+Zum Vermögen im Sinne dieses Teils gehört das gesamte verwertbare Vermögen. Die Leistungen nach diesem Teil dürfen nicht abhängig gemacht werden vom Einsatz oder von der Verwertung des Vermögens im Sinne des § 90 Absatz 2 Nummer 1 bis 8 und 10 des Zwölften Buches und eines Barvermögens oder sonstiger Geldwerte bis zu einem Betrag von 150 Prozent der jährlichen Bezugsgröße nach § 18 Absatz 1 des Vierten Buches. Die Eingliederungshilfe darf ferner nicht vom Einsatz oder von der Verwertung eines Ve
+
+## § 140 (SGB_IX_Sec_140)
+
+(1) Die antragstellende Person sowie bei minderjährigen Personen die im Haushalt lebenden Eltern oder ein Elternteil haben vor der Inanspruchnahme von Leistungen nach diesem Teil die erforderlichen Mittel aus ihrem Vermögen aufzubringen.
+(2) Soweit für den Bedarf der nachfragenden Person Vermögen einzusetzen ist, jedoch der sofortige Verbrauch oder die sofortige Verwertung des Vermögens nicht möglich ist oder für die, die es einzusetzen hat, eine Härte bedeuten würde, soll die beantragte Leistun
+
+## § 141 (SGB_IX_Sec_141)
+
+(1) Hat eine Person im Sinne von § 136 Absatz 1 oder der nicht getrennt lebende Ehegatte oder Lebenspartner für die antragstellende Person einen Anspruch gegen einen anderen, der kein Leistungsträger im Sinne des § 12 des Ersten Buches ist, kann der Träger der Eingliederungshilfe durch schriftliche Anzeige an den anderen bewirken, dass dieser Anspruch bis zur Höhe seiner Aufwendungen auf ihn übergeht. Dies gilt nicht für bürgerlich-rechtliche Unterhaltsansprüche.
+(2) Der Übergang des Anspruches 
+
+## § 142 (SGB_IX_Sec_142)
+
+(1) Minderjährigen Leistungsberechtigten und ihren Eltern oder einem Elternteil ist bei Leistungen im Sinne des § 138 Absatz 1 Nummer 1, 2, 4, 5 und 7 die Aufbringung der Mittel für die Kosten des Lebensunterhalts nur in Höhe der für den häuslichen Lebensunterhalt ersparten Aufwendungen zuzumuten, soweit Leistungen über Tag und Nacht oder über Tag erbracht werden.
+(2) Sind Leistungen von einem oder mehreren Anbietern über Tag und Nacht oder über Tag oder für ärztliche oder ärztlich verordnete Ma
+
+## § 143 (SGB_IX_Sec_143)
+
+Zur Beurteilung der Auswirkungen dieses Teils und zu seiner Fortentwicklung werden Erhebungen über 1.die Leistungsberechtigten und2.die Ausgaben und Einnahmen der Träger der Eingliederungshilfeals Bundesstatistik durchgeführt.
+
+## § 144 (SGB_IX_Sec_144)
+
+(1) Erhebungsmerkmale bei den Erhebungen nach § 143 Nummer 1 sind für jeden Leistungsberechtigten 1.Geschlecht, Geburtsmonat und -jahr, Staatsangehörigkeit, Bundesland, Wohngemeinde und Gemeindeteil, Kennnummer des Trägers, mit anderen Leistungsberechtigten zusammenlebend, erbrachte Leistungsarten im Laufe und am Ende des Berichtsjahres,2.die Höhe der Bedarfe für jede erbrachte Leistungsart, die Höhe des aufgebrachten Beitrags nach § 92, die Art des angerechneten Einkommens, Beginn und Ende der 
+
+## § 145 (SGB_IX_Sec_145)
+
+(1) Hilfsmerkmale sind 1.Name und Anschrift des Auskunftspflichtigen,2.Name, Telefonnummer und E-Mail-Adresse der für eventuelle Rückfragen zur Verfügung stehenden Person,3.für die Erhebung nach § 143 Nummer 1 die Kennnummer des Leistungsberechtigten.
+(2) Die Kennnummern nach Absatz 1 Nummer 3 dienen der Prüfung der Richtigkeit der Statistik und der Fortschreibung der jeweils letzten Bestandserhebung. Sie enthalten keine Angaben über persönliche und sachliche Verhältnisse des Leistungsberechtigt
+
+## § 146 (SGB_IX_Sec_146)
+
+Die Erhebungen erfolgen jährlich für das abgelaufene Kalenderjahr.
+
+## § 147 (SGB_IX_Sec_147)
+
+(1) Für die Erhebungen besteht Auskunftspflicht. Die Angaben nach § 145 Absatz 1 Nummer 2 und die Angaben zum Gemeindeteil nach § 144 Absatz 1 Nummer 1 sind freiwillig.
+(2) Auskunftspflichtig sind die Träger der Eingliederungshilfe.
+
+## § 148 (SGB_IX_Sec_148)
+
+(1) Die in sich schlüssigen und nach einheitlichen Standards formatierten Einzeldatensätze sind von den Auskunftspflichtigen elektronisch bis zum Ablauf von 40 Arbeitstagen nach Ende des jeweiligen Berichtszeitraums an das jeweilige statistische Landesamt zu übermitteln.
+(2) An die fachlich zuständigen obersten Bundes- oder Landesbehörden dürfen für die Verwendung gegenüber den gesetzgebenden Körperschaften und für Zwecke der Planung, jedoch nicht für die Regelung von Einzelfällen, vom Statistis
+
+## § 149 (SGB_IX_Sec_149)
+
+Für Personen, die Leistungen der Eingliederungshilfe für behinderte Menschen erhalten, deren Betreuung am 26. Juni 1996 durch von ihnen beschäftigte Personen oder ambulante Dienste sichergestellt wurde, gilt § 3a des Bundessozialhilfegesetzes in der am 26. Juni 1996 geltenden Fassung.
+
+## § 150 (SGB_IX_Sec_150)
+
+Abweichend von Kapitel 9 sind bei der Festsetzung von Leistungen für Leistungsberechtigte, die am 31. Dezember 2019 Leistungen nach dem Sechsten Kapitel des Zwölften Buches in der Fassung vom 31. Dezember 2019 erhalten haben und von denen ein Einsatz des Einkommens über der Einkommensgrenze gemäß § 87 des Zwölften Buches in der Fassung vom 31. Dezember 2019 gefordert wurde, die am 31. Dezember 2019 geltenden Einkommensgrenzen nach dem Elften Kapitel des Zwölften Buches in der Fassung vom 31. Dez
+
+## § 150a (SGB_IX_Sec_150a)
+
+§ 100 Absatz 1 findet keine Anwendung, soweit Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes Leistungen nach dem Asylbewerberleistungsgesetz erhalten.
+
+## § 151 (SGB_IX_Sec_151)
+
+(1) Die Regelungen dieses Teils gelten für schwerbehinderte und diesen gleichgestellte behinderte Menschen.
+(2) Die Gleichstellung behinderter Menschen mit schwerbehinderten Menschen (§ 2 Absatz 3) erfolgt auf Grund einer Feststellung nach § 152 auf Antrag des behinderten Menschen durch die Bundesagentur für Arbeit. Die Gleichstellung wird mit dem Tag des Eingangs des Antrags wirksam. Sie kann befristet werden.
+(3) Auf gleichgestellte behinderte Menschen werden die besonderen Regelungen für schw
+
+## § 152 (SGB_IX_Sec_152)
+
+(1) Auf Antrag des behinderten Menschen stellen die für die Durchführung des Vierzehnten Buches zuständigen Behörden das Vorliegen einer Behinderung und den Grad der Behinderung zum Zeitpunkt der Antragstellung fest. Auf Antrag kann festgestellt werden, dass ein Grad der Behinderung oder gesundheitliche Merkmale bereits zu einem früheren Zeitpunkt vorgelegen haben, wenn dafür ein besonderes Interesse glaubhaft gemacht wird. Beantragt eine erwerbstätige Person die Feststellung der Eigenschaft als
+
+## § 153 (SGB_IX_Sec_153)
+
+(1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften zu erlassen über 1.das Format, die Gestaltung und die Gültigkeit der Ausweise nach § 152 Absatz 5,2.das Format, die Ausstellung, die Gestaltung und die Gültigkeit von Ausweisen für Menschen mit Behinderungen nach dem gemeinsamen einheitlichen Muster der Europäischen Union,3.das entsprechende Verwaltungsverfahren sowie4.die Anerkennung der Ausweise nach Nummer 2, die von einem andere
+
+## § 153a (SGB_IX_Sec_153a)
+
+(1) Beim Bundesministerium für Arbeit und Soziales wird ein unabhängiger „Sachverständigenbeirat Versorgungsmedizinische Begutachtung“ gebildet. Der Beirat berät das Bundesministerium für Arbeit und Soziales zu allen versorgungsärztlichen Angelegenheiten und bereitet die Fortentwicklung der in der Versorgungsmedizin-Verordnung enthaltenen Versorgungsmedizinischen Grundsätze vor, die bei der Begutachtung im Schwerbehindertenrecht und im Sozialen Entschädigungsrecht verbindlich anzuwenden sind. Di
+
+## § 154 (SGB_IX_Sec_154)
+
+(1) Private und öffentliche Arbeitgeber (Arbeitgeber) mit jahresdurchschnittlich monatlich mindestens 20 Arbeitsplätzen im Sinne des § 156 haben auf wenigstens 5 Prozent der Arbeitsplätze schwerbehinderte Menschen zu beschäftigen. Dabei sind schwerbehinderte Frauen besonders zu berücksichtigen. Abweichend von Satz 1 haben Arbeitgeber mit jahresdurchschnittlich monatlich weniger als 40 Arbeitsplätzen jahresdurchschnittlich je Monat einen schwerbehinderten Menschen, Arbeitgeber mit jahresdurchschn
+
+## § 155 (SGB_IX_Sec_155)
+
+(1) Im Rahmen der Erfüllung der Beschäftigungspflicht sind in angemessenem Umfang zu beschäftigen: 1.schwerbehinderte Menschen, die nach Art oder Schwere ihrer Behinderung im Arbeitsleben besonders betroffen sind, insbesondere solche, a)die zur Ausübung der Beschäftigung wegen ihrer Behinderung nicht nur vorübergehend einer besonderen Hilfskraft bedürfen oderb)deren Beschäftigung infolge ihrer Behinderung nicht nur vorübergehend mit außergewöhnlichen Aufwendungen für den Arbeitgeber verbunden is
+
+## § 156 (SGB_IX_Sec_156)
+
+(1) Arbeitsplätze im Sinne dieses Teils sind alle Stellen, auf denen Arbeitnehmerinnen und Arbeitnehmer, Beamtinnen und Beamte, Richterinnen und Richter sowie Auszubildende und andere zu ihrer beruflichen Bildung Eingestellte beschäftigt werden.
+(2) Als Arbeitsplätze gelten nicht die Stellen, auf denen beschäftigt werden: 1.behinderte Menschen, die an Leistungen zur Teilhabe am Arbeitsleben nach § 49 Absatz 3 Nummer 4 in Betrieben oder Dienststellen teilnehmen,2.Personen, deren Beschäftigung nic
+
+## § 157 (SGB_IX_Sec_157)
+
+(1) Bei der Berechnung der Mindestzahl von Arbeitsplätzen und der Zahl der Arbeitsplätze, auf denen schwerbehinderte Menschen zu beschäftigen sind (§ 154), zählen Stellen, auf denen Auszubildende beschäftigt werden, nicht mit. Das Gleiche gilt für Stellen, auf denen Rechts- oder Studienreferendarinnen und -referendare beschäftigt werden, die einen Rechtsanspruch auf Einstellung haben.
+(2) Bei der Berechnung sich ergebende Bruchteile von 0,5 und mehr sind aufzurunden, bei Arbeitgebern mit jahresd
+
+## § 158 (SGB_IX_Sec_158)
+
+(1) Ein schwerbehinderter Mensch, der auf einem Arbeitsplatz im Sinne des § 156 Absatz 1 oder Absatz 2 Nummer 1 oder 4 beschäftigt wird, wird auf einen Pflichtarbeitsplatz für schwerbehinderte Menschen angerechnet.
+(2) Ein schwerbehinderter Mensch, der in Teilzeitbeschäftigung kürzer als betriebsüblich, aber nicht weniger als 18 Stunden wöchentlich beschäftigt wird, wird auf einen Pflichtarbeitsplatz für schwerbehinderte Menschen angerechnet. Bei Herabsetzung der wöchentlichen Arbeitszeit auf we
+
+## § 159 (SGB_IX_Sec_159)
+
+(1) Die Bundesagentur für Arbeit kann die Anrechnung eines schwerbehinderten Menschen, besonders eines schwerbehinderten Menschen im Sinne des § 155 Absatz 1 auf mehr als einen Pflichtarbeitsplatz, höchstens drei Pflichtarbeitsplätze für schwerbehinderte Menschen zulassen, wenn dessen Teilhabe am Arbeitsleben auf besondere Schwierigkeiten stößt. Satz 1 gilt auch für schwerbehinderte Menschen im Anschluss an eine Beschäftigung in einer Werkstatt für behinderte Menschen und für teilzeitbeschäftigt
+
+## § 160 (SGB_IX_Sec_160)
+
+(1) Solange Arbeitgeber die vorgeschriebene Zahl schwerbehinderter Menschen nicht beschäftigen, entrichten sie für jeden unbesetzten Pflichtarbeitsplatz für schwerbehinderte Menschen eine Ausgleichsabgabe. Die Zahlung der Ausgleichsabgabe hebt die Pflicht zur Beschäftigung schwerbehinderter Menschen nicht auf. Die Ausgleichsabgabe wird auf der Grundlage einer jahresdurchschnittlichen Beschäftigungsquote ermittelt.
+(2) Die Ausgleichsabgabe beträgt je unbesetztem Pflichtarbeitsplatz 1.140 Euro bei
+
+## § 161 (SGB_IX_Sec_161)
+
+(1) Zur besonderen Förderung der Einstellung und Beschäftigung schwerbehinderter Menschen auf Arbeitsplätzen und zur Förderung von Maßnahmen, die den Interessen mehrerer Länder auf dem Gebiet der Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben dienen, ist beim Bundesministerium für Arbeit und Soziales als zweckgebundene Vermögensmasse ein Ausgleichsfonds für überregionale Vorhaben zur Teilhabe schwerbehinderter Menschen am Arbeitsleben gebildet. Das Bundesministerium für Arbeit
+
+## § 162 (SGB_IX_Sec_162)
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates 1.die Pflichtquote nach § 154 Absatz 1 nach dem jeweiligen Bedarf an Arbeitsplätzen für schwerbehinderte Menschen zu ändern, jedoch auf höchstens 10 Prozent zu erhöhen oder bis auf 4 Prozent herabzusetzen; dabei kann die Pflichtquote für öffentliche Arbeitgeber höher festgesetzt werden als für private Arbeitgeber,2.nähere Vorschriften über die Verwendung der Ausgleichsabgabe nach § 160 Absatz 5 und die Ges
+
+## § 163 (SGB_IX_Sec_163)
+
+(1) Die Arbeitgeber haben, gesondert für jeden Betrieb und jede Dienststelle, ein Verzeichnis der bei ihnen beschäftigten schwerbehinderten, ihnen gleichgestellten behinderten Menschen und sonstigen anrechnungsfähigen Personen laufend zu führen und dieses den Vertretern oder Vertreterinnen der Bundesagentur für Arbeit und des Integrationsamtes, die für den Sitz des Betriebes oder der Dienststelle zuständig sind, auf Verlangen vorzulegen.
+(2) Die Arbeitgeber haben der für ihren Sitz zuständigen A
+
+## § 164 (SGB_IX_Sec_164)
+
+(1) Die Arbeitgeber sind verpflichtet zu prüfen, ob freie Arbeitsplätze mit schwerbehinderten Menschen, insbesondere mit bei der Agentur für Arbeit arbeitslos oder arbeitsuchend gemeldeten schwerbehinderten Menschen, besetzt werden können. Sie nehmen frühzeitig Verbindung mit der Agentur für Arbeit auf. Die Bundesagentur für Arbeit oder ein Integrationsfachdienst schlägt den Arbeitgebern geeignete schwerbehinderte Menschen vor. Über die Vermittlungsvorschläge und vorliegende Bewerbungen von schw
+
+## § 165 (SGB_IX_Sec_165)
+
+Die Dienststellen der öffentlichen Arbeitgeber melden den Agenturen für Arbeit frühzeitig nach einer erfolglosen Prüfung zur internen Besetzung des Arbeitsplatzes frei werdende und neu zu besetzende sowie neue Arbeitsplätze (§ 156). Mit dieser Meldung gilt die Zustimmung zur Veröffentlichung der Stellenangebote als erteilt. Haben schwerbehinderte Menschen sich um einen solchen Arbeitsplatz beworben oder sind sie von der Bundesagentur für Arbeit oder einem von dieser beauftragten Integrationsfach
+
+## § 166 (SGB_IX_Sec_166)
+
+(1) Die Arbeitgeber treffen mit der Schwerbehindertenvertretung und den in § 176 genannten Vertretungen in Zusammenarbeit mit dem Inklusionsbeauftragten des Arbeitgebers (§ 181) eine verbindliche Inklusionsvereinbarung. Auf Antrag der Schwerbehindertenvertretung wird unter Beteiligung der in § 176 genannten Vertretungen hierüber verhandelt. Ist eine Schwerbehindertenvertretung nicht vorhanden, steht das Antragsrecht den in § 176 genannten Vertretungen zu. Der Arbeitgeber oder die Schwerbehindert
+
+## § 167 (SGB_IX_Sec_167)
+
+(1) Der Arbeitgeber schaltet bei Eintreten von personen-, verhaltens- oder betriebsbedingten Schwierigkeiten im Arbeits- oder sonstigen Beschäftigungsverhältnis, die zur Gefährdung dieses Verhältnisses führen können, möglichst frühzeitig die Schwerbehindertenvertretung und die in § 176 genannten Vertretungen sowie das Integrationsamt ein, um mit ihnen alle Möglichkeiten und alle zur Verfügung stehenden Hilfen zur Beratung und mögliche finanzielle Leistungen zu erörtern, mit denen die Schwierigke
+
+## § 168 (SGB_IX_Sec_168)
+
+Die Kündigung des Arbeitsverhältnisses eines schwerbehinderten Menschen durch den Arbeitgeber bedarf der vorherigen Zustimmung des Integrationsamtes.
+
+## § 169 (SGB_IX_Sec_169)
+
+Die Kündigungsfrist beträgt mindestens vier Wochen.
+
+## § 170 (SGB_IX_Sec_170)
+
+(1) Die Zustimmung zur Kündigung beantragt der Arbeitgeber bei dem für den Sitz des Betriebes oder der Dienststelle zuständigen Integrationsamt schriftlich oder elektronisch. Der Begriff des Betriebes und der Begriff der Dienststelle im Sinne dieses Teils bestimmen sich nach dem Betriebsverfassungsgesetz und dem Personalvertretungsrecht.
+(2) Das Integrationsamt holt eine Stellungnahme des Betriebsrates oder Personalrates und der Schwerbehindertenvertretung ein und hört den schwerbehinderten Mens
+
+## § 171 (SGB_IX_Sec_171)
+
+(1) Das Integrationsamt soll die Entscheidung, falls erforderlich, auf Grund mündlicher Verhandlung, innerhalb eines Monats vom Tag des Eingangs des Antrages an treffen.
+(2) Die Entscheidung wird dem Arbeitgeber und dem schwerbehinderten Menschen zugestellt. Der Bundesagentur für Arbeit wird eine Abschrift der Entscheidung übersandt.
+(3) Erteilt das Integrationsamt die Zustimmung zur Kündigung, kann der Arbeitgeber die Kündigung nur innerhalb eines Monats nach Zustellung erklären.
+(4) Widerspruc
+
+## § 172 (SGB_IX_Sec_172)
+
+(1) Das Integrationsamt erteilt die Zustimmung bei Kündigungen in Betrieben und Dienststellen, die nicht nur vorübergehend eingestellt oder aufgelöst werden, wenn zwischen dem Tag der Kündigung und dem Tag, bis zu dem Gehalt oder Lohn gezahlt wird, mindestens drei Monate liegen. Unter der gleichen Voraussetzung soll es die Zustimmung auch bei Kündigungen in Betrieben und Dienststellen erteilen, die nicht nur vorübergehend wesentlich eingeschränkt werden, wenn die Gesamtzahl der weiterhin beschäf
+
+## § 173 (SGB_IX_Sec_173)
+
+(1) Die Vorschriften dieses Kapitels gelten nicht für schwerbehinderte Menschen, 1.deren Arbeitsverhältnis zum Zeitpunkt des Zugangs der Kündigungserklärung ohne Unterbrechung noch nicht länger als sechs Monate besteht oder2.die auf Stellen im Sinne des § 156 Absatz 2 Nummer 2 bis 5 beschäftigt werden oder3.deren Arbeitsverhältnis durch Kündigung beendet wird, sofern sie a)das 58. Lebensjahr vollendet haben und Anspruch auf eine Abfindung, Entschädigung oder ähnliche Leistung auf Grund eines Soz
+
+## § 174 (SGB_IX_Sec_174)
+
+(1) Die Vorschriften dieses Kapitels gelten mit Ausnahme von § 169 auch bei außerordentlicher Kündigung, soweit sich aus den folgenden Bestimmungen nichts Abweichendes ergibt.
+(2) Die Zustimmung zur Kündigung kann nur innerhalb von zwei Wochen beantragt werden; maßgebend ist der Eingang des Antrages bei dem Integrationsamt. Die Frist beginnt mit dem Zeitpunkt, in dem der Arbeitgeber von den für die Kündigung maßgebenden Tatsachen Kenntnis erlangt.
+(3) Das Integrationsamt trifft die Entscheidung 
+
+## § 175 (SGB_IX_Sec_175)
+
+Die Beendigung des Arbeitsverhältnisses eines schwerbehinderten Menschen bedarf auch dann der vorherigen Zustimmung des Integrationsamtes, wenn sie im Falle des Eintritts einer teilweisen Erwerbsminderung, der Erwerbsminderung auf Zeit, der Berufsunfähigkeit oder der Erwerbsunfähigkeit auf Zeit ohne Kündigung erfolgt. Die Vorschriften dieses Kapitels über die Zustimmung zur ordentlichen Kündigung gelten entsprechend.
+
+## § 176 (SGB_IX_Sec_176)
+
+Betriebs-, Personal-, Richter-, Staatsanwalts- und Präsidialrat fördern die Eingliederung schwerbehinderter Menschen. Sie achten insbesondere darauf, dass die dem Arbeitgeber nach den §§ 154, 155 und 164 bis 167 obliegenden Verpflichtungen erfüllt werden; sie wirken auf die Wahl der Schwerbehindertenvertretung hin.
+
+## § 177 (SGB_IX_Sec_177)
+
+(1) In Betrieben und Dienststellen, in denen wenigstens fünf schwerbehinderte Menschen nicht nur vorübergehend beschäftigt sind, werden eine Vertrauensperson und wenigstens ein stellvertretendes Mitglied gewählt, das die Vertrauensperson im Falle der Verhinderung vertritt. Ferner wählen bei Gerichten, denen mindestens fünf schwerbehinderte Richter oder Richterinnen angehören, diese einen Richter oder eine Richterin zu ihrer Schwerbehindertenvertretung. Satz 2 gilt entsprechend für Staatsanwälte 
+
+## § 178 (SGB_IX_Sec_178)
+
+(1) Die Schwerbehindertenvertretung fördert die Eingliederung schwerbehinderter Menschen in den Betrieb oder die Dienststelle, vertritt ihre Interessen in dem Betrieb oder der Dienststelle und steht ihnen beratend und helfend zur Seite. Sie erfüllt ihre Aufgaben insbesondere dadurch, dass sie 1.darüber wacht, dass die zugunsten schwerbehinderter Menschen geltenden Gesetze, Verordnungen, Tarifverträge, Betriebs- oder Dienstvereinbarungen und Verwaltungsanordnungen durchgeführt, insbesondere auch 
+
+## § 179 (SGB_IX_Sec_179)
+
+(1) Die Vertrauenspersonen führen ihr Amt unentgeltlich als Ehrenamt.
+(2) Die Vertrauenspersonen dürfen in der Ausübung ihres Amtes nicht behindert oder wegen ihres Amtes nicht benachteiligt oder begünstigt werden; dies gilt auch für ihre berufliche Entwicklung.
+(3) Die Vertrauenspersonen besitzen gegenüber dem Arbeitgeber die gleiche persönliche Rechtsstellung, insbesondere den gleichen Kündigungs-, Versetzungs- und Abordnungsschutz, wie ein Mitglied des Betriebs-, Personal-, Staatsanwalts- ode
+
+## § 180 (SGB_IX_Sec_180)
+
+(1) Ist für mehrere Betriebe eines Arbeitgebers ein Gesamtbetriebsrat oder für den Geschäftsbereich mehrerer Dienststellen ein Gesamtpersonalrat errichtet, wählen die Schwerbehindertenvertretungen der einzelnen Betriebe oder Dienststellen eine Gesamtschwerbehindertenvertretung. Ist eine Schwerbehindertenvertretung nur in einem der Betriebe oder in einer der Dienststellen gewählt, nimmt sie die Rechte und Pflichten der Gesamtschwerbehindertenvertretung wahr.
+(2) Ist für mehrere Unternehmen ein Ko
+
+## § 181 (SGB_IX_Sec_181)
+
+Der Arbeitgeber bestellt einen Inklusionsbeauftragten, der ihn in Angelegenheiten schwerbehinderter Menschen verantwortlich vertritt; falls erforderlich, können mehrere Inklusionsbeauftragte bestellt werden. Der Inklusionsbeauftragte soll nach Möglichkeit selbst ein schwerbehinderter Mensch sein. Der Inklusionsbeauftragte achtet vor allem darauf, dass dem Arbeitgeber obliegende Verpflichtungen erfüllt werden.
+
+## § 182 (SGB_IX_Sec_182)
+
+(1) Arbeitgeber, Inklusionsbeauftragter des Arbeitgebers, Schwerbehindertenvertretung und Betriebs-, Personal-, Richter-, Staatsanwalts- oder Präsidialrat arbeiten zur Teilhabe schwerbehinderter Menschen am Arbeitsleben in dem Betrieb oder der Dienststelle eng zusammen.
+(2) Die in Absatz 1 genannten Personen und Vertretungen, die mit der Durchführung dieses Teils beauftragten Stellen und die Rehabilitationsträger unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Vertrauensperson un
+
+## § 183 (SGB_IX_Sec_183)
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates nähere Vorschriften über die Vorbereitung und Durchführung der Wahl der Schwerbehindertenvertretung und ihrer Stufenvertretungen zu erlassen.
+
+## § 184 (SGB_IX_Sec_184)
+
+(1) Soweit die besonderen Regelungen zur Teilhabe schwerbehinderter Menschen am Arbeitsleben nicht durch freie Entschließung der Arbeitgeber erfüllt werden, werden sie 1.in den Ländern von dem Amt für die Sicherung der Integration schwerbehinderter Menschen im Arbeitsleben (Integrationsamt) und2.von der Bundesagentur für Arbeitin enger Zusammenarbeit durchgeführt.
+(2) Die den Rehabilitationsträgern nach den geltenden Vorschriften obliegenden Aufgaben bleiben unberührt.
+
+## § 185 (SGB_IX_Sec_185)
+
+(1) Das Integrationsamt hat folgende Aufgaben: 1.die Erhebung und Verwendung der Ausgleichsabgabe,2.den Kündigungsschutz,3.die begleitende Hilfe im Arbeitsleben,4.die zeitweilige Entziehung der besonderen Hilfen für schwerbehinderte Menschen (§ 200).Die Integrationsämter werden so ausgestattet, dass sie ihre Aufgaben umfassend und qualifiziert erfüllen können. Hierfür wird besonders geschultes Personal mit Fachkenntnissen des Schwerbehindertenrechts eingesetzt.
+(2) Die begleitende Hilfe im Arbei
+
+## § 185a (SGB_IX_Sec_185a)
+
+(1) Einheitliche Ansprechstellen für Arbeitgeber informieren, beraten und unterstützen Arbeitgeber bei der Ausbildung, Einstellung und Beschäftigung von schwerbehinderten Menschen.
+(2) Die Einheitlichen Ansprechstellen für Arbeitgeber werden als begleitende Hilfe im Arbeitsleben aus Mitteln der Ausgleichsabgabe finanziert. Sie haben die Aufgabe, 1.Arbeitgeber anzusprechen und diese für die Ausbildung, Einstellung und Beschäftigung von schwerbehinderten Menschen zu sensibilisieren,2.Arbeitgebern 
+
+## § 186 (SGB_IX_Sec_186)
+
+(1) Bei jedem Integrationsamt wird ein Beratender Ausschuss für behinderte Menschen gebildet, der die Teilhabe der behinderten Menschen am Arbeitsleben fördert, das Integrationsamt bei der Durchführung der besonderen Regelungen für schwerbehinderte Menschen zur Teilhabe am Arbeitsleben unterstützt und bei der Vergabe der Mittel der Ausgleichsabgabe mitwirkt. Soweit die Mittel der Ausgleichsabgabe zur institutionellen Förderung verwendet werden, macht der Beratende Ausschuss Vorschläge für die En
+
+## § 187 (SGB_IX_Sec_187)
+
+(1) Die Bundesagentur für Arbeit hat folgende Aufgaben: 1.die Berufsberatung, Ausbildungsvermittlung und Arbeitsvermittlung schwerbehinderter Menschen einschließlich der Vermittlung von in Werkstätten für behinderte Menschen Beschäftigten auf den allgemeinen Arbeitsmarkt,2.die Beratung der Arbeitgeber bei der Besetzung von Ausbildungs- und Arbeitsplätzen mit schwerbehinderten Menschen,3.die Förderung der Teilhabe schwerbehinderter Menschen am Arbeitsleben auf dem allgemeinen Arbeitsmarkt, insbes
+
+## § 188 (SGB_IX_Sec_188)
+
+(1) Bei der Zentrale der Bundesagentur für Arbeit wird ein Beratender Ausschuss für behinderte Menschen gebildet, der die Teilhabe der behinderten Menschen am Arbeitsleben durch Vorschläge fördert und die Bundesagentur für Arbeit bei der Durchführung der in diesem Teil und im Dritten Buch zur Teilhabe behinderter und schwerbehinderter Menschen am Arbeitsleben übertragenen Aufgaben unterstützt.
+(2) Der Ausschuss besteht aus elf Mitgliedern, und zwar aus 1.zwei Mitgliedern, die die Arbeitnehmerinn
+
+## § 189 (SGB_IX_Sec_189)
+
+(1) Die Beratenden Ausschüsse für behinderte Menschen (§§ 186, 188) wählen aus den ihnen angehörenden Mitgliedern von Seiten der Arbeitnehmer, Arbeitgeber oder Organisationen behinderter Menschen jeweils für die Dauer eines Jahres eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter. Die Gewählten dürfen nicht derselben Gruppe angehören. Die Gruppen stellen in regelmäßig jährlich wechselnder Reihenfolge die Vorsitzende oder den Vorsitzenden und die Stellve
+
+## § 190 (SGB_IX_Sec_190)
+
+(1) Die Landesregierung oder die von ihr bestimmte Stelle kann die Verlängerung der Gültigkeitsdauer der Ausweise nach § 152 Absatz 5, für die eine Feststellung nach § 152 Absatz 1 nicht zu treffen ist, auf andere Behörden übertragen. Im Übrigen kann sie andere Behörden zur Aushändigung der Ausweise heranziehen.
+(2) Die Landesregierung oder die von ihr bestimmte Stelle kann Aufgaben und Befugnisse des Integrationsamtes nach diesem Teil auf örtliche Fürsorgestellen übertragen oder die Heranziehun
+
+## § 191 (SGB_IX_Sec_191)
+
+Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über die Voraussetzungen des Anspruchs nach § 49 Absatz 8 Nummer 3 und § 185 Absatz 5 sowie über die Dauer und Ausführung der Leistungen zu regeln.
+
+## § 192 (SGB_IX_Sec_192)
+
+(1) Integrationsfachdienste sind Dienste Dritter, die bei der Durchführung der Maßnahmen zur Teilhabe schwerbehinderter Menschen am Arbeitsleben beteiligt werden.
+(2) Schwerbehinderte Menschen im Sinne des Absatzes 1 sind insbesondere 1.schwerbehinderte Menschen mit einem besonderen Bedarf an arbeitsbegleitender Betreuung,2.schwerbehinderte Menschen, die nach zielgerichteter Vorbereitung durch die Werkstatt für behinderte Menschen am Arbeitsleben auf dem allgemeinen Arbeitsmarkt teilhaben sollen
+
+## § 193 (SGB_IX_Sec_193)
+
+(1) Die Integrationsfachdienste können zur Teilhabe schwerbehinderter Menschen am Arbeitsleben (Aufnahme, Ausübung und Sicherung einer möglichst dauerhaften Beschäftigung) beteiligt werden, indem sie 1.die schwerbehinderten Menschen beraten, unterstützen und auf geeignete Arbeitsplätze vermitteln,2.die Arbeitgeber informieren, beraten und ihnen Hilfe leisten.
+(2) Zu den Aufgaben des Integrationsfachdienstes gehört es, 1.die Fähigkeiten der zugewiesenen schwerbehinderten Menschen zu bewerten und 
+
+## § 194 (SGB_IX_Sec_194)
+
+(1) Die Integrationsfachdienste werden im Auftrag der Integrationsämter oder der Rehabilitationsträger tätig. Diese bleiben für die Ausführung der Leistung verantwortlich.
+(2) Im Auftrag legt der Auftraggeber in Abstimmung mit dem Integrationsfachdienst Art, Umfang und Dauer des im Einzelfall notwendigen Einsatzes des Integrationsfachdienstes sowie das Entgelt fest.
+(3) Der Integrationsfachdienst arbeitet insbesondere mit 1.den zuständigen Stellen der Bundesagentur für Arbeit,2.dem Integrationsa
+
+## § 195 (SGB_IX_Sec_195)
+
+(1) Die Integrationsfachdienste müssen 1.nach der personellen, räumlichen und sächlichen Ausstattung in der Lage sein, ihre gesetzlichen Aufgaben wahrzunehmen,2.über Erfahrungen mit dem zu unterstützenden Personenkreis (§ 192 Absatz 2) verfügen,3.mit Fachkräften ausgestattet sein, die über eine geeignete Berufsqualifikation, eine psychosoziale oder arbeitspädagogische Zusatzqualifikation und ausreichende Berufserfahrung verfügen, sowie4.rechtlich oder organisatorisch und wirtschaftlich eigenstän
+
+## § 196 (SGB_IX_Sec_196)
+
+(1) Die Inanspruchnahme von Integrationsfachdiensten wird vom Auftraggeber vergütet. Die Vergütung für die Inanspruchnahme von Integrationsfachdiensten kann bei Beauftragung durch das Integrationsamt aus Mitteln der Ausgleichsabgabe erbracht werden.
+(2) Die Bezahlung tarifvertraglich vereinbarter Vergütungen sowie entsprechender Vergütungen nach kirchlichen Arbeitsrechtsregelungen kann bei der Beauftragung von Integrationsfachdiensten nicht als unwirtschaftlich abgelehnt werden.
+(3) Die Bundesar
+
+## § 197 (SGB_IX_Sec_197)
+
+(1) Der Integrationsfachdienst dokumentiert Verlauf und Ergebnis der jeweiligen Bemühungen um die Förderung der Teilhabe am Arbeitsleben. Er erstellt jährlich eine zusammenfassende Darstellung der Ergebnisse und legt diese den Auftraggebern nach deren näherer gemeinsamer Maßgabe vor. Diese Zusammenstellung soll insbesondere geschlechtsdifferenzierte Angaben enthalten zu 1.den Zu- und Abgängen an Betreuungsfällen im Kalenderjahr,2.dem Bestand an Betreuungsfällen,3.der Zahl der abgeschlossenen Fäl
+
+## § 198 (SGB_IX_Sec_198)
+
+(1) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über den Begriff und die Aufgaben des Integrationsfachdienstes, die für sie geltenden fachlichen Anforderungen und die finanziellen Leistungen zu regeln.
+(2) Vereinbaren die Bundesarbeitsgemeinschaft der Integrationsämter und Hauptfürsorgestellen und die Rehabilitationsträger nicht innerhalb von sechs Monaten, nachdem das Bundesministerium für Arbeit und Soziales si
+
+## § 199 (SGB_IX_Sec_199)
+
+(1) Die besonderen Regelungen für schwerbehinderte Menschen werden nicht angewendet nach dem Wegfall der Voraussetzungen nach § 2 Absatz 2; wenn sich der Grad der Behinderung auf weniger als 50 verringert, jedoch erst am Ende des dritten Kalendermonats nach Eintritt der Unanfechtbarkeit des die Verringerung feststellenden Bescheides.
+(2) Die besonderen Regelungen für gleichgestellte behinderte Menschen werden nach dem Widerruf oder der Rücknahme der Gleichstellung nicht mehr angewendet. Der Wide
+
+## § 200 (SGB_IX_Sec_200)
+
+(1) Einem schwerbehinderten Menschen, der einen zumutbaren Arbeitsplatz ohne berechtigten Grund zurückweist oder aufgibt oder sich ohne berechtigten Grund weigert, an einer Maßnahme zur Teilhabe am Arbeitsleben teilzunehmen, oder sonst durch sein Verhalten seine Teilhabe am Arbeitsleben schuldhaft vereitelt, kann das Integrationsamt im Benehmen mit der Bundesagentur für Arbeit die besonderen Hilfen für schwerbehinderte Menschen zeitweilig entziehen. Dies gilt auch für gleichgestellte behinderte 
+
+## § 201 (SGB_IX_Sec_201)
+
+(1) Den Widerspruchsbescheid nach § 73 der Verwaltungsgerichtsordnung erlässt bei Verwaltungsakten der Integrationsämter und bei Verwaltungsakten der örtlichen Fürsorgestellen (§ 190 Absatz 2) der Widerspruchsausschuss bei dem Integrationsamt (§ 202). Des Vorverfahrens bedarf es auch, wenn den Verwaltungsakt ein Integrationsamt erlassen hat, das bei einer obersten Landesbehörde besteht.
+(2) Den Widerspruchsbescheid nach § 85 des Sozialgerichtsgesetzes erlässt bei Verwaltungsakten, welche die Bun
+
+## § 202 (SGB_IX_Sec_202)
+
+(1) Bei jedem Integrationsamt besteht ein Widerspruchsausschuss aus sieben Mitgliedern, und zwar aus zwei Mitgliedern, die schwerbehinderte Arbeitnehmer oder Arbeitnehmerinnen sind, zwei Mitgliedern, die Arbeitgeber sind, einem Mitglied, das das Integrationsamt vertritt, einem Mitglied, das die Bundesagentur für Arbeit vertritt, einer Vertrauensperson schwerbehinderter Menschen.
+(2) Für jedes Mitglied wird ein Stellvertreter oder eine Stellvertreterin berufen.
+(3) Das Integrationsamt beruft auf 
+
+## § 203 (SGB_IX_Sec_203)
+
+(1) Die Bundesagentur für Arbeit richtet Widerspruchsausschüsse ein, die aus sieben Mitgliedern bestehen, und zwar aus zwei Mitgliedern, die schwerbehinderte Arbeitnehmer oder Arbeitnehmerinnen sind, zwei Mitgliedern, die Arbeitgeber sind, einem Mitglied, das das Integrationsamt vertritt, einem Mitglied, das die Bundesagentur für Arbeit vertritt, einer Vertrauensperson schwerbehinderter Menschen.
+(2) Für jedes Mitglied wird ein Stellvertreter oder eine Stellvertreterin berufen.
+(3) Die Bundesage
+
+## § 204 (SGB_IX_Sec_204)
+
+(1) Für den Widerspruchsausschuss bei dem Integrationsamt (§ 202) und die Widerspruchsausschüsse bei der Bundesagentur für Arbeit (§ 203) gilt § 189 Absatz 1 und 2 entsprechend.
+(2) Im Widerspruchsverfahren nach Kapitel 4 werden der Arbeitgeber und der schwerbehinderte Mensch vor der Entscheidung gehört; in den übrigen Fällen verbleibt es bei der Anhörung des Widerspruchsführers.
+(3) Die Mitglieder der Ausschüsse können wegen Besorgnis der Befangenheit abgelehnt werden. Über die Ablehnung entsch
+
+## § 205 (SGB_IX_Sec_205)
+
+Verpflichtungen zur bevorzugten Einstellung und Beschäftigung bestimmter Personenkreise nach anderen Gesetzen entbinden den Arbeitgeber nicht von der Verpflichtung zur Beschäftigung schwerbehinderter Menschen nach den besonderen Regelungen für schwerbehinderte Menschen.
+
+## § 206 (SGB_IX_Sec_206)
+
+(1) Bei der Bemessung des Arbeitsentgelts und der Dienstbezüge aus einem bestehenden Beschäftigungsverhältnis werden Renten und vergleichbare Leistungen, die wegen der Behinderung bezogen werden, nicht berücksichtigt. Die völlige oder teilweise Anrechnung dieser Leistungen auf das Arbeitsentgelt oder die Dienstbezüge ist unzulässig.
+(2) Absatz 1 gilt nicht für Zeiträume, in denen die Beschäftigung tatsächlich nicht ausgeübt wird und die Vorschriften über die Zahlung der Rente oder der vergleichb
+
+## § 207 (SGB_IX_Sec_207)
+
+Schwerbehinderte Menschen werden auf ihr Verlangen von Mehrarbeit freigestellt.
+
+## § 208 (SGB_IX_Sec_208)
+
+(1) Schwerbehinderte Menschen haben Anspruch auf einen bezahlten zusätzlichen Urlaub von fünf Arbeitstagen im Urlaubsjahr; verteilt sich die regelmäßige Arbeitszeit des schwerbehinderten Menschen auf mehr oder weniger als fünf Arbeitstage in der Kalenderwoche, erhöht oder vermindert sich der Zusatzurlaub entsprechend. Soweit tarifliche, betriebliche oder sonstige Urlaubsregelungen für schwerbehinderte Menschen einen längeren Zusatzurlaub vorsehen, bleiben sie unberührt.
+(2) Besteht die Schwerbeh
+
+## § 209 (SGB_IX_Sec_209)
+
+(1) Die Vorschriften über Hilfen für behinderte Menschen zum Ausgleich behinderungsbedingter Nachteile oder Mehraufwendungen (Nachteilsausgleich) werden so gestaltet, dass sie unabhängig von der Ursache der Behinderung der Art oder Schwere der Behinderung Rechnung tragen.
+(2) Nachteilsausgleiche, die auf Grund bisher geltender Rechtsvorschriften erfolgen, bleiben unberührt.
+
+## § 210 (SGB_IX_Sec_210)
+
+(1) Schwerbehinderte Menschen, die in Heimarbeit beschäftigt oder diesen gleichgestellt sind (§ 1 Absatz 1 und 2 des Heimarbeitsgesetzes) und in der Hauptsache für den gleichen Auftraggeber arbeiten, werden auf die Arbeitsplätze für schwerbehinderte Menschen dieses Auftraggebers angerechnet.
+(2) Für in Heimarbeit beschäftigte und diesen gleichgestellte schwerbehinderte Menschen wird die in § 29 Absatz 2 des Heimarbeitsgesetzes festgelegte Kündigungsfrist von zwei Wochen auf vier Wochen erhöht; d
+
+## § 211 (SGB_IX_Sec_211)
+
+(1) Die besonderen Vorschriften und Grundsätze für die Besetzung der Beamtenstellen sind unbeschadet der Geltung dieses Teils auch für schwerbehinderte Beamtinnen und Beamte so zu gestalten, dass die Einstellung und Beschäftigung schwerbehinderter Menschen gefördert und ein angemessener Anteil schwerbehinderter Menschen unter den Beamten und Beamtinnen erreicht wird.
+(2) Absatz 1 gilt für Richterinnen und Richter entsprechend.
+(3) Für die persönliche Rechtsstellung schwerbehinderter Soldatinnen 
+
+## § 212 (SGB_IX_Sec_212)
+
+Soweit zur Ausübung einer unabhängigen Tätigkeit eine Zulassung erforderlich ist, soll schwerbehinderten Menschen, die eine Zulassung beantragen, bei fachlicher Eignung und Erfüllung der sonstigen gesetzlichen Voraussetzungen die Zulassung bevorzugt erteilt werden.
+
+## § 213 (SGB_IX_Sec_213)
+
+(1) Die Beschäftigten der Integrationsämter, der Bundesagentur für Arbeit, der Rehabilitationsträger sowie der von diesen Stellen beauftragten Integrationsfachdienste und die Mitglieder der Ausschüsse und des Beirates für die Teilhabe von Menschen mit Behinderungen (§ 86) und ihre Stellvertreterinnen oder Stellvertreter sowie zur Durchführung ihrer Aufgaben hinzugezogene Sachverständige sind verpflichtet, 1.über ihnen wegen ihres Amtes oder Auftrages bekannt gewordene persönliche Verhältnisse un
+
+## § 214 (SGB_IX_Sec_214)
+
+(1) Über schwerbehinderte Menschen wird alle zwei Jahre eine Bundesstatistik durchgeführt. Sie umfasst die folgenden Erhebungsmerkmale: 1.die Zahl der schwerbehinderten Menschen mit gültigem Ausweis,2.die schwerbehinderten Menschen nach Geburtsjahr, Geschlecht, Staatsangehörigkeit und Wohnort,3.Art, Ursache und Grad der Behinderung.
+(2) Hilfsmerkmale sind: 1.Name, Anschrift, Telefonnummer und Adresse für elektronische Post der nach Absatz 3 Satz 2 auskunftspflichtigen Behörden,2.Name und Kontakt
+
+## § 215 (SGB_IX_Sec_215)
+
+(1) Inklusionsbetriebe sind rechtlich und wirtschaftlich selbständige Unternehmen oder unternehmensinterne oder von öffentlichen Arbeitgebern im Sinne des § 154 Absatz 2 geführte Betriebe oder Abteilungen zur Beschäftigung schwerbehinderter Menschen auf dem allgemeinen Arbeitsmarkt, deren Teilhabe an einer sonstigen Beschäftigung auf dem allgemeinen Arbeitsmarkt auf Grund von Art oder Schwere der Behinderung oder wegen sonstiger Umstände voraussichtlich trotz Ausschöpfens aller Fördermöglichkeit
+
+## § 216 (SGB_IX_Sec_216)
+
+Die Inklusionsbetriebe bieten den schwerbehinderten Menschen Beschäftigung, Maßnahmen der betrieblichen Gesundheitsförderung und arbeitsbegleitende Betreuung an, soweit erforderlich auch Maßnahmen der beruflichen Weiterbildung oder Gelegenheit zur Teilnahme an entsprechenden außerbetrieblichen Maßnahmen sowie geeignete Maßnahmen zur Vorbereitung auf eine Beschäftigung in einem Inklusionsbetrieb. Satz 1 gilt entsprechend für psychisch kranke Menschen im Sinne des § 215 Absatz 4.
+
+## § 217 (SGB_IX_Sec_217)
+
+(1) Inklusionsbetriebe können aus Mitteln der Ausgleichsabgabe Leistungen für Aufbau, Erweiterung, Modernisierung und Ausstattung einschließlich einer betriebswirtschaftlichen Beratung und für besonderen Aufwand erhalten.
+(2) Die Finanzierung von Leistungen nach § 216 Satz 2 erfolgt durch den zuständigen Rehabilitationsträger.
+
+## § 218 (SGB_IX_Sec_218)
+
+Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über den Begriff und die Aufgaben der Inklusionsbetriebe, die für sie geltenden fachlichen Anforderungen, die Aufnahmevoraussetzungen und die finanziellen Leistungen zu regeln.
+
+## § 219 (SGB_IX_Sec_219)
+
+(1) Die Werkstatt für behinderte Menschen ist eine Einrichtung zur Teilhabe behinderter Menschen am Arbeitsleben im Sinne des Kapitels 10 des Teils 1 und zur Eingliederung in das Arbeitsleben. Sie hat denjenigen behinderten Menschen, die wegen Art oder Schwere der Behinderung nicht, noch nicht oder noch nicht wieder auf dem allgemeinen Arbeitsmarkt beschäftigt werden können, 1.eine angemessene berufliche Bildung und eine Beschäftigung zu einem ihrer Leistung angemessenen Arbeitsentgelt aus dem A
+
+## § 220 (SGB_IX_Sec_220)
+
+(1) Anerkannte Werkstätten nehmen diejenigen behinderten Menschen aus ihrem Einzugsgebiet auf, die die Aufnahmevoraussetzungen gemäß § 219 Absatz 2 erfüllen, wenn Leistungen durch die Rehabilitationsträger gewährleistet sind; die Möglichkeit zur Aufnahme in eine andere anerkannte Werkstatt nach Maßgabe des § 104 oder entsprechender Regelungen bleibt unberührt. Die Aufnahme erfolgt unabhängig von 1.der Ursache der Behinderung,2.der Art der Behinderung, wenn in dem Einzugsgebiet keine besondere We
+
+## § 221 (SGB_IX_Sec_221)
+
+(1) Behinderte Menschen im Arbeitsbereich anerkannter Werkstätten stehen, wenn sie nicht Arbeitnehmer sind, zu den Werkstätten in einem arbeitnehmerähnlichen Rechtsverhältnis, soweit sich aus dem zugrunde liegenden Sozialleistungsverhältnis nichts anderes ergibt.
+(2) Die Werkstätten zahlen aus ihrem Arbeitsergebnis an die im Arbeitsbereich beschäftigten behinderten Menschen ein Arbeitsentgelt, das sich aus einem Grundbetrag in Höhe des Ausbildungsgeldes, das die Bundesagentur für Arbeit nach den
+
+## § 222 (SGB_IX_Sec_222)
+
+(1) Die in § 221 Absatz 1 genannten behinderten Menschen bestimmen und wirken unabhängig von ihrer Geschäftsfähigkeit durch Werkstatträte in den ihre Interessen berührenden Angelegenheiten der Werkstatt mit. Die Werkstatträte berücksichtigen die Interessen der im Eingangsverfahren und im Berufsbildungsbereich der Werkstätten tätigen behinderten Menschen in angemessener und geeigneter Weise, solange für diese eine Vertretung nach § 52 nicht besteht.
+(2) Ein Werkstattrat wird in Werkstätten gewähl
+
+## § 223 (SGB_IX_Sec_223)
+
+(1) Arbeitgeber, die durch Aufträge an anerkannte Werkstätten für behinderte Menschen zur Beschäftigung behinderter Menschen beitragen, können 50 Prozent des auf die Arbeitsleistung der Werkstatt entfallenden Rechnungsbetrages solcher Aufträge (Gesamtrechnungsbetrag abzüglich Materialkosten) auf die Ausgleichsabgabe anrechnen. Dabei wird die Arbeitsleistung des Fachpersonals zur Arbeits- und Berufsförderung berücksichtigt, nicht hingegen die Arbeitsleistung sonstiger nichtbehinderter Arbeitnehme
+
+## § 224 (SGB_IX_Sec_224)
+
+(1) Aufträge der öffentlichen Hand, die von anerkannten Werkstätten für behinderte Menschen ausgeführt werden können, werden bevorzugt diesen Werkstätten angeboten; zudem können Werkstätten für behinderte Menschen nach Maßgabe der allgemeinen Verwaltungsvorschriften nach Satz 2 beim Zuschlag und den Zuschlagskriterien bevorzugt werden. Die Bundesregierung erlässt mit Zustimmung des Bundesrates allgemeine Verwaltungsvorschriften zur Vergabe von Aufträgen durch die öffentliche Hand.
+(2) Absatz 1 g
+
+## § 225 (SGB_IX_Sec_225)
+
+Werkstätten für behinderte Menschen, die eine Vergünstigung im Sinne dieses Kapitels in Anspruch nehmen wollen, bedürfen der Anerkennung. Die Entscheidung über die Anerkennung trifft auf Antrag die Bundesagentur für Arbeit im Einvernehmen mit dem Träger der Eingliederungshilfe. Die Bundesagentur für Arbeit führt ein Verzeichnis der anerkannten Werkstätten für behinderte Menschen. In dieses Verzeichnis werden auch Zusammenschlüsse anerkannter Werkstätten für behinderte Menschen aufgenommen.
+
+## § 226 (SGB_IX_Sec_226)
+
+Die §§ 223 und 224 sind auch zugunsten von auf Grund des Blindenwarenvertriebsgesetzes anerkannten Blindenwerkstätten anzuwenden.
+
+## § 227 (SGB_IX_Sec_227)
+
+(1) Die Bundesregierung bestimmt durch Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über den Begriff und die Aufgaben der Werkstatt für behinderte Menschen, die Aufnahmevoraussetzungen, die fachlichen Anforderungen, insbesondere hinsichtlich der Wirtschaftsführung, sowie des Begriffs und der Verwendung des Arbeitsergebnisses sowie das Verfahren zur Anerkennung als Werkstatt für behinderte Menschen.
+(2) Das Bundesministerium für Arbeit und Soziales bestimmt durch Rechtsverordnung mi
+
+## § 228 (SGB_IX_Sec_228)
+
+(1) Schwerbehinderte Menschen, die infolge ihrer Behinderung in ihrer Bewegungsfähigkeit im Straßenverkehr erheblich beeinträchtigt oder hilflos oder gehörlos sind, werden von Unternehmern, die öffentlichen Personenverkehr betreiben, gegen Vorzeigen eines entsprechend gekennzeichneten Ausweises nach § 152 Absatz 5 im Nahverkehr im Sinne des § 230 Absatz 1 unentgeltlich befördert; die unentgeltliche Beförderung verpflichtet zur Zahlung eines tarifmäßigen Zuschlages bei der Benutzung zuschlagpflic
+
+## § 229 (SGB_IX_Sec_229)
+
+(1) In seiner Bewegungsfähigkeit im Straßenverkehr erheblich beeinträchtigt ist, wer infolge einer Einschränkung des Gehvermögens (auch durch innere Leiden oder infolge von Anfällen oder von Störungen der Orientierungsfähigkeit) nicht ohne erhebliche Schwierigkeiten oder nicht ohne Gefahren für sich oder andere Wegstrecken im Ortsverkehr zurückzulegen vermag, die üblicherweise noch zu Fuß zurückgelegt werden. Der Nachweis der erheblichen Beeinträchtigung in der Bewegungsfähigkeit im Straßenverke
+
+## § 230 (SGB_IX_Sec_230)
+
+(1) Nahverkehr im Sinne dieses Gesetzes ist der öffentliche Personenverkehr mit 1.Straßenbahnen und Obussen im Sinne des Personenbeförderungsgesetzes,2.Kraftfahrzeugen im Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes auf Linien, bei denen die Mehrzahl der Beförderungen eine Strecke von 50 Kilometern nicht übersteigt, es sei denn, dass bei den Verkehrsformen nach § 43 des Personenbeförderungsgesetzes die Genehmigungsbehörde auf die Einhaltung der Vorschriften über die Beför
+
+## § 231 (SGB_IX_Sec_231)
+
+(1) Die Fahrgeldausfälle im Nahverkehr werden nach einem Prozentsatz der von den Unternehmern oder den Nahverkehrsorganisationen im Sinne des § 233 Absatz 2 nachgewiesenen Fahrgeldeinnahmen im Nahverkehr erstattet.
+(2) Fahrgeldeinnahmen im Sinne dieses Kapitels sind alle Erträge aus dem Fahrkartenverkauf. Sie umfassen auch Erträge aus der Beförderung von Handgepäck, Krankenfahrstühlen, sonstigen orthopädischen Hilfsmitteln, Tieren sowie aus erhöhten Beförderungsentgelten.
+(3) Werden in einem von
+
+## § 232 (SGB_IX_Sec_232)
+
+(1) Die Fahrgeldausfälle im Fernverkehr werden nach einem Prozentsatz der von den Unternehmern nachgewiesenen Fahrgeldeinnahmen im Fernverkehr erstattet.
+(2) Der maßgebende Prozentsatz wird vom Bundesministerium für Arbeit und Soziales im Einvernehmen mit dem Bundesministerium der Finanzen und dem Bundesministerium für Verkehr und digitale Infrastruktur für jeweils zwei Jahre bekannt gemacht. Bei der Berechnung des Prozentsatzes ist von folgenden, für das letzte Jahr vor Beginn des Zweijahreszei
+
+## § 233 (SGB_IX_Sec_233)
+
+(1) Die Fahrgeldausfälle werden auf Antrag des Unternehmers erstattet. Bei einem von mehreren Unternehmern gebildeten zusammenhängenden Liniennetz mit einheitlichen oder verbundenen Beförderungsentgelten können die Anträge auch von einer Gemeinschaftseinrichtung dieser Unternehmer für ihre Mitglieder gestellt werden. Der Antrag ist innerhalb von drei Jahren nach Ablauf des Abrechnungsjahres zu stellen, und zwar für den Nahverkehr nach § 234 Satz 1 Nummer 1 und für den Fernverkehr an das Bundesve
+
+## § 234 (SGB_IX_Sec_234)
+
+Der Bund trägt die Aufwendungen für die unentgeltliche Beförderung 1.im Nahverkehr, soweit Unternehmen, die sich überwiegend in der Hand des Bundes oder eines mehrheitlich dem Bund gehörenden Unternehmens befinden (auch in Verkehrsverbünden), erstattungsberechtigte Unternehmer sind sowie2.im Fernverkehr für die Begleitperson und die mitgeführten Gegenstände im Sinne des § 228 Absatz 6.Die Länder tragen die Aufwendungen für die unentgeltliche Beförderung im übrigen Nahverkehr.
+
+## § 235 (SGB_IX_Sec_235)
+
+Von den durch die Ausgabe der Wertmarken erzielten jährlichen Einnahmen erhält der Bund einen Anteil von 27 Prozent. Dieser ist unter Berücksichtigung der in der Zeit vom 1. Januar bis 30. Juni eines Kalenderjahres eingegangenen Einnahmen zum 15. Juli und unter Berücksichtigung der vom 1. Juli bis 31. Dezember eines Kalenderjahres eingegangenen Einnahmen zum 15. Januar des darauffolgenden Kalenderjahres an den Bund abzuführen.
+
+## § 236 (SGB_IX_Sec_236)
+
+Die für die Ausstellung der Ausweise nach § 152 Absatz 5 zuständigen Behörden erfassen 1.die am Jahresende im Umlauf befindlichen gültigen Ausweise, getrennt nach Art und besonderen Eintragungen,2.die im Kalenderjahr ausgegebenen Wertmarken, unterteilt nach der jeweiligen Gültigkeitsdauer und die daraus erzielten Einnahmenals Grundlage für die nach § 231 Absatz 4 Satz 2 Nummer 1 und § 232 Absatz 2 Satz 2 Nummer 1 zu ermittelnde Zahl der Ausweise und Wertmarken. Die zuständigen obersten Landesbeh
+
+## § 237 (SGB_IX_Sec_237)
+
+(1) Die Bundesregierung wird ermächtigt, in der Rechtsverordnung auf Grund des § 153 Absatz 1 nähere Vorschriften über die Gestaltung der Wertmarken, ihre Verbindung mit dem Ausweis und Vermerke über ihre Gültigkeitsdauer zu erlassen.
+(2) Das Bundesministerium für Arbeit und Soziales und das Bundesministerium für Verkehr und digitale Infrastruktur werden ermächtigt, durch Rechtsverordnung festzulegen, welche Zuggattungen von Eisenbahnen des Bundes zu den Zügen des Nahverkehrs im Sinne des § 230 
+
+## § 237a (SGB_IX_Sec_237a)
+
+(1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird bestraft, wer entgegen § 179 Absatz 7 Satz 1 Nummer 2, auch in Verbindung mit Satz 2 oder § 180 Absatz 7, ein Betriebs- oder Geschäftsgeheimnis verwertet.
+(2) Die Tat wird nur auf Antrag verfolgt.
+
+## § 237b (SGB_IX_Sec_237b)
+
+(1) Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer entgegen § 179 Absatz 7 Satz 1, auch in Verbindung mit Satz 2 oder § 180 Absatz 7, ein dort genanntes Geheimnis offenbart.
+(2) Handelt der Täter gegen Entgelt oder in der Absicht, sich oder einen anderen zu bereichern oder einen anderen zu schädigen, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.
+(3) Die Tat wird nur auf Antrag verfolgt.
+
+## § 238 (SGB_IX_Sec_238)
+
+(1) Ordnungswidrig handelt, wer vorsätzlich oder fahrlässig 1.(weggefallen)2.entgegen § 163 Absatz 1 ein Verzeichnis nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen Weise führt oder nicht oder nicht rechtzeitig vorlegt,3.entgegen § 163 Absatz 2 Satz 1 oder Absatz 4 eine Anzeige nicht, nicht richtig, nicht vollständig, nicht in der vorgeschriebenen Weise oder nicht rechtzeitig erstattet,4.entgegen § 163 Absatz 5 eine Auskunft nicht, nicht richtig, nicht vollständig oder
+
+## § 239 (SGB_IX_Sec_239)
+
+(1) Der Senat der Freien und Hansestadt Hamburg wird ermächtigt, die Schwerbehindertenvertretung für Angelegenheiten, die mehrere oder alle Dienststellen betreffen, in der Weise zu regeln, dass die Schwerbehindertenvertretungen aller Dienststellen eine Gesamtschwerbehindertenvertretung wählen. Für die Wahl gilt § 177 Absatz 2, 3, 6 und 7 entsprechend.
+(2) § 180 Absatz 6 Satz 1 gilt entsprechend.
+
+## § 240 (SGB_IX_Sec_240)
+
+(1) Für den Bundesnachrichtendienst gilt dieses Gesetz mit folgenden Abweichungen: 1.Der Bundesnachrichtendienst gilt vorbehaltlich der Nummer 3 als einheitliche Dienststelle.2.Für den Bundesnachrichtendienst gelten die Pflichten zur Vorlage des nach § 163 Absatz 1 zu führenden Verzeichnisses, zur Anzeige nach § 163 Absatz 2 und zur Gewährung von Einblick nach § 163 Absatz 7 nicht. Die Anzeigepflicht nach § 173 Absatz 4 gilt nur für die Beendigung von Probearbeitsverhältnissen.3.Als Dienststelle
+
+## § 241 (SGB_IX_Sec_241)
+
+(1) Abweichend von § 154 Absatz 1 beträgt die Pflichtquote für die in § 154 Absatz 2 Nummer 1 und 4 genannten öffentlichen Arbeitgeber des Bundes weiterhin 6 Prozent, wenn sie am 31. Oktober 1999 auf mindestens 6 Prozent der Arbeitsplätze schwerbehinderte Menschen beschäftigt hatten.
+(2) Eine auf Grund des Schwerbehindertengesetzes getroffene bindende Feststellung über das Vorliegen einer Behinderung, eines Grades der Behinderung und das Vorliegen weiterer gesundheitlicher Merkmale gelten als Fe
+
+```catala
+scope SGB_IXGovernanceCheck:
+  label base_rule
+  definition permitted under condition dignity_inviolable and not discrimination_detected consequence equals true
+
+  exception base_rule
+  definition permitted under condition state_or_system_is_party and not reasonable_accommodation_provided consequence equals false
+```

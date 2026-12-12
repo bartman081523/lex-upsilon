@@ -1,0 +1,172 @@
+{
+  "instrument_id": "ICCPR_OP2",
+  "abbreviation": "IPbpR-OP2",
+  "title_de": "Zweites Fakultativprotokoll zum Internationalen Pakt über bürgerliche und politische Rechte (Abschaffung der Todesstrafe)",
+  "title_en": "Second Optional Protocol to the ICCPR",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/iccpr-op2.json",
+    "retrieved_utc": "2026-12-11T06:06:27+00:00",
+    "raw_file": "raw/un_expanded/iccpr-op2.json",
+    "raw_sha256": "5667d4262b850b9cb94979998fc66315ab2fe691c0898d67271a60cbf53d7bea",
+    "raw_bytes": 10649,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 11,
+  "articles": [
+    {
+      "id": "ICCPR_OP2_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. No one within the jurisdiction of a State Party to the presentProtocol shall be executed.",
+        "2. Each State Party shall take all necessary measures to abolishthe death penalty within its jurisdiction."
+      ],
+      "text": "1. No one within the jurisdiction of a State Party to the presentProtocol shall be executed.\n2. Each State Party shall take all necessary measures to abolishthe death penalty within its jurisdiction.",
+      "text_en": "1. No one within the jurisdiction of a State Party to the presentProtocol shall be executed.\n2. Each State Party shall take all necessary measures to abolishthe death penalty within its jurisdiction."
+    },
+    {
+      "id": "ICCPR_OP2_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. No reservation is admissible to the present Protocol, exceptfor a reservation made at the time of ratification or accessionthat provides for the application of the death penalty in timeof war pursuant to a conviction for a most serious crime of amilitary nature committed during wartime.",
+        "2. The State Party making such a reservation shall at the timeof ratification or accession communicate to the Secretary-Generalof the United Nations the relevant provisions of its nationallegislation applicable during wartime.",
+        "3. The State Party having made such a reservation shall notifythe Secretary-General of the United Nations of any beginning orending of a state of war applicable to its territory."
+      ],
+      "text": "1. No reservation is admissible to the present Protocol, exceptfor a reservation made at the time of ratification or accessionthat provides for the application of the death penalty in timeof war pursuant to a conviction for a most serious crime of amilitary nature committed during wartime.\n2. The State Party making such a reservation shall at the timeof ratification or accession communicate to the Secretary-Generalof the United Nations the relevant provisions of its nationallegislation applicable during wartime.\n3. The State Party having made such a reservation shall notifythe Secretary-General of the United Nations of any beginning orending of a state of war applicable to its territory.",
+      "text_en": "1. No reservation is admissible to the present Protocol, exceptfor a reservation made at the time of ratification or accessionthat provides for the application of the death penalty in timeof war pursuant to a conviction for a most serious crime of amilitary nature committed during wartime.\n2. The State Party making such a reservation shall at the timeof ratification or accession communicate to the Secretary-Generalof the United Nations the relevant provisions of its nationallegislation applicable during wartime.\n3. The State Party having made such a reservation shall notifythe Secretary-General of the United Nations of any beginning orending of a state of war applicable to its territory."
+    },
+    {
+      "id": "ICCPR_OP2_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The States Parties to the present Protocol shall include inthe reports they submit to the Human Rights Committee, in accordancewith article 40 of the Covenant, information on the measures thatthey have adopted to give effect to the present Protocol."
+      ],
+      "text": "The States Parties to the present Protocol shall include inthe reports they submit to the Human Rights Committee, in accordancewith article 40 of the Covenant, information on the measures thatthey have adopted to give effect to the present Protocol.",
+      "text_en": "The States Parties to the present Protocol shall include inthe reports they submit to the Human Rights Committee, in accordancewith article 40 of the Covenant, information on the measures thatthey have adopted to give effect to the present Protocol."
+    },
+    {
+      "id": "ICCPR_OP2_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "With respect to the States Parties to the Covenant that havemade a declaration under article 41, the competence of the HumanRights Committee to receive and consider communications when aState Party claims that another State Party is not fulfillingits obligations shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession."
+      ],
+      "text": "With respect to the States Parties to the Covenant that havemade a declaration under article 41, the competence of the HumanRights Committee to receive and consider communications when aState Party claims that another State Party is not fulfillingits obligations shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession.",
+      "text_en": "With respect to the States Parties to the Covenant that havemade a declaration under article 41, the competence of the HumanRights Committee to receive and consider communications when aState Party claims that another State Party is not fulfillingits obligations shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession."
+    },
+    {
+      "id": "ICCPR_OP2_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "With respect to the States Parties to the first Optional Protocolto the International Covenant on Civil and Political Rights adoptedon 16 December 1966, the competence of the Human Rights Committeeto receive and consider communications from individuals subjectto its jurisdiction shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession."
+      ],
+      "text": "With respect to the States Parties to the first Optional Protocolto the International Covenant on Civil and Political Rights adoptedon 16 December 1966, the competence of the Human Rights Committeeto receive and consider communications from individuals subjectto its jurisdiction shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession.",
+      "text_en": "With respect to the States Parties to the first Optional Protocolto the International Covenant on Civil and Political Rights adoptedon 16 December 1966, the competence of the Human Rights Committeeto receive and consider communications from individuals subjectto its jurisdiction shall extend to the provisions of the presentProtocol, unless the State Party concerned has made a statementto the contrary at the moment of ratification or accession."
+    },
+    {
+      "id": "ICCPR_OP2_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The provisions of the present Protocol shall apply as additionalprovisions to the Covenant.",
+        "2. Without prejudice to the possibility of a reservation underarticle 2 of the present Protocol, the right guaranteed in article1, paragraph 1, of the present Protocol shall not be subject toany derogation under article 4 of the Covenant."
+      ],
+      "text": "1. The provisions of the present Protocol shall apply as additionalprovisions to the Covenant.\n2. Without prejudice to the possibility of a reservation underarticle 2 of the present Protocol, the right guaranteed in article1, paragraph 1, of the present Protocol shall not be subject toany derogation under article 4 of the Covenant.",
+      "text_en": "1. The provisions of the present Protocol shall apply as additionalprovisions to the Covenant.\n2. Without prejudice to the possibility of a reservation underarticle 2 of the present Protocol, the right guaranteed in article1, paragraph 1, of the present Protocol shall not be subject toany derogation under article 4 of the Covenant."
+    },
+    {
+      "id": "ICCPR_OP2_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The present Protocol is open for signature by any Statethat has signed the Covenant. 2. The present Protocol is subjectto ratification by any State that has ratified the Covenant oracceded to it. Instruments of ratification shall be depositedwith the Secretary-General of the United Nations.",
+        "3. The present Protocol shall be open to accession by any Statethat has ratified the Covenant or acceded to it.",
+        "4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.",
+        "5. The Secretary-General of the United Nations shall informall States that have signed the present Protocol or acceded toit of the deposit of each instrument of ratification or accession."
+      ],
+      "text": "1. The present Protocol is open for signature by any Statethat has signed the Covenant. 2. The present Protocol is subjectto ratification by any State that has ratified the Covenant oracceded to it. Instruments of ratification shall be depositedwith the Secretary-General of the United Nations.\n3. The present Protocol shall be open to accession by any Statethat has ratified the Covenant or acceded to it.\n4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.\n5. The Secretary-General of the United Nations shall informall States that have signed the present Protocol or acceded toit of the deposit of each instrument of ratification or accession.",
+      "text_en": "1. The present Protocol is open for signature by any Statethat has signed the Covenant. 2. The present Protocol is subjectto ratification by any State that has ratified the Covenant oracceded to it. Instruments of ratification shall be depositedwith the Secretary-General of the United Nations.\n3. The present Protocol shall be open to accession by any Statethat has ratified the Covenant or acceded to it.\n4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.\n5. The Secretary-General of the United Nations shall informall States that have signed the present Protocol or acceded toit of the deposit of each instrument of ratification or accession."
+    },
+    {
+      "id": "ICCPR_OP2_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The present Protocol shall enter into force three monthsafter the date of the deposit with the Secretary-General of theUnited Nations of the tenth instrument of ratification or accession.",
+        "2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor accession, the present Protocol shall enter into force threemonths after the date of the deposit of its own instrument ofratification or accession."
+      ],
+      "text": "1. The present Protocol shall enter into force three monthsafter the date of the deposit with the Secretary-General of theUnited Nations of the tenth instrument of ratification or accession.\n2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor accession, the present Protocol shall enter into force threemonths after the date of the deposit of its own instrument ofratification or accession.",
+      "text_en": "1. The present Protocol shall enter into force three monthsafter the date of the deposit with the Secretary-General of theUnited Nations of the tenth instrument of ratification or accession.\n2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor accession, the present Protocol shall enter into force threemonths after the date of the deposit of its own instrument ofratification or accession."
+    },
+    {
+      "id": "ICCPR_OP2_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions."
+      ],
+      "text": "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions.",
+      "text_en": "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions."
+    },
+    {
+      "id": "ICCPR_OP2_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Secretary-General of the United Nations shall inform allStates referred to in article 48, paragraph 1, of the Covenantof the following particulars:(a) Reservations, communications and notifications under article2 of the present Protocol;(b) Statements made under articles 4 or 5 of the present Protocol;(c) Signatures, ratifications and accessions under article7 of the present Protocol:(d) The date of the entry into force of the present Protocolunder article 8 thereof."
+      ],
+      "text": "The Secretary-General of the United Nations shall inform allStates referred to in article 48, paragraph 1, of the Covenantof the following particulars:(a) Reservations, communications and notifications under article2 of the present Protocol;(b) Statements made under articles 4 or 5 of the present Protocol;(c) Signatures, ratifications and accessions under article7 of the present Protocol:(d) The date of the entry into force of the present Protocolunder article 8 thereof.",
+      "text_en": "The Secretary-General of the United Nations shall inform allStates referred to in article 48, paragraph 1, of the Covenantof the following particulars:(a) Reservations, communications and notifications under article2 of the present Protocol;(b) Statements made under articles 4 or 5 of the present Protocol;(c) Signatures, ratifications and accessions under article7 of the present Protocol:(d) The date of the entry into force of the present Protocolunder article 8 thereof."
+    },
+    {
+      "id": "ICCPR_OP2_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The present Protocol, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited in the archives of the United Nations.",
+        "2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant."
+      ],
+      "text": "1. The present Protocol, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited in the archives of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant.",
+      "text_en": "1. The present Protocol, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited in the archives of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant."
+    }
+  ]
+}

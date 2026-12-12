@@ -1,0 +1,236 @@
+{
+  "generated_at_utc": "2026-12-10T03:35:00+00:00",
+  "purpose": "Verified resolution ledger for the BVerfGE volume citations used in the case filings. Records, per citation, whether verbatim text is available in the corpus and - where it is not - the providers that were probed and came back negative. This is a negative result set, not an omission: nothing here may be filled from memory.",
+  "citations": [
+    {
+      "citation": "BVerfGE 31, 194",
+      "pincite": "206 f., 209 f.",
+      "proposition_in_filing": "Umgangsrecht als Bestandteil von Art. 6 Abs. 2 S. 1 GG",
+      "available": true,
+      "corpus_case_id": "CASE_BVERFGE_31_194",
+      "provider": "DFR - Das Fallrecht (servat.unibe.ch/dfr), Universitaet Bern",
+      "provider_kind": "academic_secondary",
+      "decision_date": "1971-05-04",
+      "page_anchors": [
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212
+      ],
+      "pincite_resolvable": true,
+      "note": "DFR setzt Seitenanker, Pincites sind damit aufloesbar."
+    },
+    {
+      "citation": "BVerfGE 60, 79",
+      "pincite": "94",
+      "proposition_in_filing": "Unverschuldetes Elternversagen & Schutz der Familie",
+      "available": true,
+      "corpus_case_id": "CASE_BVERFGE_60_79",
+      "provider": "DFR - Das Fallrecht (servat.unibe.ch/dfr), Universitaet Bern",
+      "provider_kind": "academic_secondary",
+      "decision_date": "1982-02-17",
+      "pincite_resolvable": true,
+      "note": "DFR fuehrt den Band ueber die Startseite; Seitenanker vorhanden."
+    },
+    {
+      "citation": "BVerfGE 55, 171",
+      "pincite": "182",
+      "proposition_in_filing": "Grundrechtsschutz durch Verfahren (Sachverhaltsaufklaerung, Kindesanhoerung)",
+      "available": false,
+      "corpus_case_id": null,
+      "resolved_decision": {
+        "court": "Bundesverfassungsgericht, Erster Senat",
+        "file_number": "1 BvR 1429/78",
+        "decision_date": "1980-10-08",
+        "subject": "Hinterbliebenenrente / Witwenrente, Grundrechtsschutz durch Verfahren"
+      },
+      "probed_providers": [
+        {
+          "provider": "DFR - Das Fallrecht",
+          "url": "https://www.servat.unibe.ch/dfr/bv055171.html",
+          "result": "HTTP 404; Band-55-Index fuehrt 11 Startseiten (7, 37, 72, 100, 114, 134, 159, 207, 274, 349, 372), 171 fehlt",
+          "negative": true
+        },
+        {
+          "provider": "DFR - Das Fallrecht (Namensvarianten)",
+          "url": "bv55171 / bv055171a / bv055172 (.html und .htm)",
+          "result": "alle HTTP 404",
+          "negative": true
+        },
+        {
+          "provider": "bundesverfassungsgericht.de / bverfg.de",
+          "url": "/SharedDocs/Entscheidungen/DE/1980/10/rs19801008_1bvr142978.html und /e/rs19801008_1bvr142978",
+          "result": "HTTP 404 - amtliches Online-Archiv beginnt 1998",
+          "negative": true
+        },
+        {
+          "provider": "CE-BVerfG (Zenodo/HuggingFace, 9.302 Entscheidungen)",
+          "url": "Zenodo-ML/CE-BVerfG-Decisions-Corpus",
+          "result": "0 Treffer fuer Band 55 Seite 171; 234 Vor-1998-Entscheidungen enthalten, diese nicht",
+          "negative": true
+        },
+        {
+          "provider": "C-BVerfGE (SeanFobbe, GitHub/Codeberg/Zenodo)",
+          "url": "https://github.com/SeanFobbe/c-bverfge",
+          "result": "amtliche Sammlung erst ab 1998",
+          "negative": true
+        },
+        {
+          "provider": "OpenLegalData REST API",
+          "url": "https://de.openlegaldata.io/api/cases/",
+          "result": "HTTP 429 throttled (retry_after ca. 81000 s); Fall zudem nicht in den 43.337 geparsten Entscheidungen des Zenodo-Dumps",
+          "negative": true
+        },
+        {
+          "provider": "NeuRIS (rechtsinformationen.bund.de)",
+          "url": "/v1/rechtsprechung?searchTerm=1 BvR 1429/78",
+          "result": "10 Fuzzy-Treffer, kein exakter Treffer; Bestand beginnt im Wesentlichen 2010",
+          "negative": true
+        },
+        {
+          "provider": "Wayback Machine",
+          "url": "archive.org/wayback/available?url=servat.unibe.ch/dfr/bv055171.html",
+          "result": "kein Snapshot",
+          "negative": true
+        },
+        {
+          "provider": "dejure.org",
+          "url": "dejure.org/dienste/vernetzung/rechtsprechung",
+          "result": "HTTP 429 (Zu viele Anfragen)",
+          "negative": true
+        },
+        {
+          "provider": "openJur / jurion / jusline / lexetius",
+          "url": "-",
+          "result": "kein Volltextabruf (POST-only, Page-Expired bzw. 404; lexetius fuehrt nur BVerfGG)",
+          "negative": true
+        },
+        {
+          "provider": "archive.org (amtliche Sammlung)",
+          "url": "advancedsearch.php",
+          "result": "kein Digitalisat der Baende 55/64",
+          "negative": true
+        }
+      ],
+      "verdict": "NOT_AVAILABLE_FROM_PERMITTED_PROVIDERS",
+      "consequence": "Das Zitat ist zulaessig und richtig (die Entscheidung existiert, Az. 1 BvR 1429/78), kann aber nicht gegen Verbatimtext im Korpus verifiziert werden. Es wird als unverified ausgewiesen."
+    },
+    {
+      "citation": "BVerfGE 64, 180",
+      "pincite": "187 f.",
+      "proposition_in_filing": "Elterliche Sorge des sorgeberechtigten Elternteils unter Schutz von Art. 6 Abs. 2 S. 1 GG",
+      "available": false,
+      "corpus_case_id": null,
+      "resolved_decision": {
+        "court": "Bundesverfassungsgericht, Erster Senat",
+        "file_number": "1 BvL 32/77",
+        "decision_date": "1983-01-19",
+        "subject": "Elterliche Sorge nach Scheidung (Section 1671 BGB a.F.)"
+      },
+      "probed_providers": [
+        {
+          "provider": "DFR - Das Fallrecht",
+          "url": "https://www.servat.unibe.ch/dfr/bv064180.html",
+          "result": "HTTP 404; Band-64-Index fuehrt 6 Startseiten (1, 72, 108, 261, 301, 365), 180 fehlt",
+          "negative": true
+        },
+        {
+          "provider": "DFR - Das Fallrecht (Namensvarianten)",
+          "url": "bv640180 / bv064180 (.html und .htm)",
+          "result": "alle HTTP 404",
+          "negative": true
+        },
+        {
+          "provider": "bundesverfassungsgericht.de / bverfg.de",
+          "url": "/SharedDocs/Entscheidungen/DE/1983/01/rs19830119_1bvl003277.html und /e/rs19830119_1bvl003277",
+          "result": "HTTP 404 - amtliches Online-Archiv beginnt 1998",
+          "negative": true
+        },
+        {
+          "provider": "CE-BVerfG (Zenodo/HuggingFace, 9.302 Entscheidungen)",
+          "url": "Zenodo-ML/CE-BVerfG-Decisions-Corpus",
+          "result": "0 Treffer fuer Band 64 Seite 180",
+          "negative": true
+        },
+        {
+          "provider": "C-BVerfGE (SeanFobbe)",
+          "url": "https://github.com/SeanFobbe/c-bverfge",
+          "result": "amtliche Sammlung erst ab 1998",
+          "negative": true
+        },
+        {
+          "provider": "OpenLegalData REST API",
+          "url": "https://de.openlegaldata.io/api/cases/",
+          "result": "HTTP 429 throttled",
+          "negative": true
+        },
+        {
+          "provider": "NeuRIS (rechtsinformationen.bund.de)",
+          "url": "/v1/rechtsprechung?searchTerm=1 BvL 32/77",
+          "result": "732 Fuzzy-Treffer, kein exakter Treffer",
+          "negative": true
+        },
+        {
+          "provider": "Wayback Machine",
+          "url": "archive.org/wayback/available?url=servat.unibe.ch/dfr/bv064180.html",
+          "result": "kein Snapshot",
+          "negative": true
+        },
+        {
+          "provider": "dejure.org",
+          "url": "dejure.org/dienste/vernetzung/rechtsprechung",
+          "result": "HTTP 429 (Zu viele Anfragen)",
+          "negative": true
+        },
+        {
+          "provider": "openJur / jurion / jusline / lexetius",
+          "url": "-",
+          "result": "kein Volltextabruf",
+          "negative": true
+        },
+        {
+          "provider": "archive.org (amtliche Sammlung)",
+          "url": "advancedsearch.php",
+          "result": "kein Digitalisat",
+          "negative": true
+        }
+      ],
+      "verdict": "NOT_AVAILABLE_FROM_PERMITTED_PROVIDERS",
+      "consequence": "Wie BVerfGE 55, 171: Zitat korrekt, Verbatimtext nicht beschaffbar, wird als unverified ausgewiesen."
+    }
+  ],
+  "corroboration": {
+    "claim": "Beide Fundstellen werden von spaeteren Entscheidungen des amtlichen Bestands zitiert, existieren also.",
+    "method": "Volltextsuche im CE-BVerfG (9.302 Entscheidungen, Stand 2025-09-22)",
+    "matches": {
+      "BVerfGE 55, 171": 95,
+      "BVerfGE 64, 180": 10
+    }
+  },
+  "sourcing_policy": {
+    "permitted": [
+      "gesetze-im-internet.de (BMJ official XML)",
+      "bundesverfassungsgericht.de / bverfg.de (official court site)",
+      "echr.coe.int / HUDOC (official Council of Europe)",
+      "de.openlegaldata.io (German open case-law API)",
+      "DFR - Das Fallrecht, servat.unibe.ch (German case law, academic, Universitaet Bern)",
+      "Zenodo / HuggingFace open legal corpora"
+    ],
+    "dfr_classification": "deutsches Fallrecht (BVerfG, BVerwG, BGHZ, BGHSt), akademische Sekundaerquelle; Schwerpunkt Lehre, daher Selektionsluecken in einzelnen Baenden"
+  }
+}

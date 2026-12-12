@@ -1,0 +1,44 @@
+# L4 encoding generated from German Act on Equal Opportunities for Persons with Disabilities (31 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_BGG : System -> Boolean
+
+decl norm_BGG_Sec_1 : LegalNorm
+decl norm_BGG_Sec_2 : LegalNorm
+decl norm_BGG_Sec_3 : LegalNorm
+decl norm_BGG_Sec_4 : LegalNorm
+decl norm_BGG_Sec_5 : LegalNorm
+decl norm_BGG_Sec_6 : LegalNorm
+decl norm_BGG_Sec_7 : LegalNorm
+decl norm_BGG_Sec_8 : LegalNorm
+decl norm_BGG_Sec_9 : LegalNorm
+decl norm_BGG_Sec_10 : LegalNorm
+decl norm_BGG_Sec_11 : LegalNorm
+decl norm_BGG_Sec_12 : LegalNorm
+decl norm_BGG_Sec_12a : LegalNorm
+decl norm_BGG_Sec_12b : LegalNorm
+decl norm_BGG_Sec_12c : LegalNorm
+decl norm_BGG_Sec_12d : LegalNorm
+decl norm_BGG_Sec_12e : LegalNorm
+decl norm_BGG_Sec_12f : LegalNorm
+decl norm_BGG_Sec_12g : LegalNorm
+decl norm_BGG_Sec_12h : LegalNorm
+decl norm_BGG_Sec_12i : LegalNorm
+decl norm_BGG_Sec_12j : LegalNorm
+decl norm_BGG_Sec_12k : LegalNorm
+decl norm_BGG_Sec_12l : LegalNorm
+decl norm_BGG_Sec_13 : LegalNorm
+decl norm_BGG_Sec_14 : LegalNorm
+decl norm_BGG_Sec_15 : LegalNorm
+decl norm_BGG_Sec_16 : LegalNorm
+decl norm_BGG_Sec_17 : LegalNorm
+decl norm_BGG_Sec_18 : LegalNorm
+
+rule <BGG_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_BGG s

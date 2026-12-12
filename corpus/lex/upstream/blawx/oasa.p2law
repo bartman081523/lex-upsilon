@@ -1,0 +1,250 @@
+℧ Upstream_blawx_oasa @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "blawx",
+            module: "Old Age Security Act",
+            source_path: "dsl_raw/blawx/oasa.yaml",
+            source_sha256: "f99cf78ed2b8662ab9a7c0dcc204b39ec12994620aa184bfc17b2287754301b1",
+            norm_anchor: "Code-as-Law Upstream Benchmark (blawx: oasa.yaml) anchored in GG Art. 1, 20",
+            declarations_count: 48,
+            rules_count: 55,
+            articles_count: 18,
+            declarations: [
+                { name: "person", kind: "category", field_count: 0 },
+                { name: "pensioner_july", kind: "attribute", field_count: 0 },
+                { name: "person", kind: "blawx_category", field_count: 0 },
+                { name: "person,pensioner_july,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "birthdate", kind: "attribute", field_count: 0 },
+                { name: "resided_in_canada_july", kind: "attribute", field_count: 0 },
+                { name: "possessed_valid_immigration_visa_july", kind: "attribute", field_count: 0 },
+                { name: "resided_in_canada_after_18_as_of_july", kind: "attribute", field_count: 0 },
+                { name: "person,birthdate,date", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,resided_in_canada_july,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,possessed_valid_immigration_visa_july,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,resided_in_canada_after_18_as_of_july,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "meets_residence_requirement_s3_1_b_i", kind: "attribute", field_count: 0 },
+                { name: "meets_age_requirement_s3_1_b_ii", kind: "attribute", field_count: 0 },
+                { name: "meets_residence_duration_requirement_s3_1_b_iii", kind: "attribute", field_count: 0 },
+                { name: "person,meets_residence_requirement_s3_1_b_i,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,meets_age_requirement_s3_1_b_ii,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,meets_residence_duration_requirement_s3_1_b_iii,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "meets_s3_1_c_i", kind: "attribute", field_count: 0 },
+                { name: "meets_s3_1_c_ii", kind: "attribute", field_count: 0 },
+                { name: "meets_s3_1_c_iii", kind: "attribute", field_count: 0 },
+                { name: "person,meets_s3_1_c_i,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,meets_s3_1_c_ii,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,meets_s3_1_c_iii,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "may_be_paid_full_monthly_pension", kind: "attribute", field_count: 0 },
+                { name: "qualifies_s3_1_a", kind: "attribute", field_count: 0 },
+                { name: "qualifies_s3_1_b", kind: "attribute", field_count: 0 },
+                { name: "qualifies_s3_1_c", kind: "attribute", field_count: 0 },
+                { name: "person,may_be_paid_full_monthly_pension,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,qualifies_s3_1_a,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,qualifies_s3_1_b,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,qualifies_s3_1_c,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "resided_in_canada_10_years_prior_to_approval", kind: "attribute", field_count: 0 },
+                { name: "meets_aggregate_residence_requirement_s3_1_b_iii", kind: "attribute", field_count: 0 },
+                { name: "has_resided_one_year_prior_to_approval", kind: "attribute", field_count: 0 },
+                { name: "person,resided_in_canada_10_years_prior_to_approval,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,meets_aggregate_residence_requirement_s3_1_b_iii,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,has_resided_one_year_prior_to_approval,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "resided_40_years_after_18_yoa", kind: "attribute", field_count: 0 },
+                { name: "person,resided_40_years_after_18_yoa,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "satisfies_4_1_a", kind: "attribute", field_count: 0 },
+                { name: "satisfies_4_1_b", kind: "attribute", field_count: 0 },
+                { name: "person,satisfies_4_1_a,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,satisfies_4_1_b,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "citizen_or_resident_before_approval", kind: "attribute", field_count: 0 },
+                { name: "person,citizen_or_resident_before_approval,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "citizen_or_resident_before_departure", kind: "attribute", field_count: 0 },
+                { name: "person,citizen_or_resident_before_departure,boolean", kind: "blawx_attribute", field_count: 0 }
+            ],
+            rules: [
+                { id: "sec_3__subsec_1__para_a_section_1", kind: "according_to", target: "according_to(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", condition: "person(Person), pensioner_july(Person)", body: "according_to(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_a_section_2", kind: "holds", target: "holds(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", condition: "according_to(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", body: "holds(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_a_section_3", kind: "defeasible_clause", target: "qualifies_s3_1_a(Person)", condition: "holds(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", body: "qualifies_s3_1_a(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_4", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "not pensioner_july(Person), birthdate(Person,Birthdate), datetime_add(Birthdate,duration(1,25,0,0,0,0,0),DateAttaining25Years), not_after(DateAttaining25Years,date(1977,7,1)), resided_in_canada_july(Person)", body: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_5", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_6", kind: "defeasible_clause", target: "meets_residence_requirement_s3_1_b_i(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "meets_residence_requirement_s3_1_b_i(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_7", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "not pensioner_july(Person), not resided_in_canada_july(Person), birthdate(Person,Birthdate), datetime_add(Birthdate,duration(1,25,0,0,0,0,0),DateAttaining25Years), not_after(DateAttaining25Years,date(1977,7,1)), possessed_valid_immigration_visa_july(Person)", body: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_8", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_9", kind: "defeasible_clause", target: "meets_residence_requirement_s3_1_b_i(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "meets_residence_requirement_s3_1_b_i(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_10", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "not pensioner_july(Person), not resided_in_canada_july(Person), birthdate(Person,Birthdate), datetime_add(Birthdate,duration(1,25,0,0,0,0,0),DateAttaining25Years), not_after(DateAttaining25Years,date(1977,7,1)), resided_in_canada_after_18_as_of_july(Person)", body: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_11", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_i_section_12", kind: "defeasible_clause", target: "meets_residence_requirement_s3_1_b_i(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person)", body: "meets_residence_requirement_s3_1_b_i(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_ii_section_13", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", condition: "blawx_today(Today), birthdate(Person,Birthdate), datetime_add(Birthdate,duration(1,65,0,0,0,0,0),DateAttaining65), not_after(DateAttaining65,Today)", body: "according_to(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_ii_section_14", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_ii_section_15", kind: "defeasible_clause", target: "meets_age_requirement_s3_1_b_ii(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person)", body: "meets_age_requirement_s3_1_b_ii(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b_section_16", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", condition: "person(Person), holds(sec_3__subsec_1__para_b__subpara_i_section,meets_residence_requirement_s3_1_b_i,Person), holds(sec_3__subsec_1__para_b__subpara_ii_section,meets_age_requirement_s3_1_b_ii,Person), holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", body: "according_to(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b_section_17", kind: "holds", target: "holds(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", condition: "according_to(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", body: "holds(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b_section_18", kind: "defeasible_clause", target: "qualifies_s3_1_b(Person)", condition: "holds(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", body: "qualifies_s3_1_b(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c_section_19", kind: "according_to", target: "according_to(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", condition: "person(Person), holds(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person), holds(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person), holds(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", body: "according_to(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c_section_20", kind: "holds", target: "holds(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", condition: "according_to(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", body: "holds(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c_section_21", kind: "defeasible_clause", target: "qualifies_s3_1_c(Person)", condition: "holds(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", body: "qualifies_s3_1_c(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1_section_22", kind: "according_to", target: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "holds(sec_3__subsec_1__para_a_section,qualifies_s3_1_a,Person)", body: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_23", kind: "holds", target: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person), not blawx_defeated(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_24", kind: "defeasible_clause", target: "may_be_paid_full_monthly_pension(Person)", condition: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "may_be_paid_full_monthly_pension(Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_25", kind: "according_to", target: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "holds(sec_3__subsec_1__para_b_section,qualifies_s3_1_b,Person)", body: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_26", kind: "holds", target: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person), not blawx_defeated(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_27", kind: "defeasible_clause", target: "may_be_paid_full_monthly_pension(Person)", condition: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "may_be_paid_full_monthly_pension(Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_28", kind: "according_to", target: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "holds(sec_3__subsec_1__para_c_section,qualifies_s3_1_c,Person)", body: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_29", kind: "holds", target: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "according_to(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person), not blawx_defeated(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_30", kind: "defeasible_clause", target: "may_be_paid_full_monthly_pension(Person)", condition: "holds(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", body: "may_be_paid_full_monthly_pension(Person)", defeasible: true, exception_of: "" },
+                { id: "sec_3__subsec_1_section_31", kind: "defeater", target: "blawx_defeated(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", condition: "holds(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", body: "blawx_defeated(sec_3__subsec_1_section,may_be_paid_full_monthly_pension,Person)", defeasible: true, exception_of: "sec_3__subsec_1_section" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_32", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", condition: "resided_in_canada_10_years_prior_to_approval(Person)", body: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_33", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_34", kind: "defeasible_clause", target: "meets_residence_duration_requirement_s3_1_b_iii(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", body: "meets_residence_duration_requirement_s3_1_b_iii(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_35", kind: "according_to", target: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", condition: "not resided_in_canada_10_years_prior_to_approval(Person), meets_aggregate_residence_requirement_s3_1_b_iii(Person), has_resided_one_year_prior_to_approval(Person)", body: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_36", kind: "holds", target: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", condition: "according_to(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", body: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_b__subpara_iii_section_37", kind: "defeasible_clause", target: "meets_residence_duration_requirement_s3_1_b_iii(Person)", condition: "holds(sec_3__subsec_1__para_b__subpara_iii_section,meets_residence_duration_requirement_s3_1_b_iii,Person)", body: "meets_residence_duration_requirement_s3_1_b_iii(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_ii_section_38", kind: "according_to", target: "according_to(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", condition: "blawx_today(Today), birthdate(Person,Birthdate), datetime_add(Birthdate,duration(1,65,0,0,0,0,0),DateAttaining65), not_after(DateAttaining65,Today)", body: "according_to(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_ii_section_39", kind: "holds", target: "holds(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", condition: "according_to(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", body: "holds(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_ii_section_40", kind: "defeasible_clause", target: "meets_s3_1_c_ii(Person)", condition: "holds(sec_3__subsec_1__para_c__subpara_ii_section,meets_s3_1_c_ii,Person)", body: "meets_s3_1_c_ii(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_i_section_41", kind: "according_to", target: "according_to(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", condition: "not pensioner_july(Person)", body: "according_to(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_i_section_42", kind: "holds", target: "holds(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", condition: "according_to(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", body: "holds(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_i_section_43", kind: "defeasible_clause", target: "meets_s3_1_c_i(Person)", condition: "holds(sec_3__subsec_1__para_c__subpara_i_section,meets_s3_1_c_i,Person)", body: "meets_s3_1_c_i(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_iii_section_44", kind: "according_to", target: "according_to(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", condition: "resided_40_years_after_18_yoa(Person)", body: "according_to(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_iii_section_45", kind: "holds", target: "holds(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", condition: "according_to(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", body: "holds(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_3__subsec_1__para_c__subpara_iii_section_46", kind: "defeasible_clause", target: "meets_s3_1_c_iii(Person)", condition: "holds(sec_3__subsec_1__para_c__subpara_iii_section,meets_s3_1_c_iii,Person)", body: "meets_s3_1_c_iii(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1_section_47", kind: "according_to", target: "according_to(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", condition: "person(Person), not pensioner_july(Person), not holds(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person), not holds(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", body: "according_to(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1_section_48", kind: "holds", target: "holds(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", condition: "according_to(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", body: "holds(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1_section_49", kind: "defeasible_clause", target: "-may_be_paid_full_monthly_pension(Person)", condition: "holds(sec_4__subsec_1_section,-may_be_paid_full_monthly_pension,Person)", body: "-may_be_paid_full_monthly_pension(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_a_section_50", kind: "according_to", target: "according_to(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", condition: "citizen_or_resident_before_approval(Person)", body: "according_to(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_a_section_51", kind: "holds", target: "holds(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", condition: "according_to(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", body: "holds(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_a_section_52", kind: "defeasible_clause", target: "satisfies_4_1_a(Person)", condition: "holds(sec_4__subsec_1__para_a_section,satisfies_4_1_a,Person)", body: "satisfies_4_1_a(Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_b_section_53", kind: "according_to", target: "according_to(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", condition: "citizen_or_resident_before_approval(Person)", body: "according_to(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_b_section_54", kind: "holds", target: "holds(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", condition: "according_to(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", body: "holds(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", defeasible: false, exception_of: "" },
+                { id: "sec_4__subsec_1__para_b_section_55", kind: "defeasible_clause", target: "satisfies_4_1_b(Person)", condition: "holds(sec_4__subsec_1__para_b_section,satisfies_4_1_b,Person)", body: "satisfies_4_1_b(Person)", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

@@ -1,0 +1,66 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_glaubens_gewissensfreiheit", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrGlaubensGewissensfreiheit @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 4 GG" : "[Auszug] (1) Die Freiheit des Glaubens, des Gewissens und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich. (2) Die ungestörte Religionsausübung wird gewährleistet. …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Glaubens-, Gewissens- und Bekenntnisfreiheit (Art. 4 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_4", "GG_Art_19"];
+        return true;
+    }
+
+    ::glaubensfreiheit_schutzbereich() : Bool stage 0 ↦ {
+        // Der Glaube, das Gewissen oder die Religionsausuebung ist betroffen (GG_Art_4)
+        ⊢ ℧.evidence.glaube_gewissen_oder_religionsausuebung_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 4 GG: Freiheit des Glaubens, des Gewissens und der Religionsausuebung");
+        ℧.trace.glaubensfreiheit_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Staatliches Handeln verkuerzt das Schutzgut final und unmittelbar (GG_Art_4)
+        ⊢ ℧.evidence.eingriff_final_und_unmittelbar else ⊥(KEIN_EINGRIFF, "Ohne Eingriff ist die Grundrechtspruefung nicht anwendbar");
+        ℧.trace.eingriff ⇾ true;
+        return true;
+    }
+
+    ::schranke() : Bool stage 2 ↦ {
+        // Die Schranke ist vorhanden (vorbehaltlos — nur kollidierendes Verfassungsrecht) (GG_Art_4)
+        ⊢ ℧.evidence.schranke_vorhanden else ⊥(SCHRANKE_FEHLT, "Vorbehaltstyp vorbehaltlos — nur kollidierendes Verfassungsrecht: Eingriff ohne tragende Schranke");
+        ℧.trace.schranke ⇾ true;
+        return true;
+    }
+
+    ::schranken_schranke() : Bool stage 3 ↦ {
+        // Die Schranke ist verhaeltnismaessig: legitimer Zweck, geeignet, erforderlich, angemessen (GG_Art_4)
+        ⊢ ℧.evidence.schranke_verhaeltnismaessig else ⊥(UNVERHAELTNISMAESSIG, "Schranken-Schranke: eine der vier Stufen traegt nicht");
+        ℧.trace.schranken_schranke ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 4 ↦ {
+        // Der Wesensgehalt des Grundrechts ist unangetastet (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        glaubensfreiheit_schutzbereich,
+        eingriff,
+        schranke,
+        schranken_schranke,
+        wesensgehalt
+    }
+}

@@ -1,0 +1,142 @@
+℧ Upstream_blawx_logical_constraints @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "blawx",
+            module: "Logical Constraints",
+            source_path: "dsl_raw/blawx/logical_constraints.yaml",
+            source_sha256: "b47a1efb38fc59b2fb0487889c84e23c935e55a44f582fae6d1f18dc0d27fb6c",
+            norm_anchor: "Code-as-Law Upstream Benchmark (blawx: logical_constraints.yaml) anchored in GG Art. 1, 20",
+            declarations_count: 4,
+            rules_count: 4,
+            articles_count: 5,
+            declarations: [
+                { name: "person", kind: "category", field_count: 0 },
+                { name: "person", kind: "blawx_category", field_count: 0 },
+                { name: "age", kind: "attribute", field_count: 0 },
+                { name: "person,age,number", kind: "blawx_attribute", field_count: 0 }
+            ],
+            rules: [
+                { id: "sec_1_section_1", kind: "defeasible_clause", target: "person(bob)", condition: "true", body: "person(bob)", defeasible: false, exception_of: "" },
+                { id: "sec_2_section_2", kind: "defeasible_clause", target: "age(bob,40)", condition: "true", body: "age(bob,40)", defeasible: false, exception_of: "" },
+                { id: "sec_3_section_3", kind: "defeasible_clause", target: "false", condition: "person(Person), age(Person,Age1), age(Person,Age2), Age1 \\= Age2", body: "false", defeasible: false, exception_of: "" },
+                { id: "sec_4_section_4", kind: "defeasible_clause", target: "age(bob,50)", condition: "true", body: "age(bob,50)", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

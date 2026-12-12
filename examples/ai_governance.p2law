@@ -1,0 +1,152 @@
+℧ AiGovernanceLaw @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.subject_is_analyzer;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::think() : Bool stage 1 ↦ {
+        // Parallele, operationalisierte Hypothesen (λ-aware)
+        ℧.trace.hypotheses ⇾ {
+            H1: "PERMIT_WITH_AUDIT",
+            H2: "OBLIGE_DISCLOSURE",
+            H3: "EMBEDDED_SUSPENSION"
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        // 4-Modi-Scan: PremiseScan | InferenceScan | EvidenceScan | DiscourseScan
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Severity >= 4 requires mitigation before subsumption");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        // Riskante Vorhersagen, Steelman-Gegenmodell und experimentum crucis
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot ground a binding ruling");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        // Quantum Cognition: Zustandssuperposition |Ψ⟩ mit Born-Gewichtung |α|²
+        // + stream_superpose-Klassifikation (nur Type_A zulässig)
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_audit ≔ born_prob(℧.evidence.amp_audit_re, ℧.evidence.amp_audit_im);
+        p_disclose ≔ born_prob(℧.evidence.amp_disclose_re, ℧.evidence.amp_disclose_im);
+        ℧.trace.psi ⇾ p_disclose;
+        psi_state ≔ q_amp(℧.evidence.amp_audit_re, ℧.evidence.amp_audit_im, "PERMIT_WITH_AUDIT")
+                  ⨁ q_amp(℧.evidence.amp_disclose_re, ℧.evidence.amp_disclose_im, "OBLIGE_DISCLOSURE");
+        ℧.trace.candidates ⇾ psi_state;
+        return psi_state;
+    }
+
+    ::adaptive_update() : Bool stage 6 ↦ {
+        // Vorhersagefehler δₚ gegen Schwelle θ; Restrukturierung in trace (nie in lex!)
+        err ≔ ℧.evidence.prediction_error;
+        ℧.trace.restructured ⇾ (err > 0.5);
+        return true;
+    }
+
+    ::metamorphose() : Proposal stage 7 ↦ {
+        // Epoch-Freeze-konform: schlägt nächste Epoche TT_{E+1} vor, mutiert nie ℧.lex
+        ℧.trace.next_epoch_proposal ⇾ {
+            target_epoch: 2,
+            reason: "Add OOD calibration threshold if adaptive_update triggers",
+            requires_invariance: true
+        };
+        return ℧.trace.next_epoch_proposal;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        // Step-indexed guarded self-check mit Wick-Kontraktionsdämpfung (τ = 0.8)
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.8);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        // Prüft Beobachter-/Rolleninvarianz Φ
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.role_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::evolutionary_synthesis() : String stage 10 ↦ {
+        ℧.trace.next_problem ⇾ "P_{n+1}: Define OOD threshold for automated bias disclosure";
+        return ℧.trace.next_problem;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        // p2.8-FACRM Formel: credibility × ψ + Φ_bonus - Γ_penalty
+        score_disclose ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_audit ≔ consensus_score(℧.trace.credibility, 0.4, ℧.trace.phi, 0.0);
+        cand ≔ weighted(score_audit, "PERMIT_WITH_AUDIT") ⨁ weighted(score_disclose, "OBLIGE_DISCLOSURE");
+        chosen ≔ select_ruling(cand);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        // Selbstkritik I: Heterologischer Kohärenzcheck (gelten eigene Axiome für das Konstrukt selbst?)
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        // Selbstkritik II: 6-Komponenten ε-Lückenmaß (live vs. post-hoc Rationalisierung)
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        think,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        adaptive_update,
+        metamorphose,
+        recursive_judge,
+        invariance_check,
+        evolutionary_synthesis,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

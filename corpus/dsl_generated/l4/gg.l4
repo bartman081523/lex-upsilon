@@ -1,0 +1,44 @@
+# L4 encoding generated from Basic Law for the Federal Republic of Germany (201 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_GG : System -> Boolean
+
+decl norm_GG_Art_1 : LegalNorm
+decl norm_GG_Art_2 : LegalNorm
+decl norm_GG_Art_3 : LegalNorm
+decl norm_GG_Art_4 : LegalNorm
+decl norm_GG_Art_5 : LegalNorm
+decl norm_GG_Art_6 : LegalNorm
+decl norm_GG_Art_7 : LegalNorm
+decl norm_GG_Art_8 : LegalNorm
+decl norm_GG_Art_9 : LegalNorm
+decl norm_GG_Art_10 : LegalNorm
+decl norm_GG_Art_11 : LegalNorm
+decl norm_GG_Art_12 : LegalNorm
+decl norm_GG_Art_12a : LegalNorm
+decl norm_GG_Art_13 : LegalNorm
+decl norm_GG_Art_14 : LegalNorm
+decl norm_GG_Art_15 : LegalNorm
+decl norm_GG_Art_16 : LegalNorm
+decl norm_GG_Art_16a : LegalNorm
+decl norm_GG_Art_17 : LegalNorm
+decl norm_GG_Art_17a : LegalNorm
+decl norm_GG_Art_18 : LegalNorm
+decl norm_GG_Art_19 : LegalNorm
+decl norm_GG_Art_20 : LegalNorm
+decl norm_GG_Art_20a : LegalNorm
+decl norm_GG_Art_21 : LegalNorm
+decl norm_GG_Art_22 : LegalNorm
+decl norm_GG_Art_23 : LegalNorm
+decl norm_GG_Art_24 : LegalNorm
+decl norm_GG_Art_25 : LegalNorm
+decl norm_GG_Art_26 : LegalNorm
+
+rule <GG_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_GG s

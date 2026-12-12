@@ -1,0 +1,57 @@
+{
+  "version": "1.0.0",
+  "note": "Zeitliche Geltungsepochen je Instrument (lex temporis). Bewusst explizit statt breit: ein Instrument ohne Eintrag liefert BASELINE_UNKNOWN, nicht 'alles gilt'. Die Epochen sind aus den Quellen belegbar (Stand-Feld des BMJ-XML, Ratsifikations-/Inkrafttretensdaten), nicht geschaetzt.",
+
+  "baseline_note": "Instrumente ohne Epoche sind NICHT abgedeckt. Die Auskunft lautet dann BASELINE_UNKNOWN mit Instrument-ID. Das ist eine Korpusaussage: fuer dieses Instrument ist der Fassungsstand nicht hinterlegt.",
+
+  "epochs": [
+    {
+      "instrument_id": "GG",
+      "epoch_label": "GG-1949-current",
+      "valid_from": "1949-05-24",
+      "key_notes": "Art. 1, 6, 19 Abs. 4, 20 Abs. 2/3, 92, 97 GG",
+      "source": "BGBl. 1949 S. 1"
+    },
+    {
+      "instrument_id": "CRPD",
+      "epoch_label": "UN-BRK-DE-ratified-2009",
+      "valid_from": "2009-03-26",
+      "key_notes": "BGBl. II 2008 S. 1419; Art. 12 & Art. 25",
+      "source": "BGBl. II 2008 S. 1419"
+    },
+    {
+      "instrument_id": "FAMFG",
+      "epoch_label": "FamFG-2009-current",
+      "valid_from": "2009-09-01",
+      "key_notes": "§§ 26, 64, 155, 158, 162 FamFG",
+      "source": "FGG-Reformgesetz, BGBl. I 2008 S. 2586"
+    },
+    {
+      "instrument_id": "SGB_VIII",
+      "epoch_label": "SGB-VIII-Pre-KJSG",
+      "valid_from": "1991-01-01",
+      "valid_until": "2021-06-09",
+      "key_notes": "Prior KICK / BKiSchG §§ 8a, 42 SGB VIII",
+      "source": "BGBl. I 1990 S. 2660"
+    },
+    {
+      "instrument_id": "SGB_VIII",
+      "epoch_label": "SGB-VIII-KJSG-2021-Reform",
+      "valid_from": "2021-06-10",
+      "key_notes": "Kinder- und Jugendstaerkungsgesetz (KJSG) reform §§ 8a, 42, 50 SGB VIII",
+      "source": "BGBl. I 2021 S. 1444"
+    },
+    {
+      "instrument_id": "EU_AI_ACT",
+      "epoch_label": "Reg-2024-1689-EntryIntoForce",
+      "valid_from": "2024-08-01",
+      "key_notes": "Regulation (EU) 2024/1689 Art. 9-14, 50",
+      "source": "ABl. L 2024/1689"
+    }
+  ],
+
+  "known_gaps": [
+    "StPO, BGB (Buch 4), ZPO, VwGO, VwVfG, SGG, DSGVO, BDSG, SGB II-XII: Fassungsstand ist aus dem builddate des jeweiligen BMJ-XML ableitbar, aber nur als Abrufdatum — nicht als Inkrafttretens-Epoche. Deshalb kein Eintrag statt eines falschen.",
+    "Die Epochenliste deckt 5 von 53 Instrumenten. Das ist die gemessene Luecke, keine Behauptung von Vollstaendigkeit."
+  ]
+}

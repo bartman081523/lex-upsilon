@@ -1,0 +1,88 @@
+℧ VerhaeltnismaessigkeitStdlib @ "p2-stable/1.2" epoch 1 {
+    law "Art. 6 Abs. 2, 3 GG" : "Pflege und Erziehung der Kinder sind das natürliche Recht der Eltern; Trennung nur unter strenger Verhältnismäßigkeit.";
+    law "§ 1666a Abs. 1 BGB" : "Maßnahmen, mit denen eine Trennung des Kindes von der elterlichen Familie verbunden ist, sind nur zulässig, wenn der Gefahr nicht auf andere Weise begegnet werden kann.";
+    law "§ 42 Abs. 3 S. 2 SGB VIII" : "Bei Widerspruch der Sorgeberechtigten hat das Jugendamt unverzüglich eine Entscheidung des Familiengerichts herbeizuführen.";
+
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::schutzbereich_und_frist() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        budget_limit ≔ money("2500.00", "EUR");
+        aid_granted ≔ money("1200.00", "EUR") + money("450.50", "EUR");
+        ℧.trace.aid_within_budget ⇾ aid_granted <= budget_limit;
+        custody_ok ≔ within_hours(℧.evidence.custody_start_iso, ℧.evidence.court_submission_iso, 48);
+        ℧.trace.custody_48h_timely ⇾ custody_ok;
+        ⊢ custody_ok else ⊥(PROCEDURAL_DEADLINE_BREACH, "§ 42 Abs. 3 SGB VIII: Unverzügliche Richtervorlage überschritten (> 48h)");
+        return custody_ok;
+    }
+
+    ::milderes_mittel_default() : String stage 2 ↦ {
+        default_scope mildestes_mittel {
+            base "support_first" when ℧.evidence.mild_support_available ↦ "AMBULANTE_HILFE_SGB8";
+            exception "support_first" base "removal_last_resort" when ℧.evidence.imminent_grave_danger && !(℧.evidence.mild_support_sufficient) ↦ "JUDICIAL_SEPARATION_CHECK_1666A";
+        }
+        ℧.trace.chosen_measure ⇾ mildestes_mittel;
+        return mildestes_mittel;
+    }
+
+    ::fallacy_and_falsification() : Bool stage 3 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        ⊢ scan.gamma_max < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigierter Fehlschluss >= 4");
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Mildestes-Mittel-Steelman (§ 1666a BGB) fehlt");
+        ⊢ min_grade_ok(℧.evidence.claim_grade) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E trägt keinen Grundrechtseingriff");
+        return true;
+    }
+
+    ::angemessenheit_superpose() : Verdict stage 5 ↦ {
+        mode ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ mode;
+        cred ≔ grade_credibility(℧.evidence.claim_grade);
+        p_preserve ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        w_keep ≔ consensus_score(cred, p_preserve, phi_ok, 0.0);
+        w_intervene ≔ consensus_score(cred, 0.25, phi_ok, 0.0);
+        bal ≔ weighted(w_intervene, "PROPORTIONAL_PROTECTIVE_MEASURE")
+            ⨁ weighted(w_keep, "PRIORITIZE_FAMILY_SUPPORT");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::recursive_and_reflect() : Bool stage 13 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return hc.pass;
+    }
+
+    pipeline {
+        embedded_check,
+        schutzbereich_und_frist,
+        milderes_mittel_default,
+        fallacy_and_falsification,
+        angemessenheit_superpose,
+        recursive_and_reflect
+    }
+}

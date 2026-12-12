@@ -1,0 +1,58 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_gleichheit", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrGleichheit @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 3 GG" : "[Auszug] (1) Alle Menschen sind vor dem Gesetz gleich. (2) Männer und Frauen sind gleichberechtigt. Der Staat fördert die tatsächliche Durchsetzung der Gleichberechtigung von Frauen und Männern und …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Gleichheitssatz und Diskriminierungsverbote (Art. 3 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_3", "GG_Art_19"];
+        return true;
+    }
+
+    ::ungleichbehandlung() : Bool stage 0 ↦ {
+        // Vergleichbare Sachverhalte werden ungleich behandelt oder umgekehrt (GG_Art_3)
+        ⊢ ℧.evidence.ungleichbehandlung_festgestellt else ⊥(KEINE_UNGLEICHBEHANDLUNG, "Art. 3 Abs. 1 GG: ohne Ungleichbehandlung ist der Gleichheitssatz nicht beruehrt");
+        ℧.trace.ungleichbehandlung ⇾ true;
+        return true;
+    }
+
+    ::differenzierungsgrund() : Bool stage 1 ↦ {
+        // Die Differenzierung ist durch einen sachlichen Grund getragen (GG_Art_3)
+        ⊢ ℧.evidence.sachlicher_differenzierungsgrund else ⊥(WILLKUERLICHE_DIFFERENZIERUNG, "Art. 3 Abs. 1 GG: keine Differenzierung ohne sachlichen Grund");
+        ℧.trace.differenzierungsgrund ⇾ true;
+        return true;
+    }
+
+    ::verbotene_merkmale() : Bool stage 2 ↦ {
+        // Die Differenzierung knuepft nicht an ein verbotenes Merkmal an (GG_Art_3)
+        ⊢ ℧.evidence.kein_verbotenes_merkmal else ⊥(DIFFERENZIERUNG_NACH_VERBOTENEM_MERKMAL, "Art. 3 Abs. 3 GG: Geschlecht, Abstammung, Sprache, Heimat, Glaube, Behinderung");
+        ℧.trace.verbotene_merkmale ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 3 ↦ {
+        // Die Angleichung wahrt den Kern der Gleichheit (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: Wesensgehalt auch des Gleichheitssatzes");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        ungleichbehandlung,
+        differenzierungsgrund,
+        verbotene_merkmale,
+        wesensgehalt
+    }
+}

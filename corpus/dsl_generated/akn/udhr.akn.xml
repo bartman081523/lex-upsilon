@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<akomaNtoso xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0">
+  <act name="udhr">
+    <meta>
+      <identification source="#lex-upsilon">
+        <FRBRWork>
+          <FRBRthis value="/akn/int/act/udhr/eng"/>
+          <FRBRuri value="/akn/int/act/udhr/eng"/>
+          <FRBRcountry value="un"/>
+        </FRBRWork>
+      </identification>
+    </meta>
+    <preface>
+      <p><docTitle>Universal Declaration of Human Rights</docTitle></p>
+    </preface>
+    <body>
+      <article eId="UDHR_Art_1">
+        <num>Art. 1</num>
+        <heading>Artikel 1</heading>
+        <paragraph eId="UDHR_Art_1_p1">
+          <content><p>Alle Menschen sind frei und gleich an Würde und Rechten geboren. Sie sind mit Vernunft und Gewissen begabt und sollen einander im Geist der Brüderlichkeit begegnen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_2">
+        <num>Art. 2</num>
+        <heading>Artikel 2</heading>
+        <paragraph eId="UDHR_Art_2_p1">
+          <content><p>Jeder hat Anspruch auf die in dieser Erklärung verkündeten Rechte und Freiheiten ohne irgendeinen Unterschied, etwa nach Rasse, Hautfarbe, Geschlecht, Sprache, Religion, politischer oder sonstiger Überzeugung, nationaler oder sozialer Herkunft, Vermögen, Geburt oder sonstigem Stand.
+Des Weiteren darf kein Unterschied gemacht werden auf Grund der politischen, rechtlichen oder internationalen Stellung des Landes oder Gebiets, dem eine Person angehört, gleichgültig ob dieses unabhängig ist, unter Treuhandschaft steht, keine Selbstregierung besitzt oder sonst in seiner Souveränität eingeschränkt ist.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_3">
+        <num>Art. 3</num>
+        <heading>Artikel 3</heading>
+        <paragraph eId="UDHR_Art_3_p1">
+          <content><p>Jeder hat das Recht auf Leben, Freiheit und Sicherheit der Person.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_4">
+        <num>Art. 4</num>
+        <heading>Artikel 4</heading>
+        <paragraph eId="UDHR_Art_4_p1">
+          <content><p>Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden; Sklaverei und Sklavenhandel sind in allen ihren Formen verboten.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_5">
+        <num>Art. 5</num>
+        <heading>Artikel 5</heading>
+        <paragraph eId="UDHR_Art_5_p1">
+          <content><p>Niemand darf der Folter oder grausamer, unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_6">
+        <num>Art. 6</num>
+        <heading>Artikel 6</heading>
+        <paragraph eId="UDHR_Art_6_p1">
+          <content><p>Jeder hat das Recht, überall als rechtsfähig anerkannt zu werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_7">
+        <num>Art. 7</num>
+        <heading>Artikel 7</heading>
+        <paragraph eId="UDHR_Art_7_p1">
+          <content><p>Alle Menschen sind vor dem Gesetz gleich und haben ohne Unterschied Anspruch auf gleichen Schutz durch das Gesetz. Alle haben Anspruch auf gleichen Schutz gegen jede Diskriminierung, die gegen diese Erklärung verstößt, und gegen jede Aufhetzung zu einer derartigen Diskriminierung.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_8">
+        <num>Art. 8</num>
+        <heading>Artikel 8</heading>
+        <paragraph eId="UDHR_Art_8_p1">
+          <content><p>Jeder hat Anspruch auf einen wirksamen Rechtsbehelf bei den zuständigen innerstaatlichen Gerichten gegen Handlungen, durch die seine ihm nach der Verfassung oder nach dem Gesetz zustehenden Grundrechte verletzt werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_9">
+        <num>Art. 9</num>
+        <heading>Artikel 9</heading>
+        <paragraph eId="UDHR_Art_9_p1">
+          <content><p>Niemand darf willkürlich festgenommen, in Haft gehalten oder des Landes verwiesen werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_10">
+        <num>Art. 10</num>
+        <heading>Artikel 10</heading>
+        <paragraph eId="UDHR_Art_10_p1">
+          <content><p>Jeder hat bei der Feststellung seiner Rechte und Pflichten sowie bei einer gegen ihn erhobenen strafrechtlichen Beschuldigung in voller Gleichheit Anspruch auf ein gerechtes und öffentliches Verfahren vor einem unabhängigen und unparteiischen Gericht.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_11">
+        <num>Art. 11</num>
+        <heading>Artikel 11</heading>
+        <paragraph eId="UDHR_Art_11_p1">
+          <content><p>Jeder, der wegen einer strafbaren Handlung beschuldigt wird, hat das Recht, als unschuldig zu gelten, solange seine Schuld nicht in einem öffentlichen Verfahren, in dem er alle für seine Verteidigung notwendigen Garantien gehabt hat, gemäß dem Gesetz nachgewiesen ist.
+Niemand darf wegen einer Handlung oder Unterlassung verurteilt werden, die zur Zeit ihrer Begehung nach innerstaatlichem oder internationalem Recht nicht strafbar war. Ebenso darf keine schwerere Strafe als die zum Zeitpunkt der Begehung der strafbaren Handlung angedrohte Strafe verhängt werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_12">
+        <num>Art. 12</num>
+        <heading>Artikel 12</heading>
+        <paragraph eId="UDHR_Art_12_p1">
+          <content><p>Niemand darf willkürlichen Eingriffen in sein Privatleben, seine Familie, seine Wohnung und seinen Schriftverkehr oder Beeinträchtigungen seiner Ehre und seines Rufes ausgesetzt werden. Jeder hat Anspruch auf rechtlichen Schutz gegen solche Eingriffe oder Beeinträchtigungen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_13">
+        <num>Art. 13</num>
+        <heading>Artikel 13</heading>
+        <paragraph eId="UDHR_Art_13_p1">
+          <content><p>Jeder hat das Recht, sich innerhalb eines Staates frei zu bewegen und seinen Aufenthaltsort frei zu wählen.
+Jeder hat das Recht, jedes Land, einschließlich seines eigenen, zu verlassen und in sein Land zurückzukehren.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_14">
+        <num>Art. 14</num>
+        <heading>Artikel 14</heading>
+        <paragraph eId="UDHR_Art_14_p1">
+          <content><p>Jeder hat das Recht, in anderen Ländern vor Verfolgung Asyl zu suchen und zu genießen.
+Dieses Recht kann nicht in Anspruch genommen werden im Falle einer Strafverfolgung, die tatsächlich auf Grund von Verbrechen nichtpolitischer Art oder auf Grund von Handlungen erfolgt, die gegen die Ziele und Grundsätze der Vereinten Nationen verstoßen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_15">
+        <num>Art. 15</num>
+        <heading>Artikel 15</heading>
+        <paragraph eId="UDHR_Art_15_p1">
+          <content><p>Jeder hat das Recht auf eine Staatsangehörigkeit.
+Niemandem darf seine Staatsangehörigkeit willkürlich entzogen noch das Recht versagt werden, seine Staatsangehörigkeit zu wechseln.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_16">
+        <num>Art. 16</num>
+        <heading>Artikel 16</heading>
+        <paragraph eId="UDHR_Art_16_p1">
+          <content><p>Heiratsfähige Frauen und Männer haben ohne Beschränkung auf Grund der Rasse, der Staatsangehörigkeit oder der Religion das Recht, zu heiraten und eine Familie zu gründen. Sie haben bei der Eheschließung, während der Ehe und bei deren Auflösung gleiche Rechte.
+Eine Ehe darf nur bei freier und uneingeschränkter Willenseinigung der künftigen Ehegatten geschlossen werden.
+Die Familie ist die natürliche Grundeinheit der Gesellschaft und hat Anspruch auf Schutz durch Gesellschaft und Staat.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_17">
+        <num>Art. 17</num>
+        <heading>Artikel 17</heading>
+        <paragraph eId="UDHR_Art_17_p1">
+          <content><p>Jeder hat das Recht, sowohl allein als auch in Gemeinschaft mit anderen Eigentum innezuhaben.
+Niemand darf willkürlich seines Eigentums beraubt werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_18">
+        <num>Art. 18</num>
+        <heading>Artikel 18</heading>
+        <paragraph eId="UDHR_Art_18_p1">
+          <content><p>Jeder hat das Recht auf Gedanken‐, Gewissens‐ und Religionsfreiheit; dieses Recht schließt die Freiheit ein, seine Religion oder Überzeugung zu wechseln, sowie die Freiheit, seine Religion oder Weltanschauung allein oder in Gemeinschaft mit anderen, öffentlich oder privat durch Lehre, Ausübung, Gottesdienst und Kulthandlungen zu bekennen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_19">
+        <num>Art. 19</num>
+        <heading>Artikel 19</heading>
+        <paragraph eId="UDHR_Art_19_p1">
+          <content><p>Jeder hat das Recht auf Meinungsfreiheit und freie Meinungsäußerung; dieses Recht schließt die Freiheit ein, Meinungen ungehindert anzuhängen sowie über Medien jeder Art und ohne Rücksicht auf Grenzen Informationen und Gedankengut zu suchen, zu empfangen und zu verbreiten.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_20">
+        <num>Art. 20</num>
+        <heading>Artikel 20</heading>
+        <paragraph eId="UDHR_Art_20_p1">
+          <content><p>Alle Menschen haben das Recht, sich friedlich zu versammeln und zu Vereinigungen zusammenzuschließen.
+Niemand darf gezwungen werden, einer Vereinigung anzugehören.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_21">
+        <num>Art. 21</num>
+        <heading>Artikel 21</heading>
+        <paragraph eId="UDHR_Art_21_p1">
+          <content><p>Jeder hat das Recht, an der Gestaltung der öffentlichen Angelegenheiten seines Landes unmittelbar oder durch frei gewählte Vertreter mitzuwirken.
+Jeder hat das Recht auf gleichen Zugang zu öffentlichen Ämtern in seinem Lande.
+Der Wille des Volkes bildet die Grundlage für die Autorität der öffentlichen Gewalt; dieser Wille muss durch regelmäßige, unverfälschte, allgemeine und gleiche Wahlen mit geheimer Stimmabgabe oder in einem gleichwertigen freien Wahlverfahren zum Ausdruck kommen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_22">
+        <num>Art. 22</num>
+        <heading>Artikel 22</heading>
+        <paragraph eId="UDHR_Art_22_p1">
+          <content><p>Jeder hat als Mitglied der Gesellschaft das Recht auf soziale Sicherheit und Anspruch darauf, durch innerstaatliche Maßnahmen und internationale Zusammenarbeit sowie unter Berücksichtigung der Organisation und der Mittel jedes Staates in den Genuss der wirtschaftlichen, sozialen und kulturellen Rechte zu gelangen, die für seine Würde und die freie Entwicklung seiner Persönlichkeit unentbehrlich sind.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_23">
+        <num>Art. 23</num>
+        <heading>Artikel 23</heading>
+        <paragraph eId="UDHR_Art_23_p1">
+          <content><p>Jeder hat das Recht auf Arbeit, auf freie Berufswahl, auf gerechte und befriedigende Arbeitsbedingungen sowie auf Schutz vor Arbeitslosigkeit.
+Jeder, ohne Unterschied, hat das Recht auf gleichen Lohn für gleiche Arbeit.
+Jeder, der arbeitet, hat das Recht auf gerechte und befriedigende Entlohnung, die ihm und seiner Familie eine der menschlichen Würde entsprechende Existenz sichert, gegebenenfalls ergänzt durch andere soziale Schutzmaßnahmen.
+Jeder hat das Recht, zum Schutz seiner Interessen Gewerkschaften zu bilden und solchen beizutreten.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_24">
+        <num>Art. 24</num>
+        <heading>Artikel 24</heading>
+        <paragraph eId="UDHR_Art_24_p1">
+          <content><p>Jeder hat das Recht auf Erholung und Freizeit und insbesondere auf eine vernünftige Begrenzung der Arbeitszeit und regelmäßigen bezahlten Urlaub.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_25">
+        <num>Art. 25</num>
+        <heading>Artikel 25</heading>
+        <paragraph eId="UDHR_Art_25_p1">
+          <content><p>Jeder hat das Recht auf einen Lebensstandard, der seine und seiner Familie Gesundheit und Wohl gewährleistet, einschließlich Nahrung, Kleidung, Wohnung, ärztlicher Versorgung und notwendiger sozialer Leistungen, sowie das Recht auf Sicherheit im Falle von Arbeitslosigkeit, Krankheit, Invalidität oder Verwitwung, im Alter sowie bei anderweitigem Verlust seiner Unterhaltsmittel durch unverschuldete Umstände.
+Mütter und Kinder haben Anspruch auf besondere Fürsorge und Unterstützung. Alle Kinder, eheliche wie außereheliche, genießen den gleichen sozialen Schutz.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_26">
+        <num>Art. 26</num>
+        <heading>Artikel 26</heading>
+        <paragraph eId="UDHR_Art_26_p1">
+          <content><p>Jeder hat das Recht auf Bildung. Die Bildung ist unentgeltlich, zum mindesten der Grundschulunterricht und die grundlegende Bildung. Der Grundschulunterricht ist obligatorisch. Fach‐ und Berufsschulunterricht müssen allgemein verfügbar gemacht werden und der Hochschulunterricht muss allen gleichermaßen entsprechend ihren Fähigkeiten offenstehen.
+Die Bildung muss auf die volle Entfaltung der menschlichen Persönlichkeit und auf die Stärkung der Achtung vor den Menschenrechten und Grundfreiheiten gerichtet sein. Sie muss zu Verständnis, Toleranz und Freundschaft zwischen allen Nationen und allen rassischen oder religiösen Gruppen beitragen und der Tätigkeit der Vereinten Nationen für die Wahrung des Friedens förderlich sein.
+Die Eltern haben ein vorrangiges Recht, die Art der Bildung zu wählen, die ihren Kindern zuteilwerden soll.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_27">
+        <num>Art. 27</num>
+        <heading>Artikel 27</heading>
+        <paragraph eId="UDHR_Art_27_p1">
+          <content><p>Jeder hat das Recht, am kulturellen Leben der Gemeinschaft frei teilzunehmen, sich an den Künsten zu erfreuen und am wissenschaftlichen Fortschritt und dessen Errungenschaften teilzuhaben.
+Jeder hat das Recht auf Schutz der geistigen und materiellen Interessen, die ihm als Urheber von Werken der Wissenschaft, Literatur oder Kunst erwachsen.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_28">
+        <num>Art. 28</num>
+        <heading>Artikel 28</heading>
+        <paragraph eId="UDHR_Art_28_p1">
+          <content><p>Jeder hat Anspruch auf eine soziale und internationale Ordnung, in der die in dieser Erklärung verkündeten Rechte und Freiheiten voll verwirklicht werden können.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_29">
+        <num>Art. 29</num>
+        <heading>Artikel 29</heading>
+        <paragraph eId="UDHR_Art_29_p1">
+          <content><p>Jeder hat Pflichten gegenüber der Gemeinschaft, in der allein die freie und volle Entfaltung seiner Persönlichkeit möglich ist.
+Jeder ist bei der Ausübung seiner Rechte und Freiheiten nur den Beschränkungen unterworfen, die das Gesetz ausschließlich zu dem Zweck vorsieht, die Anerkennung und Achtung der Rechte und Freiheiten anderer zu sichern und den gerechten Anforderungen der Moral, der öffentlichen Ordnung und des allgemeinen Wohles in einer demokratischen Gesellschaft zu genügen.
+Diese Rechte und Freiheiten dürfen in keinem Fall im Widerspruch zu den Zielen und Grundsätzen der Vereinten Nationen ausgeübt werden.</p></content>
+        </paragraph>
+      </article>
+      <article eId="UDHR_Art_30">
+        <num>Art. 30</num>
+        <heading>Artikel 30</heading>
+        <paragraph eId="UDHR_Art_30_p1">
+          <content><p>Keine Bestimmung dieser Erklärung darf dahin ausgelegt werden, dass sie für einen Staat, eine Gruppe oder eine Person irgendein Recht begründet, eine Tätigkeit auszuüben oder eine Handlung zu begehen, welche die Beseitigung der in dieser Erklärung verkündeten Rechte und Freiheiten zum Ziel hat.</p></content>
+        </paragraph>
+      </article>
+    </body>
+  </act>
+</akomaNtoso>

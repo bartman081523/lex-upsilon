@@ -1,0 +1,96 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bundesregierung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Bundesregierung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 62 GG" : "[Auszug] Die Bundesregierung besteht aus dem Bundeskanzler und aus den Bundesministern.";
+    law "Art. 63 GG" : "[Auszug] (1) Der Bundeskanzler wird auf Vorschlag des Bundespräsidenten vom Bundestage ohne Aussprache gewählt. …";
+    law "Art. 64 GG" : "[Auszug] (1) Die Bundesminister werden auf Vorschlag des Bundeskanzlers vom Bundespräsidenten ernannt und entlassen. …";
+    law "Art. 65 GG" : "[Auszug] Der Bundeskanzler bestimmt die Richtlinien der Politik und trägt dafür die Verantwortung. Innerhalb dieser Richtlinien leitet jeder Bundesminister seinen Geschäftsbereich selbständig und …";
+    law "Art. 66 GG" : "[Auszug] Der Bundeskanzler und die Bundesminister dürfen kein anderes besoldetes Amt, kein Gewerbe und keinen Beruf ausüben und weder der Leitung noch ohne Zustimmung des Bundestages dem …";
+    law "Art. 67 GG" : "[Auszug] (1) Der Bundestag kann dem Bundeskanzler das Mißtrauen nur dadurch aussprechen, daß er mit der Mehrheit seiner Mitglieder einen Nachfolger wählt und den Bundespräsidenten ersucht, …";
+    law "Art. 68 GG" : "[Auszug] (1) Findet ein Antrag des Bundeskanzlers, ihm das Vertrauen auszusprechen, nicht die Zustimmung der Mehrheit der Mitglieder des Bundestages, …";
+    law "Art. 61 GG" : "[Auszug] (1) Der Bundestag oder der Bundesrat können den Bundespräsidenten wegen vorsätzlicher Verletzung des Grundgesetzes oder eines anderen Bundesgesetzes vor dem Bundesverfassungsgericht …";
+
+    ::normanker() : Bool ↦ {
+        // Bundesregierung: Kanzlerwahl, Ressortprinzip, Vertrauensfrage (Art. 62-69 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_62", "GG_Art_63", "GG_Art_64", "GG_Art_65", "GG_Art_66", "GG_Art_67", "GG_Art_68", "GG_Art_61"];
+        return true;
+    }
+
+    ::kanzlerwahl() : Bool stage 0 ↦ {
+        // Der Kanzler ist mit der erforderlichen Mehrheit gewaehlt (GG_Art_63)
+        ⊢ ℧.evidence.kanzler_mit_mehrheit_gewaehlt else ⊥(KANZLERWAHL_UNGUELTIG, "Art. 63 GG: Wahl ohne Mehrheit der Mitglieder des Bundestages");
+        ℧.trace.kanzlerwahl ⇾ true;
+        return true;
+    }
+
+    ::ministerernennung() : Bool stage 1 ↦ {
+        // Minister sind auf Vorschlag des Kanzlers ernannt (GG_Art_64)
+        ⊢ ℧.evidence.minister_auf_vorschlag_ernannt else ⊥(ERNENNUNG_FORMFEHLERHAFT, "Art. 64 Abs. 1 GG: Ernennung nur auf Vorschlag des Bundeskanzlers");
+        ℧.trace.ministerernennung ⇾ true;
+        return true;
+    }
+
+    ::ressortprinzip() : Bool stage 2 ↦ {
+        // Ressortgrenzen sind eingehalten oder Richtlinienentscheidung liegt vor (GG_Art_65)
+        ⊢ ℧.evidence.ressortgrenzen_eingehalten else ⊥(RESSORTPRINZIP_VERLETZT, "Art. 65 S. 2 GG: Ressortfuehrung in eigener Verantwortung, Richtlinien im Streitfall");
+        ℧.trace.ressortprinzip ⇾ true;
+        return true;
+    }
+
+    ::vertrauensfrage() : Bool stage 3 ↦ {
+        // Bei Vertrauensfrage ist das Verfahren nach Art. 68 GG gewahrt (GG_Art_68)
+        ⊢ ℧.evidence.vertrauensfrage_verfahren_gewahrt else ⊥(VERTRAUENSFRAGE_VERFAHRENSFEHLER, "Art. 68 GG: Antrag, Frist, Aufloesungsentscheidung");
+        ℧.trace.vertrauensfrage ⇾ true;
+        return true;
+    }
+
+    ::ministeranklage() : Bool stage 4 ↦ {
+        // Bei Amtsenthebung ist der Weg nach Art. 61 GG beschritten (GG_Art_61)
+        ⊢ ℧.evidence.ministeranklage_weg_beschritten else ⊥(AMTSENTHEBUNG_OHNE_VERFAHREN, "Art. 61 GG: Anklage vor dem BVerfG, nicht durch einfachen Beschluss");
+        ℧.trace.ministeranklage ⇾ true;
+        return true;
+    }
+
+    ::kanzler_vertrag_mit_partei() : Bool stage 5 ↦ {
+        // Bei Vertrauensfrage und Aufloesung ist die Frist gewahrt (GG_Art_67)
+        ⊢ ℧.evidence.frist_gewahrt else ⊥(FRIST_NICHT_GEWAHRT, "Art. 67 GG: Misstrauensvotum mit Nachfolgerwahl, Frist von 48 Stunden");
+        ℧.trace.kanzler_vertrag_mit_partei ⇾ true;
+        return true;
+    }
+
+    ::minister_ausschluss() : Bool stage 6 ↦ {
+        // Die Mitgliedschaft in einer anderen besoldeten Stelle ist ausgeschlossen (GG_Art_66)
+        ⊢ ℧.evidence.keine_andere_besoldete_stelle else ⊥(NEBENTAETIGKEIT_UNZULAESSIG, "Art. 66 GG: weder andere besoldete Stelle noch gewerbliche Taetigkeit ohne Zustimmung");
+        ℧.trace.minister_ausschluss ⇾ true;
+        return true;
+    }
+
+    ::kanzlerstellung() : Bool stage 7 ↦ {
+        // Die Richtlinienkompetenz des Kanzlers ist gewahrt (GG_Art_62)
+        ⊢ ℧.evidence.richtlinienkompetenz_gewahrt else ⊥(RICHTLINIENKOMPETENZ_VERLETZT, "Art. 62 GG: Bundesregierung aus Kanzler und Ministern");
+        ℧.trace.kanzlerstellung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        kanzlerwahl,
+        ministerernennung,
+        ressortprinzip,
+        vertrauensfrage,
+        ministeranklage,
+        kanzler_vertrag_mit_partei,
+        minister_ausschluss,
+        kanzlerstellung
+    }
+}

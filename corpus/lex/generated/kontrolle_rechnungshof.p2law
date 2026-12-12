@@ -1,0 +1,68 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "kontrolle_rechnungshof", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ KontrolleRechnungshof @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 114 GG" : "[Auszug] (1) Der Bundesminister der Finanzen hat dem Bundestage und dem Bundesrate über alle Einnahmen und Ausgaben sowie über das Vermögen und die Schulden im Laufe des nächsten Rechnungsjahres zur …";
+    law "Art. 88 GG" : "[Auszug] Der Bund errichtet eine Währungs- und Notenbank als Bundesbank. Ihre Aufgaben und Befugnisse können im Rahmen der Europäischen Union der Europäischen Zentralbank übertragen werden, …";
+    law "Art. 20 GG" : "[Auszug] (1) Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat. (2) Alle Staatsgewalt geht vom Volke aus. …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Externe Kontrolle: Rechnungspruefung und Notenbank
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_114", "GG_Art_88", "GG_Art_20", "GG_Art_19"];
+        return true;
+    }
+
+    ::pruefungsumfang() : Bool stage 0 ↦ {
+        // Die Pruefung erfasst die Haushalts- und Wirtschaftsfuehrung (GG_Art_114)
+        ⊢ ℧.evidence.haushaltsfuehrung_erfasst else ⊥(PRUEFUNGSUMFANG_FEHLT, "Art. 114 Abs. 2 GG: Gegenstand der Pruefung nicht bestimmt");
+        ℧.trace.pruefungsumfang ⇾ true;
+        return true;
+    }
+
+    ::unabhaengigkeit() : Bool stage 1 ↦ {
+        // Die Pruefungsinstanz ist unabhaengig (GG_Art_114)
+        ⊢ ℧.evidence.pruefungsinstanz_unabhaengig else ⊥(KONTROLLE_NICHT_UNABHAENGIG, "Art. 114 Abs. 1 GG: Unabhaengigkeit der Pruefungsinstanz fehlt");
+        ℧.trace.unabhaengigkeit ⇾ true;
+        return true;
+    }
+
+    ::berichtspflicht() : Bool stage 2 ↦ {
+        // Der Bericht ist an Parlament und Regierung erstattet (GG_Art_114)
+        ⊢ ℧.evidence.bericht_erstattet else ⊥(BERICHT_FEHLT, "Art. 114 Abs. 2 GG: jaehrlicher Bericht nicht erstattet");
+        ℧.trace.berichtspflicht ⇾ true;
+        return true;
+    }
+
+    ::notenbank_unabhaengigkeit() : Bool stage 3 ↦ {
+        // Die Notenbank ist von Weisungen unabhaengig (GG_Art_88)
+        ⊢ ℧.evidence.notenbank_weisungsfrei else ⊥(NOTENBANK_NICHT_UNABHAENGIG, "Art. 88 S. 2 GG: Weisungsabhaengigkeit der Bundesbank");
+        ℧.trace.notenbank_unabhaengigkeit ⇾ true;
+        return true;
+    }
+
+    ::rechtsschutz() : Bool stage 4 ↦ {
+        // Gegen Kontrollversagen ist Rechtsschutz eroeffnet (GG_Art_19)
+        ⊢ ℧.evidence.rechtsschutz_gegen_kontrolle else ⊥(KEIN_RECHTSSCHUTZ, "Art. 19 Abs. 4 GG: Rechtsweg gegen Kontrollversagen verschlossen");
+        ℧.trace.rechtsschutz ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        pruefungsumfang,
+        unabhaengigkeit,
+        berichtspflicht,
+        notenbank_unabhaengigkeit,
+        rechtsschutz
+    }
+}

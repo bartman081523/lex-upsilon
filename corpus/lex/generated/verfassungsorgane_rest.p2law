@@ -1,0 +1,60 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "verfassungsorgane_rest", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ VerfassungsorganeRest @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 22 GG" : "[Auszug] (1) Die Hauptstadt der Bundesrepublik Deutschland ist Berlin. Die Repräsentation des Gesamtstaates in der Hauptstadt ist Aufgabe des Bundes. Das Nähere wird durch Bundesgesetz geregelt. …";
+    law "Art. 27 GG" : "[Auszug] Alle deutschen Kauffahrteischiffe bilden eine einheitliche Handelsflotte.";
+    law "Art. 36 GG" : "[Auszug] (1) Bei den obersten Bundesbehörden sind Beamte aus allen Ländern in angemessenem Verhältnis zu verwenden. …";
+    law "Art. 57 GG" : "[Auszug] Die Befugnisse des Bundespräsidenten werden im Falle seiner Verhinderung oder bei vorzeitiger Erledigung des Amtes durch den Präsidenten des Bundesrates wahrgenommen.";
+
+    ::normanker() : Bool ↦ {
+        // Symbole, Handelsflotte, Behoerdenpersonal, Stellvertretung (Art. 22, 27, 36, 57 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_22", "GG_Art_27", "GG_Art_36", "GG_Art_57"];
+        return true;
+    }
+
+    ::bundeshauptstadt() : Bool stage 0 ↦ {
+        // Die Hauptstadtfestlegung ist durch Bundesgesetz erfolgt und die Laenderbeteiligung beachtet (GG_Art_22)
+        ⊢ ℧.evidence.hauptstadt_durch_bundesgesetz else ⊥(HAUPTSTADT_OHNE_GESETZ, "Art. 22 Abs. 1 GG: Hauptstadt Berlin; Festlegung durch Bundesgesetz mit Laenderbeteiligung");
+        ℧.trace.bundeshauptstadt ⇾ true;
+        return true;
+    }
+
+    ::handelsflotte() : Bool stage 1 ↦ {
+        // Bei Handelsflotte ist die Zugehoerigkeit und der Flaggenwechsel geregelt (GG_Art_27)
+        ⊢ ℧.evidence.handelsflotte_geregelt else ⊥(HANDELSFLOTTE_UNGEREGELT, "Art. 27 GG: alle deutschen Kauffahrteischiffe bilden eine einheitliche Handelsflotte");
+        ℧.trace.handelsflotte ⇾ true;
+        return true;
+    }
+
+    ::behoerdenpersonal() : Bool stage 2 ↦ {
+        // Bei Personal der Bundesbehoerden ist die Laenderverteilung beachtet (GG_Art_36)
+        ⊢ ℧.evidence.personal_laenderverteilung_beachtet else ⊥(PERSONALVERTEILUNG_VERLETZT, "Art. 36 Abs. 1 GG: Personal der Bundesbehoerden aus allen Laendern, angemessen verteilt");
+        ℧.trace.behoerdenpersonal ⇾ true;
+        return true;
+    }
+
+    ::stellvertretung_vertretung() : Bool stage 3 ↦ {
+        // Die Vertretung des Bundesprassidenten ist durch den Bundesratsprassidenten geregelt (GG_Art_57)
+        ⊢ ℧.evidence.vertretung_durch_bundesratsprassidenten else ⊥(VERTRETUNG_UNGEKLAERT, "Art. 57 GG: Vertretung durch den Praesidenten des Bundesrates");
+        ℧.trace.stellvertretung_vertretung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        bundeshauptstadt,
+        handelsflotte,
+        behoerdenpersonal,
+        stellvertretung_vertretung
+    }
+}

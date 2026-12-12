@@ -1,0 +1,97 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bundesverwaltung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Bundesverwaltung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 86 GG" : "[Auszug] Führt der Bund die Gesetze durch bundeseigene Verwaltung oder durch bundesunmittelbare Körperschaften oder Anstalten des öffentlichen Rechtes aus, so erläßt die Bundesregierung, …";
+    law "Art. 87 GG" : "[Auszug] (1) In bundeseigener Verwaltung mit eigenem Verwaltungsunterbau werden geführt der Auswärtige Dienst, …";
+    law "Art. 87a GG" : "[Auszug] (1) Der Bund stellt Streitkräfte zur Verteidigung auf. Ihre zahlenmäßige Stärke und die Grundzüge ihrer Organisation müssen sich aus dem Haushaltsplan ergeben. …";
+    law "Art. 87d GG" : "[Auszug] (1) Die Luftverkehrsverwaltung wird in Bundesverwaltung geführt. Aufgaben der Flugsicherung können auch durch ausländische Flugsicherungsorganisationen wahrgenommen werden, …";
+    law "Art. 88 GG" : "[Auszug] Der Bund errichtet eine Währungs- und Notenbank als Bundesbank. Ihre Aufgaben und Befugnisse können im Rahmen der Europäischen Union der Europäischen Zentralbank übertragen werden, …";
+    law "Art. 89 GG" : "[Auszug] (1) Der Bund ist Eigentümer der bisherigen Reichswasserstraßen. (2) Der Bund verwaltet die Bundeswasserstraßen durch eigene Behörden. …";
+    law "Art. 87f GG" : "[Auszug] (1) Nach Maßgabe eines Bundesgesetzes, das der Zustimmung des Bundesrates bedarf, gewährleistet der Bund im Bereich des Postwesens und der Telekommunikation flächendeckend angemessene und …";
+    law "Art. 90 GG" : "[Auszug] (1) Der Bund bleibt Eigentümer der Bundesautobahnen und sonstigen Bundesstraßen des Fernverkehrs. Das Eigentum ist unveräußerlich. …";
+    law "Art. 83 GG" : "[Auszug] Die Länder führen die Bundesgesetze als eigene Angelegenheit aus, soweit dieses Grundgesetz nichts anderes bestimmt oder zuläßt.";
+
+    ::normanker() : Bool ↦ {
+        // Bundesverwaltung: Behoerdenaufbau, Bundeswehr, Luftverkehr, Bahn (Art. 86-89 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_86", "GG_Art_87", "GG_Art_87a", "GG_Art_87d", "GG_Art_88", "GG_Art_89", "GG_Art_87f", "GG_Art_90", "GG_Art_83"];
+        return true;
+    }
+
+    ::behoerdenaufbau() : Bool stage 0 ↦ {
+        // Der Behoerdenaufbau folgt der kompetenziellen Zuweisung (GG_Art_86)
+        ⊢ ℧.evidence.behoerdenaufbau_kompetenzkonform else ⊥(BEHOERDENAUFBAU_KOMPETENZWIDRIG, "Art. 86 GG: Bundesregierung fuehrt, soweit nichts anderes bestimmt ist, eigene Verwaltung");
+        ℧.trace.behoerdenaufbau ⇾ true;
+        return true;
+    }
+
+    ::bundesunmittelbare_verwaltung() : Bool stage 1 ↦ {
+        // Bei bundesunmittelbarer Verwaltung ist die gesetzliche Errichtung gedeckt (GG_Art_87)
+        ⊢ ℧.evidence.bundesverwaltung_gesetzlich_errichtet else ⊥(BUNDESVERWALTUNG_OHNE_GRUNDLAGE, "Art. 87 Abs. 1/3 GG: Errichtung durch Bundesgesetz, Ausnahmen abschliessend");
+        ℧.trace.bundesunmittelbare_verwaltung ⇾ true;
+        return true;
+    }
+
+    ::streitkraefte() : Bool stage 2 ↦ {
+        // Die Streitkraefte sind gesetzlich und im Haushalt begrenzt (GG_Art_87a)
+        ⊢ ℧.evidence.streitkraefte_gesetzlich_begrenzt else ⊥(STREITKRAEFTE_OHNE_GRUNDLAGE, "Art. 87a GG: Aufstellung nur zur Verteidigung, zahlenmaessig begrenzt, Haushaltsplan");
+        ℧.trace.streitkraefte ⇾ true;
+        return true;
+    }
+
+    ::sozialversicherungstraeger() : Bool stage 3 ↦ {
+        // Bei bundesunmittelbaren Sozialversicherungstraegern ist die Rechtsaufsicht beachtet (GG_Art_87)
+        ⊢ ℧.evidence.rechtsaufsicht_beachtet else ⊥(SOZIALVERSICHERUNG_UNTER_FEHLENDER_AUFSICHT, "Art. 87 Abs. 2 GG: bundesunmittelbare Traeger unterliegen der Rechtsaufsicht");
+        ℧.trace.sozialversicherungstraeger ⇾ true;
+        return true;
+    }
+
+    ::notenbank_weisungsfreiheit() : Bool stage 4 ↦ {
+        // Die Notenbank ist weisungsfrei und ihre Aufgabe bestimmt (GG_Art_88)
+        ⊢ ℧.evidence.notenbank_weisungsfrei else ⊥(NOTENBANK_NICHT_WEISUNGSFREI, "Art. 88 GG: Bundesbank als Waehrungs- und Notenbank, Unabhaengigkeit gesetzlich ausgestaltet");
+        ℧.trace.notenbank_weisungsfreiheit ⇾ true;
+        return true;
+    }
+
+    ::telekommunikationsinfrastruktur() : Bool stage 5 ↦ {
+        // Bei Telekommunikationsinfrastruktur ist die Bundesverwaltung oder Uebertragung beachtet (GG_Art_87f)
+        ⊢ ℧.evidence.telekommunikation_verwaltung_beachtet else ⊥(TELEKOMMUNIKATION_UNZUSTAENDIG, "Art. 87f GG: Bundesverwaltung fuer Telekommunikationsdienste, Privatisierung mit Regulierung");
+        ℧.trace.telekommunikationsinfrastruktur ⇾ true;
+        return true;
+    }
+
+    ::autobahnen() : Bool stage 6 ↦ {
+        // Bei Bundesautobahnen ist die Auftragsverwaltung oder Bundesverwaltung bestimmt (GG_Art_90)
+        ⊢ ℧.evidence.autobahnverwaltung_bestimmt else ⊥(AUTOBAHNWERWALTUNG_UNBESTIMMT, "Art. 90 GG: Bundesautobahnen in Bundesverwaltung oder Auftragsverwaltung der Laender");
+        ℧.trace.autobahnen ⇾ true;
+        return true;
+    }
+
+    ::ausfuehrung_durch_laender() : Bool stage 7 ↦ {
+        // Die Ausfuehrung der Bundesgesetze erfolgt durch die Laender, soweit nichts anderes bestimmt (GG_Art_83)
+        ⊢ ℧.evidence.ausfuehrung_durch_laender else ⊥(AUSFUEHRUNG_OHNE_KOMPETENZ, "Art. 83 GG: Ausfuehrung der Bundesgesetze durch die Laender als Regel");
+        ℧.trace.ausfuehrung_durch_laender ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        behoerdenaufbau,
+        bundesunmittelbare_verwaltung,
+        streitkraefte,
+        sozialversicherungstraeger,
+        notenbank_weisungsfreiheit,
+        telekommunikationsinfrastruktur,
+        autobahnen,
+        ausfuehrung_durch_laender
+    }
+}

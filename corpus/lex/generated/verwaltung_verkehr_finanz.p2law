@@ -1,0 +1,89 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "verwaltung_verkehr_finanz", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ VerwaltungVerkehrFinanz @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 87b GG" : "[Auszug] (1) Die Bundeswehrverwaltung wird in bundeseigener Verwaltung mit eigenem Verwaltungsunterbau geführt. …";
+    law "Art. 87c GG" : "[Auszug] Gesetze, die auf Grund des Artikels 73 Abs. 1 Nr. 14 ergehen, können mit Zustimmung des Bundesrates bestimmen, daß sie von den Ländern im Auftrage des Bundes ausgeführt werden.";
+    law "Art. 87e GG" : "[Auszug] (1) Die Eisenbahnverkehrsverwaltung für Eisenbahnen des Bundes wird in bundeseigener Verwaltung geführt. …";
+    law "Art. 87f GG" : "[Auszug] (1) Nach Maßgabe eines Bundesgesetzes, das der Zustimmung des Bundesrates bedarf, gewährleistet der Bund im Bereich des Postwesens und der Telekommunikation flächendeckend angemessene und …";
+    law "Art. 90 GG" : "[Auszug] (1) Der Bund bleibt Eigentümer der Bundesautobahnen und sonstigen Bundesstraßen des Fernverkehrs. Das Eigentum ist unveräußerlich. …";
+    law "Art. 91 GG" : "[Auszug] (1) Zur Abwehr einer drohenden Gefahr für den Bestand oder die freiheitliche demokratische Grundordnung des Bundes oder eines Landes kann ein Land Polizeikräfte anderer Länder sowie Kräfte …";
+    law "Art. 87d GG" : "[Auszug] (1) Die Luftverkehrsverwaltung wird in Bundesverwaltung geführt. Aufgaben der Flugsicherung können auch durch ausländische Flugsicherungsorganisationen wahrgenommen werden, …";
+    law "Art. 89 GG" : "[Auszug] (1) Der Bund ist Eigentümer der bisherigen Reichswasserstraßen. (2) Der Bund verwaltet die Bundeswasserstraßen durch eigene Behörden. …";
+    law "Art. 28 GG" : "[Auszug] (1) Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen. …";
+
+    ::normanker() : Bool ↦ {
+        // Verkehrs- und Finanzverwaltung des Bundes (Art. 87b, 87c, 87e, 87f, 90, 91 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_87b", "GG_Art_87c", "GG_Art_87e", "GG_Art_87f", "GG_Art_90", "GG_Art_91", "GG_Art_87d", "GG_Art_89", "GG_Art_28"];
+        return true;
+    }
+
+    ::bundeswehrverwaltung() : Bool stage 0 ↦ {
+        // Die Bundeswehrverwaltung ist getrennt von der Kommandostruktur gefuehrt (GG_Art_87b)
+        ⊢ ℧.evidence.bundeswehrverwaltung_getrennt else ⊥(ZIVILE_VERWALTUNG_DURCHBROCHEN, "Art. 87b Abs. 1 GG: eigene Bundesverwaltung fuer Personal und Beschaffung");
+        ℧.trace.bundeswehrverwaltung ⇾ true;
+        return true;
+    }
+
+    ::kerntechnik() : Bool stage 1 ↦ {
+        // Bei kerntechnischer Anlage ist die Bundesaufsicht beachtet (GG_Art_87c)
+        ⊢ ℧.evidence.bundesaufsicht_kerntechnik else ⊥(KERNTEICHNISCHE_AUFSICHT_FEHLT, "Art. 87c GG: Bundesgesetze ueber Kernenergie im Auftrag der Laender");
+        ℧.trace.kerntechnik ⇾ true;
+        return true;
+    }
+
+    ::luftverkehr() : Bool stage 2 ↦ {
+        // Bei Luftverkehrsverwaltung ist die Zustaendigkeit des Bundes beachtet (GG_Art_87d)
+        ⊢ ℧.evidence.luftverkehr_bundeszustaendig else ⊥(LUFTVERKEHR_UNZUSTAENDIG, "Art. 87d GG: Luftverkehrsverwaltung in bundeseigener Verwaltung, Private moeglich");
+        ℧.trace.luftverkehr ⇾ true;
+        return true;
+    }
+
+    ::bahnverkehr() : Bool stage 3 ↦ {
+        // Bei Eisenbahnverkehr ist die bundeseigene Verwaltung oder Uebertragung beachtet (GG_Art_87e)
+        ⊢ ℧.evidence.bahnverwaltung_beachtet else ⊥(BAHNVERWALTUNG_OHNE_GRUNDLAGE, "Art. 87e GG: Eisenbahnverkehrsverwaltung, Privatisierung mit Bundesaufsicht");
+        ℧.trace.bahnverkehr ⇾ true;
+        return true;
+    }
+
+    ::bundeswasserstrassen() : Bool stage 4 ↦ {
+        // Die Wasserstrassen sind in Bundesverwaltung oder die Auftragsverwaltung begruendet (GG_Art_89)
+        ⊢ ℧.evidence.wasserstrassen_bundesverwaltung else ⊥(WASSERSTRASSEN_UNZUSTAENDIG, "Art. 89 GG: Verwaltung der Bundeswasserstrassen");
+        ℧.trace.bundeswasserstrassen ⇾ true;
+        return true;
+    }
+
+    ::selbstverwaltungsgarantie() : Bool stage 5 ↦ {
+        // Bei Eingriffen in kommunale Aufgaben ist die Selbstverwaltungsgarantie beachtet (GG_Art_28)
+        ⊢ ℧.evidence.selbstverwaltungsgarantie_beachtet else ⊥(SELBSTVERWALTUNG_BEEINTRAECHTIGT, "Art. 28 Abs. 2 GG: Aufgaben der oertlichen Gemeinschaft sind abwaegungspflichtig");
+        ℧.trace.selbstverwaltungsgarantie ⇾ true;
+        return true;
+    }
+
+    ::katastrophenfall_verwaltung() : Bool stage 6 ↦ {
+        // Bei Verteidigungs- und Katastrophenfall ist die Verwaltungszustaendigkeit beachtet (GG_Art_91)
+        ⊢ ℧.evidence.katastrophenfall_zustaendigkeit_beachtet else ⊥(ZUSTAENDIGKEIT_KATASTROPHENFALL_UNKLAR, "Art. 91 GG: Bundeswehr und Kraefte bei Naturkatastrophe und schwerem Unglueckfall");
+        ℧.trace.katastrophenfall_verwaltung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        bundeswehrverwaltung,
+        kerntechnik,
+        luftverkehr,
+        bahnverkehr,
+        bundeswasserstrassen,
+        selbstverwaltungsgarantie,
+        katastrophenfall_verwaltung
+    }
+}

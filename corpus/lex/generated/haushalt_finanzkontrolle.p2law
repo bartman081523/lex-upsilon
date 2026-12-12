@@ -1,0 +1,69 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "haushalt_finanzkontrolle", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ HaushaltFinanzkontrolle @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 109 GG" : "[Auszug] (1) Bund und Länder sind in ihrer Haushaltswirtschaft selbständig und voneinander unabhängig. (2) Bund und Länder erfüllen gemeinsam die Verpflichtungen der Bundesrepublik Deutschland aus …";
+    law "Art. 110 GG" : "[Auszug] (1) Alle Einnahmen und Ausgaben des Bundes sind in den Haushaltsplan einzustellen; bei Bundesbetrieben und bei Sondervermögen brauchen nur die Zuführungen oder die Ablieferungen eingestellt …";
+    law "Art. 112 GG" : "[Auszug] Überplanmäßige und außerplanmäßige Ausgaben bedürfen der Zustimmung des Bundesministers der Finanzen. …";
+    law "Art. 114 GG" : "[Auszug] (1) Der Bundesminister der Finanzen hat dem Bundestage und dem Bundesrate über alle Einnahmen und Ausgaben sowie über das Vermögen und die Schulden im Laufe des nächsten Rechnungsjahres zur …";
+    law "Art. 115 GG" : "[Auszug] (1) Die Aufnahme von Krediten sowie die Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen, die zu Ausgaben in künftigen Rechnungsjahren führen können, …";
+
+    ::normanker() : Bool ↦ {
+        // Haushalt und Finanzkontrolle (Art. 109, 110, 112, 114, 115 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_109", "GG_Art_110", "GG_Art_112", "GG_Art_114", "GG_Art_115"];
+        return true;
+    }
+
+    ::haushaltsplan() : Bool stage 0 ↦ {
+        // Ausgaben stuetzen sich auf den Haushaltsplan oder eine Bewilligung (GG_Art_110)
+        ⊢ ℧.evidence.haushaltsplan_deckt_ausgabe else ⊥(AUSGABE_OHNE_HAUSHALTSGRUNDLAGE, "Art. 110 Abs. 2 GG: Ausgaben nur aufgrund des Haushaltsplanes oder einer Bewilligung");
+        ℧.trace.haushaltsplan ⇾ true;
+        return true;
+    }
+
+    ::notbewilligung() : Bool stage 1 ↦ {
+        // Bei ueberplanmaessiger Ausgabe ist die Notbewilligung beachtet (GG_Art_112)
+        ⊢ ℧.evidence.notbewilligung_beachtet else ⊥(UEBERPLANMAESSIGE_AUSGABE, "Art. 112 GG: Zustimmung des Finanzministers, Unterrichtung des Bundestages");
+        ℧.trace.notbewilligung ⇾ true;
+        return true;
+    }
+
+    ::kreditgrenze() : Bool stage 2 ↦ {
+        // Bei Kreditaufnahme ist die Grenze und Ausnahme beachtet (GG_Art_115)
+        ⊢ ℧.evidence.kreditgrenze_beachtet else ⊥(KREDITGRENZE_UEBERSCHRITTEN, "Art. 115 Abs. 1 GG: Einnahmen aus Krediten begrenzt, Ausnahme nur bei Stoerung des gesamtwirtschaftlichen Gleichgewichts");
+        ℧.trace.kreditgrenze ⇾ true;
+        return true;
+    }
+
+    ::rechnungspruefung() : Bool stage 3 ↦ {
+        // Der Rechnungshof hat die Rechnung geprueft (GG_Art_114)
+        ⊢ ℧.evidence.rechnungspruefung_erfolgt else ⊥(RECHNUNGSPRUEFUNG_UNTERLASSEN, "Art. 114 Abs. 1 GG: Pruefung der Rechnung und Wirtschaftlichkeit");
+        ℧.trace.rechnungspruefung ⇾ true;
+        return true;
+    }
+
+    ::entlastung() : Bool stage 4 ↦ {
+        // Die Entlastung ist auf gepruefter Grundlage beschlossen (GG_Art_114)
+        ⊢ ℧.evidence.entlastung_auf_gepruefter_grundlage else ⊥(ENTLASTUNG_OHNE_PRUEFUNG, "Art. 114 Abs. 1 GG: Entlastung durch Bundestag und Bundesrat auf Grund des Berichts");
+        ℧.trace.entlastung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        haushaltsplan,
+        notbewilligung,
+        kreditgrenze,
+        rechnungspruefung,
+        entlastung
+    }
+}

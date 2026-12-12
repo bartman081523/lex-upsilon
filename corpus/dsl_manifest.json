@@ -1,0 +1,791 @@
+{
+  "generated_at_utc": "2026-12-10T00:50:59.460291+00:00",
+  "upstream_dsl_files": {
+    "catala_us_tax_132": {
+      "dsl": "catala",
+      "repo": "CatalaLang/catala-examples",
+      "url": "https://raw.githubusercontent.com/CatalaLang/catala-examples/master/us_tax_code/section_132.catala_en",
+      "path": "dsl_raw/catala/section_132.catala_en",
+      "bytes": 4275,
+      "sha256": "7ddc97b09f3f2b7f9604507cfcb62f9110f7ff817d4dc01c5b23428de3476984",
+      "domain": "Statutory employee fringe benefits (US IRC §132)"
+    },
+    "catala_us_tax_121": {
+      "dsl": "catala",
+      "repo": "CatalaLang/catala-examples",
+      "url": "https://raw.githubusercontent.com/CatalaLang/catala-examples/master/us_tax_code/section_121.catala_en",
+      "path": "dsl_raw/catala/section_121.catala_en",
+      "bytes": 17549,
+      "sha256": "e08b8b20a6118f410196865d02626c93484b2d117f37ed7d18f915495f4f51a3",
+      "domain": "Statutory exclusion of gain from principal residence (US IRC §121)"
+    },
+    "catala_nsw_art_union": {
+      "dsl": "catala",
+      "repo": "CatalaLang/catala-examples",
+      "url": "https://raw.githubusercontent.com/CatalaLang/catala-examples/master/NSW_community_gaming/nsw_art_union.catala_en",
+      "path": "dsl_raw/catala/nsw_art_union.catala_en",
+      "bytes": 2471,
+      "sha256": "f27522b2692730d7516aaf2250ec234db32cd8f1e121e4849e1cec9600ca0ad8",
+      "domain": "NSW Community Gaming Act regulation"
+    },
+    "catala_fr_alloc_L": {
+      "dsl": "catala",
+      "repo": "CatalaLang/catala-examples",
+      "url": "https://raw.githubusercontent.com/CatalaLang/catala-examples/master/allocations_familiales/securite_sociale_L.catala_fr",
+      "path": "dsl_raw/catala/securite_sociale_L.catala_fr",
+      "bytes": 17343,
+      "sha256": "b8caeb7535e2f15d037f4320fbed3ae8b0fad2ea53bc5d1ab020c4c7ff47e31a",
+      "domain": "Code de la sécurité sociale (French family allowances)"
+    },
+    "catala_fr_logement_L": {
+      "dsl": "catala",
+      "repo": "CatalaLang/catala-examples",
+      "url": "https://raw.githubusercontent.com/CatalaLang/catala-examples/master/aides_logement/code_construction_legislatif.catala_fr",
+      "path": "dsl_raw/catala/code_construction_legislatif.catala_fr",
+      "bytes": 82086,
+      "sha256": "4d57c13b52783872a61a8d3bced059fbccc30c0aa329ec48686462345e7d3e90",
+      "domain": "Code de la construction et de l'habitation (French housing aid)"
+    },
+    "rego_gopal_eu_fairness": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/international/eu_ai_act/v1/eu_fairness/eu_fairness.rego",
+      "path": "dsl_raw/rego/gopal_eu_fairness.rego",
+      "bytes": 3846,
+      "sha256": "3d3f6ed7c545dd4d0d78ef89ecc884876bc84a8aa94f2461c7886a51c1aab761",
+      "domain": "EU AI Act fairness (Art. 10 & 15)"
+    },
+    "rego_gopal_training_data": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/international/eu_ai_act/v1/data_governance/training_data.rego",
+      "path": "dsl_raw/rego/gopal_training_data.rego",
+      "bytes": 3661,
+      "sha256": "a4524f1ee5e5bc9bb59f00c7b6767177a0152b5f74e5f806ec5401a269a39e60",
+      "domain": "EU AI Act training data governance (Art. 10)"
+    },
+    "rego_gopal_record_keeping": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/international/eu_ai_act/v1/documentation/record_keeping.rego",
+      "path": "dsl_raw/rego/gopal_record_keeping.rego",
+      "bytes": 2573,
+      "sha256": "cdc145985d10955647c666cccaaef80b3e98936d7514fa45b557850926b26456",
+      "domain": "EU AI Act record keeping (Art. 12)"
+    },
+    "rego_gopal_accountability": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/global/v1/accountability/accountability.rego",
+      "path": "dsl_raw/rego/gopal_accountability.rego",
+      "bytes": 8742,
+      "sha256": "53f8f11f8f3c6baf64b4413149e833df85f179ec81d17fcca8240ad57879103a",
+      "domain": "Global AI accountability policy"
+    },
+    "rego_gopal_transparency": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/global/v1/transparency/transparency.rego",
+      "path": "dsl_raw/rego/gopal_transparency.rego",
+      "bytes": 9404,
+      "sha256": "b8226fd1373378075e39f3c97d981a5a6ea6b31526fbda874e46d14f939ebf0b",
+      "domain": "Global AI transparency policy"
+    },
+    "rego_gopal_hitl_grading": {
+      "dsl": "rego",
+      "repo": "Principled-Evolution/gopal",
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/industry_specific/education/v1/assessment_and_evaluation/human_in_the_loop_grading.rego",
+      "path": "dsl_raw/rego/gopal_hitl_grading.rego",
+      "bytes": 1627,
+      "sha256": "f5c2db4fd23aacfaa74fa87b22ffcbbf1652f3c3e6248bc229707ac64b6cefe2",
+      "domain": "Education human-in-the-loop AI assessment"
+    },
+    "rego_euaiact_classification": {
+      "dsl": "rego",
+      "repo": "organicmom/eu-ai-act-rego",
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/policies/eu_ai_act/classification.rego",
+      "path": "dsl_raw/rego/euaiact_classification.rego",
+      "bytes": 4230,
+      "sha256": "0e468b2797f242f003df7b2984b5287b6f9247e83ccafae486be6e5c0443703e",
+      "domain": "EU AI Act risk classification (Title II/III)"
+    },
+    "rego_euaiact_art9": {
+      "dsl": "rego",
+      "repo": "organicmom/eu-ai-act-rego",
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/policies/eu_ai_act/article9_risk_management.rego",
+      "path": "dsl_raw/rego/euaiact_article9_risk_management.rego",
+      "bytes": 4930,
+      "sha256": "ed5ce31ed40ef8e322cf4e02816e0994c1400701a74c9d9a9519aa8b2d0f36e9",
+      "domain": "EU AI Act Art. 9 risk management"
+    },
+    "rego_euaiact_art10": {
+      "dsl": "rego",
+      "repo": "organicmom/eu-ai-act-rego",
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/policies/eu_ai_act/article10_data_governance.rego",
+      "path": "dsl_raw/rego/euaiact_article10_data_governance.rego",
+      "bytes": 5364,
+      "sha256": "f5c5c4b97b8cf9ba6b995ff49b06f66fa1c7e3d03039aaac20e7f1e46347b11f",
+      "domain": "EU AI Act Art. 10 data governance"
+    },
+    "rego_euaiact_art13_50": {
+      "dsl": "rego",
+      "repo": "organicmom/eu-ai-act-rego",
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/policies/eu_ai_act/article13_50_transparency.rego",
+      "path": "dsl_raw/rego/euaiact_article13_50_transparency.rego",
+      "bytes": 5448,
+      "sha256": "fb477fcb9ae548812fc930fe1f03c2d0327c5f132fc3ac2205e6d3a97e1366fe",
+      "domain": "EU AI Act Art. 13 & 50 transparency"
+    },
+    "rego_euaiact_art14": {
+      "dsl": "rego",
+      "repo": "organicmom/eu-ai-act-rego",
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/policies/eu_ai_act/article14_human_oversight.rego",
+      "path": "dsl_raw/rego/euaiact_article14_human_oversight.rego",
+      "bytes": 8106,
+      "sha256": "24e39e446c2bbf439b4bf8e89629824dca5b92a3575169e6cb9b91e49ed6459e",
+      "domain": "EU AI Act Art. 14 human oversight"
+    },
+    "cedar_forbid_alice": {
+      "dsl": "cedar",
+      "repo": "cedar-policy/cedar-for-agents",
+      "url": "https://raw.githubusercontent.com/cedar-policy/cedar-for-agents/main/js/cedar-analysis-mcp-server/mcp/src/sample/forbid_alice.cedar",
+      "path": "dsl_raw/cedar/forbid_alice.cedar",
+      "bytes": 312,
+      "sha256": "4c39fa29f2e7d0ef949bff242cb8e0dbb3f88d7b77bf327c6d359c74067e25f1",
+      "domain": "Cedar deny-overrides policy sample"
+    },
+    "cedar_current_policies": {
+      "dsl": "cedar",
+      "repo": "cedar-policy/cedar-for-agents",
+      "url": "https://raw.githubusercontent.com/cedar-policy/cedar-for-agents/main/js/cedar-analysis-mcp-server/mcp/src/sample/current_policies.cedar",
+      "path": "dsl_raw/cedar/current_policies.cedar",
+      "bytes": 788,
+      "sha256": "0ab72f3f3fdb387e4f914c7f7cc63a703b13d0f8b04184bd9667180505057411",
+      "domain": "Cedar agent authorization policy bundle"
+    },
+    "cedar_new_policy": {
+      "dsl": "cedar",
+      "repo": "cedar-policy/cedar-for-agents",
+      "url": "https://raw.githubusercontent.com/cedar-policy/cedar-for-agents/main/js/cedar-analysis-mcp-server/mcp/src/sample/new_policy.cedar",
+      "path": "dsl_raw/cedar/new_policy.cedar",
+      "bytes": 427,
+      "sha256": "afbe628bffa426b27620fd534709591032ae0af2ee0aba9910058de2713e53f9",
+      "domain": "Cedar candidate agent policy"
+    },
+    "l4_child_residence": {
+      "dsl": "l4",
+      "repo": "smucclaw/baby-l4",
+      "url": "https://raw.githubusercontent.com/smucclaw/baby-l4/main/l4/child_residence.l4",
+      "path": "dsl_raw/l4/child_residence.l4",
+      "bytes": 1511,
+      "sha256": "db89b62e5f53e476ed354f74aac99953d18519bea5ae3f8b21470f97be141a7a",
+      "domain": "Child residence & parental care formalization in L4"
+    },
+    "l4_prelude": {
+      "dsl": "l4",
+      "repo": "smucclaw/baby-l4",
+      "url": "https://raw.githubusercontent.com/smucclaw/baby-l4/main/l4/Prelude.l4",
+      "path": "dsl_raw/l4/Prelude.l4",
+      "bytes": 232,
+      "sha256": "cca37b3a9a11cc31fa427c2636e4d8d8d978474a77aa222df4a56d22735fa216",
+      "domain": "Baby-L4 standard prelude"
+    },
+    "akn_eu_com_2013_0619": {
+      "dsl": "akn",
+      "repo": "oasis-open/legaldocml-akomantoso",
+      "url": "https://raw.githubusercontent.com/oasis-open/legaldocml-akomantoso/master/csprd02-part2-specs/csprd02-part2-specs-examples/eu_COM(2013)0619_EN-8.xml",
+      "path": "dsl_raw/akn/eu_COM_2013_0619.xml",
+      "bytes": 204115,
+      "sha256": "d0160a4e64d56aa1ee10c80e773df4cea56dbb79a62bbe5fdb7a6e43d9e9e528",
+      "domain": "EU Commission COM(2013)0619 in Akoma Ntoso 3.0"
+    },
+    "akn_uk_pga_2014_27": {
+      "dsl": "akn",
+      "repo": "oasis-open/legaldocml-akomantoso",
+      "url": "https://raw.githubusercontent.com/oasis-open/legaldocml-akomantoso/master/csprd02-part2-specs/csprd02-part2-specs-examples/uk_pga-2014-27-enacted-data.xml",
+      "path": "dsl_raw/akn/uk_pga_2014_27.xml",
+      "bytes": 49611,
+      "sha256": "9af4566126a292f63ea11a8d2271da21c45d9c1ac4d995088d6e3a61f86829ec",
+      "domain": "UK Public General Act 2014 c. 27 in Akoma Ntoso 3.0"
+    },
+    "lrml_gdpr_dapreco": {
+      "dsl": "legalruleml",
+      "repo": "dapreco/daprecokb",
+      "url": "https://raw.githubusercontent.com/dapreco/daprecokb/master/gdpr/rioKB_GDPR.xml",
+      "path": "dsl_raw/legalruleml/rioKB_GDPR.xml",
+      "bytes": 5306174,
+      "sha256": "13b3a9c519ff9314137b7ab297f410ffb4392b54d97619e56db49ab1f86b97ec",
+      "domain": "EU GDPR LegalRuleML knowledge base (DAPRECO)"
+    },
+    "blawx_bird": {
+      "dsl": "blawx",
+      "repo": "Lexpedite/blawx",
+      "url": "https://raw.githubusercontent.com/Lexpedite/blawx/main/blawx/static/blawx/examples/bird.yaml",
+      "path": "dsl_raw/blawx/bird.yaml",
+      "bytes": 33622,
+      "sha256": "23cfffcc678ed5952e715b55f1f5d71693544c591a4fab08dfad503e803f12f6",
+      "domain": "Blawx defeasible reasoning & exception override benchmark (New Bird Act)"
+    },
+    "blawx_beard_tax": {
+      "dsl": "blawx",
+      "repo": "Lexpedite/blawx",
+      "url": "https://raw.githubusercontent.com/Lexpedite/blawx/main/blawx/static/blawx/examples/beard_tax.yaml",
+      "path": "dsl_raw/blawx/beard_tax.yaml",
+      "bytes": 60491,
+      "sha256": "c70bed309e69ace05923ade5bdba258054af12f094a1763c81f59c917d120b38",
+      "domain": "Blawx Beard Tax Act defeasible rules + test cases"
+    },
+    "blawx_oasa": {
+      "dsl": "blawx",
+      "repo": "Lexpedite/blawx",
+      "url": "https://raw.githubusercontent.com/Lexpedite/blawx/main/blawx/static/blawx/examples/oasa.yaml",
+      "path": "dsl_raw/blawx/oasa.yaml",
+      "bytes": 165368,
+      "sha256": "f99cf78ed2b8662ab9a7c0dcc204b39ec12994620aa184bfc17b2287754301b1",
+      "domain": "Old Age Security Act (OASA) eligibility in Blawx/s(CASP)"
+    },
+    "blawx_r34": {
+      "dsl": "blawx",
+      "repo": "Lexpedite/blawx",
+      "url": "https://raw.githubusercontent.com/Lexpedite/blawx/main/blawx/static/blawx/examples/r34.yaml",
+      "path": "dsl_raw/blawx/r34.yaml",
+      "bytes": 330652,
+      "sha256": "94f05cd16393dad2c379063ac88f6644b537f4f65c193e6d5784dd1b35f00d6b",
+      "domain": "Singapore Legal Profession Rule 34 in Blawx"
+    },
+    "blawx_logical_constraints": {
+      "dsl": "blawx",
+      "repo": "Lexpedite/blawx",
+      "url": "https://raw.githubusercontent.com/Lexpedite/blawx/main/blawx/static/blawx/examples/logical_constraints.yaml",
+      "path": "dsl_raw/blawx/logical_constraints.yaml",
+      "bytes": 12276,
+      "sha256": "b47a1efb38fc59b2fb0487889c84e23c935e55a44f582fae6d1f18dc0d27fb6c",
+      "domain": "Blawx s(CASP) logical constraints & contradiction guards"
+    },
+    "clean_r34": {
+      "dsl": "clean",
+      "repo": "Lexpedite/clean",
+      "url": "https://raw.githubusercontent.com/Lexpedite/clean/main/clean/tests/r34.clean",
+      "path": "dsl_raw/clean/r34.clean",
+      "bytes": 5089,
+      "sha256": "ce75c1f6511500d5828cec458525df9f61899823ba4fb3f1d4c60ba49ee4d1ab",
+      "domain": "CLEAN legal statute markup for Rule 34"
+    },
+    "clean_rps": {
+      "dsl": "clean",
+      "repo": "Lexpedite/clean",
+      "url": "https://raw.githubusercontent.com/Lexpedite/clean/main/clean/tests/rps.clean",
+      "path": "dsl_raw/clean/rps.clean",
+      "bytes": 369,
+      "sha256": "1e3f70ca39bbf906ef7c13305e7d332206cbc878e1ad1cd237ea1071fd167d14",
+      "domain": "CLEAN statutory rules benchmark (Rock Paper Scissors)"
+    }
+  },
+  "generated_corpus_dsl_files": {
+    "gg_catala": {
+      "instrument": "gg",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/gg.catala_en",
+      "articles": 201,
+      "sha256": "3d4b86447a353b55f63e0e994895bbb70b464efc7c14c8eaea7c021130e393a5"
+    },
+    "gg_rego": {
+      "instrument": "gg",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/gg.rego",
+      "articles": 201,
+      "sha256": "720ef485221ee3fe428f57503fb656fb7d428f91fabe99ca6dbb98f9fa170b6b"
+    },
+    "gg_cedar": {
+      "instrument": "gg",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/gg.cedar",
+      "articles": 201,
+      "sha256": "c02c551793e745fe7337af41ed0cfcffa3f993fc4725e6f7e7d5a2b51d65d35b"
+    },
+    "gg_blawx": {
+      "instrument": "gg",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/gg.yaml",
+      "articles": 201,
+      "sha256": "0accb396a6192e3766b59709557b16fcec271176f51472874cc4abeee4cd220d"
+    },
+    "gg_l4": {
+      "instrument": "gg",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/gg.l4",
+      "articles": 201,
+      "sha256": "6e83ffcd26a61187906eca33d408398f2ac8269f0132092a96d0322cce3b40f0"
+    },
+    "gg_akn": {
+      "instrument": "gg",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/gg.akn.xml",
+      "articles": 201,
+      "sha256": "85a2f9a881f41ee4dbcf5074b533be88d77a501f88de96a376ae94ae0818071a"
+    },
+    "crpd_catala": {
+      "instrument": "crpd",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/crpd.catala_en",
+      "articles": 50,
+      "sha256": "f5fc305347dfe6e3d7f0549859418477ad462155bb3549405428a3d1d43aa399"
+    },
+    "crpd_rego": {
+      "instrument": "crpd",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/crpd.rego",
+      "articles": 50,
+      "sha256": "62e6d0c773ebf4a2255fb499c0efb5e58e41fe070694f16264c610022fccb96f"
+    },
+    "crpd_cedar": {
+      "instrument": "crpd",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/crpd.cedar",
+      "articles": 50,
+      "sha256": "0b90bd9b40798df9d6a95deca7019563f45d044f15a904121c8813451a68879d"
+    },
+    "crpd_blawx": {
+      "instrument": "crpd",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/crpd.yaml",
+      "articles": 50,
+      "sha256": "6c0de57f994cf4e3b649d9cc6b285347bbf2a45ee2104049992583252c74df4b"
+    },
+    "crpd_l4": {
+      "instrument": "crpd",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/crpd.l4",
+      "articles": 50,
+      "sha256": "76560b5c5387f81cd8813f56382528cbb76c89c0f5df2a3de5104127067351e0"
+    },
+    "crpd_akn": {
+      "instrument": "crpd",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/crpd.akn.xml",
+      "articles": 50,
+      "sha256": "174b5fa8d218b0af6f56d83f6be1fc7346de913972e808ea471cb6f6764964fb"
+    },
+    "crc_catala": {
+      "instrument": "crc",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/crc.catala_en",
+      "articles": 54,
+      "sha256": "9dc66d1486a05b961dd9bd697bf93a4a0f9a84a130a265cc76e8bb8be0918297"
+    },
+    "crc_rego": {
+      "instrument": "crc",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/crc.rego",
+      "articles": 54,
+      "sha256": "c68c6fc5c58a97a424e4da32940e13bc9e5d205a5a5edadc9ae6343bf853e39f"
+    },
+    "crc_cedar": {
+      "instrument": "crc",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/crc.cedar",
+      "articles": 54,
+      "sha256": "d52a4c0e9a22db56c2097f706a26676e663df92e066c95a633f396ebb30ef5a4"
+    },
+    "crc_blawx": {
+      "instrument": "crc",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/crc.yaml",
+      "articles": 54,
+      "sha256": "79fd2ad41fd04a1d016ea211f8d462a5406b4fa58d8500428edcb86bdbcf0667"
+    },
+    "crc_l4": {
+      "instrument": "crc",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/crc.l4",
+      "articles": 54,
+      "sha256": "1ef9f3a38ad33251ca07da0d8701593fd3aebf06e8ff56312e1ab03c260bc85f"
+    },
+    "crc_akn": {
+      "instrument": "crc",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/crc.akn.xml",
+      "articles": 54,
+      "sha256": "e0e7dada0ec51a0c3256e526a69ee0e0b5e26a6cfe44be4d8c55e61aa4c04291"
+    },
+    "udhr_catala": {
+      "instrument": "udhr",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/udhr.catala_en",
+      "articles": 30,
+      "sha256": "eceae930b650cd5400a4a65c70ec360699e97be52f03ef2a839cf60518b35c91"
+    },
+    "udhr_rego": {
+      "instrument": "udhr",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/udhr.rego",
+      "articles": 30,
+      "sha256": "97fd2bdd5a73bf0c9050e5a3f5b69e1e066d0dc0d4e2bc34e989dd1bfdead3fa"
+    },
+    "udhr_cedar": {
+      "instrument": "udhr",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/udhr.cedar",
+      "articles": 30,
+      "sha256": "7d0873275b419bdc75f9187cf6707c7fc16007d68ef08ec266cf3f28e6d84ae6"
+    },
+    "udhr_blawx": {
+      "instrument": "udhr",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/udhr.yaml",
+      "articles": 30,
+      "sha256": "11e920645a6d91cb14f4164276a2f7a34bdc6c27fb6840b7f2ef562f3ff0e463"
+    },
+    "udhr_l4": {
+      "instrument": "udhr",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/udhr.l4",
+      "articles": 30,
+      "sha256": "1f7dff5845257b8f2c18d55e7b0370b239fd5719b10efdf43ac67e2ea0fa5ff9"
+    },
+    "udhr_akn": {
+      "instrument": "udhr",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/udhr.akn.xml",
+      "articles": 30,
+      "sha256": "3a42df3851081969bf9973ffa8da4c8e008dd3423dbbcb20dfc09a1e4dda5ad6"
+    },
+    "un-charter_catala": {
+      "instrument": "un-charter",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/un-charter.catala_en",
+      "articles": 111,
+      "sha256": "bc890e40b0a6f6de827d1e8470e2ea827d51fd72d880684009406c3be1878d59"
+    },
+    "un-charter_rego": {
+      "instrument": "un-charter",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/un-charter.rego",
+      "articles": 111,
+      "sha256": "0f9a028e341f781925514fdaeff3487426c1aa7d95711ade39ca6d823eae6d1f"
+    },
+    "un-charter_cedar": {
+      "instrument": "un-charter",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/un-charter.cedar",
+      "articles": 111,
+      "sha256": "02d64ea188ba7bbe280e3f2ac232f3fc3aba862f5273db847eb245f3bbb1ba93"
+    },
+    "un-charter_blawx": {
+      "instrument": "un-charter",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/un-charter.yaml",
+      "articles": 111,
+      "sha256": "fd48829349abcb4307424d51ab51fec0f0b7cde697e827c52bb0e82d0dcadafd"
+    },
+    "un-charter_l4": {
+      "instrument": "un-charter",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/un-charter.l4",
+      "articles": 111,
+      "sha256": "a42fa661522f7717e27d2a99a49bda1d23230bc628da98a46608b36689ce7c5a"
+    },
+    "un-charter_akn": {
+      "instrument": "un-charter",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/un-charter.akn.xml",
+      "articles": 111,
+      "sha256": "55d40ec98614c9ab4d4ed7cbb8f7c518b6879f69b7333d91efcc8af7a5964c77"
+    },
+    "iccpr_catala": {
+      "instrument": "iccpr",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/iccpr.catala_en",
+      "articles": 53,
+      "sha256": "e992308920bb8e6b85a11813cade9a7f66258f9527cc5cf13d50d2aabcd460f0"
+    },
+    "iccpr_rego": {
+      "instrument": "iccpr",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/iccpr.rego",
+      "articles": 53,
+      "sha256": "4eea3b80a2877622868bb8087ab0300309dc2ae419cadf185e7a93f60da3a911"
+    },
+    "iccpr_cedar": {
+      "instrument": "iccpr",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/iccpr.cedar",
+      "articles": 53,
+      "sha256": "d908a4d72098ef16f81f6d51c976b093340b107b2afe902d00a1c999a1b48bdd"
+    },
+    "iccpr_blawx": {
+      "instrument": "iccpr",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/iccpr.yaml",
+      "articles": 53,
+      "sha256": "9509f4fd1d3bea6f9cfb756aade3b9c727fe1d8bd43c346f22c5a13722972402"
+    },
+    "iccpr_l4": {
+      "instrument": "iccpr",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/iccpr.l4",
+      "articles": 53,
+      "sha256": "9ea79b3a80a3eae36cb5b9d47b32d56c46ec4f66a06422fe19e4b1fdc8435807"
+    },
+    "iccpr_akn": {
+      "instrument": "iccpr",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/iccpr.akn.xml",
+      "articles": 53,
+      "sha256": "57cca8ce1232b3fbca9f39c766c28803b44a70a7f6950d164d80f92a3b40e709"
+    },
+    "icescr_catala": {
+      "instrument": "icescr",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/icescr.catala_en",
+      "articles": 31,
+      "sha256": "2ca2762526b6d8b4de27a2dc9a5006f19fe150fa07962e9aa8e68055dc93f4a2"
+    },
+    "icescr_rego": {
+      "instrument": "icescr",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/icescr.rego",
+      "articles": 31,
+      "sha256": "d4b4a3d623de7145a841f501b54d877408ee64a8867d652c35be0218be4adb30"
+    },
+    "icescr_cedar": {
+      "instrument": "icescr",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/icescr.cedar",
+      "articles": 31,
+      "sha256": "c196242e0e1b300519850576229497591947facaca280fd87dca7062e40edaa3"
+    },
+    "icescr_blawx": {
+      "instrument": "icescr",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/icescr.yaml",
+      "articles": 31,
+      "sha256": "0147f6346d6cee7ec34ba92a7131247e7e747e70f310e6c0222db6cb65699766"
+    },
+    "icescr_l4": {
+      "instrument": "icescr",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/icescr.l4",
+      "articles": 31,
+      "sha256": "7b59fd5c30c9cd90011f9be2f09d6c196bfed624eab7871038311cecd9489942"
+    },
+    "icescr_akn": {
+      "instrument": "icescr",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/icescr.akn.xml",
+      "articles": 31,
+      "sha256": "7ce186d6e9549c347698565718ce3b1934c9d88b6ab0026c0df1993c39f989f8"
+    },
+    "sgb_8_catala": {
+      "instrument": "sgb_8",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/sgb_8.catala_en",
+      "articles": 166,
+      "sha256": "86bca98ae5d3667220cbcc72434ef5a4c359439ab27d5276051e8e0ecb4e2c39"
+    },
+    "sgb_8_rego": {
+      "instrument": "sgb_8",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/sgb_8.rego",
+      "articles": 166,
+      "sha256": "b9dee1afde4dd8234856f4d5cd18c352f6a0228f0afdaadc6a9dc9bb12409de6"
+    },
+    "sgb_8_cedar": {
+      "instrument": "sgb_8",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/sgb_8.cedar",
+      "articles": 166,
+      "sha256": "b1b8e5772ae8da6ec68a6e7e66a6518d74650a30da93f6818c6f9b0541ca1d5e"
+    },
+    "sgb_8_blawx": {
+      "instrument": "sgb_8",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/sgb_8.yaml",
+      "articles": 166,
+      "sha256": "89a63dbae98344d6a1eb8fd815038eb63e8b45b42045a7717f70c591d5bf7407"
+    },
+    "sgb_8_l4": {
+      "instrument": "sgb_8",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/sgb_8.l4",
+      "articles": 166,
+      "sha256": "b9755010baa05c01cca6956b93f93fc5ab413426082b726e2c5ed308fee70822"
+    },
+    "sgb_8_akn": {
+      "instrument": "sgb_8",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/sgb_8.akn.xml",
+      "articles": 166,
+      "sha256": "21958dc6c20a7ef253ef67fa8db8a14c397879d029da35ff472446ab94abd806"
+    },
+    "famfg_catala": {
+      "instrument": "famfg",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/famfg.catala_en",
+      "articles": 529,
+      "sha256": "ab092a9d5f8cfc18bcbf2a91d6bfc2a266ae594dcc2f89aecc9a96bbc3cecee8"
+    },
+    "famfg_rego": {
+      "instrument": "famfg",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/famfg.rego",
+      "articles": 529,
+      "sha256": "80eab5b7b3b324121689c091e9edd862f1387637489300799a56d1821f3ae351"
+    },
+    "famfg_cedar": {
+      "instrument": "famfg",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/famfg.cedar",
+      "articles": 529,
+      "sha256": "fa94a748149a448c8f7ac90074cb516e20551bd5f416876568ed7612be95335b"
+    },
+    "famfg_blawx": {
+      "instrument": "famfg",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/famfg.yaml",
+      "articles": 529,
+      "sha256": "29d98b1acde236c621c40fc43a2aa5add1bfea259e79badb32048d08f33c144f"
+    },
+    "famfg_l4": {
+      "instrument": "famfg",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/famfg.l4",
+      "articles": 529,
+      "sha256": "e10ae27df50bf58facdaec0b630426a4119d68d0b82a6e052e173a31346cb5e9"
+    },
+    "famfg_akn": {
+      "instrument": "famfg",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/famfg.akn.xml",
+      "articles": 529,
+      "sha256": "9c1f3c2af5204695c5bbfe23c7d093bfc3200689694ba08fa755ec63f9f465de"
+    },
+    "bgb_fam_catala": {
+      "instrument": "bgb_fam",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/bgb_fam.catala_en",
+      "articles": 491,
+      "sha256": "b6be635ff86abb65388454addcc2c35e661125f0e203da2e615e958cb0306397"
+    },
+    "bgb_fam_rego": {
+      "instrument": "bgb_fam",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/bgb_fam.rego",
+      "articles": 491,
+      "sha256": "845353f69fa0cbe8073d47ea65fab1adb3cc155e589c0aa0b38369665c660dec"
+    },
+    "bgb_fam_cedar": {
+      "instrument": "bgb_fam",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/bgb_fam.cedar",
+      "articles": 491,
+      "sha256": "b6f99ff30c168bac5ee677082f6e6a6621758e0ca1893fabb8ad467beb58921b"
+    },
+    "bgb_fam_blawx": {
+      "instrument": "bgb_fam",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/bgb_fam.yaml",
+      "articles": 491,
+      "sha256": "1825e414426f43f082ab13ef3d015d616ea89773fb99e3a8ffafc5989891f01e"
+    },
+    "bgb_fam_l4": {
+      "instrument": "bgb_fam",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/bgb_fam.l4",
+      "articles": 491,
+      "sha256": "eb053097b8d4cce8688a30dd7fcf32fd9fef4d0792ffb397805a9949c38a9d37"
+    },
+    "bgb_fam_akn": {
+      "instrument": "bgb_fam",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/bgb_fam.akn.xml",
+      "articles": 491,
+      "sha256": "7b078a283856357093044b39fb860492633c58a99fa3839fb242649a96e9e80b"
+    },
+    "sgb_9_catala": {
+      "instrument": "sgb_9",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/sgb_9.catala_en",
+      "articles": 249,
+      "sha256": "9c3e4a264904f019fc3997593b659fec04a3389c440a54c72c8072b5ff9af10e"
+    },
+    "sgb_9_rego": {
+      "instrument": "sgb_9",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/sgb_9.rego",
+      "articles": 249,
+      "sha256": "d08401807434b57f2c2459122ec7b2286e9b966510a53aee360d037de6e874f7"
+    },
+    "sgb_9_cedar": {
+      "instrument": "sgb_9",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/sgb_9.cedar",
+      "articles": 249,
+      "sha256": "1ccb6af65269e900bf02bf214384edb20ad0496528e5fde1aced06a4aba1d440"
+    },
+    "sgb_9_blawx": {
+      "instrument": "sgb_9",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/sgb_9.yaml",
+      "articles": 249,
+      "sha256": "b7fef4ddba16d63977863c0278c217228ef33079e74619dbea08e5e630366f2d"
+    },
+    "sgb_9_l4": {
+      "instrument": "sgb_9",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/sgb_9.l4",
+      "articles": 249,
+      "sha256": "064393b6f7ed1a0fab076391b401c24147c7957d79541b943d0e58eee6cfcde2"
+    },
+    "sgb_9_akn": {
+      "instrument": "sgb_9",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/sgb_9.akn.xml",
+      "articles": 249,
+      "sha256": "9441148864e2f5267f8715c6ebe5090a8f4823b766e0ef0360c944e7a03a7b57"
+    },
+    "bgg_catala": {
+      "instrument": "bgg",
+      "dsl": "catala",
+      "path": "dsl_generated/catala/bgg.catala_en",
+      "articles": 31,
+      "sha256": "fd0dc333f2cdf7e8fbf66a347c9b6cb01a158fa2c40963ea4093658335ed5264"
+    },
+    "bgg_rego": {
+      "instrument": "bgg",
+      "dsl": "rego",
+      "path": "dsl_generated/rego/bgg.rego",
+      "articles": 31,
+      "sha256": "0317539365a950433a94fca457f72fb6773c9d4378938523bb7e31de1bf640b2"
+    },
+    "bgg_cedar": {
+      "instrument": "bgg",
+      "dsl": "cedar",
+      "path": "dsl_generated/cedar/bgg.cedar",
+      "articles": 31,
+      "sha256": "1a3221f1e4bd5df0092d2186f56bf51cecc5ddc8ffacf445b6a7987a9b0e1b92"
+    },
+    "bgg_blawx": {
+      "instrument": "bgg",
+      "dsl": "blawx",
+      "path": "dsl_generated/blawx/bgg.yaml",
+      "articles": 31,
+      "sha256": "fd979d9c6ddae748d3a482235f9c99b4f933ce3e0a840464f6b110f4e1ba1764"
+    },
+    "bgg_l4": {
+      "instrument": "bgg",
+      "dsl": "l4",
+      "path": "dsl_generated/l4/bgg.l4",
+      "articles": 31,
+      "sha256": "c268ebc2c0253b6361e6122b427c5652b17f0f0f229517731b8c13cb266a3952"
+    },
+    "bgg_akn": {
+      "instrument": "bgg",
+      "dsl": "akn",
+      "path": "dsl_generated/akn/bgg.akn.xml",
+      "articles": 31,
+      "sha256": "698597a05e359e2ee732f920c80b3eb7f50f43e5d5cf041480854eeaad88b185"
+    }
+  },
+  "note": "Upstream repositories do not publish Catala/Rego/Cedar/L4 encodings for GG/CRPD/CRC/UDHR/UN-Charter/ICCPR/ICESCR; therefore `dsl_raw/` holds authentic upstream DSL files across all 6 DSL families, while `dsl_generated/` holds deterministic encodings compiled from the SHA-256-verified `corpus/json/` texts."
+}

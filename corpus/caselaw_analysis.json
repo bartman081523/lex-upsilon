@@ -1,0 +1,1189 @@
+{
+  "total_decisions_analyzed": 24,
+  "decisions_with_ratio_extracted": 20,
+  "total_citation_edges": 194,
+  "decisions": [
+    {
+      "case_id": "CASE_EUGH_2026_10_15_C_56825",
+      "court": "Europäischer Gerichtshof",
+      "court_tier": 4,
+      "decision_date": "2026-10-15",
+      "file_number": "C-568/25",
+      "cited_norms": [
+        "Art. 22 Abs. 1 DSGVO",
+        "Art. 22 Abs. 2 DSGVO",
+        "Art. 22 DSGVO",
+        "Art. 5 DSGVO",
+        "Art. 25 DSGVO",
+        "Art. 5 Abs. 2 DSGVO"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [
+        "2. In Zeiten der Digitalisierung von Wirtschaft und Gesellschaft verdeutlicht dieser Fall im weiteren Sinne die Probleme, die der zunehmende Einsatz automatisierter Entscheidungsprozesse im Binnenmarkt mit sich bringt. Die Gefahren einer solchen Automatisierung sind seit Langem bekannt. Stanley Kubrick wählte zum Beispiel die Allegorie der Apokalypse-Maschine, um sie anzuprangern (Dr. Seltsam oder: Wie ich lernte, di",
+        "3. Im vorliegenden Fall wird der Gerichtshof in dem im Ausgangsrechtsstreit in Rede stehenden Kontext des geschäftlichen Verkehrs die Voraussetzungen zu konkretisieren haben, unter denen das in Art. 22 Abs. 1 DSGVO festgelegte Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung beruhenden Entscheidung unterworfen zu werden, geltend gemacht werden kann, sowie den Umfang dieses Schutzes im Hinblick",
+        "13. Erstens stellt das vorlegende Gericht die Frage nach der Anwendbarkeit von Art. 22 Abs. 1 DSGVO und insbesondere nach der Auslegung der in dieser Bestimmung vorgesehenen dritten Voraussetzung, die auf die Entfaltung einer rechtlichen Wirkung oder eine in ähnlicher Weise erhebliche Beeinträchtigung der Person abstellt, die von einer auf einer automatisierten Verarbeitung beruhenden Entscheidung betroffen ist. Nach",
+        "20. Wie ich bereits in Nr. 17 der vorliegenden Schlussanträge ausgeführt habe, ergibt sich aus dem Wortlaut von Art. 22 Abs. 1 DSGVO, dass die betroffene Person das Recht hat, nicht einer ausschließlich auf einer automatisierten Verarbeitung – einschließlich Profiling – beruhenden Entscheidung unterworfen zu werden, die ihr gegenüber rechtliche Wirkung entfaltet oder sie in ähnlicher Weise erheblich beeinträchtigt. S",
+        "33. Die zweite und die dritte Frage betreffen die Voraussetzungen, unter denen eine ausschließlich auf einer automatisierten Verarbeitung beruhende Einzelfallentscheidung auf der Grundlage der in Art. 22 Abs. 2 Buchst. a DSGVO vorgesehenen Ausnahme, die auf die Erforderlichkeit für den Abschluss oder die Erfüllung eines Vertrags abstellt, getroffen werden kann. Genauer gesagt bezieht sich die zweite Frage auf die Beu",
+        "44. Unter Berücksichtigung der in den Nrn. 38 bis 43 der vorliegenden Schlussanträge dargelegten Erwägungen kann der Erlass einer ausschließlich auf einer automatisierten Datenverarbeitung beruhenden Entscheidung im Einzelfall nur dann nach Art. 22 Abs. 2 Buchst. a DSGVO gerechtfertigt sein, wenn er einer rechtlichen Prüfung standhält, die der in Nr. 41 der vorliegenden Schlussanträge beschriebenen Prüfung entspricht",
+        "49. Erstens ist hinsichtlich des quantitativen Umfangs der Daten, die im Rahmen des Erlasses automatisierter Entscheidungen wie derjenigen, die Gegenstand des Ausgangsverfahrens sind, berücksichtigt werden können, zu betonen, dass diese Entscheidungen die in Art. 5 DSGVO festgelegten Grundsätze für die Verarbeitung personenbezogener Daten einhalten müssen, die kumulativ gelten. Zu diesen Grundsätzen gehört der Grunds",
+        "51. Zweitens kann sich hinsichtlich der Geeignetheit der Daten, die Gegenstand einer automatisierten Verarbeitung waren, zur Verwirklichung des mit dieser Verarbeitung verfolgten Zwecks die Frage stellen, ob das Weglassen eines Datenelements oder die Verwendung eines bestimmten Datenelements anstelle eines anderen einen entscheidenden und gegebenenfalls potenziell problematischen Einfluss auf eine auf dieser Verarbei"
+      ],
+      "obiter_dicta": [
+        "17. Art. 22 Abs. 1 DSGVO legt ein grundsätzliches Verbot fest, wonach eine betroffene Person das Recht hat, nicht einer ausschließlich auf einer automatisierten Verarbeitung beruhenden Entscheidung unterworfen zu werden, die ihr gegenüber rechtliche Wirkung entfaltet oder sie in ähnlicher Weise erheblich beeinträchtigt. Von diesem Verbot gibt es Ausnahmen, die in Art. 22 Abs. 2 genannt sind und die vorbehaltlich der ",
+        "19 Im Gegensatz beispielsweise zur Argumentation in den Rn. 39 bis 42 des Urteils vom 9. Januar 2025, Mousse (C‑394/23, EU:C:2025:2), in der der Gerichtshof im Wesentlichen befunden hat, dass die Personalisierung der geschäftlichen Kommunikation anhand der Geschlechtsidentität des betreffenden Kunden nicht erforderlich ist, um gegenüber diesem Kunden eine Schienentransportleistung zu erbringen, da sich das betreffend"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_VGHBW_2025_10_08_14_S_205424",
+      "court": "Verwaltungsgerichtshof Baden-Württemberg",
+      "court_tier": 2,
+      "decision_date": "2025-10-08",
+      "file_number": "14 S 2054/24",
+      "cited_norms": [
+        "§ 49 VwVfG",
+        "§ 49a VwVfG",
+        "§ 35a VwVfG",
+        "Art. 3 Abs. 1 GG",
+        "§ 47 VwVfG",
+        "§ 48 VwVfG"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [
+        "Am 01.12.2023 erhob der Kläger dagegen Klage zum Verwaltungsgericht Freiburg (14 K 3710/23) mit dem Antrag, den Widerrufs- und Erstattungsbescheid vom 03.08.2022 der Beklagten sowie deren Widerspruchsbescheid vom 10.11.2023 aufzuheben. Zur Begründung seiner Klage trug er u. a. vor, der Bescheid und der Widerspruchsbescheid seien automatisiert erlassen worden, ohne auf die Einzelheiten des konkreten Falls einzugehen. ",
+        "c) Der Widerrufsbescheid ist auch nicht deshalb formell rechtswidrig, weil die Beklagte den Untersuchungsgrundsatz (§ 24 LVwVfG) verletzt hat.",
+        "Nach § 24 Abs. 1 Satz 1 LVwVfG ermittelt die Behörde den Sachverhalt von Amts wegen. Nach § 24 Abs. 1 Satz 2 LVwVfG bestimmt sie Art und Umfang der Ermittlungen; an das Vorbringen und an die Beweisanträge der Beteiligten ist sie nicht gebunden. Es ist dabei grundsätzlich ihre Aufgabe, alle relevanten Umstände, die sie ihrer Verwaltungsentscheidung zugrunde zu legen hat, selbst festzustellen. Der notwendige Ermittlung",
+        "Ausgehend hiervon hat die Beklagte den Untersuchungsgrundsatz nicht dadurch verletzt, dass sie ihrer Entscheidung den vom Kläger im Rahmen des Rückmeldeverfahrens gemeldeten Rückzahlungsbedarf zu Grunde gelegt hat, ohne weitere Umstände zu ermitteln.",
+        "Sinn und Zweck der Vorschrift ist es zum einen, klarzustellen, dass es vor dem Hintergrund der zunehmenden Verwendung moderner Informationstechnik auch rechtlich unter bestimmten Voraussetzungen zulässig sein soll, vollständig automatisiert Verwaltungsakte zu erlassen, und zum anderen gleichzeitig und spiegelbildlich zu verhindern, dass Verwaltungsakte ohne menschliches Zutun erlassen werden, wenn ein vollautomatisie",
+        "Die Auffassung, dass die Beklagte in den Bewilligungsbescheiden als eigenständigen Zweck auch einen Ausgleich von bloßen Umsatzeinbrüchen unter Außerachtlassung der Ausgaben bestimmt habe (vgl. VG Stuttgart, Urteil vom 18.09.2024 - 15 K 7121/23 - juris Rn. 133 ff., VG Karlsruhe, Urteil vom 11.10.2024 - 14 K 2955/23 - juris Rn. 48 ff.; etwas abweichend VG Freiburg, Urteil vom 10.07.2024 - 14 K 1308/24 - juris Rn. 63 f",
+        "4. Der angefochtene Widerrufsbescheid in der Gestalt des Widerspruchsbescheids ist nach alledem rechtswidrig und verletzt den Kläger auch in seinen Rechten. Er ist daher aufzuheben (§ 113 Abs. 1 Satz 1 VwGO). Einer Aufhebung des Bescheids steht nicht die Möglichkeit einer Umdeutung (§ 47 LVwVfG) des Widerrufs in eine Rücknahme des Bewilligungsbescheids gemäß §§ 47 und 48 Abs. 1 und 2 LVwVfG oder die eines Nachschiebe"
+      ],
+      "obiter_dicta": [
+        "aa) Die Frage, ob die Beklagte hier von vornherein von der Richtigkeit und Vollständigkeit des im Rahmen des Rückmeldeverfahrens gemeldeten Betrags ausgehen durfte, kann offenbleiben. Die Beklagte hatte mit Schreiben vom 20.10.2021 zur Rückmeldung des sog. \"Rückzahlungsbedarfs\" über eine Online-Anwendung bis zum 19.12.2021 aufgefordert. Die Betroffenen sollten den hiernach isoliert, d. h. als einzelnen Betrag abgefra",
+        "Behördliche Dokumente oder andere Unterlagen, auf die sich der Bewilligungsbescheid selbst nicht bezieht, sind für die Auslegung des Verwaltungsakts und seine Zweckbestimmung hingegen grundsätzlich nicht ausschlaggebend. Zwar zwingt weder der Wortlaut des § 49 Abs. 3 Satz 1 Nr. 1 LVwVfG (\"für den in dem Verwaltungsakt bestimmten Zweck\") noch die Entstehungsgeschichte der Norm, mit der § 44a BHO alter Fassung ersetzt ",
+        "Eine von dem Inhalt des Leistungsbescheides und der von ihm in Bezug genommenen Richtlinien und ggf. weiteren Dokumente abweichende tatsächliche Förderpraxis der Behörde kann die für einen Widerruf gemäß § 49 Abs. 3 Satz 1 Nr. 1 LVwVfG allein maßgebliche Zwecksetzung im Bescheid hingegen jedenfalls nicht ändern (vgl. BVerwG, Urteil vom 25.05.2022 - 8 C 11.21 - NVwZ 2022, 1912, juris Rn. 13; HambOVG, Urteil vom 03.07.",
+        "(b) Die Richtlinie \"Corona-Soforthilfe\" hilft für die Auslegung der Zweckbestimmung des Bewilligungsbescheids nicht weiter. In dem Bewilligungsbescheid ist bereits keine klare Bezugnahme erkennbar. Die Beklagte will nach (unwidersprochener) Aussage der Vertreterin des Wirtschaftsministeriums in der mündlichen Verhandlung vor dem Senat in der Formulierung \"Richtlinien (…) in der jeweils gültigen Fassung\" eine Verweisu"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_OVGNRW_2021_12_10_2_A_5121",
+      "court": "Oberverwaltungsgericht Nordrhein-Westfalen",
+      "court_tier": 2,
+      "decision_date": "2021-12-10",
+      "file_number": "2 A 51/21",
+      "cited_norms": [
+        "§ 35a VwVfG",
+        "§ 46 VwVfG",
+        "§ 35 VwVfG",
+        "Art. 3 Abs. 1 GG"
+      ],
+      "cited_precedents": [
+        "1 BvR 281/20",
+        "BVerfGE 149, 222"
+      ],
+      "ratio_decidendi": [],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_OLGHE_2025_12_01_6_UF_24225",
+      "court": "Oberlandesgericht Frankfurt am Main",
+      "court_tier": 2,
+      "decision_date": "2025-12-01",
+      "file_number": "6 UF 242/25",
+      "cited_norms": [
+        "§ 162 Abs. 1 FamFG",
+        "§ 162 FamFG",
+        "§ 155 FamFG",
+        "§ 26 FamFG",
+        "§ 1684 Abs. 2 BGB",
+        "§ 159 Abs. 1 FamFG",
+        "§ 81 FamFG"
+      ],
+      "cited_precedents": [
+        "5 UF 169/16",
+        "5 UF 350/14",
+        "1 UF 168/19",
+        "14 UF 39/17",
+        "1 UF 214/24",
+        "6 UF 79/25"
+      ],
+      "ratio_decidendi": [
+        "Gemäß § 69 Abs. 1 Satz 3 FamFG darf das Beschwerdegericht die Sache nur an das Gericht des ersten Rechtszugs zurückweisen, soweit das Verfahren an einem wesentlichen Mangel leidet und zur Entscheidung eine umfangreiche oder aufwändige Beweiserhebung notwendig wäre und ein Beteiligter die Zurückverweisung beantragt. Unterlässt das Familiengericht die gesetzlich nach § 162 Abs. 1 FamFG notwendige Anhörung des Jugendamt",
+        "Darüber hinaus lassen sich in der Sache der Akte auch über die Anhörung der Eltern und der Verfahrensbeiständin hinaus weder nach § 26 FamFG gebotene Ermittlungen zu den Voraussetzungen der Anordnung einer Umgangspflegschaft nach § 1684 Abs. 3 Satz 3 BGB (dauerhafte und wiederholte Verletzung von Pflichten nach § 1684 Abs. 2 BGB) entnehmen noch Ermittlungen zu der vom Jugendamt aufgeworfenen Frage, ob das Kindeswohl "
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_OLGD_2025_08_18_3_UF_5025",
+      "court": "Oberlandesgericht Düsseldorf",
+      "court_tier": 2,
+      "decision_date": "2025-08-18",
+      "file_number": "3 UF 50/25",
+      "cited_norms": [
+        "§ 1674 Abs. 1 BGB",
+        "§ 1674 Abs. 2 BGB"
+      ],
+      "cited_precedents": [
+        "6 UF 163/21"
+      ],
+      "ratio_decidendi": [
+        "„Die zulässige Beschwerde der Kindeseltern hat auch in der Sache Erfolg. Die gemeinsam sorgeberechtigten Kindeseltern rügen zu Recht, dass das Amtsgericht ihnen die elterliche Sorge für ihre Tochter A. nach §§ 1666, 1666a BGB entzogen hat, da sich ein solcher Eingriff in das Elternrecht derzeit jedenfalls als unverhältnismäßig erweist. Der Senat hat hingegen gemäß § 1674 Abs. 1 BGB von Amts wegen das Ruhen der elterl",
+        "Der Feststellung des Amtsgerichts, dass die Kindeseltern derzeit nicht in der Lage sind, A. im eigenen Haushalt zu betreuen und die Fremdunterbringung des Kindes aus Kindesschutzgründen zwingend angezeigt ist, ist uneingeschränkt zuzustimmen. Ein Eingriff in die elterliche Sorge nach §§ 1666, 1666a BGB ist zur Fortdauer der Fremdunterbringung hingegen nicht veranlasst. Das Amtsgericht hat nicht hinreichend berücksich",
+        "Das Amtsgericht nimmt zwar zutreffend an, dass sorgerechtliche Maßnahmen nach §§ 1666, 1666 a BGB im Falle einer Kindeswohlgefährdung und/oder endgültiger Verhinderung gegenüber einer Entscheidung nach § 1674 Abs. 1 BGB vorrangig sind. Auch ist dem Amtsgericht sicherlich zuzustimmen, dass die bei den Kindeseltern diagnostizierten psychischen Störungen - in Form einer psychischen Erkrankung der Kindesmutter und einer ",
+        "Es ist allgemein anerkannt, dass ein Fall des Ruhens im Sinne des § 1674 Abs. 1 BGB bei einer länger andauernden Strafhaft besteht (vgl. hierzu MüKoBGB/Hennemann, 9. Aufl. 2024, BGB § 1674 Rn. 5), welche mit einer Unterbringung im Maßregelvollzug – insbesondere wie vorliegend ohne genehmigte Lockerungen – vergleichbar ist. Auch die Beschwerdeführer selbst betonen, dass sie an der Ausübung ihrer elterlichen Sorge aufg"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BGH_2016_11_23_XII_ZB_14916",
+      "court": "Bundesgerichtshof",
+      "court_tier": 3,
+      "decision_date": "2016-11-23",
+      "file_number": "XII ZB 149/16",
+      "cited_norms": [
+        "§ 1666 Abs. 1 BGB",
+        "§ 1666 BGB",
+        "§ 26 FamFG",
+        "§ 1666 Abs. 3 BGB",
+        "Art. 13 Abs. 7 GG",
+        "Art. 14 GG",
+        "§ 166 Abs. 2 FamFG",
+        "§ 1696 Abs. 2 BGB",
+        "§ 74 FamFG",
+        "§ 74 Abs. 7 FamFG"
+      ],
+      "cited_precedents": [
+        "XII ZB 47/15",
+        "XII ZB 247/11",
+        "IV ZB 32/56",
+        "XII ZB 166/03",
+        "XII ZB 42/07"
+      ],
+      "ratio_decidendi": [
+        "Die Voraussetzungen einer teilweisen Entziehung der elterlichen Sorge der Mutter lägen nicht vor. Ihr und dem Lebensgefährten seien jedoch gemäß § 1666 Abs. 3 und 4 BGB Weisungen zu erteilen. Ein Eingriff in das Sorgerecht der Mutter setze eine gegenwärtige oder zumindest unmittelbar bevorstehende Gefährdung des Kindeswohls voraus. An den Grad der Wahrscheinlichkeit der Gefährdung des Kindeswohls seien umso geringere",
+        "a) Gemäß § 1666 Abs. 1 BGB hat das Familiengericht die zur Abwendung der Gefahr erforderlichen Maßnahmen zu treffen, wenn das körperliche, geistige oder seelische Wohl des Kindes gefährdet ist und die Eltern nicht gewillt oder in der Lage sind, die Gefahr abzuwenden. Bei der Auslegung und Anwendung dieser Norm ist der besondere Schutz zu beachten, unter dem die Familie nach Art. 6 Abs. 1 und 2 GG steht. Art. 6 Abs. 2",
+        "Nach ständiger Rechtsprechung des Bundesgerichtshofs und des Bundesverfassungsgerichts ist Voraussetzung einer (teilweisen) Entziehung der elterlichen Sorge - gerade im Zusammenhang mit der Trennung des Kindes von seinen Eltern - eine gegenwärtige, in einem solchen Maß vorhandene Gefahr, dass sich bei der weiteren Entwicklung der Dinge eine erhebliche Schädigung des geistigen oder leiblichen Wohls des Kindes mit ziem",
+        "aa) Generell ist für Maßnahmen nach § 1666 BGB erforderlich, dass eine konkrete Gefährdung des Kindeswohls vorliegt, zu deren Abwendung die sorgeberechtigten Personen nicht gewillt oder in der Lage sind. Eine solche besteht bei einer gegenwärtigen, in einem solchen Maß vorhandenen Gefahr, dass bei der weiteren Entwicklung der Dinge eine erhebliche Schädigung des geistigen oder leiblichen Wohls des Kindes mit hinreich",
+        "Dabei kann das erforderliche Maß der Gefahr nicht abstrakt generell festgelegt werden. Denn der Begriff der Kindeswohlgefährdung erfasst eine Vielzahl von möglichen, sehr unterschiedlichen Fallkonstellationen. Erforderlich ist daher seine Konkretisierung mittels Abwägung der Umstände des Einzelfalls durch den mit dem Fall befassten Tatrichter (vgl. BeckOK BGB/Veit [Stand: 1. November 2011] § 1666 Rn. 7; Coester JAmt ",
+        "Für die Frage, ob eine Kindeswohlgefährdung vorliegt, kann das Gewicht der zur Beseitigung dieser Gefährdung zu treffenden Maßnahme nach § 1666 BGB hingegen keine Bedeutung erlangen. Erst wenn eine Kindeswohlgefährdung feststeht, stellt sich die Frage nach der erforderlichen und geeigneten Maßnahme und nach deren Verhältnismäßigkeit (BeckOK BGB/Veit [Stand: 1. November 2011] § 1666 Rn. 12; Staudinger/Coester BGB [201",
+        "bb) Ist eine Kindeswohlgefährdung in diesem Sinne festgestellt, hat der Tatrichter regelmäßig aus einer Vielzahl grundsätzlich möglicher Maßnahmen nach seinem Ermessen eine Auswahl zu treffen. Das Rechtsbeschwerdegericht hat zu prüfen, ob der Tatrichter von seinem Auswahlermessen hinsichtlich der zur Wahl stehenden Maßnahmen fehlerfreien Gebrauch gemacht hat und ob die konkret getroffene Maßnahme auch im Übrigen rech",
+        "c) Nach diesen Maßstäben hat das Oberlandesgericht zu Recht eine Kindeswohlgefährdung im Sinne des § 1666 Abs. 1 BGB bejaht. Es hat mit sachverständiger Hilfe eine zwar nicht überwiegende, aber durchaus erhebliche Gefahr festgestellt, dass der Lebensgefährte gegenüber dem Kind in ähnlicher Weise übergriffig wird wie in den Fällen, die seinen Verurteilungen wegen sexuellen Missbrauchs von Kindern zugrunde liegen. Die "
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BGH_2016_09_28_XII_ZB_25116",
+      "court": "Bundesgerichtshof",
+      "court_tier": 3,
+      "decision_date": "2016-09-28",
+      "file_number": "XII ZB 251/16",
+      "cited_norms": [
+        "§ 81 Abs. 2 FamFG",
+        "§ 81 FamFG",
+        "§ 81 Abs. 3 FamFG",
+        "§ 7 FamFG",
+        "§ 162 Abs. 1 FamFG",
+        "§ 162 Abs. 2 FamFG",
+        "§ 59 Abs. 1 FamFG",
+        "§ 162 FamFG",
+        "§ 81 Abs. 1 FamFG",
+        "§ 69 Abs. 1 SGB VIII",
+        "§ 69 Abs. 3 SGB VIII",
+        "§ 74 Abs. 5 FamFG"
+      ],
+      "cited_precedents": [
+        "XII ZB 15/13",
+        "XII ZB 595/13",
+        "XII ZB 534/14",
+        "XII ZB 165/13",
+        "XII ZB 293/11",
+        "VIII ZB 97/02",
+        "IX ZR 189/02"
+      ],
+      "ratio_decidendi": [
+        "(1) Nach § 81 Abs. 1 Satz 1 FamFG kann das Gericht die Kosten des Verfahrens den Beteiligten ganz oder zum Teil auferlegen. Kostenpflichtig im Sinne dieser Bestimmung können nur formell Beteiligte sein, ohne dass es insoweit einer materiellen Beteiligung bedarf (vgl. BeckOK FamFG/Nickel [Stand: 15. April 2016] § 81 Rn. 4; Keidel/Zimmermann FamFG 18. Aufl. § 81 Rn. 30; Schulte-Bunert/Weinreich/Keske FamFG 5. Aufl. § 8",
+        "(aa) Allerdings ist die Beteiligtenstellung von Behörden wie dem Jugendamt in Verfahren nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit dem Grundsatz nach abschließend in dessen Büchern zwei bis acht geregelt (BT-Drucks. 16/6308 S. 179). Für Kindschaftssachen wie das Umgangsverfahren sieht § 162 Abs. 1 FamFG die zwingende Anhörung des Jugendamts vor. In",
+        "bb) Auch wenn dem als Amtsvormund beteiligten Jugendamt mithin dem Grundsatz nach gemäß § 81 Abs. 1 FamFG Kosten auferlegt werden können, ist bei der Ermessensentscheidung seine besondere rechtliche Stellung in den Blick zu nehmen. Es hat zwar, worauf das Beschwerdegericht mit Recht hinweist, nach § 1793 Abs. 1 Satz 1 BGB das Recht und die Pflicht, für die Person und das Vermögen des Kindes (Mündels) zu sorgen, und t",
+        "Denn das Jugendamt wird anders als ein Elternteil nicht in Ausübung des ihm originär zustehenden, sondern des aufgrund der Amtsvormundschaft übergegangenen Sorgerechts und allein im öffentlichen Interesse als ausschließlich dem Kindeswohl verpflichteter Sachwalter tätig. Die Konfliktlage zwischen dem Umgang Begehrenden und dem Jugendamt als Vormund ist daher der typischerweise bei einem Umgangsstreit etwa zwischen El"
+      ],
+      "obiter_dicta": [
+        "Die Vorschrift differenziert ihrem Wortlaut nach nicht nach Verfahrensgegenständen, sondern knüpft die Kostenbefreiung allein an die Verfahrensart, von der Umgangsverfahren erfasst sind. Sinn und Zweck der Vorschrift setzen allerdings voraus, dass das konkrete Verfahren vom Träger der Jugendhilfe gerade in dieser Eigenschaft geführt wird. Das Verfahren muss also einen engen sachlichen Zusammenhang zur gesetzlichen Tä",
+        "(4) Ob daneben zugunsten des Jugendamts etwa auch der landesrechtliche Gebührenbefreiungstatbestand in § 122 Abs. 1 Nr. 2 des Gesetzes über die Justiz im Land Nordrhein-Westfalen (JustG NRW) eingreift, kann dahinstehen."
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BGH_2026_10_08_III_ZR_3425",
+      "court": "Bundesgerichtshof",
+      "court_tier": 3,
+      "decision_date": "2026-10-08",
+      "file_number": "III ZR 34/25",
+      "cited_norms": [
+        "§ 42 SGB VIII",
+        "§ 839 Abs. 3 BGB",
+        "§ 1666 BGB",
+        "§ 562 Abs. 1 ZPO",
+        "§ 563 Abs. 3 ZPO"
+      ],
+      "cited_precedents": [
+        "1 BvR 836/20",
+        "III ZR 470/16",
+        "BVerfGE 60, 79",
+        "2 UF 481/11",
+        "III ZR 234/21",
+        "III ZR 24/23",
+        "III ZR 27/20",
+        "III ZR 109/84",
+        "III ZR 284/06",
+        "III ZR 179/20",
+        "III ZR 201/12",
+        "III ZR 124/09",
+        "III ZR 18/24"
+      ],
+      "ratio_decidendi": [
+        "Am 29. August 2018 rief das Jugendamt gemäß § 8a Abs. 2 Satz 1 SGB VIII das Familiengericht wegen Gefährdung des Kindeswohls an. Hierzu wurde am 12. September 2018 gerichtlich verhandelt. Am 15. November 2018 ordnete das Familiengericht an, dass das Kind unverzüglich an die Eltern hinauszugeben sei. Gleichzeitig wurden den Eltern die Auflagen erteilt, mit dem Jugendamt zusammenzuarbeiten, den Kinderarzt regelmäßig zu",
+        "Das Berufungsgericht hat zur Begründung seiner Entscheidung - soweit im Revisionsverfahren relevant - ausgeführt, hinsichtlich der beanstandeten Inobhutnahme der Klägerin zu 3 durch das Jugendamt der Beklagten und der Aufrechterhaltung bis zur familiengerichtlichen Entscheidung fehle es bereits an einer Amtspflichtverletzung. Die Voraussetzungen gemäß § 42 Abs. 1 Satz 1 Nr. 2 Buchst. a SGB VIII hätten vorgelegen. Dan",
+        "a) Art. 6 Abs. 2 Satz 1 GG garantiert den Eltern das Recht auf Pflege und Erziehung der Kinder. Den stärksten Eingriff in dieses Elterngrundrecht stellt eine räumliche Trennung des Kindes von den Eltern dar (vgl. BVerfGE 60, 79, 89; BVerfG FamRZ 2021, 753 Rn. 25; OLG Frankfurt, Beschluss vom 21. Dezember 2011 - 2 UF 481/11, juris Rn. 65). Der Schutz des Kindeswohls wird zunächst durch die elterliche Sorgeverantwortun",
+        "Ermächtigungsgrundlage für einen Eingriff in das Elterngrundrecht ist dabei zum einen § 42 Abs. 1 Satz 1 Nr. 2 Buchst. b SGB VIII (vgl. Hoffmann, Personensorge, 4. Aufl., § 18 Rn. 10, der darin sogar die einzige Eingriffsbefugnis sieht), der bei einer dringenden Gefährdung des Kindeswohls eine Inobhutnahme auch dann gestattet, wenn eine familiengerichtliche Entscheidung nicht rechtzeitig eingeholt werden kann.",
+        "Zum anderen ist eine Inobhutnahme unter der Voraussetzung des § 42 Abs. 1 Satz 1 Nr. 2 Buchst. a SGB VIII zulässig. Dies setzt zusätzlich dazu, dass eine dringende Gefahr für das Wohl des Kindes oder des Jugendlichen die Inobhutnahme erfordert, voraus, dass die Personensorgeberechtigten der Inobhutnahme \"nicht widersprechen\". Dafür müssen die Eltern vor der Inobhutnahme Gelegenheit zum Widerspruch haben. Sie müssen d",
+        "Insbesondere lässt sich die Auffassung des Berufungsgerichts nicht auf die von ihm zitierten Literaturstellen stützen - im Gegenteil: Zwar hat das Berufungsgericht zutreffend Tillmanns (in MünchKommBGB, 9. Aufl., § 42 SGB VIII Rn. 6) wörtlich zitiert, dass der Gesetzgeber auch das Schweigen der Personensorgeberechtigten als Zustimmung gelten lasse. Im nachfolgenden Satz heißt es aber: \"Ein solcher Erklärungswert kann",
+        "a) Ob dieser Einwand im Einzelfall erheblich ist, bestimmt sich nach dem Schutzzweck der jeweils verletzten Norm (vgl. Senat, Urteil vom 20. April 2017 - III ZR 470/16, BGHZ 214, 360 Rn. 53 mwN). Daher sind die Grundsätze über rechtmäßiges Alternativverhalten nicht anwendbar, wenn einem Verfahrensfehler eine besondere Bedeutung zukommt, weil zugleich grundrechtlich verbürgte Rechte verletzt werden (vgl. BeckOGK/Thoma",
+        "Nach diesen Maßstäben kann bei einer Verletzung der Verfahrensvorschriften des § 42 Abs. 1 Satz 1 Nr. 2 SGB VIII der Zurechnungszusammenhang von Amtspflichtverletzung und Schaden nicht aufgrund des Einwands rechtmäßigen Alternativverhaltens verneint werden. Diese Vorschriften dienen dem Schutz des Elterngrundrechts gegenüber einer räumlichen Trennung des Kindes von den Eltern, die den stärksten Eingriff in dieses Rec"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "RII_BVERWG_9_B_3_09",
+      "court": "BVerwG 9. Senat",
+      "court_tier": 3,
+      "decision_date": "2010-01-08",
+      "file_number": "9 B 3/09",
+      "cited_norms": [
+        "§ 85 Abs. 2 ZPO"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "RII_BGH_IX_ZB_72_08",
+      "court": "BGH 9. Zivilsenat",
+      "court_tier": 3,
+      "decision_date": "2010-01-14",
+      "file_number": "IX ZB 72/08",
+      "cited_norms": [
+        "§ 4 InsO, § 13 ZPO, § 251 ZPO"
+      ],
+      "cited_precedents": [
+        "IX ZB 163/06",
+        "XI ZR 238/02"
+      ],
+      "ratio_decidendi": [],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "RII_BGH_IX_ZB_76_09",
+      "court": "BGH 9. Zivilsenat",
+      "court_tier": 3,
+      "decision_date": "2010-01-14",
+      "file_number": "IX ZB 76/09",
+      "cited_norms": [
+        "§ 315 InsO, § 13 ZPO, § 16 ZPO, § 3 EGV 1346/2000"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [
+        "[GRUENDE] 1 Die Rechtsbeschwerde ist statthaft (§ 574 Abs. 1 Satz 1 Nr. 1 ZPO in Verbindung mit §§ 6, 7, 34 Abs. 1 InsO), jedoch unzulässig. Die nach § 574 Abs. 2 ZPO geltend gemachten Zulässigkeitsgründe liegen nicht vor; weder hat die Rechtssache grundsätzliche Bedeutung noch erfordert die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts. 2 1. Die Frage der örtlichen Zustä"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2022_11_15_1_BVR_166722",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2022-11-15",
+      "file_number": "1 BvR 1667/22",
+      "cited_norms": [
+        "Art. 6 Abs. 3 GG",
+        "§ 1666 BGB"
+      ],
+      "cited_precedents": [
+        "1 BvR 2392/19",
+        "1 BvR 836/20",
+        "BVerfGE 112, 304",
+        "BVerfGE 60, 79",
+        "1 BvR 383/18",
+        "1 BvR 1655/21",
+        "1 BvR 580/22",
+        "BVerfGE 68, 176",
+        "1 BvR 2882/13",
+        "XII ZB 68/11",
+        "BVerfGE 18, 85",
+        "BVerfGE 136, 382",
+        "1 BvR 725/14"
+      ],
+      "ratio_decidendi": [
+        "3. a) Nachdem der Beschwerdeführer seinen Antrag auf dauerhafte Unterbringung seiner Kinder zurückgezogen und die Pflegefamilie ‒ kinderärztlich bestätigte ‒ Auffälligkeiten der Kinder nach den Umgangskontakten gemeldet hatte, wandte sich das Jugendamt mit dem Ziel einer dauerhaften Unterbringung der Kinder in einer Pflegefamilie an das Familiengericht. Dieses leitete das hier gegenständliche Sorgerechtsverfahren ein",
+        "Die für Maßnahmen nach §§ 1666, 1666a BGB erforderliche Kindeswohlgefährdung liege vor. Ausweislich des Sachverständigengutachtens bestehe eine hohe Wahrscheinlichkeit, dass die Kinder bei einem Wechsel in den Haushalt des Beschwerdeführers psychische Schäden mit Krankheitswert erlitten. Diese Prognose beruhe auf der aus der Lebensgeschichte der Kinder herrührenden besonderen Verletzlichkeit sowie ihren vorhandenen (",
+        "Zur Abwendung der Kindeswohlgefährdung genüge die hier nicht mit einer Befristung versehene Verbleibensanordnung nach § 1632 Abs. 4 Satz 1 BGB, die weniger intensiv in das Elternrecht eingreife, als der durch das Familiengericht angeordnete Entzug weiter Teile des Sorgerechts. Lediglich bei der Antragstellung nach dem Achten Buch Sozialgesetzbuch (SGB VIII) seien die Voraussetzungen des Sorgerechtsentzugs gegeben. Im",
+        "a) aa) Eine räumliche Trennung des Kindes von seinen Eltern gegen deren Willen stellt den stärksten Eingriff in das Elterngrundrecht dar (vgl. BVerfGE 60, 79 <91>), der nur unter strikter Beachtung des Verhältnismäßigkeitsgrundsatzes erfolgen oder aufrechterhalten werden darf (vgl. BVerfG, Beschluss der 2. Kammer des Ersten Senats vom 23. April 2018 - 1 BvR 383/18 -, Rn. 16; Beschluss der 1. Kammer des Ersten Senats ",
+        "Die Trennung des Kindes von seinen Eltern darf nur unter strikter Beachtung des Grundsatzes der Verhältnismäßigkeit aufrechterhalten werden (vgl. BVerfGE 60, 79 <89>; BVerfG, Beschluss der 1. Kammer des Ersten Senats vom 22. März 2014 - 1 BvR 2882/13 -, Rn. 33). An die Verhältnismäßigkeit der Aufrechterhaltung der Trennung sind besonders strenge Anforderungen zu stellen, wenn die Voraussetzungen des § 1666 Abs. 1 Sat",
+        "cc) Die fachgerichtlichen Annahmen dazu, ob die Voraussetzungen für eine Trennung des Kindes von den Eltern oder das Aufrechterhalten dieser Trennung im Einzelfall erfüllt sind, unterliegen wegen des besonderen Eingriffsgewichts einer strengen verfassungsgerichtlichen Überprüfung. Diese beschränkt sich nicht darauf, ob eine angegriffene Entscheidung Fehler erkennen lässt, die auf einer grundsätzlich unrichtigen Ansch",
+        "b) Soweit dies auf der Grundlage der mit der Verfassungsbeschwerde vorgelegten Unterlagen beurteilt werden kann, ist das Oberlandesgericht zwar bei der Anwendung der §§ 1666, 1666a BGB und § 1632 Abs. 4 Satz 1 BGB von diesen verfassungsrechtlichen Maßstäben ausgegangen. Allerdings gibt es Anhaltspunkte dafür, dass es ungeachtet der gebotenen Ausrichtung seiner Entscheidung auf das Kindeswohl dem Elternrecht des Besch",
+        "Die Erwägung des Oberlandesgerichts, die vom Beschwerdeführer angestrebte Rückführung der Kinder im Rahmen eines Übergangsprozesses in engem Kontakt mit den Pflegeeltern zu gestalten, verändere das bestehende Bezugssystem und gehe zwangläufig mit einem Abbruch der gelebten Eltern-Kind-Beziehung einher, was die kindliche Entwicklung gefährde, ist nicht unbedenklich. Denn damit stellt es letztlich auf einen Umstand ab,"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2022_12_26_1_BVR_233322",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2022-12-26",
+      "file_number": "1 BvR 2333/22",
+      "cited_norms": [
+        "Art. 6 Abs. 2 GG",
+        "Art. 6 Abs. 3 GG",
+        "§ 1632 BGB",
+        "§ 159 Abs. 2 FamFG",
+        "§ 1671 BGB"
+      ],
+      "cited_precedents": [
+        "1 BvR 1667/22",
+        "4 UF 1160/22",
+        "BVerfGE 18, 85",
+        "BVerfGE 55, 171",
+        "1 BvR 383/18"
+      ],
+      "ratio_decidendi": [
+        "Die Verfassungsbeschwerde ist nicht zur Entscheidung anzunehmen, weil die dafür nach § 93a Abs. 2 BVerfGG erforderlichen Voraussetzungen nicht vorliegen. Die Verfassungsbeschwerde hat keine Aussicht auf Erfolg. Auf Grundlage der Verfassungsbeschwerde und der mit ihr vorgelegten Unterlagen ist nicht ersichtlich, dass die Beschwerdeführerin durch die angegriffenen Entscheidungen in Grundrechten, insbesondere in ihrem E",
+        "a) Sind - wie vorliegend - fachgerichtliche Entscheidungen über den Ausschluss eines Elternteils von der gemeinsamen Sorge auf ihre Vereinbarkeit mit dem Elternrecht zu überprüfen, sind Prüfungsmaßstab und Prüfungsintensität des Bundesverfassungsgerichts im Verhältnis zur Konstellation des Art. 6 Abs. 3 GG zurückgenommen. Die von den Fachgerichten getroffenen tatsächlichen Feststellungen dazu, ob die Voraussetzungen ",
+        "Aus der grundrechtlichen Gewährleistung des Elternrechts wie auch aus der Verpflichtung des Staates, über dessen Ausübung im Interesse des Kindeswohls zu wachen, ergeben sich allerdings Folgerungen für das Prozessrecht und seine Handhabung in Sorgerechtsverfahren (vgl. BVerfGE 55, 171 <182>; BVerfGK 15, 509 <514>). Das Verfahren muss grundsätzlich geeignet sein, eine möglichst zuverlässige Grundlage für eine am Kinde",
+        "b) Daran gemessen verletzen die angegriffenen Entscheidungen die Beschwerdeführerin nicht in ihrem Elternrecht aus Art. 6 Abs. 2 Satz 1 GG. Das Oberlandesgericht hat auf einer hinreichend zuverlässigen Grundlage die Voraussetzungen für eine vorläufige Übertragung des Sorgerechts auf den Vater festgestellt."
+      ],
+      "obiter_dicta": [
+        "Das Jugendamt hatte aufgrund der Erfahrungen mit der Schwester des Säuglings Anhaltspunkte für eine eingeschränkte psychische Stabilität der Beschwerdeführerin und hielt jedenfalls ambulante Hilfen für zwingend geboten. Die Beschwerdeführerin hat im August und September 2022 über ihre Bevollmächtigte deutlich gemacht, bezüglich des Ungeborenen in keiner Weise mit dem Jugendamt kooperieren zu wollen. Der Vater akzepti"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2021_09_14_1_BVR_152520",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2021-09-14",
+      "file_number": "1 BvR 1525/20",
+      "cited_norms": [
+        "Art. 1 Abs. 1 GG",
+        "Art. 7 Abs. 1 GG",
+        "§ 1666 BGB",
+        "Art. 2 Abs. 1 GG",
+        "§ 60 FamFG",
+        "§ 1666 Abs. 1 BGB",
+        "Art. 72 Abs. 1 GG",
+        "Art. 6 Abs. 3 GG"
+      ],
+      "cited_precedents": [
+        "BVerfGE 96, 288",
+        "BVerfGE 72, 122",
+        "1 BvR 1780/20",
+        "BVerfGE 51, 386",
+        "1 BvR 2262/20",
+        "XII ZB 240/10",
+        "1 BvR 2392/19",
+        "1 BvR 836/20",
+        "BVerfGE 130, 1",
+        "BVerfGE 60, 79",
+        "BVerfGE 34, 165",
+        "BVerfGE 84,168",
+        "BVerfGE 24, 119",
+        "BVerfGE 76, 1",
+        "BVerfGE 55, 171",
+        "1 BvR 663/19",
+        "BVerfGE 18, 85",
+        "BVerfGE 136, 382",
+        "XII ZB 408/18",
+        "1 BvR 2569/16",
+        "1 BvR 393/18",
+        "BVerfGE 151, 1",
+        "BVerfGE 136, 283",
+        "BVerfGE 128, 138",
+        "BVerfGE 99, 341"
+      ],
+      "ratio_decidendi": [
+        "Zur Begründung stützte es sich unter anderem auf die Einschätzung des Jugendamtes in dem Bericht vom 9. August 2019 über die fehlende pädagogische Erreichbarkeit der Beschwerdeführerin zu 2) und ihre quasi symbiotische Beziehung zu ihrer Mutter. Zwar sei die Beschwerdeführerin zu 1) bemüht, sich um das Wohl der Beschwerdeführerin zu 2) zu kümmern und sie zu fördern. Allerdings habe sich eine bereits seit längerem bef",
+        "b) Mit dem angegriffenen Beschluss vom 13. Mai 2020 wies das Oberlandesgericht die Beschwerde der Beschwerdeführerin zu 1) zurück. Das Familiengericht habe zu Recht angenommen, dass das körperliche und seelische Wohl der Beschwerdeführerin zu 2) aufgrund eines Versagens der Beschwerdeführerin zu 1) nachhaltig gefährdet sei. Weniger eingriffsintensive Maßnahmen als der Teilentzug des Sorgerechts seien nicht geeignet, ",
+        "dd) Das Oberlandesgericht stützt die Notwendigkeit eines Teilentzugs des Sorgerechts und das Fehlen von zur Abwendung der Kindeswohlgefährdung geeigneten aber weniger eingriffsintensiven Maßnahmen auch auf das Verhalten der Beschwerdeführerin zu 1) seit dem Beschluss des Familiengerichts vom 24. August 2018 im einstweiligen Anordnungsverfahren zur elterlichen Sorge. Die dort erteilten Auflagen habe die Beschwerdeführ",
+        "a) Die Fachgerichte hätten die Eignung des Eingriffs nicht hinreichend geprüft. Es sei nicht anzunehmen, dass die erfolgte Entziehung des Rechts zur Regelung schulischer Angelegenheiten den von den Gerichten angenommenen, auf der Beschwerdeführerin zu 2) lastenden Leistungsdruck mindern würde. Vielmehr bestehe die Gefahr, dass die Konflikte zwischen der Beschwerdeführerin zu 1) und dem Jugendamt weiter eskalierten, w",
+        "b) Ebenso wenig sei die Erforderlichkeit des Eingriffs geprüft worden. Das Oberlandesgericht habe sich letztlich auf die Feststellung beschränkt, dass die Beschwerdeführerin zu 1) Hilfestellungen durch das Jugendamt abgelehnt oder abgebrochen habe und diese deshalb nicht zur Abwendung der Kindeswohlgefährdung geeignet seien. Auf die angebliche Weigerung, Auflagen zu erfüllen, könne die Entziehung des Rechts der Regel",
+        "c) Die Angemessenheit des Eingriffs fehle ebenfalls. Die angegriffenen Entscheidungen verkennten bereits die verfassungsrechtliche Eingriffsschwelle. Diese erfordere eine nachhaltige Gefährdung des Kindeswohls. Art. 6 Abs. 2 Satz 2 GG gestatte kein staatliches Tätigwerden, um entgegen dem Elternwillen für eine bestmögliche Entwicklung des Kindes zu sorgen. Es sei die Norm, dass Eltern Leistungsdruck auf ihre Kinder a",
+        "bb) Es mangele zudem an hinreichenden Feststellungen zu einer rechtlich erheblichen Gefährdung des Kindeswohls. Bei der hier vorliegenden Eingriffsintensität durch dauerhafte Entziehung wesentlicher Teile der elterlichen Sorge sei jedoch eine eigene Tatsachenprüfung und -bewertung des Bundesverfassungsgerichts angezeigt.",
+        "2. Zudem bestehen Bedenken, dass die Beschwerdeführerin zu 2) dem Gebot der Rechtswegerschöpfung (§ 90 Abs. 2 BVerfGG), das Ausdruck des im Verfassungsrecht (Art. 94 Abs. 2 Satz 2 GG) verankerten Grundsatzes der Subsidiarität ist, genügt hat, weil sie im fachgerichtlichen Verfahren selbst keine Beschwerde eingelegt hatte. Allerdings könnte der Zweck dieses Grundsatzes, dass die geltend gemachte Beschwer durch die zus"
+      ],
+      "obiter_dicta": [
+        "cc) Ob das Benachteiligungsverbot aus Art. 3 Abs. 3 Satz 2 GG das Elternrecht des Art. 6 Abs. 2 Satz 1 GG dergestalt verstärkt, dass Sorgerechtsentziehungen, die insbesondere das Recht der Regelung der schulischen Angelegenheiten eines durch Art. 3 Abs. 3 Satz 2 GG geschützten Kindes betreffen, an strengeren Maßstäben zu prüfen wären, kann offenbleiben (1). Denn der Beschluss hielte, soweit dies nach der Begründung d",
+        "(a) Es kann dahinstehen, ob in dem Entzug von Teilen des Sorgerechts der Beschwerdeführerin zu 1) mittelbar eine Benachteiligung der Beschwerdeführerin zu 2) wegen einer Behinderung (Art. 3 Abs. 3 Satz 2 GG) liegt. Selbst wenn die teilweise Entziehung des Sorgerechts deshalb strengeren Anforderungen unterliegen sollte, könnte ein Verfassungsverstoß hier nicht festgestellt werden."
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2020_09_21_1_BVR_52819",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2020-09-21",
+      "file_number": "1 BvR 528/19",
+      "cited_norms": [
+        "Art. 103 Abs. 1 GG",
+        "Art. 2 Abs. 1 GG",
+        "§ 44 FamFG",
+        "§ 167 Abs. 3 FamFG",
+        "§ 15 Abs. 2 FamFG",
+        "§ 170 Abs. 3 ZPO",
+        "Art. 6 Abs. 3 GG",
+        "§ 1666 BGB"
+      ],
+      "cited_precedents": [
+        "16 UF 153/18",
+        "BVerfGE 81, 347",
+        "2 BvR 1548/14",
+        "1 BvR 1700/19",
+        "BVerfGE 1, 87",
+        "BVerfGE 51, 405",
+        "BVerfGE 72, 122",
+        "BVerfGE 79, 51",
+        "1 BvR 1780/20",
+        "1 BvR 2569/16",
+        "BVerfGE 119, 292",
+        "BVerfGE 133, 143",
+        "BVerfGE 123, 186",
+        "BVerfGE 84, 168",
+        "BVerfGE 60, 79",
+        "1 BvR 572/20",
+        "XII ZB 408/18",
+        "1 BvR 383/18",
+        "1 BvR 1284/20",
+        "1 BvR 3190/13",
+        "1 BvR 160/14",
+        "BVerfGE 18, 85",
+        "BVerfGE 136, 382",
+        "1 BvR 1178/14",
+        "BVerfGE 100, 313"
+      ],
+      "ratio_decidendi": [
+        "Das Elternrecht der Beschwerdeführerin zu 1) und des Beschwerdeführers zu 2) aus Art. 6 Abs. 1 und Abs. 2 GG sowie die Rechte der Beschwerdeführerinnen zu 3), zu 4) und zu 5) aus Art. 2 Abs. 1 GG seien verletzt, weil die Fremdunterbringung der Kinder nicht dem Verhältnismäßigkeitsgrundsatz entspreche.",
+        "aa) Die fristgerecht erhobene Verfassungsbeschwerde zeigt in einer den Anforderungen aus § 23 Abs. 1 Satz 2, § 92 BVerfGG genügenden Weise die Möglichkeit auf, dass das Kammergericht durch den Entzug von Teilen des Sorgerechts für die drei Töchter des Beschwerdeführers zu 2) in unverhältnismäßiger Weise in sein Elternrecht aus Art. 6 Abs. 2 Satz 1 GG eingegriffen hat.",
+        "(1) Das Elternrecht nach Art. 6 Abs. 2 Satz 1 GG garantiert den Eltern das Recht auf Pflege und Erziehung ihrer Kinder. Der Schutz des Elternrechts erstreckt sich auf die wesentlichen Elemente des Sorgerechts (vgl. BVerfGE 84, 168 <180>; 107, 150 <173>). Art. 6 Abs. 3 GG erlaubt eine räumliche Trennung des Kindes von seinen Eltern nur unter der strengen Voraussetzung, dass das elterliche Fehlverhalten ein solches Aus",
+        "Lässt sich unter Berücksichtigung des Vorgenannten eine erhebliche Gefährdung des Kindes mit ziemlicher Sicherheit voraussehen, hängt die verfassungsrechtliche Zulässigkeit eines auf die Trennung des Kindes von den Eltern gerichteten Entzugs des Sorgerechts nach §§ 1666, 1666a BGB von der Verhältnismäßigkeit dieses Eingriffs in das Elternrecht ab. Die Verhältnismäßigkeit im verfassungsrechtlichen Sinne verlangt bei d",
+        "Die fachgerichtlichen Annahmen zu der Frage, ob diese Voraussetzungen im Einzelfall erfüllt sind, unterliegen wegen des besonderen Eingriffsgewichts einer strengen verfassungsgerichtlichen Überprüfung. Sie beschränkt sich nicht darauf, ob eine angegriffene Entscheidung Fehler erkennen lässt, die auf einer grundsätzlich unrichtigen Anschauung von der Bedeutung des Grundrechts beruht (vgl. BVerfGE 18, 85 <93>), sondern",
+        "Für sich genommen könnten die Ausführungen der Gerichte eine der Art und Schwere nach konkret zu benennende (vgl. BVerfG, Beschluss der 1. Kammer des Ersten Senats vom 19. November 2014 - 1 BvR 1178/14 -, Rn. 37 m.w.N.; Beschluss der 1. Kammer des Ersten Senats vom 19. Juni 2020 - 1 BvR 1284/20 -, Rn. 3) Gefährdung des Kindeswohls im Sinne von Art. 6 Abs. 3 GG allerdings nicht begründen. Zu allgemein bleibt angesicht",
+        "(b) Die Entscheidung des Kammergerichts genügt jedenfalls nicht den Anforderungen des Verhältnismäßigkeitsgrundsatzes. Dass die Trennung der Kinder von ihrem Vater, dem Beschwerdeführer zu 2) und damit zugleich von der Mutter, durch Fremdunterbringung gegen deren Willen vorliegend geeignet (aa) und erforderlich (bb) ist, den von den Gerichten angeführten Verhaltensauffälligkeiten der Kinder zu begegnen, lässt sich an",
+        "Geeignet sind nur Maßnahmen, die eine effektive Gefahrenabwehr gewährleisten (BVerfG, Beschluss der 1. Kammer des Ersten Senats vom 22. Mai 2014 - 1 BvR 3190/13 -, Rn. 30). Eine Trennung kann hierbei nicht ohne Weiteres als aus Gründen des Kindeswohls geboten gelten, wenn sie ihrerseits nachteilige Folgen für das Kindeswohl haben kann. Nehmen Kind und Elternteil das Eltern-Kind-Verhältnis positiv wahr, ist die drohen"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2015_08_04_1_BVR_138815",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2015-08-04",
+      "file_number": "1 BvR 1388/15",
+      "cited_norms": [
+        "Art. 103 Abs. 1 GG",
+        "Art. 6 Abs. 3 GG",
+        "Art. 6 Abs. 2 GG",
+        "§ 1671 BGB"
+      ],
+      "cited_precedents": [
+        "BVerfGE 134, 106",
+        "BVerfGE 61, 358",
+        "BVerfGE 84, 168",
+        "BVerfGE 107, 150",
+        "BVerfGE 55, 171",
+        "1 BvR 1178/14",
+        "BVerfGE 18, 85",
+        "BVerfGE 60, 79",
+        "1 BvR 3360/13"
+      ],
+      "ratio_decidendi": [
+        "Der Beschwerdeführer macht mit seiner Verfassungsbeschwerde unter anderem geltend, dass er durch die Übertragung der elterlichen Sorge für den gemeinsamen Sohn gemäß § 1671 Abs. 1 Satz 2 Nr. 2 BGB auf die Kindesmutter in seinem Elternrecht (Art. 6 Abs. 2 Satz 1 GG) verletzt sei. Die Voraussetzungen für eine Annahme der Verfassungsbeschwerde liegen nicht vor. Weder kommt ihr grundsätzliche Bedeutung zu, noch ist ihre ",
+        "1. a) Die mit der Aufhebung der gemeinsamen elterlichen Sorge (§ 1671 Abs. 1 Satz 2 Nr. 2 BGB) verbundene Beeinträchtigung des Elterngrundrechts desjenigen Elternteils, der von der Sorge ausgeschlossen wird, ist verfassungsrechtlich gerechtfertigt, wenn es an den tatsächlichen Voraussetzungen für die Ausübung gemeinsamer elterlicher Sorge, insbesondere einer tragfähigen sozialen Beziehung zwischen den Eltern und eine",
+        "Das den Eltern gemäß Art. 6 Abs. 2 Satz 1 GG verfassungsrechtlich gewährleistete Freiheitsrecht auf Pflege und Erziehung ihrer Kinder dient in erster Linie dem Kindeswohl, das zugleich oberste Richtschnur für die Ausübung der Elternverantwortung ist (vgl. BVerfGE 61, 358 <371 f.>; 75, 201 <218>). Der Schutz des Elternrechts, das dem Vater und der Mutter gleichermaßen zukommt, erstreckt sich auf die wesentlichen Eleme",
+        "c) Prüfungsmaßstab und Prüfungsintensität des Bundesverfassungsgerichts sind damit bei der Prüfung der Vereinbarkeit des Ausschlusses eines Elternteils von der gemeinsamen Sorge mit dem Elterngrundrecht im Verhältnis zur Konstellation des Art. 6 Abs. 3 GG zurückgenommen. Dies spiegelt wider, dass der Staat bei der Entscheidung, wie die elterliche Sorge nach der Trennung der Eltern zwischen ihnen zu regeln ist, überha"
+      ],
+      "obiter_dicta": [
+        "cc) Hingegen legt das Bundesverfassungsgericht diesen strengen Prüfungsmaßstab in ständiger Rechtsprechung nicht auch in solchen Fällen an, in denen die Fachgerichte, wie hier, nach der Trennung der Eltern auf Antrag eines Elternteils darüber zu entscheiden haben, wer von beiden die elterliche Sorge wahrnimmt (zuletzt BVerfG, Beschluss der 1. Kammer des Ersten Senats vom 16. April 2014 - 1 BvR 3360/13 -, juris, Rn. 8"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2018_03_22_1_BVR_39918",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2018-03-22",
+      "file_number": "1 BvR 399/18",
+      "cited_norms": [
+        "Art. 6 Abs. 2 GG",
+        "Art. 6 Abs. 3 GG"
+      ],
+      "cited_precedents": [
+        "BVerfGE 84, 168",
+        "BVerfGE 92, 158",
+        "BVerfGE 55, 171",
+        "BVerfGE 127, 132",
+        "BVerfGE 107, 150",
+        "1 BvR 1914/17",
+        "BVerfGE 136, 382",
+        "BVerfGE 72, 122"
+      ],
+      "ratio_decidendi": [
+        "Unverzichtbare Voraussetzung für die Aufrechterhaltung der gemeinsamen elterlichen Sorge sei, dass zwischen den Eltern objektiv Kooperationsfähigkeit und subjektiv Kooperationsbereitschaft bestehe. Vorliegend finde zwischen den Eltern unstreitig seit mehr als einem Jahr überhaupt keine Kommunikation mehr statt. Eine Einigung über das Kindesvermögen habe nur unter fachlicher Anleitung in der mündlichen Verhandlung in ",
+        "Die Aufhebung der gemeinsamen elterlichen Sorge und die Begründung des alleinigen Sorgerechts der Mutter (mit Ausnahme des Aufenthaltsbestimmungsrechts für den jüngeren Sohn) stellten einen unverhältnismäßigen Eingriff in sein Elternrecht und das Persönlichkeitsrecht der Kinder dar. Das Oberlandesgericht habe den verfassungsrechtlichen Vorrang der gemeinsamen elterlichen Sorge vor der alleinigen Sorge mit entsprechen",
+        "a) Der Schutz des Elternrechts nach Art. 6 Abs. 2 GG, der dem Vater wie der Mutter des Kindes gleichermaßen zukommt, erstreckt sich auf die wesentlichen Elemente des Sorgerechts (vgl. BVerfGE 84, 168 <180>; 107, 150 <173>). Für den Fall, dass die Voraussetzungen für eine gemeinsame Wahrnehmung der Sorge fehlen, bedarf das Elternrecht der gesetzlichen Ausgestaltung (vgl. BVerfGE 92, 158 <178 f.>; 107, 150 <169, 173>).",
+        "Die Aufhebung der gemeinsamen Sorge muss am Wohl des Kindes ausgerichtet sein (vgl. BVerfGE 55, 171 <179>). Die Übertragung der alleinigen Sorge auf einen Elternteil setzt keine Kindeswohlgefährdung voraus, wie sie nach ständiger Rechtsprechung bei einer Trennung des Kindes von seinen Eltern nach Art. 6 Abs. 3 GG bestehen muss (vgl. BVerfGE 136, 382 <391 Rn. 28> sowie zuletzt näher BVerfG, Beschluss der 2. Kammer des"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2016_07_26_1_BVL_815",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2016-07-26",
+      "file_number": "1 BvL 8/15",
+      "cited_norms": [
+        "§ 1906 Abs. 3 BGB",
+        "§ 1906 Abs. 1 BGB",
+        "§ 1896 Abs. 1 BGB",
+        "§ 1896 BGB",
+        "§ 1901 BGB",
+        "§ 1901 Abs. 2 BGB",
+        "§ 1901 Abs. 3 BGB",
+        "§ 1901a BGB",
+        "§ 1904 Abs. 2 BGB",
+        "§ 1904 BGB",
+        "§ 1904 Abs. 3 BGB",
+        "§ 1906 BGB",
+        "Art. 3 Abs. 1 GG",
+        "Art 3 Abs. 1 GG",
+        "Art. 2 GG",
+        "Art. 3 Abs. 3 GG",
+        "Art. 100 Abs. 1 GG",
+        "Art. 1 Abs. 1 GG",
+        "Art. 8 EMRK",
+        "Art. 2 EMRK",
+        "Art. 3 GG"
+      ],
+      "cited_precedents": [
+        "XII ZB 69/00",
+        "XII ZB 185/07",
+        "XII ZB 89/15",
+        "XII ZB 236/05",
+        "BVerfGE 128, 282",
+        "XII ZB 99/12",
+        "BVerfGE 86, 71",
+        "1 BvR 2004/10",
+        "BVerfGE 22, 349",
+        "BVerfGE 138, 136",
+        "BVerfGE 2, 181",
+        "BVerfGE 78, 165",
+        "BVerfGE 132, 195",
+        "BVerfGE 24, 119",
+        "BVerfGE 14, 140",
+        "BVerfGE 42, 42",
+        "BVerfGE 1, 184",
+        "BVerfGE 27, 195",
+        "BVerfGE 124, 300",
+        "BVerfGE 81, 138",
+        "BVerfGE 39, 1",
+        "BVerfGE 56, 54",
+        "BVerfGE 96, 56",
+        "BVerfGE 58, 208",
+        "BVerfGE 111, 307"
+      ],
+      "ratio_decidendi": [
+        "(2) Die Unterbringung ist nur mit Genehmigung des Vormundschaftsgerichts zulässig. Ohne die Genehmigung ist die Unterbringung nur zulässig, wenn mit dem Aufschub Gefahr verbunden ist; die Genehmigung ist unverzüglich nachzuholen.",
+        "(2) Die Unterbringung ist nur mit Genehmigung des Betreuungsgerichts zulässig. Ohne die Genehmigung ist die Unterbringung nur zulässig, wenn mit dem Aufschub Gefahr verbunden ist; die Genehmigung ist unverzüglich nachzuholen. Der Betreuer hat die Unterbringung zu beenden, wenn ihre Voraussetzungen wegfallen. Er hat die Beendigung der Unterbringung dem Betreuungsgericht anzuzeigen.",
+        "e) Der Deutsche Notarverein e.V. gelangt in seiner Stellungnahme zu dem Ergebnis, § 1906 Abs. 3 BGB verstoße gegen Art. 2 Abs. 1 und gegen Art. 3 Abs. 1 GG. Die Verknüpfung der Zwangsbehandlung mit der Unterbringung laufe im Gesetzesvollzug allzu leicht auf eine Freiheitsentziehung hinaus, die unverhältnismäßig sei und auch gegen Art. 2 GG verstoße, da sie nur angeordnet werde, um eine Zwangsbehandlung durchführen zu",
+        "Er hat in seinem Vorlagebeschluss nicht offensichtlich unhaltbar und damit für die Beurteilung der Zulässigkeit der Vorlage maßgebend (vgl. BVerfGE 2, 181 <190 f.>; 105, 61 <67>; 138, 136 <171 Rn. 92>) dargelegt, dass für den Aufgabenkreis Gesundheitssorge unter Betreuung stehende Personen, die sich - wie die Betroffene des Ausgangsverfahrens - in stationärer Behandlung befinden und aus eigener Kraft nicht mehr von d",
+        "Zur Begründung seiner Überzeugung von der Verfassungswidrigkeit der vorgelegten Norm muss das Gericht unter Rechtsprechung und Schrifttum einbeziehenden Darlegungen deutlich machen, mit welchem verfassungsrechtlichen Grundsatz die zur Prüfung gestellte Regelung seiner Ansicht nach nicht vereinbar ist und aus welchen Gründen es zu dieser Auffassung gelangt (vgl. BVerfGE 78, 165 <171 f.>; 89, 329 <337>; 138, 136 <171 f",
+        "2. Der Vorlagebeschluss lässt mit hinreichender Deutlichkeit erkennen, dass die aufgeworfene Frage zur Verfassungsmäßigkeit der Rechtslage für den Bundesgerichtshof entscheidungserheblich ist. Dabei ist dessen Auffassung zur Auslegung des § 1906 Abs. 1 und 3 BGB für die Beurteilung der Zulässigkeit seiner Vorlage nach Art. 100 Abs. 1 Satz 1 GG maßgebend, da sie nicht offensichtlich unhaltbar ist (zu diesem Maßstab vg",
+        "Die Konzentration der Entscheidungsbefugnis über die Verfassungsmäßigkeit von Parlamentsgesetzen beim Bundesverfassungsgericht soll allerdings auch durch allgemein verbindliche Klärung verfassungsrechtlicher Grundsatzfragen divergierende Entscheidungen der Gerichte, Rechtsunsicherheit und Rechtszersplitterung vermeiden (vgl. BVerfGE 1, 184 <199 f.>; 20, 350 <351>; 42, 42 <49 f.>). Es liegt in der Konsequenz dieser de",
+        "(a) Verlangt die Schutzpflicht des Staates aus Art. 2 Abs. 2 Satz 1 GG ein medizinisches Tätigwerden gegen den natürlichen Willen der Betreuten, kollidiert dies mit ihrem Selbstbestimmungsrecht und ihrem Grundrecht auf körperliche Unversehrtheit. Die Schutzpflicht entfällt hier jedoch nicht schon deshalb, weil sie nicht gegen drohende Grundrechtsverletzungen durch Dritte gerichtet ist, sondern darauf fußende Maßnahme"
+      ],
+      "obiter_dicta": [
+        "3. Außerhalb einer freiheitsentziehenden Unterbringung nach § 1906 Abs. 1 BGB hielt der Bundesgerichtshof ärztliche Zwangsmaßnahmen (ambulante Zwangsmaßnahmen) hingegen mangels Rechtsgrundlage nicht für zulässig (vgl. BGH, Beschluss vom 11. Oktober 2000 - XII ZB 69/00 - BGHZ 145, 297; vgl. ausführlich hierzu Kirsch, Rechtsgrundlagen der stationären und ambulanten psychiatrischen Zwangsbehandlung im Betreuungsrecht, 2",
+        "4. Der Bundesverband Psychiatrie-Erfahrener e.V. und die Bundesarbeitsgemeinschaft Psychiatrie-Erfahrener e.V. sehen in § 1906 Abs. 3 BGB hingegen lediglich eine Eingriffsnorm. Eine ärztliche Zwangsbehandlung könne nicht als Begünstigung angesehen werden. Es müsse immer der Patientenwille gelten. § 1906 Abs. 3 BGB sei schon deswegen verfassungswidrig, weil er Zwangsbehandlungen überhaupt ermögliche."
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2019_01_29_2_BVC_6214",
+      "court": "Bundesverfassungsgericht",
+      "court_tier": 4,
+      "decision_date": "2019-01-29",
+      "file_number": "2 BvC 62/14",
+      "cited_norms": [
+        "§ 1896 BGB",
+        "Art. 38 Abs. 3 GG",
+        "Art. 3 Abs. 1 GG",
+        "Art. 38 Abs. 2 GG",
+        "Art. 59 Abs. 2 GG",
+        "Art. 46 EMRK",
+        "Art. 3 EMRK",
+        "§ 309 FamFG",
+        "§ 280 Abs. 1 FamFG",
+        "§ 1897 Abs. 3 BGB"
+      ],
+      "cited_precedents": [
+        "BVerfGE 16, 130",
+        "BVerfGE 132, 39",
+        "BVerfGE 40, 11",
+        "BVerfGE 11, 329",
+        "BVerfGE 22, 277",
+        "BVerfGE 89, 291",
+        "2 BvC 6/07",
+        "BVerfGE 122, 304",
+        "BVerfGE 99, 1",
+        "BVerfGE 6, 84",
+        "BVerfGE 36, 139",
+        "BVerfGE 58, 202",
+        "BVerfGE 15, 165",
+        "BVerfGE 28, 220",
+        "BVerfGE 42, 312",
+        "BVerfGE 95, 408",
+        "BVerfGE 1, 208",
+        "BVerfGE 20, 56",
+        "BVerfGE 44, 125",
+        "BVerfGE 105, 252",
+        "BVerfGE 102, 224",
+        "BVerfGE 71, 81",
+        "BVerfGE 7, 63",
+        "BVerfGE 120, 82",
+        "BVerfGE 11, 245"
+      ],
+      "ratio_decidendi": [
+        "Mit ihrer Wahlprüfungsbeschwerde rügen die Beschwerdeführer einen Verstoß der in Rede stehenden Wahlrechtsausschlüsse gegen den Grundsatz der Allgemeinheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG und das Benachteiligungsverbot aus Art. 3 Abs. 3 Satz 2 GG.",
+        "4. Mit ihrer hiergegen erhobenen Wahlprüfungsbeschwerde beantragen die Beschwerdeführer festzustellen, dass durch den Wahlrechtsausschluss ihre Rechte verletzt wurden und dass § 13 Nr. 2 und 3 BWahlG mit Art. 38 Abs. 1 Satz 1 GG sowie Art. 3 Abs. 3 Satz 2 GG unvereinbar und deshalb nichtig seien. Es liege ein Verstoß gegen den Grundsatz der Allgemeinheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG vor, da diese Wahlrechtsa",
+        "b) Gemessen hieran sind die Beschwerdeführer zu 1., 2. und 4. bis 8. beschwerdebefugt. Die Möglichkeit einer Verletzung ihrer Rechte haben sie substantiiert dargetan, indem sie geltend machen, die in Rede stehenden Wahlrechtsausschlüsse verstießen ohne hinreichenden Differenzierungsgrund gegen den Grundsatz der Allgemeinheit der Wahl aus Art. 38 Abs. 1 Satz 1 GG. Darüber hinaus haben sie die Möglichkeit eines eigenst",
+        "Soweit die Wahlprüfungsbeschwerde zulässig ist, ist sie begründet. Die Wahlrechtsausschlüsse in § 13 Nr. 2 und 3 BWahlG verstoßen gegen den Grundsatz der Allgemeinheit der Wahl gemäß Art. 38 Abs. 1 Satz 1 GG und das Verbot der Benachteiligung wegen einer Behinderung gemäß Art. 3 Abs. 3 Satz 2 GG. Aufgrund der Verfassungswidrigkeit von § 13 Nr. 2 und 3 BWahlG sind die Beschwerdeführer durch ihren hierauf beruhenden Au",
+        "Aus dem Grundsatz der Allgemeinheit der Wahl gemäß Art. 38 Abs. 1 Satz 1 GG (1.) und dem Verbot der Benachteiligung wegen einer Behinderung gemäß Art. 3 Abs. 3 Satz 2 GG (2.) ergeben sich spezifische verfassungsrechtliche Anforderungen an die Zulässigkeit einfachgesetzlicher Wahlrechtsausschlüsse. Diese Vorgaben stehen im Einklang mit den völker- und europarechtlichen Verpflichtungen der Bundesrepublik Deutschland (3",
+        "1. Der Grundsatz der Allgemeinheit der Wahl garantiert das Recht aller Staatsbürger, zu wählen und gewählt zu werden (a). Schränkt der Gesetzgeber bei der Wahrnehmung des ihm in Art. 38 Abs. 3 GG zugewiesenen Gestaltungsauftrags den Grundsatz der Allgemeinheit der Wahl ein, bedarf er hierfür Gründe, die durch die Verfassung legitimiert und von mindestens gleichem Gewicht sind wie der Grundsatz der Allgemeinheit der W",
+        "a) Die Allgemeinheit der Wahl sichert, wie die Gleichheit der Wahl, die vom Demokratieprinzip vorausgesetzte Egalität der Staatsbürger bei der politischen Selbstbestimmung (vgl. BVerfGE 99, 1 <13>; 132, 39 <47 Rn. 24>). Deren Gleichbehandlung bezüglich der Fähigkeit, zu wählen und gewählt zu werden, ist eine der wesentlichen Grundlagen der Staatsordnung (vgl. BVerfGE 6, 84 <91>; 11, 351 <360>; 132, 39 <47 Rn. 24>). D",
+        "b) aa) Der Grundsatz der Allgemeinheit der Wahl unterliegt keinem absoluten Differenzierungsverbot. Die Festlegung des Wahlalters in Art. 38 Abs. 2 GG rechtfertigt nicht den Gegenschluss, dass der Gesetzgeber in Wahrnehmung seiner Regelungsbefugnis gemäß Art. 38 Abs. 3 GG nicht weitere Bestimmungen über die Zulassung zur Wahl treffen dürfte. Allerdings folgt aus dem formalen Charakter des Grundsatzes der Allgemeinhei"
+      ],
+      "obiter_dicta": [
+        "Die Wahlprüfungsbeschwerde ist hinsichtlich der Beschwerdeführer zu 1., 2. und 4. bis 8. zulässig. Hinsichtlich des Beschwerdeführers zu 3. ist sie hingegen unzulässig.",
+        "Dafür spricht insbesondere die Entstehungsgeschichte der Norm. So wurde bei der Neufassung von § 13 Nr. 2 BWahlG durch Art. 7 § 1 des Gesetzes zur Reform des Rechts der Vormundschaft und Pflegschaft für Volljährige (Betreuungsgesetz - BtG) vom 12. September 1990 (BGBl I S. 2002) dem Vorschlag einer vom Bundesminister der Justiz einberufenen interdisziplinären Arbeitsgruppe, § 13 Nr. 2 BWahlG 1975 ersatzlos zu streich"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERFG_2020_01_30_2_BVR_100518",
+      "court": "Unknown court",
+      "court_tier": 1,
+      "decision_date": "2020-01-30",
+      "file_number": "2 BvR 1005/18",
+      "cited_norms": [
+        "Art. 3 Abs. 3 GG",
+        "Art. 2 Abs. 1 GG",
+        "Art. 59 Abs. 2 GG"
+      ],
+      "cited_precedents": [
+        "BVerfGE 132, 72",
+        "BVerfGE 139, 245",
+        "1 BvR 16/13",
+        "BVerfGE 18, 85",
+        "BVerfGE 7, 198",
+        "BVerfGE 99, 341",
+        "BVerfGE 96, 288",
+        "2 BvC 62/14",
+        "1 BvR 1460/99",
+        "1 BvR 2012/13",
+        "1 BvR 742/16",
+        "1 BvR 2710/16",
+        "BVerfGE 111, 307",
+        "BVerfGE 141, 1",
+        "BVerfGE 142, 313"
+      ],
+      "ratio_decidendi": [
+        "Die angegriffenen Entscheidungen verletzten sie in ihrem Recht auf freie Entfaltung ihrer Persönlichkeit, weil sie durch das Verbot, ihre Blindenführhündin bei dem Durchqueren der Orthopädiepraxis mitzunehmen, daran gehindert werde, uneingeschränkt an Sozialleistungen teilzuhaben. Die Verweigerung des Durchgangs stelle zudem eine Diskriminierung aufgrund ihrer Behinderung nach Art. 3 Abs. 3 Satz 2 GG dar. Die Begründ",
+        "Das Allgemeine Gleichbehandlungsgesetz dient der Umsetzung der Gleichbehandlungsrichtlinien der Europäischen Union, wobei hier insbesondere die Richtlinie 2000/43/EG des Rates vom 29. Juni 2000 zur Anwendung des Gleichbehandlungsgrundsatzes ohne Unterschied der Rasse oder der ethnischen Herkunft (sog. Anti-Rassismusrichtlinie, ABl EU Nr. L 180 vom 19. Juli 2000, S. 22) und die Richtlinie 2000/78/EG des Rates vom 27. ",
+        "bb) Entscheidungen der allgemein zuständigen Gerichte sind nicht schlechthin einer verfassungsgerichtlichen Prüfung zugänglich. Die Rüge der Beschwerdeführerin betrifft primär die Auslegung und Anwendung einfachen Rechts. Diese sind in erster Linie Aufgabe der Fachgerichte und können vom Bundesverfassungsgericht - abgesehen von Verstößen gegen das hier nicht gerügte Willkürverbot - nur darauf überprüft werden, ob sie"
+      ],
+      "obiter_dicta": [
+        "b) Nach diesen Maßstäben verkennt die angegriffene Entscheidung die Bedeutung und Tragweite des Art. 3 Abs. 3 Satz 2 GG, weil sie dessen Ausstrahlungswirkung in das Zivilrecht nicht berücksichtigt. Indem das Kammergericht davon ausgeht, die Benachteiligung der Beschwerdeführerin sei nicht von § 19 Abs. 1 Nr. 1 AGG erfasst, weil es sich weder um eine unmittelbare Benachteiligung im Sinne von § 3 Abs. 1 AGG noch um ein",
+        "3. Danach kann offenbleiben, ob die Beschwerdeführerin auch in dem von ihr gerügten Recht auf freie Entfaltung der Persönlichkeit aus Art. 2 Abs. 1 GG verletzt ist."
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERWG_2026_01_27_5_C_324",
+      "court": "Bundesverwaltungsgericht",
+      "court_tier": 3,
+      "decision_date": "2026-01-27",
+      "file_number": "5 C 3.24",
+      "cited_norms": [
+        "§ 88a Abs. 2 SGB VIII",
+        "§ 89b Abs. 1 SGB VIII",
+        "§ 89b Abs. 2 SGB VIII",
+        "§ 42b SGB VIII",
+        "§ 42 SGB VIII",
+        "§ 86 SGB VIII",
+        "§ 2 Abs. 2 SGB VIII",
+        "§ 42a SGB VIII",
+        "§ 42b Abs. 4 SGB VIII",
+        "§ 88a SGB VIII",
+        "§ 88a Abs. 1 SGB VIII",
+        "§ 2 Abs. 3 SGB VIII",
+        "§ 88a Abs. 3 SGB VIII",
+        "§ 89b SGB VIII",
+        "§ 89b Abs. 3 SGB VIII",
+        "§ 87 SGB VIII",
+        "§ 86 Abs. 7 SGB VIII",
+        "§ 19 SGB VIII",
+        "§ 86d SGB VIII"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [],
+      "obiter_dicta": [
+        "Es kann dabei offenbleiben, ob für die Beurteilung der Erstattungsberechtigung wie vom Verwaltungsgerichtshof angenommen auf die Rechtslage zum Zeitpunkt der Anspruchsentstehung im Februar 2017 oder - wie sonst bei Leistungsklagen - auf diejenige zum Zeitpunkt der gerichtlichen Entscheidung abzustellen ist. Denn die insoweit hier einschlägigen Normen sind jedenfalls seit dem Jahr 2015 unverändert geblieben.",
+        "Es kann dahinstehen, ob der Gesetzgeber damit bezogen auf die unbegleitet eingereisten minderjährigen Ausländer insbesondere Fallgestaltungen im Blick hatte, in denen weder - was erst durch die mit Wirkung zum 1. Oktober 2005 aufgenommene Regelung des § 42 Abs. 1 Satz 1 Nr. 3 SGB VIII vorgesehen ist (vgl. Kirchhoff, in: Schlegel/​Voelzke, jurisPK-SGB VIII, Stand Februar 2026, § 42 Rn. 4) - unmittelbar nach der unbegl"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-KJSG-2021-Reform",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERWG_2018_04_26_5_C_1117",
+      "court": "Bundesverwaltungsgericht",
+      "court_tier": 3,
+      "decision_date": "2018-04-26",
+      "file_number": "5 C 11/17",
+      "cited_norms": [
+        "§ 42a SGB VIII",
+        "§ 42 SGB VIII",
+        "§ 34 SGB VIII",
+        "§ 42f SGB VIII",
+        "§ 42b SGB VIII",
+        "§ 42a Abs. 6 SGB VIII"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [
+        "Die Beklagte hat der Erledigungserklärung widersprochen und verfolgt ihr Revisionsbegehren weiter. Dazu macht sie geltend, sie habe wegen Wiederholungsgefahr und allgemein im Verhältnis zu anderen jungen Geflüchteten, die um ihre vorläufige Inobhutnahme bäten, ein Interesse an einer höchstrichterlichen Klärung, was unter einem \"Zweifelsfall\" im Sinne des § 42f SGB VIII zu verstehen und unter welchen Voraussetzungen d",
+        "Dessen ungeachtet liegt die weitere Voraussetzung einer Wiederholungsgefahr nicht vor, dass sich eine solche aufgrund konkreter Umstände abzeichnen muss. Die Ausführungen der Beklagten zu einer etwaigen Aufhebung der den Kläger begünstigenden Verwaltungsakte bleiben völlig vage im Bereich des Ungefähren und abstrakt Möglichen. Derartige Spekulationen sind nicht geeignet, eine Wiederholungsgefahr zu begründen. So hat ",
+        "Das Interesse, eine bloße Rechtsfrage zu klären, die für die künftige Entstehung von Rechtsverhältnissen einer Partei mit anderen Personen (als dem aktuellen Prozessgegner) Bedeutung haben kann, ist in der Regel nicht schutzwürdig (BVerwG, Urteil vom 14. Januar 1965 - 1 C 68.61 - BVerwGE 20, 146 <155>). Von diesem Grundsatz hat das Bundesverwaltungsgericht eine Ausnahme anerkannt für den Fall, dass sich die Sachentsc",
+        "Von diesem Grundsatz macht lediglich § 42f Abs. 1 Satz 1 SGB VIII insoweit eine Ausnahme, als er die vorläufige Inobhutnahme für Zwecke der Altersbestimmung, bei der es sich um eine unselbstständige Verfahrenshandlung im Sinne von § 44a VwGO handelt, nicht nur für eindeutig Minderjährige, sondern darüber hinaus auch für solche Personen öffnet, bei denen die Minderjährigkeit nicht ohne Weiteres feststeht, aber auch ni"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BVERWG_2013_07_11_5_C_2412",
+      "court": "Bundesverwaltungsgericht",
+      "court_tier": 3,
+      "decision_date": "2013-07-11",
+      "file_number": "5 C 24/12",
+      "cited_norms": [
+        "§ 42 SGB VIII",
+        "§ 2 Abs. 2 SGB VIII",
+        "§ 86 SGB VIII",
+        "§ 87 SGB VIII",
+        "§ 76 Abs. 1 SGB VIII",
+        "§ 4 Abs. 2 SGB VIII",
+        "§ 78a Abs. 1 SGB VIII",
+        "§ 78a Abs. 2 SGB VIII"
+      ],
+      "cited_precedents": [],
+      "ratio_decidendi": [
+        "Dass ein Träger der öffentlichen Jugendhilfe grundsätzlich befugt ist, sich zur Erfüllung der ihm obliegenden Aufgabe der Inobhutnahme der Hilfe Dritter zu bedienen, entspricht auch dem Subsidiaritätsgrundsatz in § 4 Abs. 2 SGB VIII. Danach soll die öffentliche Jugendhilfe von eigenen Maßnahmen absehen, soweit geeignete Einrichtungen, Dienste und Veranstaltungen von anerkannten Trägern der freien Jugendhilfe betriebe"
+      ],
+      "obiter_dicta": [
+        "Das Oberverwaltungsgericht hat der Berufung des Klägers stattgegeben und die angefochtenen Bescheide in dem beantragten Umfang aufgehoben. Die Inobhutnahme sei ein Verwaltungsakt. Dies gelte unabhängig davon, ob die aktenkundig am 29. November 2004 erfolgte Inobhutnahme dem Kläger selbst gegenüber schriftlich angeordnet worden sei, weil eine solche Maßnahme auch mündlich erlassen werden könne. Die Inobhutnahme sei ob"
+      ],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    },
+    {
+      "case_id": "CASE_BSG_2014_10_15_B_12_KR_1712_R",
+      "court": "Bundessozialgericht",
+      "court_tier": 3,
+      "decision_date": "2014-10-15",
+      "file_number": "B 12 KR 17/12 R",
+      "cited_norms": [
+        "Art 25 UN-BRK",
+        "Art 3 Abs 1 GG",
+        "Art 2 Abs 1 GG",
+        "Art 12 Abs 1 GG",
+        "Art 1 Abs 1 GG",
+        "Art 50 Abs 1 UN-BRK",
+        "Art 5 Abs 2 UN-BRK",
+        "Art 2 UN-BRK",
+        "Art 5 Abs 3 UN-BRK",
+        "Art 2 GG",
+        "§ 33 SGB IX"
+      ],
+      "cited_precedents": [
+        "BVerfGE 99, 341",
+        "BVerfGE 128, 282",
+        "BVerfGE 111, 307",
+        "BVerfGE 96, 288",
+        "BVerfGE 87, 273",
+        "1 BvR 3571/13",
+        "1 BvR 3572/13",
+        "BVerfGE 76, 220"
+      ],
+      "ratio_decidendi": [
+        "Mit der Revision rügt der Kläger eine Verletzung von § 5 Abs 1 Nr 9 SGB V, § 45 Abs 2 S 1 SGB X, Art 25 UN-BRK sowie mehrerer Artikel des GG. Nach dem Wortlaut des § 5 Abs 1 Nr 9 Halbs 2 SGB V, der Rechtsprechung des BSG und verschiedener Instanzgerichte der Sozialgerichtsbarkeit sowie der herrschenden Meinung im Schrifttum sei die Versicherungspflicht als Student entgegen der Ansicht der Beklagten und der Vorinstanz",
+        "Mit Blick auf die in § 5 Abs 1 Nr 9 Halbs 1 SGB V genannte Altersgrenze (= Vollendung des 30. Lebensjahres) konnte Versicherungspflicht des Klägers als Student und eine Mitgliedschaft bei der Beklagten nach Ablauf eines Monats nach Ende des Sommersemesters 1993 (vgl § 190 Abs 9 SGB V, für die Zeit ab 19.5.1995 idF des 3. SGB V-ÄndG vom 10.5.1995, BGBl I 678) wegen Vollendung des 30. Lebensjahres im Juli 1993 nur noch",
+        "Darüber hinaus können - entgegen der Ansicht des Klägers - auch Menschen mit Behinderung keine Versicherungspflicht als Student ohne jede Zeitgrenze verlangen. Vielmehr ist die aus dem Wortlaut des § 5 Abs 1 Nr 9 SGB V abzuleitende absolute Grenze durch die bereits oben unter 1. b) dargelegten weiteren Ziele des Gesetzgebers (= Verkürzung von Studienzeiten, Rückführung der GKV auf ihren Kern) gerechtfertigt. Zugleich",
+        "c) Auch eine vermeintliche Verletzung der Menschenwürde (Art 1 Abs 1 GG) des Klägers wegen der Verweigerung von Teilhabe am Arbeitsleben kann nicht bejaht werden. Zwar verbinden sich nach der Rechtsprechung des BSG die soziale Grundrechtsgewährleistung aus Art 1 und Art 2 GG und die Berufsfreiheit dahin, dass Art 12 Abs 1 GG die inhaltlich maßgebenden Direktiven für die Auslegung der eingeräumten Leistungsrechte zur ",
+        "d) Schließlich liegt gleichfalls die vom Kläger gerügte Verletzung von Art 1 Abs 1 und Art 2 Abs 1 GG durch eine gegen den Grundsatz \"nulla poena sine culpa\" vermeintlich stattfindende Zurechnung von Folgen von Behandlungsfehlern nicht vor. Der Kläger verkennt, dass das Ende der Versicherungspflicht in der GKV als Student kein Verschulden voraussetzt und erst nach Vollendung des 30. Lebensjahres vorliegende Hinderung"
+      ],
+      "obiter_dicta": [],
+      "lex_temporis": {
+        "GG": "GG-1949-current",
+        "SGB_VIII": "SGB-VIII-Pre-KJSG",
+        "FAMFG": "FamFG-2009-current"
+      }
+    }
+  ],
+  "citation_edges_sample": [
+    {
+      "from": "2 A 51/21",
+      "to": "1 BvR 281/20"
+    },
+    {
+      "from": "2 A 51/21",
+      "to": "BVerfGE 149, 222"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "5 UF 169/16"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "5 UF 350/14"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "1 UF 168/19"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "14 UF 39/17"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "1 UF 214/24"
+    },
+    {
+      "from": "6 UF 242/25",
+      "to": "6 UF 79/25"
+    },
+    {
+      "from": "3 UF 50/25",
+      "to": "6 UF 163/21"
+    },
+    {
+      "from": "XII ZB 149/16",
+      "to": "XII ZB 47/15"
+    },
+    {
+      "from": "XII ZB 149/16",
+      "to": "XII ZB 247/11"
+    },
+    {
+      "from": "XII ZB 149/16",
+      "to": "IV ZB 32/56"
+    },
+    {
+      "from": "XII ZB 149/16",
+      "to": "XII ZB 166/03"
+    },
+    {
+      "from": "XII ZB 149/16",
+      "to": "XII ZB 42/07"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "XII ZB 15/13"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "XII ZB 595/13"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "XII ZB 534/14"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "XII ZB 165/13"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "XII ZB 293/11"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "VIII ZB 97/02"
+    },
+    {
+      "from": "XII ZB 251/16",
+      "to": "IX ZR 189/02"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "1 BvR 836/20"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 470/16"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "BVerfGE 60, 79"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "2 UF 481/11"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 234/21"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 24/23"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 27/20"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 109/84"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 284/06"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 179/20"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 201/12"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 124/09"
+    },
+    {
+      "from": "III ZR 34/25",
+      "to": "III ZR 18/24"
+    },
+    {
+      "from": "IX ZB 72/08",
+      "to": "IX ZB 163/06"
+    },
+    {
+      "from": "IX ZB 72/08",
+      "to": "XI ZR 238/02"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 2392/19"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 836/20"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "BVerfGE 112, 304"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "BVerfGE 60, 79"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 383/18"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 1655/21"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 580/22"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "BVerfGE 68, 176"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 2882/13"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "XII ZB 68/11"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "BVerfGE 18, 85"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "BVerfGE 136, 382"
+    },
+    {
+      "from": "1 BvR 1667/22",
+      "to": "1 BvR 725/14"
+    },
+    {
+      "from": "1 BvR 2333/22",
+      "to": "1 BvR 1667/22"
+    },
+    {
+      "from": "1 BvR 2333/22",
+      "to": "4 UF 1160/22"
+    },
+    {
+      "from": "1 BvR 2333/22",
+      "to": "BVerfGE 18, 85"
+    },
+    {
+      "from": "1 BvR 2333/22",
+      "to": "BVerfGE 55, 171"
+    },
+    {
+      "from": "1 BvR 2333/22",
+      "to": "1 BvR 383/18"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "BVerfGE 96, 288"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "BVerfGE 72, 122"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "1 BvR 1780/20"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "BVerfGE 51, 386"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "1 BvR 2262/20"
+    },
+    {
+      "from": "1 BvR 1525/20",
+      "to": "XII ZB 240/10"
+    }
+  ]
+}

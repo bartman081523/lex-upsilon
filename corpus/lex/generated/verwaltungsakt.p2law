@@ -1,0 +1,80 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "verwaltungsakt", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Verwaltungsakt @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "§ 35 VwVfG" : "[Auszug] Verwaltungsakt ist jede Verfügung, Entscheidung oder andere hoheitliche Maßnahme, die eine Behörde zur Regelung eines Einzelfalls auf dem Gebiet des öffentlichen Rechts trifft und die auf …";
+    law "§ 37 VwVfG" : "[Auszug] (1) Ein Verwaltungsakt muss inhaltlich hinreichend bestimmt sein. (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. …";
+    law "§ 39 VwVfG" : "[Auszug] (1) Ein schriftlicher oder elektronischer sowie ein schriftlich oder elektronisch bestätigter Verwaltungsakt ist mit einer Begründung zu versehen. …";
+    law "§ 40 VwVfG" : "[Auszug] Ist die Behörde ermächtigt, nach ihrem Ermessen zu handeln, hat sie ihr Ermessen entsprechend dem Zweck der Ermächtigung auszuüben und die gesetzlichen Grenzen des Ermessens einzuhalten.";
+    law "§ 48 VwVfG" : "[Auszug] (1) Ein rechtswidriger Verwaltungsakt kann, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden. …";
+    law "§ 49 VwVfG" : "[Auszug] (1) Ein rechtmäßiger nicht begünstigender Verwaltungsakt kann, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise mit Wirkung für die Zukunft widerrufen werden, …";
+    law "§ 42 VwGO" : "[Auszug] (1) Durch Klage kann die Aufhebung eines Verwaltungsakts (Anfechtungsklage) sowie die Verurteilung zum Erlaß eines abgelehnten oder unterlassenen Verwaltungsakts (Verpflichtungsklage) …";
+    law "§ 80 VwGO" : "[Auszug] (1) Widerspruch und Anfechtungsklage haben aufschiebende Wirkung. Das gilt auch bei rechtsgestaltenden und feststellenden Verwaltungsakten sowie bei Verwaltungsakten mit Doppelwirkung (§ …";
+
+    ::normanker() : Bool ↦ {
+        // Verwaltungsakt: formelle und materielle Rechtmaessigkeit
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["VWVFG_Sec_35", "VWVFG_Sec_37", "VWVFG_Sec_39", "VWVFG_Sec_40", "VWVFG_Sec_48", "VWVFG_Sec_49", "VWGO_Sec_42", "VWGO_Sec_80"];
+        return true;
+    }
+
+    ::regelungswirkung() : Bool stage 0 ↦ {
+        // Die Massnahme ist eine Regelung mit Aussenwirkung (VWVFG_Sec_35)
+        ⊢ ℧.evidence.regelt_einzelfall_mit_aussenwirkung else ⊥(KEIN_VERWALTUNGSAKT, "§ 35 S. 1 VwVfG: Regelung auf dem Gebiet des oeffentlichen Rechts fehlt");
+        ℧.trace.regelungswirkung ⇾ true;
+        return true;
+    }
+
+    ::bestimmtheit() : Bool stage 1 ↦ {
+        // Der Verwaltungsakt ist hinreichend bestimmt (VWVFG_Sec_37)
+        ⊢ ℧.evidence.hinreichend_bestimmt else ⊥(BESTIMMTHEIT_FEHLT, "§ 37 Abs. 1 VwVfG: Inhalt nicht hinreichend bestimmt");
+        ℧.trace.bestimmtheit ⇾ true;
+        return true;
+    }
+
+    ::begruendung() : Bool stage 2 ↦ {
+        // Der Verwaltungsakt ist begruendet (VWVFG_Sec_39)
+        ⊢ ℧.evidence.begruendet_mit_erwaegungen else ⊥(BEGRUENDUNG_FEHLT, "§ 39 Abs. 1 VwVfG: schriftliche oder elektronische Begruendung fehlt");
+        ℧.trace.begruendung ⇾ true;
+        return true;
+    }
+
+    ::ermessen() : Bool stage 3 ↦ {
+        // Ermessen wurde fehlerfrei ausgeuebt (VWVFG_Sec_40)
+        ⊢ ℧.evidence.ermessen_fehlerfrei else ⊥(ERMESSENSFEHLER, "§ 40 VwVfG: Ermessensnichtgebrauch, -ueberschreitung oder -fehlgebrauch");
+        ℧.trace.ermessen ⇾ true;
+        return true;
+    }
+
+    ::ruecknahme_widerruf() : Bool stage 4 ↦ {
+        // Ruecknahme oder Widerruf wahrt den Vertrauensschutz (VWVFG_Sec_48)
+        ⊢ ℧.evidence.vertrauensschutz_gewahrt else ⊥(VERTRAUENSSCHUTZ_VERLETZT, "§ 48/49 VwVfG: Abwaegung des Vertrauensschutzes fehlt");
+        ℧.trace.ruecknahme_widerruf ⇾ true;
+        return true;
+    }
+
+    ::rechtsbehelf() : Bool stage 5 ↦ {
+        // Der Rechtsbehelf ist eroeffnet (VWGO_Sec_42)
+        ⊢ ℧.evidence.rechtsbehelf_eroeffnet else ⊥(RECHTSWEG_VERSCHLOSSEN, "Art. 19 Abs. 4 GG / § 42 VwGO: Anfechtung nicht eroeffnet");
+        ℧.trace.rechtsbehelf ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        regelungswirkung,
+        bestimmtheit,
+        begruendung,
+        ermessen,
+        ruecknahme_widerruf,
+        rechtsbehelf
+    }
+}

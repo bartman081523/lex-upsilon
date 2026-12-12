@@ -1,0 +1,78 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "ki_aufsicht", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ KiAufsicht @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 5 AI Act" : "[Auszug] (1) Folgende Praktiken im KI-Bereich sind verboten: das Inverkehrbringen, die Inbetriebnahme oder die Verwendung eines KI-Systems, …";
+    law "Art. 6 AI Act" : "[Auszug] (1) Ungeachtet dessen, ob ein KI-System unabhängig von den unter den Buchstaben a und b genannten Produkten in Verkehr gebracht oder in Betrieb genommen wird, …";
+    law "Art. 9 AI Act" : "[Auszug] (1) Für Hochrisiko-KI-Systeme wird ein Risikomanagementsystem eingerichtet, angewandt, dokumentiert und aufrechterhalten. …";
+    law "Art. 14 AI Act" : "[Auszug] (1) Hochrisiko-KI-Systeme werden so konzipiert und entwickelt, dass sie während der Dauer ihrer Verwendung — auch mit geeigneten Instrumenten einer Mensch-Maschine-Schnittstelle — von …";
+    law "Art. 70 AI Act" : "[Auszug] (1) Jeder Mitgliedstaat muss für die Zwecke dieser Verordnung mindestens eine notifizierende Behörde und mindestens eine Marktüberwachungsbehörde als zuständige nationale Behörden …";
+    law "Art. 74 AI Act" : "[Auszug] (1) Die Verordnung (EU) 2019/1020 gilt für KI-Systeme, die unter die vorliegende Verordnung fallen. …";
+
+    ::normanker() : Bool ↦ {
+        // KI-Aufsicht: verbotene Praktiken, Risikomanagement, Aufsicht, Marktueberwachung (EU AI Act)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["EU_AI_ACT_Art_5", "EU_AI_ACT_Art_6", "EU_AI_ACT_Art_9", "EU_AI_ACT_Art_14", "EU_AI_ACT_Art_70", "EU_AI_ACT_Art_74"];
+        return true;
+    }
+
+    ::verbotene_praktik() : Bool stage 0 ↦ {
+        // Das System faellt unter keine verbotene Praktik (EU_AI_ACT_Art_5)
+        ⊢ ℧.evidence.keine_verbotene_praktik else ⊥(VERBOTENE_KI_PRAKTIK, "Art. 5 AI Act: verbotene Praktiken sind nicht durch Bedingungen heilbar");
+        ℧.trace.verbotene_praktik ⇾ true;
+        return true;
+    }
+
+    ::risikoklassifikation() : Bool stage 1 ↦ {
+        // Die Risikoklasse ist bestimmt und begruendet (EU_AI_ACT_Art_6)
+        ⊢ ℧.evidence.risikoklasse_bestimmt else ⊥(RISIKOKLASSE_UNBESTIMMT, "Art. 6 AI Act: Hochrisiko nach Anhang III oder Sicherheitskomponente");
+        ℧.trace.risikoklassifikation ⇾ true;
+        return true;
+    }
+
+    ::risikomanagement() : Bool stage 2 ↦ {
+        // Fuer Hochrisiko ist ein Risikomanagementsystem betrieben (EU_AI_ACT_Art_9)
+        ⊢ ℧.evidence.risikomanagement_betrieben else ⊥(RISIKOMANAGEMENT_FEHLT, "Art. 9 AI Act: kontinuierlicher, iterativer Prozess");
+        ℧.trace.risikomanagement ⇾ true;
+        return true;
+    }
+
+    ::menschliche_aufsicht() : Bool stage 3 ↦ {
+        // Menschliche Aufsicht ist wirksam eingerichtet (EU_AI_ACT_Art_14)
+        ⊢ ℧.evidence.menschliche_aufsicht_gewaehrleistet else ⊥(AUFSICHT_NUR_FORMAL, "Art. 14 AI Act: Aufsicht muss Eingreifen und Aussetzen ermoeglichen");
+        ℧.trace.menschliche_aufsicht ⇾ true;
+        return true;
+    }
+
+    ::marktueberwachung() : Bool stage 4 ↦ {
+        // Die Marktueberwachungsbehoerde ist zustaendig und hat gehandelt (EU_AI_ACT_Art_70)
+        ⊢ ℧.evidence.marktueberwachung_zustaendig else ⊥(MARKTUEBERWACHUNG_UNZUSTAENDIG, "Art. 70 AI Act: Benennung und Befugnisse der Marktueberwachung");
+        ℧.trace.marktueberwachung ⇾ true;
+        return true;
+    }
+
+    ::beschwerde_und_meldung() : Bool stage 5 ↦ {
+        // Beschwerden und Meldungen sind bearbeitet (EU_AI_ACT_Art_74)
+        ⊢ ℧.evidence.beschwerde_bearbeitet else ⊥(BESCHWERDE_NICHT_BEARBEITET, "Art. 74 AI Act: Marktueberwachung geht Hinweisen nach");
+        ℧.trace.beschwerde_und_meldung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        verbotene_praktik,
+        risikoklassifikation,
+        risikomanagement,
+        menschliche_aufsicht,
+        marktueberwachung,
+        beschwerde_und_meldung
+    }
+}

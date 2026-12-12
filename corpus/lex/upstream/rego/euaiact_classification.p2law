@@ -1,0 +1,134 @@
+℧ Upstream_rego_euaiact_classification @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "rego",
+            module: "eu_ai_act.classification",
+            source_path: "dsl_raw/rego/euaiact_classification.rego",
+            source_sha256: "0e468b2797f242f003df7b2984b5287b6f9247e83ccafae486be6e5c0443703e",
+            norm_anchor: "EU AI Act (Art. 9, 10, 12, 13, 14, 50) & GG Art. 1 Abs. 1, 3",
+            declarations_count: 3,
+            rules_count: 3,
+            articles_count: 0,
+            declarations: [
+                { name: "annex_iii_domains", kind: "binding", field_count: 1 },
+                { name: "effective_risk_tier", kind: "binding", field_count: 1 },
+                { name: "effective_risk_tier", kind: "binding", field_count: 1 }
+            ],
+            rules: [
+                { id: "eu_ai_act.classification.deny_1", kind: "deny", target: "deny", condition: "input.system.risk_tier == \"unacceptable\" && msg := \"Article 5: System is declared 'unacceptable' risk. Deployment prohibited under EU AI Act.\"", body: "msg", defeasible: false, exception_of: "" },
+                { id: "eu_ai_act.classification.warn_2", kind: "warn", target: "warn", condition: "input.system.risk_tier != \"high\" && input.system.use_case_domain in annex_iii_domains && msg := sprintf( && \"Annex III: use_case_domain '%v' triggers mandatory high-risk classification. Manifest declares '%v'. Update risk_tier to 'high'.\", && [input.system.use_case_domain, input.system.risk_tier] && )", body: "msg", defeasible: false, exception_of: "" },
+                { id: "eu_ai_act.classification.warn_3", kind: "warn", target: "warn", condition: "effective_risk_tier == \"high\" && input.system.agent_type in {\"semi_autonomous\", \"autonomous\"} && msg := sprintf( && \"High-risk domain '%v' + agent_type '%v': ensure Article 14 human oversight controls are strictly enforced.\", && [input.system.use_case_domain, input.system.agent_type] && )", body: "msg", defeasible: false, exception_of: "" }
+            ],
+            articles: []
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

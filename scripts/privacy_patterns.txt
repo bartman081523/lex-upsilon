@@ -1,0 +1,64 @@
+# Privacy patterns for scripts/privacy_guard.py -- STRUCTURAL rules only.
+#
+# Why there are no names in this file
+# -----------------------------------
+# An earlier version listed the case's actual names and file numbers. That was a
+# mistake on two counts:
+#
+#   1. A public denylist of real names *is* a publication of those names. The
+#      guard would have been the leak it was meant to prevent. (The history
+#      rewrite proves the point: every name in this file was replaced, because
+#      filter-repo cannot tell a guard from a leak.)
+#   2. It was brittle. Names change, spellings vary, and a rule that misses one
+#      form gives false confidence.
+#
+# So this file guards the *structure* of the mistake: case data reaching a
+# tracked path, generated reports being committed, private configuration being
+# force-added. Those are checkable in a public clone and they are what actually
+# happens when someone is helpful in a hurry.
+#
+# The case's own names, if you want them checked locally, belong in
+# `examples_no_upload/privacy_patterns.local.txt` (git-ignored). The guard loads
+# it when it exists. A local run therefore checks more than CI does -- and that
+# is the honest direction for a guard to differ.
+#
+# Syntax
+# ------
+#   path:<regex>     matched against the file path (repo-relative)
+#   re:<regex>       matched against file content
+#   <literal>        matched against file content, case-insensitive
+#
+# Blank lines and lines starting with '#' are ignored.
+
+# --- Case data must not be tracked ------------------------------------------
+# The directory may exist; a *tracked file* inside it is the finding.
+path:^examples_no_upload/
+
+# The case-analysis document that names the file numbers in its own filename.
+path:^LUECKENANALYSE
+
+# --- Reports are outputs, never sources -------------------------------------
+path:^reports/
+path:^examples/[^/]*_report\.json$
+path:^examples/richtervorlage_
+path:^examples/scenario_explorer_(trace\.json|report\.html)$
+path:^GRUNDRECHTS_RADAR\.md$
+path:^PRECEDENT_GAPS_[A-Z_]+\.md$
+
+# --- Private configuration --------------------------------------------------
+# A local pattern list (case names) and any private profile must stay untracked.
+path:privacy_patterns\.local\.txt$
+path:^examples_no_upload/profiles/
+
+# --- Generic personal data shapes -------------------------------------------
+# These are safe in a public repo: they do not encode one case. Both are scoped
+# narrowly on purpose.
+#
+# A bare email regex is useless here: it fires on the BVerfG's own accessibility
+# mailbox, on `alice@example.com` in the DSL fixtures and on XML ids such as
+# `K3,vT@38Sqcp.OagDwHQ`. Only a mail-to link to a non-official domain is a
+# plausible accident worth flagging.
+re:mailto:[\w.+-]+@(?!bundesverfassungsgericht\.de)[\w-]+\.(?:de|com|net|org)
+
+# An IBAN. No legal text contains one; a pasted invoice does.
+re:\bDE\d{2}\s?(?:\d{4}\s?){4}\d{2}\b

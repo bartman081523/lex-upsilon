@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # The guard runs first and alone. If case data is in the tree, nothing else
+  # matters: a green test run would still be a leaked family file.
+  privacy:
+    name: Kein Fall-Leak
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Musterliste vorhanden
+        run: test -s scripts/privacy_patterns.txt
+      - name: Getrackten Baum prüfen
+        run: python3 scripts/privacy_guard.py --verbose
+
+  test:
+    name: Tests und Reproduzierbarkeit
+    runs-on: ubuntu-latest
+    needs: privacy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Abhängigkeiten
+        run: |
+          python3 -m pip install --upgrade pip
+          if [ -f requirements.txt ]; then python3 -m pip install -r requirements.txt; fi
+
+      - name: Korpus-Lock prüfen
+        # Fails if the committed data does not match the committed lock. That is
+        # the whole point: a checkout that disagrees with its own reports is not
+        # reproducible, however green the tests are.
+        run: python3 reproduce.py --check
+
+      - name: Testsuite
+        # Case-dependent tests skip themselves: a public checkout has no
+        # examples_no_upload/, and the skip reason says so.
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Generatoren deterministisch
+        # Two hash seeds, same bytes, in a throwaway report directory.
+        run: python3 -m unittest tests.test_bericht_determinismus -v
+
+      - name: Keine getrackten Artefakte verändert
+        # A test that writes into the checkout makes `git status` useless and
+        # hides real changes. This is checked, not assumed.
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "::error::Der Testlauf hat den Arbeitsbaum verändert:"
+            git status --porcelain
+            git --no-pager diff --stat
+            exit 1
+          fi
+          echo "Arbeitsbaum unverändert."
+
+  update-dry-run:
+    name: Update-Pfad konsistent
+    runs-on: ubuntu-latest
+    needs: privacy
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update-Pipeline auflisten
+        # Confirms every stage module exists and imports. It does not download:
+        # CI must not depend on the availability of a dozen external providers.
+        run: python3 update_corpus.py --dry-run

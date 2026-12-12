@@ -1,0 +1,122 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "finanzverfassung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Finanzverfassung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 104a GG" : "[Auszug] (1) Der Bund und die Länder tragen gesondert die Ausgaben, die sich aus der Wahrnehmung ihrer Aufgaben ergeben, soweit dieses Grundgesetz nichts anderes bestimmt. …";
+    law "Art. 105 GG" : "[Auszug] (1) Der Bund hat die ausschließliche Gesetzgebung über die Zölle und Finanzmonopole. (2) Der Bund hat die konkurrierende Gesetzgebung über die Grundsteuer. …";
+    law "Art. 106 GG" : "[Auszug] (1) Der Ertrag der Finanzmonopole und das Aufkommen der folgenden Steuern stehen dem Bund zu: 1.die Zölle,2.die Verbrauchsteuern, soweit sie nicht nach Absatz 2 den Ländern, …";
+    law "Art. 107 GG" : "[Auszug] (1) Das Aufkommen der Landessteuern und der Länderanteil am Aufkommen der Einkommensteuer und der Körperschaftsteuer stehen den einzelnen Ländern insoweit zu, …";
+    law "Art. 108 GG" : "[Auszug] (1) Zölle, Finanzmonopole, die bundesgesetzlich geregelten Verbrauchsteuern einschließlich der Einfuhrumsatzsteuer, …";
+    law "Art. 111 GG" : "[Auszug] (1) Ist bis zum Schluß eines Rechnungsjahres der Haushaltsplan für das folgende Jahr nicht durch Gesetz festgestellt, so ist bis zu seinem Inkrafttreten die Bundesregierung ermächtigt, …";
+    law "Art. 113 GG" : "[Auszug] (1) Gesetze, welche die von der Bundesregierung vorgeschlagenen Ausgaben des Haushaltsplanes erhöhen oder neue Ausgaben in sich schließen oder für die Zukunft mit sich bringen, …";
+    law "Art. 106b GG" : "[Auszug] Den Ländern steht ab dem 1. Juli 2009 infolge der Übertragung der Kraftfahrzeugsteuer auf den Bund ein Betrag aus dem Steueraufkommen des Bundes zu. …";
+    law "Art. 109 GG" : "[Auszug] (1) Bund und Länder sind in ihrer Haushaltswirtschaft selbständig und voneinander unabhängig. (2) Bund und Länder erfüllen gemeinsam die Verpflichtungen der Bundesrepublik Deutschland aus …";
+    law "Art. 104d GG" : "[Auszug] Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen der Länder und Gemeinden (Gemeindeverbände) im Bereich des sozialen Wohnungsbaus gewähren. …";
+
+    ::normanker() : Bool ↦ {
+        // Finanzverfassung: Steuergesetzgebung, Ertragshoheit, Finanzausgleich (Art. 104a-108, 106, 107, 111, 113 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_104a", "GG_Art_105", "GG_Art_106", "GG_Art_107", "GG_Art_108", "GG_Art_111", "GG_Art_113", "GG_Art_106b", "GG_Art_109", "GG_Art_104d"];
+        return true;
+    }
+
+    ::ausgabenlast() : Bool stage 0 ↦ {
+        // Die Ausgabenlast folgt der Aufgabenverteilung (GG_Art_104a)
+        ⊢ ℧.evidence.ausgabenlast_folgt_aufgaben else ⊥(AUSGABENLAST_FALSCH_ZUGEORDNET, "Art. 104a Abs. 1 GG: Bund und Laender tragen gesondert die Ausgaben fuer ihre Aufgaben");
+        ℧.trace.ausgabenlast ⇾ true;
+        return true;
+    }
+
+    ::steuergesetzgebungskompetenz() : Bool stage 1 ↦ {
+        // Der Bund hat die Steuergesetzgebungskompetenz oder sie liegt bei den Laendern (GG_Art_105)
+        ⊢ ℧.evidence.steuerkompetenz_beachtet else ⊥(STEUERKOMPETENZ_VERLETZT, "Art. 105 GG: ausschliessliche, konkurrierende und Landeskompetenz sind getrennt");
+        ℧.trace.steuergesetzgebungskompetenz ⇾ true;
+        return true;
+    }
+
+    ::ertragshoheit() : Bool stage 2 ↦ {
+        // Die Ertragshoheit ist der gesetzlichen Zuordnung entsprechend verteilt (GG_Art_106)
+        ⊢ ℧.evidence.ertragshoheit_beachtet else ⊥(ERTRAGSHOHEIT_FALSCH, "Art. 106 GG: Zuordnung der Steuerertraege auf Bund, Laender und Gemeinden");
+        ℧.trace.ertragshoheit ⇾ true;
+        return true;
+    }
+
+    ::finanzausgleich() : Bool stage 3 ↦ {
+        // Beim Laenderfinanzausgleich ist das Nivellierungsziel beachtet (GG_Art_107)
+        ⊢ ℧.evidence.finanzausgleich_beachtet else ⊥(FINANZAUSGLEICH_VERFEHLT, "Art. 107 Abs. 2 GG: angemessener Ausgleich der unterschiedlichen Finanzkraft");
+        ℧.trace.finanzausgleich ⇾ true;
+        return true;
+    }
+
+    ::verwaltungskompetenz_steuern() : Bool stage 4 ↦ {
+        // Die Finanzverwaltung ist zustaendig oder die Auftragsverwaltung begruendet (GG_Art_108)
+        ⊢ ℧.evidence.finanzverwaltung_zustaendig else ⊥(FINANZVERWALTUNG_UNZUSTAENDIG, "Art. 108 GG: Bundesfinanzbehoerden, Landessfinanzbehoerden, Auftragsverwaltung");
+        ℧.trace.verwaltungskompetenz_steuern ⇾ true;
+        return true;
+    }
+
+    ::vorlaeufige_haushaltsfuehrung() : Bool stage 5 ↦ {
+        // Ohne beschlossenen Haushalt ist die vorlaeufige Fuehrung gedeckt (GG_Art_111)
+        ⊢ ℧.evidence.vorlaeufige_fuehrung_gedeckt else ⊥(KEINE_HAUSHALTSGRUNDLAGE, "Art. 111 GG: bis zum Haushaltsgesetz sind die notwendigen Ausgaben zulaessig");
+        ℧.trace.vorlaeufige_haushaltsfuehrung ⇾ true;
+        return true;
+    }
+
+    ::zustimmungsbeduerftige_ausgaben() : Bool stage 6 ↦ {
+        // Bei ausgabenerhoehenden Gesetzen ist die Zustimmung des Bundesrates beachtet (GG_Art_113)
+        ⊢ ℧.evidence.bundesrat_zustimmung_beachtet else ⊥(ZUSTIMMUNG_DES_BUNDESRATES_FEHLT, "Art. 113 GG: Gesetze mit Ausgabenwirkung beduerfen der Zustimmung des Bundesrates");
+        ℧.trace.zustimmungsbeduerftige_ausgaben ⇾ true;
+        return true;
+    }
+
+    ::gemeinschaftssteuern() : Bool stage 7 ↦ {
+        // Bei Gemeinschaftssteuern ist die Aufteilung bestimmt (GG_Art_106b)
+        ⊢ ℧.evidence.aufteilung_bestimmt else ⊥(AUFTEILUNG_UNBESTIMMT, "Art. 106b GG: Beteiligung der Gemeinden an der Einkommen- und Umsatzsteuer");
+        ℧.trace.gemeinschaftssteuern ⇾ true;
+        return true;
+    }
+
+    ::gesetzgebungskompetenz_steuern_abgrenzung() : Bool stage 8 ↦ {
+        // Bei Steuern mit oertlicher Wirkung ist die Landeskompetenz beachtet (GG_Art_105)
+        ⊢ ℧.evidence.landeskompetenz_beachtet else ⊥(LANDESKOMPETENZ_VERLETZT, "Art. 105 Abs. 2a GG: oertliche Verbrauch- und Aufwandsteuern liegen bei den Laendern");
+        ℧.trace.gesetzgebungskompetenz_steuern_abgrenzung ⇾ true;
+        return true;
+    }
+
+    ::finanzplanung() : Bool stage 9 ↦ {
+        // Die Finanzplanung ist mehrjaehrig und auf die Haushalte abgestimmt (GG_Art_109)
+        ⊢ ℧.evidence.finanzplanung_abgestimmt else ⊥(FINANZPLANUNG_FEHLT, "Art. 109 Abs. 3 GG: Haushaltswirtschaft von Bund und Laendern gemeinschaftlich abgestimmt");
+        ℧.trace.finanzplanung ⇾ true;
+        return true;
+    }
+
+    ::notlagen_kredit() : Bool stage 10 ↦ {
+        // Bei aussergewoehnlicher Notsituation ist die Kreditaufnahme begruendet und getilgt (GG_Art_104d)
+        ⊢ ℧.evidence.notlage_kredit_begruendet_und_getilgt else ⊥(NOTLAGENKREDIT_OHNE_TILGUNG, "Art. 104d GG: Tilgungsplan bei notlagenbedingter Kreditaufnahme");
+        ℧.trace.notlagen_kredit ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        ausgabenlast,
+        steuergesetzgebungskompetenz,
+        ertragshoheit,
+        finanzausgleich,
+        verwaltungskompetenz_steuern,
+        vorlaeufige_haushaltsfuehrung,
+        zustimmungsbeduerftige_ausgaben,
+        gemeinschaftssteuern,
+        gesetzgebungskompetenz_steuern_abgrenzung,
+        finanzplanung,
+        notlagen_kredit
+    }
+}

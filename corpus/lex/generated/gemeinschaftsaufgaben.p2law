@@ -1,0 +1,77 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gemeinschaftsaufgaben", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Gemeinschaftsaufgaben @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 91a GG" : "[Auszug] (1) Der Bund wirkt auf folgenden Gebieten bei der Erfüllung von Aufgaben der Länder mit, wenn diese Aufgaben für die Gesamtheit bedeutsam sind und die Mitwirkung des Bundes zur Verbesserung …";
+    law "Art. 91b GG" : "[Auszug] (1) Bund und Länder können auf Grund von Vereinbarungen in Fällen überregionaler Bedeutung bei der Förderung von Wissenschaft, Forschung und Lehre zusammenwirken. …";
+    law "Art. 91c GG" : "[Auszug] (1) Bund und Länder können bei der Planung, der Errichtung und dem Betrieb der für ihre Aufgabenerfüllung benötigten informationstechnischen Systeme zusammenwirken. …";
+    law "Art. 91d GG" : "[Auszug] Bund und Länder können zur Feststellung und Förderung der Leistungsfähigkeit ihrer Verwaltungen Vergleichsstudien durchführen und die Ergebnisse veröffentlichen.";
+    law "Art. 91e GG" : "[Auszug] (1) Bei der Ausführung von Bundesgesetzen auf dem Gebiet der Grundsicherung für Arbeitsuchende wirken Bund und Länder oder die nach Landesrecht zuständigen Gemeinden und Gemeindeverbände in …";
+
+    ::normanker() : Bool ↦ {
+        // Gemeinschaftsaufgaben und Verwaltungszusammenarbeit (Art. 91a-91e GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_91a", "GG_Art_91b", "GG_Art_91c", "GG_Art_91d", "GG_Art_91e"];
+        return true;
+    }
+
+    ::gemeinschaftsaufgabe() : Bool stage 0 ↦ {
+        // Die Aufgabe faellt unter einen der gesetzlich bestimmten Bereiche (GG_Art_91a)
+        ⊢ ℧.evidence.aufgabe_im_katalog else ⊥(KEINE_GEMEINSCHAFTSAUFGABE, "Art. 91a Abs. 1 GG: Katalog (Hochschulen, regionale Wirtschaftsstruktur, Agrarstruktur, Kuestenschutz)");
+        ℧.trace.gemeinschaftsaufgabe ⇾ true;
+        return true;
+    }
+
+    ::finanzierungsanteil() : Bool stage 1 ↦ {
+        // Die Kostenanteile von Bund und Laendern sind bestimmt (GG_Art_91a)
+        ⊢ ℧.evidence.kostenanteile_bestimmt else ⊥(KOSTENANTEIL_UNBESTIMMT, "Art. 91a Abs. 2 GG: Kostenaufteilung im Bundesgesetz angelegt");
+        ℧.trace.finanzierungsanteil ⇾ true;
+        return true;
+    }
+
+    ::it_zusammenarbeit() : Bool stage 2 ↦ {
+        // Bei IT-Zusammenarbeit ist der Zweck gebunden (GG_Art_91c)
+        ⊢ ℧.evidence.it_zweck_gebunden else ⊥(IT_ZUSAMMENARBEIT_NICHT_GEDECKT, "Art. 91c GG: Zusammenarbeit bei informationstechnischen Systemen, Verbundsysteme");
+        ℧.trace.it_zusammenarbeit ⇾ true;
+        return true;
+    }
+
+    ::vergleichbarkeit() : Bool stage 3 ↦ {
+        // Bei Leistungsvergleichen ist die Vergleichbarkeit methodisch gesichert (GG_Art_91d)
+        ⊢ ℧.evidence.vergleichbarkeit_gesichert else ⊥(LEISTUNGSVERGLEICH_UNVERGLEICHBAR, "Art. 91d GG: Leistungsvergleich zwischen Bund und Laendern auf Grundlage von Erhebungsverfahren");
+        ℧.trace.vergleichbarkeit ⇾ true;
+        return true;
+    }
+
+    ::bildungsplanung() : Bool stage 4 ↦ {
+        // Bei Bildungsplanung und Forschungsfoerderung ist die Gemeinsamkeit begruendet (GG_Art_91b)
+        ⊢ ℧.evidence.bildungsplanung_gemeinsam_begruendet else ⊥(BILDUNGSPLANUNG_OHNE_GRUNDLAGE, "Art. 91b GG: Zusammenwirken bei Bildungsplanung und Forschungsfoerderung auf Grund von Vereinbarungen");
+        ℧.trace.bildungsplanung ⇾ true;
+        return true;
+    }
+
+    ::katastrophenhilfe() : Bool stage 5 ↦ {
+        // Bei Katastrophenhilfe ist die Anforderung und die Zustaendigkeit beachtet (GG_Art_91e)
+        ⊢ ℧.evidence.katastrophenhilfe_angefordert else ⊥(KATASTROPHENHILFE_UNZUSTAENDIG, "Art. 91e GG: Amtshilfe und Unterstellung von Kraeften auf Anforderung");
+        ℧.trace.katastrophenhilfe ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        gemeinschaftsaufgabe,
+        finanzierungsanteil,
+        it_zusammenarbeit,
+        vergleichbarkeit,
+        bildungsplanung,
+        katastrophenhilfe
+    }
+}

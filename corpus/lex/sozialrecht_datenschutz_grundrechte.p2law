@@ -1,0 +1,146 @@
+℧ SozialDatenschutzGrundrechte @ "p2-stable/1.2" epoch 1 {
+    law "Art. 1 Abs. 1 GG" : "Die Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung aller staatlichen Gewalt.";
+    law "Art. 2 Abs. 1 i.V.m. Art. 1 Abs. 1 GG" : "Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit, insbesondere die informationelle Selbstbestimmung.";
+    law "Art. 3 Abs. 1 GG" : "Alle Menschen sind vor dem Gesetz gleich.";
+    law "Art. 19 Abs. 4 GG" : "Gegen jede Rechtsverletzung durch die öffentliche Gewalt ist der Rechtsweg eröffnet.";
+    law "Art. 20 Abs. 1 GG" : "Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat.";
+    law "Art. 7 GRCh" : "Jede Person hat das Recht auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihrer Kommunikation.";
+    law "Art. 8 GRCh" : "Jede Person hat das Recht auf Schutz der sie betreffenden personenbezogenen Daten.";
+    law "Art. 21 GRCh" : "Diskriminierungen insbesondere wegen des Vermögens sind verboten.";
+    law "Art. 34 GRCh" : "Die Union anerkennt und achtet das Recht auf Zugang zu sozialen Sicherheitsleistungen und Sozialdiensten.";
+    law "Art. 52 Abs. 1 GRCh" : "Einschränkungen müssen gesetzlich vorgesehen sein, den Wesensgehalt achten und dem Verhältnismäßigkeitsgrundsatz entsprechen.";
+    law "Art. 8 Abs. 2 EMRK" : "Eingriffe in das Privatleben müssen gesetzlich vorgesehen, notwendig und verhältnismäßig sein.";
+    law "Art. 14 EMRK" : "Der Genuss der Rechte ist ohne Diskriminierung zu gewährleisten.";
+    law "Art. 1 ZP 1 EMRK" : "Jede natürliche oder juristische Person hat das Recht auf Achtung ihres Eigentums.";
+    law "§ 31 BVerfGG" : "Die Entscheidungen des Bundesverfassungsgerichts binden die Verfassungsorgane des Bundes und der Länder sowie alle Gerichte und Behörden.";
+
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::schutzbereich() : Bool stage 0 ↦ {
+        core_privacy ≔ ℧.evidence.betrifft_personenbezogene_daten || ℧.evidence.betrifft_kommunikation;
+        core_subsistence ≔ ℧.evidence.betrifft_existenzminimum || ℧.evidence.betrifft_sozialleistung;
+        grundrecht_beruehrt ≔ core_privacy || core_subsistence || ℧.evidence.betrifft_gleichbehandlung;
+        ℧.trace.core_privacy ⇾ core_privacy;
+        ℧.trace.core_subsistence ⇾ core_subsistence;
+        ℧.trace.grundrecht_beruehrt ⇾ grundrecht_beruehrt;
+        return grundrecht_beruehrt;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Ein Eingriff liegt vor, wenn staatliches Handeln die Schutzgüter
+        // verkürzt — nicht schon bei jeder Erhebung, die gesetzlich erlaubt
+        // und verhältnismäßig ist.
+        verkürzung ≔ ℧.evidence.verkuerzung_festgestellt;
+        heimlich ≔ ℧.evidence.heimliche_ueberwachung;
+        automatisierbar ≔ ℧.evidence.automatisierte_entscheidung_ohne_mensch;
+        leistungsverweigerung ≔ ℧.evidence.leistung_ohne_ermessenspruefung_abgelehnt;
+        eingriff ≔ verkürzung || heimlich || automatisierbar || leistungsverweigerung;
+        ℧.trace.eingriff ⇾ eingriff;
+        // Kein Eingriff: die Grundrechtsprüfung ist nicht anwendbar und wird
+        // als solche ausgewiesen, statt still ein Urteil zu erzeugen. Der
+        // frühere Platzhalter `⊥(CODE, ...)` war nicht ausführbar (CODE ist
+        // kein definierter Fehlercode) — jetzt `KEIN_EINGRIFF`.
+        ⊢ eingriff else ⊥(KEIN_EINGRIFF, "Kein Eingriff festgestellt — die Grundrechtsprüfung ist nicht anwendbar");
+        return eingriff;
+    }
+
+    ::verhaeltnismaessigkeit() : String stage 2 ↦ {
+        entschieden ≔ false;
+        ausgang ≔ "VERHAELTNISMAESSIG";
+
+        if !entschieden && ℧.evidence.wesensgehalt_beruehrt {
+            ausgang ≔ "UNVERHAELTNISMAESSIG_WESENSGEHALT";
+            entschieden ≔ true;
+        }
+        if !entschieden && !℧.evidence.gesetzliche_grundlage {
+            ausgang ≔ "UNVERHAELTNISMAESSIG_OHNE_GRUNDLAGE";
+            entschieden ≔ true;
+        }
+        if !entschieden && !℧.evidence.legitimer_zweck {
+            ausgang ≔ "UNVERHAELTNISMAESSIG_ZIEL";
+            entschieden ≔ true;
+        }
+        if !entschieden && !℧.evidence.geeignet {
+            ausgang ≔ "UNVERHAELTNISMAESSIG_UNTAUGLICH";
+            entschieden ≔ true;
+        }
+        if !entschieden && !℧.evidence.milderes_mittel_geprueft {
+            ausgang ≔ "PRUEFLUECKE_MILDESTES_MITTEL";
+            entschieden ≔ true;
+        }
+        if !entschieden && ℧.evidence.milderes_mittel_verfuegbar && ℧.evidence.eingriffstiefe_hoch {
+            ausgang ≔ "UNVERHAELTNISMAESSIG_NICHT_ERFORDERLICH";
+            entschieden ≔ true;
+        }
+        if !entschieden && !℧.evidence.abwaegung_dokumentiert {
+            ausgang ≔ "ABWAEGUNG_NICHT_DOKUMENTIERT";
+            entschieden ≔ true;
+        }
+
+        ℧.trace.verhaeltnismaessigkeit ⇾ ausgang;
+        return ausgang;
+    }
+
+    ::verfahrensgarantien() : Bool stage 3 ↦ {
+        // Art. 19 Abs. 4 GG / Art. 47 GRCh: effektiver Rechtsweg.
+        rechtsweg ≔ ℧.evidence.rechtsweg_eroeffnet;
+        begruendung ≔ ℧.evidence.entscheidung_begruendet;
+        anhoerung ≔ ℧.evidence.anhoerung_erfolgt;
+        akteneinsicht ≔ ℧.evidence.akteneinsicht_gewaehrt;
+        garantien ≔ rechtsweg && begruendung && anhoerung && akteneinsicht;
+        ℧.trace.verfahrensgarantien ⇾ garantien;
+        return garantien;
+    }
+
+    ::diskriminierungspruefung() : Bool stage 4 ↦ {
+        gruppe ≔ ℧.evidence.vergleichsgruppe_benachteiligt;
+        sachgrund ≔ ℧.evidence.sachlicher_grund_fuer_ungleichbehandlung;
+        zulaessig ≔ !gruppe || sachgrund;
+        ℧.trace.diskriminierung_zulaessig ⇾ zulaessig;
+        return zulaessig;
+    }
+
+    ::evidenz_und_fallacies() : Map<String,String> stage 5 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Behauptung nur mit Evidenzgrad E belegt");
+        gate ≔ scan_fallacies(℧.audit.flags);
+        ⊢ gate.gamma_max < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Nicht mitigierter Fehlschluss im Sachvortrag");
+        return { grade: g, gamma_max: gate.gamma_max };
+    }
+
+    ::selbstkritik() : Map<String,String> stage 6 ↦ {
+        checks ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.selbstkritik_ok ⇾ checks.pass;
+        ℧.trace.eps_mean ⇾ eps.eps_mean;
+        return { ok: checks.pass, eps_mean: eps.eps_mean };
+    }
+
+    ::gesamturteil() : String stage 7 ↦ {
+        maess ≔ ℧.trace.verhaeltnismaessigkeit;
+        garantien ≔ ℧.trace.verfahrensgarantien;
+        gleich ≔ ℧.trace.diskriminierung_zulaessig;
+        urteil ≔ "RECHTSWIDRIG";
+        if maess == "VERHAELTNISMAESSIG" && garantien && gleich {
+            urteil ≔ "RECHTMAESSIG";
+        }
+        ℧.trace.gesamturteil ⇾ urteil;
+        return urteil;
+    }
+
+    pipeline {
+        schutzbereich,
+        eingriff,
+        verhaeltnismaessigkeit,
+        verfahrensgarantien,
+        diskriminierungspruefung,
+        evidenz_und_fallacies,
+        selbstkritik,
+        gesamturteil
+    }
+}

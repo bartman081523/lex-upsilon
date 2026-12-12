@@ -1,0 +1,86 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gesetzgebungskompetenz", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Gesetzgebungskompetenz @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 70 GG" : "[Auszug] (1) Die Länder haben das Recht der Gesetzgebung, soweit dieses Grundgesetz nicht dem Bunde Gesetzgebungsbefugnisse verleiht. …";
+    law "Art. 71 GG" : "[Auszug] Im Bereiche der ausschließlichen Gesetzgebung des Bundes haben die Länder die Befugnis zur Gesetzgebung nur, wenn und soweit sie hierzu in einem Bundesgesetze ausdrücklich ermächtigt werden.";
+    law "Art. 72 GG" : "[Auszug] (1) Im Bereich der konkurrierenden Gesetzgebung haben die Länder die Befugnis zur Gesetzgebung, solange und soweit der Bund von seiner Gesetzgebungszuständigkeit nicht durch Gesetz Gebrauch …";
+    law "Art. 73 GG" : "[Auszug] (1) Der Bund hat die ausschließliche Gesetzgebung über: 1.die auswärtigen Angelegenheiten sowie die Verteidigung einschließlich des Schutzes der Zivilbevölkerung;2.die Staatsangehörigkeit …";
+    law "Art. 74 GG" : "[Auszug] (1) Die konkurrierende Gesetzgebung erstreckt sich auf folgende Gebiete: 1.das bürgerliche Recht, das Strafrecht, die Gerichtsverfassung, …";
+    law "Art. 31 GG" : "[Auszug] Bundesrecht bricht Landesrecht.";
+
+    ::normanker() : Bool ↦ {
+        // Gesetzgebungskompetenz: ausschliesslich und konkurrierend (Art. 70-74 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_70", "GG_Art_71", "GG_Art_72", "GG_Art_73", "GG_Art_74", "GG_Art_31"];
+        return true;
+    }
+
+    ::zustaendigkeitsvermutung() : Bool stage 0 ↦ {
+        // Fehlende Bundeskompetenz verschiebt die Gesetzgebung auf die Laender (GG_Art_70)
+        ⊢ ℧.evidence.bundeskompetenz_nicht_vermutet else ⊥(KEINE_BUNDESKOMPETENZ, "Art. 70 Abs. 1 GG: Laender haben das Recht der Gesetzgebung, soweit das GG nichts anderes bestimmt");
+        ℧.trace.zustaendigkeitsvermutung ⇾ true;
+        return true;
+    }
+
+    ::ausschliessliche_kompetenz() : Bool stage 1 ↦ {
+        // Bei ausschliesslicher Gesetzgebung ist die Materie im Katalog gedeckt (GG_Art_71)
+        ⊢ ℧.evidence.materie_in_ausschliesslichem_katalog else ⊥(NICHT_IM_AUSSCHLIESSLICHEN_KATALOG, "Art. 71/73 GG: Materie faellt nicht unter die ausschliessliche Gesetzgebung des Bundes");
+        ℧.trace.ausschliessliche_kompetenz ⇾ true;
+        return true;
+    }
+
+    ::konkurrierende_kompetenz() : Bool stage 2 ↦ {
+        // Bei konkurrierender Gesetzgebung ist die Sperrwirkung beachtet (GG_Art_72)
+        ⊢ ℧.evidence.sperrwirkung_beachtet else ⊥(SPERRWIRKUNG_VERLETZT, "Art. 72 Abs. 1 GG: Landesrecht ist gesperrt, solange der Bund von seiner Kompetenz Gebrauch gemacht hat");
+        ℧.trace.konkurrierende_kompetenz ⇾ true;
+        return true;
+    }
+
+    ::erforderlichkeit_bundesrecht() : Bool stage 3 ↦ {
+        // Bei Abweichungsgesetzgebung ist die Erforderlichkeit dargelegt (GG_Art_72)
+        ⊢ ℧.evidence.erforderlichkeit_dargelegt else ⊥(ERFORDERLICHKEIT_NICHT_DARGELEGT, "Art. 72 Abs. 2 GG: Bundesrecht nur zur Herstellung gleichwertiger Lebensverhaeltnisse oder Wahrung der Rechtseinheit");
+        ℧.trace.erforderlichkeit_bundesrecht ⇾ true;
+        return true;
+    }
+
+    ::kollisionsregel() : Bool stage 4 ↦ {
+        // Bei Rangkonflikt ist der Vorrang des Bundesrechts beachtet (GG_Art_31)
+        ⊢ ℧.evidence.bundesrecht_vorrang_beachtet else ⊥(RANGKOLLISION_NICHT_AUFGELOEST, "Art. 31 GG: Bundesrecht bricht Landesrecht");
+        ℧.trace.kollisionsregel ⇾ true;
+        return true;
+    }
+
+    ::ausschliesslicher_katalog_abgrenzung() : Bool stage 5 ↦ {
+        // Die Materie ist im Katalog des Art. 73 GG benannt oder nicht (GG_Art_73)
+        ⊢ ℧.evidence.materie_im_katalog_benannt else ⊥(MATERIE_NICHT_BENANNT, "Art. 73 GG: abschliessender Katalog der ausschliesslichen Gesetzgebung");
+        ℧.trace.ausschliesslicher_katalog_abgrenzung ⇾ true;
+        return true;
+    }
+
+    ::konkurrierender_katalog() : Bool stage 6 ↦ {
+        // Die Materie faellt unter den Katalog des Art. 74 GG (GG_Art_74)
+        ⊢ ℧.evidence.materie_im_konkurrierenden_katalog else ⊥(MATERIE_NICHT_IM_KONKURRIERENDEN_KATALOG, "Art. 74 GG: Katalog der konkurrierenden Gesetzgebung, Abs. 1 Nr. 1-33");
+        ℧.trace.konkurrierender_katalog ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        zustaendigkeitsvermutung,
+        ausschliessliche_kompetenz,
+        konkurrierende_kompetenz,
+        erforderlichkeit_bundesrecht,
+        kollisionsregel,
+        ausschliesslicher_katalog_abgrenzung,
+        konkurrierender_katalog
+    }
+}

@@ -1,0 +1,70 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "finanzhilfen_stabilitaet", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ FinanzhilfenStabilitaet @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 104b GG" : "[Auszug] (1) Der Bund kann, soweit dieses Grundgesetz ihm Gesetzgebungsbefugnisse verleiht, den Ländern Finanzhilfen für besonders bedeutsame Investitionen der Länder und der Gemeinden …";
+    law "Art. 104c GG" : "[Auszug] Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen sowie besondere, mit diesen unmittelbar verbundene, …";
+    law "Art. 104d GG" : "[Auszug] Der Bund kann den Ländern Finanzhilfen für gesamtstaatlich bedeutsame Investitionen der Länder und Gemeinden (Gemeindeverbände) im Bereich des sozialen Wohnungsbaus gewähren. …";
+    law "Art. 106a GG" : "[Auszug] Den Ländern steht ab 1. Januar 1996 für den öffentlichen Personennahverkehr ein Betrag aus dem Steueraufkommen des Bundes zu. …";
+    law "Art. 106b GG" : "[Auszug] Den Ländern steht ab dem 1. Juli 2009 infolge der Übertragung der Kraftfahrzeugsteuer auf den Bund ein Betrag aus dem Steueraufkommen des Bundes zu. …";
+    law "Art. 109a GG" : "[Auszug] (1) Zur Vermeidung von Haushaltsnotlagen regelt ein Bundesgesetz, das der Zustimmung des Bundesrates bedarf, …";
+
+    ::normanker() : Bool ↦ {
+        // Finanzhilfen, Gemeinschaftssteuern, Stabilitaetsrat (Art. 104b-104d, 106a, 106b, 109a GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_104b", "GG_Art_104c", "GG_Art_104d", "GG_Art_106a", "GG_Art_106b", "GG_Art_109a"];
+        return true;
+    }
+
+    ::finanzhilfe_bedingung() : Bool stage 0 ↦ {
+        // Finanzhilfen sind befristet, degressiv und an Zweck gebunden (GG_Art_104b)
+        ⊢ ℧.evidence.finanzhilfe_befristet_und_zweckgebunden else ⊥(FINANZHILFE_UNBEFRISTET_ODER_ZWECKFREI, "Art. 104b Abs. 2 GG: Finanzhilfen befristet, degressiv, mit Kontrolle");
+        ℧.trace.finanzhilfe_bedingung ⇾ true;
+        return true;
+    }
+
+    ::notlagenhilfe() : Bool stage 1 ↦ {
+        // Bei Notlagenhilfe ist die aussergewoehnliche Situation festgestellt (GG_Art_104b)
+        ⊢ ℧.evidence.notlage_festgestellt else ⊥(NOTLAGENHILFE_OHNE_FESTSTELLUNG, "Art. 104b Abs. 1 S. 5 GG: Notlagenbedingte Finanzhilfen erfordern Feststellung");
+        ℧.trace.notlagenhilfe ⇾ true;
+        return true;
+    }
+
+    ::kreditaufnahme_laender() : Bool stage 2 ↦ {
+        // Bei Kreditaufnahme der Laender ist die Grenze beachtet (GG_Art_104c)
+        ⊢ ℧.evidence.kreditaufnahme_laender_begrenzt else ⊥(LANDESKREDIT_UEBER_GRENZE, "Art. 104c GG: Kreditaufnahme der Laender nur begrenzt und nur bei Notlage");
+        ℧.trace.kreditaufnahme_laender ⇾ true;
+        return true;
+    }
+
+    ::solidarbeitrag() : Bool stage 3 ↦ {
+        // Die Abgeltung des Solidarbeitrags ist bestimmt (GG_Art_106a)
+        ⊢ ℧.evidence.solidarbeitrag_geregelt else ⊥(SOLIDARBEITRAG_UNBESTIMMT, "Art. 106a GG: abweichende Ertragshoheit fuer den Laenderanteil am Solidarbeitrag");
+        ℧.trace.solidarbeitrag ⇾ true;
+        return true;
+    }
+
+    ::stabilitaetsrat() : Bool stage 4 ↦ {
+        // Die Haushaltsueberwachung ist im Stabilitaetsrat organisiert (GG_Art_109a)
+        ⊢ ℧.evidence.stabilitaetsrat_organisiert else ⊥(STABILITAETSRAT_FEHLT, "Art. 109a GG: Stabilititaetsrat und Fruehwarnsystem, Beratung des Bundestages");
+        ℧.trace.stabilitaetsrat ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        finanzhilfe_bedingung,
+        notlagenhilfe,
+        kreditaufnahme_laender,
+        solidarbeitrag,
+        stabilitaetsrat
+    }
+}

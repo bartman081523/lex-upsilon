@@ -1,0 +1,155 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "verteidigungsfall", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Verteidigungsfall @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 115a GG" : "[Auszug] (1) Die Feststellung, daß das Bundesgebiet mit Waffengewalt angegriffen wird oder ein solcher Angriff unmittelbar droht (Verteidigungsfall), …";
+    law "Art. 115b GG" : "[Auszug] Mit der Verkündung des Verteidigungsfalles geht die Befehls- und Kommandogewalt über die Streitkräfte auf den Bundeskanzler über.";
+    law "Art. 115c GG" : "[Auszug] (1) Der Bund hat für den Verteidigungsfall das Recht der konkurrierenden Gesetzgebung auch auf den Sachgebieten, die zur Gesetzgebungszuständigkeit der Länder gehören. …";
+    law "Art. 115d GG" : "[Auszug] (1) Für die Gesetzgebung des Bundes gilt im Verteidigungsfalle abweichend von Artikel 76 Abs. 2, Artikel 77 Abs. 1 Satz 2 und Abs. 2 bis 4, Artikel 78 und Artikel 82 Abs. …";
+    law "Art. 115e GG" : "[Auszug] (1) Stellt der Gemeinsame Ausschuß im Verteidigungsfalle mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen, mindestens mit der Mehrheit seiner Mitglieder fest, …";
+    law "Art. 115f GG" : "[Auszug] (1) Die Bundesregierung kann im Verteidigungsfalle, soweit es die Verhältnisse erfordern, 1.den Bundesgrenzschutz im gesamten Bundesgebiete einsetzen;2.außer der Bundesverwaltung auch den …";
+    law "Art. 115g GG" : "[Auszug] Die verfassungsmäßige Stellung und die Erfüllung der verfassungsmäßigen Aufgaben des Bundesverfassungsgerichtes und seiner Richter dürfen nicht beeinträchtigt werden. …";
+    law "Art. 115h GG" : "[Auszug] (1) Während des Verteidigungsfalles ablaufende Wahlperioden des Bundestages oder der Volksvertretungen der Länder enden sechs Monate nach Beendigung des Verteidigungsfalles. …";
+    law "Art. 115i GG" : "[Auszug] (1) Sind die zuständigen Bundesorgane außerstande, die notwendigen Maßnahmen zur Abwehr der Gefahr zu treffen, …";
+    law "Art. 115k GG" : "[Auszug] (1) Für die Dauer ihrer Anwendbarkeit setzen Gesetze nach den Artikeln 115c, 115e und 115g und Rechtsverordnungen, die auf Grund solcher Gesetze ergehen, …";
+    law "Art. 115l GG" : "[Auszug] (1) Der Bundestag kann jederzeit mit Zustimmung des Bundesrates Gesetze des Gemeinsamen Ausschusses aufheben. Der Bundesrat kann verlangen, daß der Bundestag hierüber beschließt. …";
+
+    ::normanker() : Bool ↦ {
+        // Verteidigungsfall: Feststellung, Befugnisse, Friedensschluss (Art. 115a-115l GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_115a", "GG_Art_115b", "GG_Art_115c", "GG_Art_115d", "GG_Art_115e", "GG_Art_115f", "GG_Art_115g", "GG_Art_115h", "GG_Art_115i", "GG_Art_115k", "GG_Art_115l"];
+        return true;
+    }
+
+    ::feststellung() : Bool stage 0 ↦ {
+        // Der Verteidigungsfall ist foermlich festgestellt (GG_Art_115a)
+        ⊢ ℧.evidence.verteidigungsfall_festgestellt else ⊥(VERTEIDIGUNGSFALL_NICHT_FESTGESTELLT, "Art. 115a Abs. 1 GG: Feststellung durch Bundestag und Bundesrat mit 2/3-Mehrheit");
+        ℧.trace.feststellung ⇾ true;
+        return true;
+    }
+
+    ::verkuendung_feststellung() : Bool stage 1 ↦ {
+        // Die Feststellung ist verkuendet und der Tag bestimmt (GG_Art_115a)
+        ⊢ ℧.evidence.feststellung_verkuendet else ⊥(FESTSTELLUNG_NICHT_VERKUENDET, "Art. 115a Abs. 3 GG: Verkuendung im Bundesgesetzblatt, Eintritt mit Verkuendung");
+        ℧.trace.verkuendung_feststellung ⇾ true;
+        return true;
+    }
+
+    ::kommandogewalt() : Bool stage 2 ↦ {
+        // Die Befehls- und Kommandogewalt ist beim Bundeskanzler oder dem Verteidigungsminister (GG_Art_115b)
+        ⊢ ℧.evidence.kommandogewalt_beim_kanzler else ⊥(KOMMANDOGEWALT_FEHLGELEITET, "Art. 115b GG: Uebergang der Befehls- und Kommandogewalt auf den Bundeskanzler");
+        ℧.trace.kommandogewalt ⇾ true;
+        return true;
+    }
+
+    ::gesetzgebungsbefugnis() : Bool stage 3 ↦ {
+        // Bei Eilgesetzgebung sind die Befugnisse des gemeinsamen Ausschusses beachtet (GG_Art_115c)
+        ⊢ ℧.evidence.eilgesetzgebung_beachtet else ⊥(EILGESETZGEBUNG_UNZULAESSIG, "Art. 115c GG: konkurrierende Gesetzgebung auch fuer Laendergebiete, befristete Geltung");
+        ℧.trace.gesetzgebungsbefugnis ⇾ true;
+        return true;
+    }
+
+    ::wahlperiode() : Bool stage 4 ↦ {
+        // Die Wahlperiode ist verlaengert oder neu gewaehlt worden (GG_Art_115h)
+        ⊢ ℧.evidence.wahlperiode_geregelt else ⊥(WAHLPERIODE_UNGEKLAERT, "Art. 115h GG: Wahlperiode des Bundestages und Amtsdauer des Praesidenten");
+        ℧.trace.wahlperiode ⇾ true;
+        return true;
+    }
+
+    ::friedensschluss() : Bool stage 5 ↦ {
+        // Der Friedensschluss ist durch Gesetz geregelt (GG_Art_115l)
+        ⊢ ℧.evidence.friedensschluss_durch_gesetz else ⊥(FRIEDENSSCHLUSS_OHNE_GESETZ, "Art. 115l GG: Aufhebung des Verteidigungsfalls, Friedensschluss durch Bundesgesetz");
+        ℧.trace.friedensschluss ⇾ true;
+        return true;
+    }
+
+    ::verteidigungsfall_befugnisse() : Bool stage 6 ↦ {
+        // Die erweiterten Befugnisse sind auf den Verteidigungsfall begrenzt (GG_Art_115d)
+        ⊢ ℧.evidence.befugnisse_begrenzt else ⊥(BEFUGNISSE_UEBERSCHRITTEN, "Art. 115d GG: Gesetzgebungsbefugnisse des Bundes im Verteidigungsfall, Befristung");
+        ℧.trace.verteidigungsfall_befugnisse ⇾ true;
+        return true;
+    }
+
+    ::grundrechtsbeschraenkung() : Bool stage 7 ↦ {
+        // Eine Grundrechtsbeschraenkung im Verteidigungsfall ist gesetzlich und befristet (GG_Art_115c)
+        ⊢ ℧.evidence.grundrechtsbeschraenkung_gesetzlich else ⊥(GRUNDRECHTSBESCHRAENKUNG_UNZULAESSIG, "Art. 115c Abs. 2 GG: Beschraenkungen nur durch Bundesgesetz, Aufhebung nach Friedensschluss");
+        ℧.trace.grundrechtsbeschraenkung ⇾ true;
+        return true;
+    }
+
+    ::weisungsrecht() : Bool stage 8 ↦ {
+        // Das Weisungsrecht gegenueber den Laendern ist auf den Verteidigungsfall begrenzt (GG_Art_115f)
+        ⊢ ℧.evidence.weisungsrecht_begrenzt else ⊥(WEISUNGSRECHT_UNBEGRENZT, "Art. 115f GG: Weisungsrecht des Bundes gegenueber Laendern und Behoerden");
+        ℧.trace.weisungsrecht ⇾ true;
+        return true;
+    }
+
+    ::richtervorbehalt_verteidigung() : Bool stage 9 ↦ {
+        // Der Richtervorbehalt bleibt auch im Verteidigungsfall gewahrt (GG_Art_115e)
+        ⊢ ℧.evidence.richtervorbehalt_gewahrt else ⊥(RICHTERVORBEHALT_AUSGEHOEHLT, "Art. 115e GG: Bundesverfassungsgericht und Gerichte bleiben bestehen");
+        ℧.trace.richtervorbehalt_verteidigung ⇾ true;
+        return true;
+    }
+
+    ::verlaengerung_wahlperiode() : Bool stage 10 ↦ {
+        // Die Wahlperiode ist verlaengert und die Neuwahl terminiert (GG_Art_115h)
+        ⊢ ℧.evidence.wahlperiode_verlaengert_und_neuwahl_terminiert else ⊥(WAHLPERIODE_NICHT_GEREGELT, "Art. 115h Abs. 2 GG: Neuwahl spaetestens sechs Monate nach Ende des Verteidigungsfalls");
+        ℧.trace.verlaengerung_wahlperiode ⇾ true;
+        return true;
+    }
+
+    ::friedensschluss_form() : Bool stage 11 ↦ {
+        // Der Friedensschluss ist durch Bundesgesetz und mit Zustimmung der Laender erfolgt (GG_Art_115l)
+        ⊢ ℧.evidence.friedensschluss_mit_zustimmung else ⊥(FRIEDENSSCHLUSS_OHNE_ZUSTIMMUNG, "Art. 115l Abs. 2 GG: Aufhebung des Verteidigungsfalls durch Bundesgesetz mit Zustimmung des Bundesrates");
+        ℧.trace.friedensschluss_form ⇾ true;
+        return true;
+    }
+
+    ::abgeordnetenstellung() : Bool stage 12 ↦ {
+        // Die Rechtsstellung der Abgeordneten ist im Verteidigungsfall nicht verschlechtert (GG_Art_115g)
+        ⊢ ℧.evidence.abgeordnetenstellung_gewahrt else ⊥(ABGEORDNETENSTELLUNG_VERSCHLECHTERT, "Art. 115g GG: Wahlperiode und Stellung des Bundestages im Verteidigungsfall");
+        ℧.trace.abgeordnetenstellung ⇾ true;
+        return true;
+    }
+
+    ::ausschussbefugnisse() : Bool stage 13 ↦ {
+        // Der gemeinsame Ausschuss handelt innerhalb seiner Befugnisse (GG_Art_115i)
+        ⊢ ℧.evidence.ausschussbefugnisse_beachtet else ⊥(AUSSCHUSSBEFUGNISSE_UEBERSCHRITTEN, "Art. 115i GG: Befugnisse des gemeinsamen Ausschusses, Gesetzesbeschluss");
+        ℧.trace.ausschussbefugnisse ⇾ true;
+        return true;
+    }
+
+    ::gesetzeskraft() : Bool stage 14 ↦ {
+        // Gesetze nach Art. 115k sind befristet und nicht ewig geltend (GG_Art_115k)
+        ⊢ ℧.evidence.gesetzeskraft_befristet else ⊥(GESETZESKRAFT_UNBEFRISTET, "Art. 115k GG: Geltungsdauer von Gesetzen nach dem Verteidigungsfall, Aufhebung");
+        ℧.trace.gesetzeskraft ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        feststellung,
+        verkuendung_feststellung,
+        kommandogewalt,
+        gesetzgebungsbefugnis,
+        wahlperiode,
+        friedensschluss,
+        verteidigungsfall_befugnisse,
+        grundrechtsbeschraenkung,
+        weisungsrecht,
+        richtervorbehalt_verteidigung,
+        verlaengerung_wahlperiode,
+        friedensschluss_form,
+        abgeordnetenstellung,
+        ausschussbefugnisse,
+        gesetzeskraft
+    }
+}

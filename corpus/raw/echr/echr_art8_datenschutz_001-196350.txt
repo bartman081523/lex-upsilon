@@ -1,0 +1,547 @@
+NLMR 3/2018-EGMR
+1
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Übersetzung wurde bereits in Newsletter Menschenrech-
+te 2018/3 veröffentlicht] Die erneute Veröffentlichung wurde allein für die Aufnahme in die HUDOC-Datenbank des
+EGMR gestattet. Diese Übersetzung bindet den EGMR nicht.
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Translation already published in Newsletter Menschen-
+rechte 2018/3] Permission to republish this translation has been granted for the sole purpose of its inclusion in the
+Court's database HUDOC. This translation does not bind the Court.
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Traduction déjà publiée dans Newsletter Menschenrechte
+2018/3] L’autorisation de republier cette traduction a été accordée dans le seul but de son inclusion dans la base de
+données HUDOC de la Cour. La présente traduction ne lie pas la Cour.
+Sachverhalt
+Bei der Bf. handelt es sich um eine schwedische NGO, ten durchgeführt werden darf, die sich auf die nationa-
+deren Ziel darin besteht, Klienten in Verfahren zu unter- le Sicherheit beziehen. Daneben darf die FRA sogenann-
+stützen, die sich in ihren Grundrechten als verletzt erach- ten Entwicklungsaktivitäten nachgehen, die im Abfangen
+ten. Außerdem beteiligt sie sich an allgemeinen Debat- elektronischer Signale zum Zweck der technologischen
+ten über grundrechtliche Themen. Sie kommuniziert Weiterentwicklung bestehen. Signalerfassende Aufklä-
+tagtäglich per E-mail, Telefon und Fax mit Personen, rung darf sich nur auf grenzüberschreitende Kommuni-
+Organisationen und Unternehmen in Schweden und im kation beziehen. Das Abhören erfolgt automatisiert und
+Ausland. Aufgrund ihrer Funktion als NGO, die sich der beruht auf der Verwendung bestimmter Suchbegriffe.
+Kontrolle staatlichen Handelns verschrieben hat, sieht Die abgefangenen Informationen werden verarbeitet und
+sie eine Gefahr der Überwachung ihrer Kommunikation sodann an jene Behörde weitergeleitet, die den Auftrag
+im Wege der signalerfassenden Aufklärung.1
+Das Abfangen elektronischer Signale zählt zu den Akti- internationale Organisationen weitergegeben werden.
+vitäten des Auslandsgeheimdienstes. Es ist im Gesetz über Für jede signalerfassende Aufklärung muss die FRA
+erteilt hat. Außerdem können sie an andere Staaten oder
+die Fernmeldeaufklärung aus 2008 geregelt. Dieses ermäch- eine Genehmigung des Auslandsgeheimdienst-Gerichts
+tigt die Verteidigungs-Funkanstalt (Försvarets radioan- (im Folgenden: »AGG«) einholen. Diese wird nur erteilt,
+stalt – FRA) zur Durchführung von signalerfassender Auf- wenn die Mission den gesetzlichen Vorgaben entspricht
+klärung. Dazu wird die gesamte grenzüberschreitende und der damit verbundene Eingriff in die Privatsphäre
+kabelgebundene Kommunikation über bestimmte Sam- verhältnismäßig ist. Wenn die Einholung einer Geneh-
+melpunkte gelenkt, die von den Kommunikationsdienst- migung zu Verzögerungen oder anderen erheblichen
+leistern eingerichtet werden müssen. In beschränktem Beeinträchtigungen des speziﬁschen Zwecks der sig-
+Umfang werden Daten von diesen Punkten über Signal- nalerfassenden Aufklärung führt, kann die FRA selbst
+träger an die FRA weitergeleitet. Die FRA darf eine signal- eine Genehmigung erteilen, muss dies aber sofort dem
+erfassende Aufklärung nur aufgrund einer detaillierten Gericht melden, das unverzüglich zu entscheiden hat.
+Anweisung der Regierung, der Streitkräfte, der Sicher-
+Der Zugang zu den Signalträgern wird vom Auslands-
+heitspolizei oder der Nationalen Polizeibehörde durch- geheimdienst-Inspektorat (im Folgenden: »AGI«) über-
+führen. Das Gesetz sieht vor, dass eine solche Aufklärung wacht. Dieses gewährt der FRA Zugang, soweit dies von
+nur zur Untersuchung von näher bestimmten Aspek- einer Genehmigung gedeckt ist.
+Das AGI muss auf Antrag einer Einzelperson prüfen,
+ob ihre Kommunikation im Wege der signalerfassenden
+Aufklärung überwacht wurde und ob dies gegebenen-
+falls rechtmäßig war.
+1
+Unter »signalerfassender Aufklärung« ist die geheimdienstli-
+che Gewinnung von Informationen durch das Abfangen und
+die Auswertung elektronischer Signale zu verstehen.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+2
+Centrum för Rättvisa gg. Schweden
+NLMR 3/2018-EGMR
+Rechtsausführungen
+EMRK zu sein, ohne beweisen zu müssen, dass geheime
+Überwachungsmaßnahmen tatsächlich speziﬁsch auf
+Die Bf. behauptete eine Verletzung von Art. 8 EMRK ihn angewendet wurden. [...]
+(hier: Recht auf Achtung des Privatlebens und der Korres-
+(91) Erstens wird der Umfang der geheime Überwa-
+pondenz) und von Art. 13 EMRK (Recht auf eine wirksame chungsmaßnahmenerlaubendenGesetzgebungberück-
+Beschwerde).
+sichtigt, indem geprüft wird, ob es möglich ist, dass der
+Bf. von der Gesetzgebung betroffen ist, weil er entweder
+einer Personengruppe angehört, auf die die umstrittene
+Gesetzgebung abzielt, oder weil die Gesetzgebung alle
+I. Zur behaupteten Verletzung von Art. 8 EMRK
+(82) Die Bf. behauptet, dass die schwedische staatliche Nutzer eines Kommunikationsdiensts direkt betrifft,
+Praxis und die Gesetzgebung betreffend die signaler- indem sie ein System einrichtet, in dem die Kommuni-
+fassende Aufklärung ihr Recht auf Achtung des Privatle- kation jeder Person überwacht werden kann.
+bens und der Korrespondenz [...] verletzt. [...]
+(92) Zweitens wird die Verfügbarkeit von Rechtsbe-
+helfen auf der innerstaatlichen Ebene berücksichtigt
+und der Grad der Kontrolle von der Effektivität solcher
+Rechtsbehelfe abhängen. [...] Wo das innerstaatliche Sys-
+1. Zulässigkeit
+(84) Zur ersten [sich auf die Nichterschöpfung der inner- tem der Person, die vermutet, geheimer Überwachung
+staatlichen Rechtsbehelfe beziehenden] Einrede der unterworfen worden zu sein, keinen effektiven Rechts-
+Regierung bemerkt der GH, dass – wie unten (Rn. 171- behelf gewährt, [...] kann die Gefahr einer Überwachung
+177) erklärt – in der Praxis kein Rechtsbehelf besteht, der als solche als Einschränkung der freien Kommunikati-
+nach einer Beschwerde einer Person, die vermutet, abge- on über Post- und Telekommunikationsdienste angese-
+hört worden zu sein, zu einer Entscheidung mit detail- hen werden, die für alle Nutzer oder potentiellen Nutzer
+lierter Begründung führt. Zudem hat die Regierung auf einen direkten Eingriff in ihre durch Art. 8 EMRK garan-
+keinen individuellen effektiven Rechtsbehelf hingewie- tierten Rechte darstellt. Hier besteht demnach ein grö-
+sen, der im Hinblick auf Art. 35 EMRK erschöpft wer- ßerer Bedarf nach einer Kontrolle durch den GH und
+den müsste. Von der Bf. konnte daher nicht verlangt wer- es ist eine Ausnahme von der Regel, die Einzelnen das
+den, irgendein innerstaatliches Verfahren anzustrengen. Recht auf Anfechtung eines Gesetzes in abstracto ver-
+Folglich verwirft der GH diese Einrede [...] der Regierung. wehrt, gerechtfertigt. In solchen Fällen muss der Ein-
+(85) [...] Es können Zweifel darüber bestehen, ob zelne nicht das Bestehen einer Gefahr nachweisen, dass
+eine juristische Person ein Privatleben iSv. Art. 8 EMRK geheime Überwachungsmaßnahmen auf ihn angewen-
+haben kann. Allerdings kann gesagt werden, dass ihre det wurden.
+[...] Kommunikation vom Begriff der »Korrespondenz«
+(93) Im Gegensatz dazu ist ein verbreiteter Verdacht
+erfasst wird, der gleichermaßen auf von privaten wie von des Missbrauchs schwerer zu rechtfertigen, wenn das
+geschäftlichen Räumlichkeiten ausgehende Kommuni- innerstaatliche System effektive Rechtsbehelfe vorsieht.
+kation anwendbar ist. Außerdem können Bf., die juris- In solchen Fällen kann der Einzelne nur dann behaup-
+tische Personen sind, befürchten, geheimen Überwa- ten, Opfer einer durch das bloße Bestehen geheimer
+chungsmaßnahmen unterworfen zu werden, weshalb Überwachungsmaßnahmen oder einer Gesetzgebung,
+anerkannt wurde, dass sie behaupten können, Opfer zu die geheime Maßnahmen erlaubt, begründeten Verlet-
+sein. Es ist daher angemessen, die Beschwerde unter dem zung zu sein, wenn er zeigen kann, dass ihm aufgrund
+Recht auf Achtung der Korrespondenz der Bf. zu prüfen.
+(86) Da die sich auf den Opferstatus beziehende Ein- solchen Maßnahmen unterworfen zu werden.
+rede der Regierung eng mit dem Inhalt der Beschwerde (94) Die umstrittene Gesetzgebung über die signal-
+zusammenhängt, muss sie mit der Entscheidung in der erfassende Aufklärung errichtet nach Ansicht des GH
+Sache verbunden werden (einstimmig). ein System der geheimen Überwachung, das potenti-
+seiner persönlichen Situation potentiell Gefahr droht,
+(87) Wie der GH weiters feststellt, ist diese Beschwer- ell alle Nutzer von beispielsweise Mobiltelefon-Diens-
+de nicht offensichtlich unbegründet [...]. Sie ist auch aus ten und dem Internet betrifft, ohne dass diese von der
+keinem anderen Grund unzulässig und muss daher für Überwachung informiert werden. Wie oben (Rn. 84)
+zulässig erklärt werden (einstimmig).
+festgestellt wurde, sieht kein innerstaatlicher Rechtsbe-
+helf eine Antwort mit einer detaillierten Begründung an
+einen Rechtsschutzsuchenden vor, der vermutet, dass
+seine Kommunikation überwacht wurde. Unter diesen
+Umständen erachtet der GH eine Prüfung der einschlä-
+2. In der Sache
+a. Opferstatus der Bf. und Vorliegen eines Eingriffs
+(90) Im Urteil Roman Zakharov/RUS [...] wurden vom gigen Gesetzgebung in abstracto als gerechtfertigt.
+GH die Voraussetzungen klargestellt, unter denen ein (95) Die Bf. kann daher behaupten, Opfer einer Kon-
+Bf. behaupten kann, Opfer einer Verletzung von Art. 8 ventionsverletzung zu sein, selbst wenn sie nicht in der
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 3/2018-EGMR
+Centrum för Rättvisa gg. Schweden
+3
+Lage ist zu behaupten, einer konkreten Abhörmaßnah- übermittelt wird, fällt die Entscheidung, ein System der
+me unterworfen worden zu sein. Aus denselben Grün- massenhaften Überwachung zur Entdeckung bislang
+den begründet schon das Bestehen der umstrittenen unbekannter Bedrohungen der nationalen Sicherheit
+Gesetzgebung für sich einen Eingriff in die durch Art. 8 zu betreiben, nach Ansicht des GH nach wie vor in den
+EMRK geschützten Rechte der Bf. Der GH verwirft daher staatlichen Ermessensspielraum.
+die sich auf den Opferstatus der Bf. beziehende Einrede
+der Regierung (einstimmig).
+(113) Allerdings geht aus der Rechtsprechung des GH
+über Jahrzehnte hervor, dass alle Überwachungssyste-
+me, ob gezielt oder massenhaft, ein Missbrauchspoten-
+tial mit sich bringen, vor allem wenn sich der wirkliche
+Umfang des Ermessens der Behörden aus der einschlä-
+b. Zum zeitlichen Umfang der Prüfung des GH
+(96) [...] Die Bf. beschwert sich über drei verschiedene gigen Gesetzgebung nicht eindeutig ableiten lässt. Wäh-
+Zeitabschnitte, in denen jeweils ein anderes rechtliches rend die Staaten bei der Entscheidung über die Art des
+Regime galt.
+Überwachungssystems einen weiten Ermessensspiel-
+(98) Die Aufgabe des GH [...] besteht nicht darin, Maß- raum genießen, muss das ihnen beim Betrieb eines
+nahmen zu überprüfen, von denen die Bf. »direkt betrof- Überwachungssystems eingeräumte Ermessen daher
+fen« war, sondern darin, die schwedische Praxis und enger sein. Der GH hat in dieser Hinsicht sechs Min-
+Rechtslage in abstracto zu beurteilen. Das schwedische destgarantien dargelegt, die Systeme der Massenüber-
+Recht wurde nach der Erhebung der Beschwerde an den wachung ebenso wie andere Systeme beachten müssen,
+GH mehrfach geändert [...]. Es kann nicht die Aufgabe um ausreichend vorhersehbar zu sein und damit die
+des GH sein, bei einer Prüfung der Rechtslage in abstrac- Gefahr eines Machtmissbrauchs zu minimieren [und
+to die Vereinbarkeit mit der Konvention vor und nach zwar eine Beschreibung der Art der Straftaten, die Anlass
+jeder einzelnen Gesetzesänderung zu beurteilen. Die für eine Überwachungsanordnung geben können; eine
+Prüfung wird sich daher auf die derzeit geltende schwe- Deﬁnition der Personenkategorien, deren Kommunika-
+dische Gesetzgebung fokussieren.
+tion überwacht werden kann; eine zeitliche Begrenzung
+der Maßnahmen; eine Festlegung des Verfahrens zur
+Prüfung, Verwendung und Speicherung der erlangten
+Daten sowie der bei Übermittlung der Daten an ande-
+c. Zur Rechtfertigung des Eingriffs
+(99) Die allgemeinen Grundsätze wurden im Urteil re einzuhaltenden Sicherheitsvorkehrungen; und eine
+Roman Zakharov/RUS (Rn. 228-236) zusammengefasst. Festlegung der Umstände, unter denen die Aufzeich-
+(111) Es steht außer Streit, dass die schwedische sig- nungen gelöscht oder vernichtet werden können oder
+nalerfassende Aufklärung in ihrer derzeitigen Struktur müssen].
+eine Grundlage im innerstaatlichen Recht hat. Der GH
+(114) Die folgende Beurteilung des festgestellten Ein-
+erachtet es auch als klar, dass die vom schwedischen griffs wird diese Mindestgarantien an den Betrieb eines
+Recht erlaubten Maßnahmen legitime Ziele im Inter- ausschließlich Angelegenheiten der nationalen Sicher-
+esse der nationalen Sicherheit verfolgen [...]. Es bleibt heit betreffenden Systems der Massenüberwachung
+daher zu prüfen, ob das innerstaatliche Recht zugäng- anpassen und folgende Punkte behandeln: Zugänglich-
+lich ist und ob es angemessene und effektive Sicherun- keit des innerstaatlichen Rechts; Umfang und Dauer der
+gen und Garantien enthält, um als »vorhersehbar« und Telekommunikationsüberwachung; Genehmigung der
+»in einer demokratischen Gesellschaft notwendig« ange- Maßnahmen; das bei Aufbewahrung, Zugang, Prüfung,
+sehen zu werden.
+Verwendung, Übermittlung und Vernichtung der abge-
+(112) Der GH hat ausdrücklich den weiten Ermessens- hörten Daten einzuhaltende Verfahren; Vorkehrungen
+spielraum anerkannt, den die nationalen Behörden bei zur Überwachung der Durchführung der Maßnahmen;
+der Entscheidung genießen, wie das legitime Ziel des Mechanismen zur Verständigung und vom nationalen
+Schutzes der nationalen Sicherheit am besten erreicht Recht vorgesehene Rechtsbehelfe.
+werden kann. In Weber und Saravia/D und in Liberty u.a./
+GB anerkannte der GH, dass eine Massenüberwachung
+i. Zugänglichkeit des nationalen Rechts
+nicht per se außerhalb dieses Spielraums liegt. Ange- (115) [...] Alle rechtlichen Bestimmungen, die sich auf
+sichts der Begründung dieser Urteile und der derzeiti- die signalerfassende Aufklärung beziehen, wurden amt-
+gen Bedrohungen, mit denen viele Konventionsstaaten lich kundgemacht und sind öffentlich zugänglich [...].
+konfrontiert sind (einschließlich der Geißel des inter-
+nationalen Terrorismus und anderer schwerer Strafta-
+ten [...]), den technologischen Fortschritten, die es Ter-
+ii. Umfang der Anwendung der signalerfassenden
+Aufklärung
+roristen und Kriminellen erleichtern, einer Entdeckung (118) [...] Das innerstaatliche Recht muss den Umfang
+im Internet zu entgehen, und der Unvorhersehbarkeit der Anwendung geheimer Überwachungsmaßnahmen
+der Routen, auf denen elektronische Kommunikation deﬁnieren, indem es Bürgern angemessene Hinweise
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+4
+Centrum för Rättvisa gg. Schweden
+NLMR 3/2018-EGMR
+darauf gibt, unter welchen Umständen die Behörden zu Behörden und die Art seiner Anwendung vom Gesetz mit
+solchen Maßnahmen greifen dürfen.
+ausreichender Klarheit angezeigt werden.
+(119) Die Anforderung der »Vorhersehbarkeit« des
+Gesetzes geht nicht so weit, die Staaten dazu zu zwin-
+gen, rechtliche Bestimmungen zu erlassen, die im Detail
+iii. Dauer der geheimen Überwachungs-
+maßnahmen
+jedes Verhalten aufzählen, das eine Entscheidung nach (127) Der GH hat es als nicht unvernünftig angese-
+sich ziehen könnte, eine Person aus Gründen der »nati- hen, die Gesamtdauer der Überwachung dem Ermes-
+onalen Sicherheit« einer geheimen Überwachung zu sen der für die Ausstellung und Verlängerung von Über-
+unterziehen. Es liegt in der Natur der Sache, dass Bedro- wachungsanordnungen zuständigen innerstaatlichen
+hungen der nationalen Sicherheit der Art nach variieren Behörden zu überlassen, vorausgesetzt es bestehen
+können und sich nur schwer vorab deﬁnieren lassen. angemessene Sicherstellungen, wie eine klare Angabe
+Zugleich muss betont werden, dass es in die Grund- im innerstaatlichen Recht über den Zeitraum, nach dem
+rechte betreffenden Angelegenheiten der Rechtsstaat- eine Überwachungsanordnung ausläuft, über die Vor-
+lichkeit widersprechen würde, der Exekutive im Bereich aussetzungen einer Verlängerung und über die Umstän-
+der nationalen Sicherheit ein Ermessen einzuräumen, de, unter denen sie aufgehoben werden muss.
+das als uneingeschränkte Ermächtigung formuliert ist.
+(128) Was die ersten beiden Sicherstellungen betrifft,
+Folglich muss das Gesetz den Umfang jedes solchen sieht das Gesetz über die Fernmeldeaufklärung vor, dass
+den zuständigen Behörden zugestandenen Ermessens eine Erlaubnis für eine Höchstdauer von sechs Mona-
+und die Art seiner Ausübung mit ausreichender Klarheit ten erteilt und nach einer neuerlichen Prüfung jeweils
+anzeigen [...].
+um weitere sechs Monate verlängert werden kann. Vor
+(120) Das Gesetz über die Fernmeldeaufklärung nennt einer Verlängerung [...] hat das AGG vollständig zu prü-
+acht Zwecke, zu denen signalerfassende Aufklärung fen, ob die [gesetzlichen] Voraussetzungen weiterhin
+betrieben werden kann. Auch wenn einige davon allge- erfüllt sind. Das Gesetz enthält somit eine klare Anga-
+mein umschrieben sind, werden sie in den Erläuterun- be der Zeitspanne, nach deren Ablauf die Genehmigung
+gen [...] näher ausgeführt. Der GH ﬁndet, dass diese acht ausläuft, und der Voraussetzungen, unter denen sie ver-
+Zwecke angemessen angegeben werden.
+längert werden kann.
+(121) Von Bedeutung ist weiters, dass an Glasfaser-
+(129) Was die dritte Sicherstellung – die Umstän-
+kabeln durchgeführte signalerfassende Aufklärung de, unter denen eine Überwachung zu beenden ist –
+nur Kommunikation betreffen kann, die die schwedi- betrifft, ist die Gesetzgebung weniger eindeutig. Es gibt
+sche Grenze [...] überschreitet. Kommunikation zwi- keine Bestimmung, welche die FRA, die zur Ausstellung
+schen einem Sender und einem Empfänger innerhalb detaillierter Richtlinien berufenen Behörden oder das
+Schwedens darf nicht überwacht werden, egal ob sie aus AGG dazu verpﬂichtet, eine Mission der signalerfassen-
+einer über Kabel oder über die Luft übertragenen Quel- den Aufklärung zu beenden, wenn die Voraussetzungen
+le stammt.
+nicht länger bestehen oder die Maßnahmen selbst nicht
+(122) Es ist richtig, dass die FRA auch im Rahmen mehr notwendig sind.
+ihrer Entwicklungstätigkeit Signale abfangen darf [...].
+(130) Auch wenn die einschlägige Gesetzgebung hin-
+Ein solches Sammeln dient dazu, Änderungen in der sichtlich der dritten Sicherstellung weniger klar ist,
+internationalen Signalumgebung zu beobachten und muss doch bedacht werden, dass jede Genehmigung
+die eigene Überwachungstechnologie der FRA weiter- höchstens sechs Monate lang gilt und eine Erneuerung
+zuentwickeln [...]. Diese Entwicklungstätigkeiten sind von einer Prüfung des weiteren Vorliegens der Voraus-
+jedoch entscheidend für das Funktionieren der Aus- setzungen abhängig ist. Außerdem kann das AGI, auch
+landsaufklärung und die dabei gewonnenen Informati- wenn es nicht seine Aufgabe ist, jede einzelne Genehmi-
+onen dürfen in der regulären Aufklärung nur verwendet gung zu prüfen, entscheiden, dass eine geheimdienstli-
+werden, wenn diese Verwendung den gesetzlichen Zwe- che Überwachung beendet werden soll, wenn während
+cken und den geltenden Richtlinien entspricht. [...] Die einer Inspektion offensichtlich wird, dass eine Über-
+Datenschutzbehörde hat laut ihren Berichten von 2010 wachung nicht länger mit der Genehmigung überein-
+und 2016 keine Hinweise auf eine Sammlung persön- stimmt. Der GH berücksichtigt auch die Tatsache, dass
+licher Daten zu anderen Zwecken als den für die Fern- die fraglichen Genehmigungen die Sammlung von Infor-
+meldeaufklärung festgelegten gefunden. Unter die- mationen über Bedrohungen der nationalen Sicher-
+sen Umständen ist der GH davon überzeugt, dass der heit betreffen und nicht auf Einzelpersonen abzielen
+Umfang der Anwendung der Entwicklungsaktivitäten [...]. Außerdem [...] überwacht die FRA laufend, ob die
+ausreichend abgegrenzt ist.
+abgefangenen konkreten persönlichen Daten weiter-
+(124) Dementsprechend stellt der GH fest, dass der hin für ihre Signalaufklärungsaktivitäten benötigt wer-
+Umfang der Anordnung und der Durchführung von den. Unter diesen Umständen ist der GH vom Vorliegen
+signalerfassender Aufklärung durch die zuständigen von Sicherstellungen überzeugt, welche die Dauer, Ver-
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 3/2018-EGMR
+Centrum för Rättvisa gg. Schweden
+5
+längerung und Beendigung von Überwachungsmaßnah- ist, einem Spruchkörper übertragen, dessen vorsitzende
+men angemessen regulieren.
+Mitglieder aktive oder ehemalige Richter sind. Zudem
+ist die Prüfung durch das AGG insofern umfassend, als
+die FRA in ihren Anträgen nicht nur die jeweilige Missi-
+on und die Notwendigkeit der gesuchten Informationen
+iv. Genehmigung geheimer Überwachungs-
+maßnahmen
+(134) Nach dem schwedischen Recht muss eine von speziﬁzieren muss, sondern auch die Übertragungswe-
+der FRA durchgeführte signalerfassende Aufklärung ge, zu denen Zugang gesucht wird, und die Suchbegrif-
+vorab vom AGG genehmigt werden. Der Präsident dieses fe – oder zumindest die Kategorien von Suchbegriffen –,
+Gerichts ist ein ständiger Richter, während der Vizeprä- die verwendet werden sollen. Nach Ansicht des GH ist
+sident und die übrigen Mitglieder von der Regierung für die vom AGG vorgenommene Überprüfung von ent-
+vierjährige Amtszeiten bestellt werden. Weder das Par- scheidender Bedeutung, weil sie das Ermessen der FRA
+lament noch die Regierung dürfen sich in die rechtlich durch die Auslegung des Umfangs der Anordnung und
+bindenden Entscheidungen des Gerichts einmischen.
+(135) Nach der Grundregel hat das Gericht öffentli-
+Durchführung der Fernmeldeaufklärung beschränkt.
+(140) Als letzter Punkt unter dieser Überschrift ist dar-
+che Verhandlungen durchzuführen, doch können diese auf einzugehen, dass die FRA selbst entscheiden kann,
+unter Ausschluss der Öffentlichkeit stattﬁnden, wenn es eine Genehmigung zu erteilen, wenn der Antrag an das
+um den Schutz von Geheimnissen geht. [...] In der Pra- AGG eine Verzögerung oder andere Behinderungen
+xis unterliegen die Aktivitäten völliger Geheimhaltung. von wesentlicher Bedeutung für einen der speziﬁschen
+Es gab noch nie eine öffentliche Verhandlung und alle Zwecke der Aufklärung verursachen würde. In diesem
+Entscheidungen sind vertraulich. [...]
+Zusammenhang erinnert der GH an die Notwendigkeit
+(136) Der GH ist sich der Tatsache bewusst, dass die von Vorkehrungen, die garantieren, dass solche Notfall-
+signalerfassende Aufklärung ihrer Natur nach eine maßnahmen sparsam und nur in gerechtfertigten Fällen
+geheime Durchführung der Überwachung verlangt. Es angewendet werden. Da auf eine solche Entscheidung
+ist daher zu akzeptieren, dass in einem System der Vor- nach dem Gesetz eine unverzügliche Mitteilung und
+abgenehmigung sensible Aspekte der Aktivitäten der eine rasche Prüfung durch das AGG folgen muss, das die
+genehmigenden Stelle der Öffentlichkeit vorenthalten Genehmigung ändern oder aufheben kann, erachtet der
+werden, solange dies im Einzelfall notwendig ist, um GH diese Vorgehensweise als akzeptabel.
+nicht den Zweck der signalerfassenden Aufklärung zu
+(141) Angesichts dieser Überlegungen ist der GH der
+gefährden. Allerdings kann eine solche Vorgehensweise Ansicht, dass die Bestimmungen und Verfahren betref-
+nur hingenommen werden, wenn angemessene Siche- fend das System der gerichtlichen Vorabgenehmigung
+rungen bestehen.
+insgesamt wichtige Garantien gegen Missbrauch bieten.
+(137) Die Regierung brachte vor, der Mangel an Trans-
+parenz würde durch die Anwesenheit des Datenschutz-
+beauftragten ausgeglichen. [...]
+v. Bei Speicherung, Prüfung, Verwendung und
+Zerstörung der Daten sowie bei Zugriff auf
+diese einzuhaltendes Verfahren
+(138) Auch wenn der Datenschutzbeauftragte weder
+gegen eine Entscheidung des AGG berufen noch von (144) [...] Das persönliche Daten bearbeitende Personal
+ihm wahrgenommene Unregelmäßigkeiten an die über- der FRA wird einer Sicherheitsüberprüfung unterzogen
+geordneten Stellen herantragen kann, gleicht seine und unterliegt [...] einer Verschwiegenheitspﬂicht. Es ist
+Anwesenheit während der Verhandlungen des Gerichts zum sicheren Umgang mit den Daten verpﬂichtet. [...]
+nach Ansicht des GH zu einem gewissen Grad den Man- Zudem muss die FRA sicherstellen, dass personenbezo-
+gel an Transparenz hinsichtlich der Verfahren und Ent- gene Daten nur für bestimmte, ausdrücklich vorgesehe-
+scheidungen des Gerichts aus.
+ne und gerechtfertigte Zwecke [...] gesammelt werden.
+(139) Wichtiger für den Schutz der Rechte des Ein- Die verarbeiteten personenbezogenen Daten müssen
+zelnen im Kontext des zu prüfenden Systems ist nach auch hinsichtlich des Verarbeitungszwecks angemes-
+Ansicht des GH [...], dass die signalerfassende Aufklä- sen und relevant sein. Es dürfen nicht mehr Daten verar-
+rung der FRA einem System der Vorabgenehmigung beitet werden als notwendig. Alle angemessenen Maß-
+unterworfen ist, in dem die FRA im Hinblick auf jede nahmen müssen ergriffen werden, um im Hinblick auf
+einzelne Aufklärungsmission einen Antrag auf Geneh- diesen Zweck unvollständige oder falsche personenbe-
+migung zur Durchführung der Überwachung stellen zogene Daten zu korrigieren, zu sperren und zu löschen.
+muss, der einer unabhängigen Prüfung unterzogen
+(145) Es gibt einige Bestimmungen, die regeln, in wel-
+wird. Als zusätzliche Sicherung gegen Missbrauch und chen Situationen abgefangene Daten vernichtet wer-
+Willkür wurde die Aufgabe zu prüfen, ob die Mission den den müssen. Das ist beispielsweise der Fall, wenn sie
+anwendbaren Gesetzen entspricht und ob die Samm- (1) eine speziﬁsche natürliche Person betreffen und für
+lung von Informationen verhältnismäßig zum damit den Zweck der Fernmeldeaufklärung nicht von Bedeu-
+einhergehenden Eingriff in die persönliche Integrität tung sind; (2) durch verfassungsrechtliche Geheimhal-
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+6
+Centrum för Rättvisa gg. Schweden
+NLMR 3/2018-EGMR
+tungsbestimmungen zum Schutz anonymer Autoren internationale Verteidigung und Sicherheitskooperati-
+oder Quellen von Medien erfasst werden; (3) [...] unter on« notwendig ist – eröffnet ein eher weites Ermessen.
+das Anwaltsgeheimnis fallen; (4) Informationen enthal- Nach Ansicht des GH gibt das erwähnte Fehlen genau-
+ten, die während einer religiösen Beichte oder Beratung erer Festlegungen [...] Grund zur Sorge hinsichtlich des
+weitergegeben wurden [...]. Zudem müssen Informatio- möglichen Missbrauchs der Rechte des Einzelnen. Ins-
+nen aus einer [...] Kommunikation zwischen einem Sen- gesamt werden diese Mängel in der Gesetzgebung aber
+der und einem Empfänger in Schweden unverzüglich durch die oben beschriebenen Kontrollelemente ausrei-
+vernichtet werden, sobald die innerstaatliche Natur der chend ausgeglichen.
+Kommunikation bekannt wird. Wenn eine von der FRA
+erteilte vorläuﬁge Genehmigung vom AGG widerrufen
+wird, müssen alle auf dieser Grundlage erlangten Daten
+sofort vernichtet werden.
+vii. Aufsicht über die Durchführung geheimer
+Überwachungsmaßnahmen
+(156) Die Mitglieder des AGI werden von der Regierung
+(146) Selbst wenn die FRA Datenbanken mit Rohma- für eine vierjährige Amtszeit bestellt. Der Präsident und
+terial, das auch personenbezogene Daten beinhaltet, der Vizepräsident sind aktive oder ehemalige ständi-
+bis zu einem Jahr aufbewahren kann, muss bedacht ge Richter. Die übrigen Mitglieder werden von den im
+werden, dass es sich dabei um unverarbeitete Informa- Parlament vertretenen Parteien vorgeschlagen. Der GH
+tionen handelt. [...] Der GH akzeptiert, dass es für die sieht daher keinen Grund, die Unabhängigkeit des Ins-
+FRA notwendig ist, Rohmaterial zu speichern, bevor es pektorats in Frage zu stellen.
+manuell bearbeitet werden kann. [...]
+(157) Das Inspektorat soll insbesondere die verwende-
+(147) Insgesamt [...] ist der GH davon überzeugt, dass ten Suchbegriffe, die Vernichtung von Informationen und
+die Gesetzgebung angemessene Garantien gegen eine die Art der Übermittlung von Berichten prüfen. Die FRA
+missbräuchliche Verwendung personenbezogener hat ihm Suchbegriffe mitzuteilen, die sich direkt auf eine
+Daten enthält und damit die persönliche Integrität des konkrete natürliche Person beziehen. Das Inspektorat hat
+Einzelnen schützt.
+Zugang zu allen relevanten Dokumenten. Es liegt in sei-
+ner Macht zu entscheiden, dass die Sammlung von Infor-
+mationen zu beenden ist oder dass gesammelte Informa-
+tionen vernichtet werden müssen, wenn sich während
+vi. Bedingungen für die Weitergabe von Daten an
+andere Parteien
+(150) [...] Der Zweck der Fernmeldeaufklärung verlangt einer Inspektion herausstellt, dass die Sammlung nicht
+natürlich, dass abgefangene Daten an die betroffenen einer konkreten Genehmigung entsprochen hat, auch
+nationalen Behörden weitergeleitet werden dürfen, ins- wenn sich eine solche Maßnahme bislang nie als notwen-
+besondere an jene Behörde, von der die Mission angeord- dig erwiesen hat. Das Inspektorat ist auch für die Signal-
+net wurde. [...] Es ist auch offensichtlich, dass eine Mög- träger zuständig und muss sich demnach vergewissern,
+lichkeit bestehen muss, gesammelte Informationen mit dass die FRA nur so weit Zugang zu solchen Signalträgern
+internationalen Partnern auszutauschen. Das Gesetz erhält, als dies von der Genehmigung gedeckt ist. Das Ins-
+[...] erlaubt daher die Weitergabe personenbezogener pektorat hat alle Meinungen und Vorschläge, zu denen
+Daten an andere Staaten oder internationale Organisa- es durch eine Inspektion veranlasst wird, an die FRA und
+tionen, wenn dies durch die Aktivitäten der FRA in der wenn notwendig an die Regierung zu übermitteln.
+internationalen Verteidigungs- und Sicherheitskoope-
+(158) [...] Die Aufsicht durch das AGI ist von besonde-
+ration geboten ist und solange keine Geheimhaltung rem Wert für die Gewährleistung, dass die auf die Akti-
+entgegensteht. Die Regierung hat insofern ein weiteres vitäten der FRA anwendbaren Bestimmungen einge-
+Ermessen, als sie entscheiden kann, personenbezoge- halten werden und dass signalerfassende Aufklärung
+ne Daten in anderen Fällen [...] weiterzugeben, was ver- generell in einer Weise durchgeführt wird, die angemes-
+mutlich Fälle betrifft, wo dem ansonsten Regeln der sene Sicherungen gegen Missbrauch bietet. Die oben
+Geheimhaltung entgegenstehen würden. [...] Während erwähnten Regeln über die Arbeit des Inspektorats zei-
+die nationalen Interessen zu berücksichtigen sind, deu- gen, dass ihm ausreichende Befugnisse verliehen wur-
+tet die Gesetzgebung nicht darauf hin, dass eine mög- den, um diese Aufgabe zu erfüllen. [...]
+liche Schädigung der betroffenen Person beachtet wer-
+(159) [...] Die Aktivitäten des Inspektorats unterliegen
+den müsste. Außerdem erwähnen die Gesetze nur in auch einer öffentlichen Kontrolle. Über die Prüfungen
+sehr allgemeinen Begriffen, dass die Daten an »ande- durch den Rechnungshof hinaus übermittelt das Ins-
+re Staaten oder internationale Organisationen« weiter- pektorat jährliche Tätigkeitsberichte an die Regierung,
+gegeben werden dürfen. Es gibt keine Bestimmung, die die öffentlich zugänglich sind.
+verlangt, dass der Empfänger die Daten mit ähnlichen
+(160) Was personenbezogene Daten betrifft, nimmt
+Sicherheitsvorkehrungen schützt, wie sie nach schwe- die Datenschutzbehörde weitere Kontrollfunktionen
+dischem Recht gelten. Auch die Situation, in der Daten wahr. [...]
+weitergegeben werden dürfen – wenn dies für »die
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 3/2018-EGMR
+Centrum för Rättvisa gg. Schweden
+ix. Verfügbare Rechtsbehelfe
+7
+(161) Nach Ansicht des GH [...] erfüllen die vom AGI
+und von der Datenschutzbehörde erbrachten Elemente (171) [...] Nach dem Gesetz über die Fernmeldeüber-
+der Aufsicht im Allgemeinen die Anforderungen an die wachung untersucht das AGI auf Antrag eines Einzel-
+Kontrolle. Überdies haben der Ombudsmann des Parla- nen, ob seine Kommunikation durch signalerfassen-
+ments und der Justizkanzler2 allgemeine Aufsichtsver- de Aufklärung abgehört wurde. Gegebenenfalls prüft
+antwortung gegenüber der FRA.
+das Inspektorat, ob das Abhören und die Verarbei-
+tung der Information rechtmäßig war. Das Inspektorat
+muss dem Einzelnen mitteilen, dass eine Untersuchung
+durchgeführt wurde. Ein Antrag kann von juristischen
+viii. Verständigung über geheime Überwachungs-
+maßnahmen
+(164) Der GH bekräftigt, dass es in der Praxis möglicher- und natürlichen Personen ungeachtet ihrer Nationali-
+weise nicht machbar ist, in allen Fällen eine nachfol- tät und ihres Aufenthalts gestellt werden. Das Inspek-
+gende Verständigung zu verlangen. Die Aktivität oder torat hat die Befugnis, die Einstellung der Informati-
+Gefahr, gegen die sich eine bestimmte Serie von Über- onssammlung und die Vernichtung von Informationen
+wachungsmaßmahmen richtet, kann nach der Been- anzuordnen.
+digung dieser Maßnahmen noch Jahre oder sogar
+(172) Der GH ist daher [...] überzeugt, dass der vom
+Jahrzehnte lang andauern. Eine nachfolgende Verstän- AGI gebotene Rechtsbehelf nicht von einer Vorabinfor-
+digung jeder von einer beendeten Maßnahme betrof- mation abhängt. [...] Es [...] kann nicht die Bezahlung
+fenen Person kann den langfristigen Zweck gefährden, einer Entschädigung anordnen. Allerdings kann eine
+der ursprünglich Anlass für die Überwachung war. Über- Entschädigung durch den Staat beim Justizkanzler oder
+dies könnte eine Verständigung die Arbeitsmethoden den innerstaatlichen Gerichten angestrebt werden.
+und Operationsgebiete der Geheimdienste offenba-
+(173) Das Inspektorat prüft, ob die Kommunikati-
+ren und möglicherweise sogar ihre Agenten enttarnen. on des Einzelnen mittels Fernmeldeaufklärung abge-
+Die Tatsache, dass von geheimen Überwachungsmaß- hört wurde. Diese Prüfung beschränkt sich jedoch auf
+nahmen betroffene Personen nicht verständigt werden, die Frage, ob die Sammlung von Informationen recht-
+sobald die Überwachung beendet wurde, kann daher für mäßig war. Der Einzelne kann keine Auskunft darüber
+sich alleine nicht die Schlussfolgerung rechtfertigen, erhalten, ob seine Kommunikation tatsächlich abgehört
+der Eingriff wäre nicht »in einer demokratischen Gesell- wurde, sondern nur ob eine Rechtswidrigkeit vorliegt.
+schaft notwendig«, da die Efﬁzienz des Eingriffs gera- [...] Das Inspektorat begründet seine Entscheidungen
+de durch die fehlende Kenntnis von der Überwachung nicht [...]. Da diese endgültig sind, kann eine Person, die
+gewährleistet wird. Sobald jedoch nach Beendigung der mit seiner Antwort nicht zufrieden ist, keine Überprü-
+Überwachungsmaßnahme eine Verständigung erfolgen fung beantragen [...].
+kann, ohne den Zweck zu gefährden, sollten die betrof-
+fenen Personen informiert werden.
+(174) Was die direkt bei der FRA verfügbaren Rechts-
+behelfe betriff, macht der GH folgende Beobachtungen.
+(165) [...] Die FRA ist theoretisch verpﬂichtet, eine Die FRA muss einer Person auf Antrag mitteilen, ob
+natürliche Person zu informieren, wenn Suchbegrif- sie betreffende Daten verarbeitet wurden. Ein solcher
+fe verwendet wurden, die sich direkt auf sie beziehen. Antrag kann einmal pro Jahr gestellt werden. Wenn sol-
+[...] Die Parteien [...] haben bestätigt, dass aufgrund der che Daten verarbeitet wurden, muss die FRA angeben,
+Geheimhaltung in der Praxis noch nie eine Verständi- welche Informationen über die Person betroffen sind,
+gung erfolgt ist. Der GH stimmt daher mit der Bf. darin woher diese stammen, zu welchem Zweck sie verar-
+überein, dass diese Verpﬂichtung der FRA [...] keine beitet wurden und an welche Empfänger bzw. Katego-
+praktische Bedeutung hat.
+rien von Empfängern die personenbezogenen Daten
+(167) Da die Anforderung, die von einer geheimen berichtet wurden. Eine solche Verpﬂichtung ist nach
+Überwachungsmaßnahme betroffene Person zu verstän- Ansicht des GH darauf zugeschnitten, in der allgemei-
+digen, auf die Bf. [als juristische Person] nicht anwend- nen Öffentlichkeit die Sorge und den Verdacht zu zer-
+bar ist und ihr in jedem Fall keine praktische Relevanz streuen, geheime Überwachungsmaßnahmen würden
+zukommt, erachtet es der GH als sachdienlich, die Frage missbraucht.
+der Verständigung zusammen mit den in Schweden ver-
+(175) Allerdings [...] gibt es keine Verpﬂichtung der
+fügbaren Rechtsbehelfen zu prüfen, da diese beiden FRA, Informationen herauszugeben, die der Geheim-
+Angelegenheiten untrennbar miteinander verknüpft haltung unterliegen. Während Entscheidungen der
+sind.
+FRA beim Verwaltungsgericht Stockholm angefochten
+werden können, muss der GH annehmen, dass wie bei
+anderen Aspekten der Aktivitäten der FRA auch stren-
+ge Geheimhaltung gilt und anfragende Personen keine
+Informationen über personenbezogene Daten erhalten.
+Angesichts des Fehlens von Beispielen [...] für die Wirk-
+2
+Der Justizkanzler überwacht im Auftrag der schwedischen Re-
+gierung die korrekte Handhabung des Rechtswesens und er-
+füllt unter anderem Aufgaben eines Ombudsmanns.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+8
+Centrum för Rättvisa gg. Schweden
+NLMR 3/2018-EGMR
+samkeit dieses Rechtsbehelfs kann ihm der GH keine Maßnahmen, die während des Betriebs des Systems der
+praktische Bedeutung beimessen. Überdies hängt das signalerkennenden Aufklärung durchgeführt wurden,
+Verfahren der FRA zur Richtigstellung, Sperrung oder einleiten kann – nämlich durch Anträge an das AGI, den
+Vernichtung von personenbezogenen Daten vom Wis- Ombudsmann des Parlaments und den Justizkanzler.
+sen des Einzelnen ab, dass personenbezogene Daten Auch wenn sie keine volle und öffentliche Antwort auf
+registriert wurden [...]. Dieser Rechtsbehelf muss daher die von einem Betroffenen erhobenen Vorwürfe bieten,
+als praktisch unwirksam angesehen werden.
+muss das Zusammenspiel dieser Rechtsbehelfe nach
+(176) Allerdings stellt der GH fest, dass das schwedi- Ansicht des GH im vorliegenden Kontext, der eine abs-
+sche Recht verschiedene allgemeine Rechtsbehelfe vor- trakte Anfechtung des Systems der signalerkennenden
+sieht, insbesondere die Möglichkeit von Individualbe- Aufklärung als solchem und keine Beschwerde gegen
+schwerden an den Ombudsmann des Parlaments und eine speziﬁsche Überwachungsmaßnahme betrifft, als
+den Justizkanzler. Diese beiden Institutionen prüfen, ob ausreichend angesehen werden. [...]
+Gerichte und Behörden sowie deren Beamte den Geset-
+zen und Vorschriften entsprechen und ihren Verpﬂich-
+x. Schlussfolgerung
+tungen nachkommen – nicht zuletzt im Hinblick auf die (180) [...] Während die obige Beurteilung manche
+Grundrechte und -freiheiten der Bürger. Sie sind daher Bereiche enthüllt hat, wo Raum für Verbesserungen
+befugt, die Arbeit der mit Aktivitäten der signalerfassen- besteht – nämlich bei der Regulierung der Übermittlung
+den Aufklärung betrauten Behörden und Gerichte zu personenbezogener Daten an andere Staaten und inter-
+überprüfen und es scheint keine Hindernisse zu geben, nationale Organisationen und bei der Praxis, nach einer
+die eine Einzelperson davon abhalten könnten, eine Prüfung von Individualbeschwerden keine Begrün-
+Beschwerde über einen Eingriff in das Recht auf Privat- dung zu veröffentlichen –, weist das System insgesamt
+sphäre zu erheben. Die beiden Institutionen haben das in seiner Struktur und seinem Betrieb keine wesentli-
+Recht auf Zugang zu Dokumenten und anderem Materi- chen Mängel auf. Der rechtliche Rahmen wurde mehr-
+al [...]. Auch wenn ihre Entscheidungen nicht rechtlich mals überarbeitet, um die Anwendung der signalerken-
+bindend sind, genießen ihre Ansichten in Schweden nenden Aufklärung auszudehnen, aber auch mit dem
+großen Respekt. Sie haben auch die Macht, Straf- oder wichtigeren Ziel, den Schutz der Privatsphäre zu stär-
+Disziplinarverfahren gegen Beamte [...] einzuleiten. [...] ken. Er hat sich so entwickelt, dass die Gefahr von Ein-
+In den letzten Jahren hat sich auch eine Praxis entwi- griffen in die Privatsphäre minimiert und der Mangel
+ckelt, wonach der Justizkanzler individuelle Ansprüche an Transparenz ausgeglichen wird. Insbesondere sind
+auf Entschädigung wegen behaupteter Verletzungen der Umfang der Maßnahmen der signalerkennenden
+der Konvention entgegennehmen und einer Erledigung Aufklärung und die Behandlung der erlangten Daten
+zuführen kann.
+im Gesetz klar deﬁniert, das Genehmigungsverfahren
+Außerdem bemerkt der GH, dass die Datenschutzbe- ist detailliert und einem richterlichen Spruchkörper
+hörde Individualbeschwerden nach dem Datenschutz- anvertraut und es gibt mehrere unabhängige Stellen, die
+gesetz empfangen und prüfen kann.
+mit der Aufsicht und Überprüfung des Systems betraut
+(177) Zusammenfassend stellt der GH fest, dass sind. Die Feststellung des GH, wonach das System keine
+die Rechtsbehelfe, die in Schweden für Beschwerden erheblichen Mängel aufweist, resultiert aus einer Beur-
+betreffend eine geheime Überwachung zur Verfügung teilung in abstracto und schließt die Prüfung der Verant-
+stehen, abgesehen von einer Berufung gegen Entschei- wortlichkeit des Staates nach der Konvention nicht aus,
+dungen der FRA über die Offenlegung und Maßnah- wenn beispielsweise der Bf. auf eine tatsächliche Über-
+men zur Korrektur, die vom GH als ineffektiv beurteilt wachung aufmerksam gemacht wurde.
+wurden, nicht die Anrufung eines Gerichts umfassen.
+(181) Dementsprechend ﬁndet der GH nach einer
+Zudem scheint es keine Möglichkeit für den Einzelnen Gesamteinschätzung und unter Berücksichtigung des
+zu geben, darüber informiert zu werden, ob seine Kom- Ermessensspielraums, den die schwedischen Behörden
+munikation tatsächlich abgehört wurde, und generell beim Schutz der nationalen Sicherheit genießen, dass
+begründete Entscheidungen zu erhalten. Im Hinblick das schwedische System der signalerkennenden Aufklä-
+auf die letzte Stufe der Kontrolle von Maßnahmen der rung [...] keine Verletzung von Art. 8 EMRK begründet
+signalerfassenden Aufklärung – von Einzelpersonen (einstimmig).
+beantragte Prüfungen nach Durchführung der Maß-
+nahmen – gewährt das schwedische System somit nicht
+II. Zur behaupteten Verletzung von Art. 13 EMRK
+dieselben Garantien wie die im Fall Kennedy/GB beur-
+teilte Überprüfung.
+(184) [...] Nach Ansicht des GH [...] wirft diese Beschwer-
+(178) Dennoch gibt es einige Rechtsbehelfe, mit denen debehauptung keine gesondert zu prüfende Angelegen-
+der Einzelne eine Überprüfung der Rechtmäßigkeit von heit auf (einstimmig).
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag

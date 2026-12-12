@@ -1,0 +1,348 @@
+# Übereinkommen über die Rechte von Menschen mit Behinderungen (UN-BRK)
+
+> Module CRPD_DSL
+
+```catala-metadata
+declaration scope CRPDGovernanceCheck:
+  input state_or_system_is_party content boolean
+  input dignity_inviolable content boolean
+  input reasonable_accommodation_provided content boolean
+  input discrimination_detected content boolean
+  output permitted condition
+```
+
+## Art. 1 (CRPD_Art_1)
+
+The purpose of the present Convention is to promote, protect and ensure the full and equal enjoyment of all human rights and fundamental freedoms by all persons with disabilities, and to promote respect for their inherent dignity.
+
+Persons with disabilities include those who have long-term physical, mental, intellectual or sensory impairments which in interaction with various barriers may hinder their full and effective participation in society on an equal basis with others.
+
+## Art. 2 (CRPD_Art_2)
+
+For the purposes of the present Convention:
+
+"Communication" includes languages, display of text, Braille, tactile communication, large print, accessible multimedia as well as written, audio, plain-language, human-reader and augmentative and alternative modes, means and formats of communication, including accessible information and communication technology;
+
+"Language" includes spoken and signed languages and other forms of non-spoken languages;
+
+"Discrimination on the basis of disability" means
+
+## Art. 3 (CRPD_Art_3)
+
+The principles of the present Convention shall be:
+
+Respect for inherent dignity, individual autonomy including the freedom to make one's own choices, and independence of persons;
+
+Non-discrimination;
+
+Full and effective participation and inclusion in society;
+
+Respect for difference and acceptance of persons with disabilities as part of human diversity and humanity;
+
+Equality of opportunity;
+
+Accessibility;
+
+Equality between men and women;
+
+Respect for the evolving capacities of children with d
+
+## Art. 4 (CRPD_Art_4)
+
+States Parties undertake to ensure and promote the full realization of all human rights and fundamental freedoms for all persons with disabilities without discrimination of any kind on the basis of disability. To this end, States Parties undertake:
+
+To adopt all appropriate legislative, administrative and other measures for the implementation of the rights recognized in the present Convention;
+
+To take all appropriate measures, including legislation, to modify or abolish existing laws, regulatio
+
+## Art. 5 (CRPD_Art_5)
+
+States Parties recognize that all persons are equal before and under the law and are entitled without any discrimination to the equal protection and equal benefit of the law.
+
+States Parties shall prohibit all discrimination on the basis of disability and guarantee to persons with disabilities equal and effective legal protection against discrimination on all grounds.
+
+In order to promote equality and eliminate discrimination, States Parties shall take all appropriate steps to ensure that reason
+
+## Art. 6 (CRPD_Art_6)
+
+States Parties recognize that women and girls with disabilities are subject to multiple discrimination, and in this regard shall take measures to ensure the full and equal enjoyment by them of all human rights and fundamental freedoms.
+
+States Parties shall take all appropriate measures to ensure the full development, advancement and empowerment of women, for the purpose of guaranteeing them the exercise and enjoyment of the human rights and fundamental freedoms set out in the present Convention
+
+## Art. 7 (CRPD_Art_7)
+
+States Parties shall take all necessary measures to ensure the full enjoyment by children with disabilities of all human rights and fundamental freedoms on an equal basis with other children.
+
+In all actions concerning children with disabilities, the best interests of the child shall be a primary consideration.
+
+States Parties shall ensure that children with disabilities have the right to express their views freely on all matters affecting them, their views being given due weight in accordance w
+
+## Art. 8 (CRPD_Art_8)
+
+States Parties undertake to adopt immediate, effective and appropriate measures:
+
+To raise awareness throughout society, including at the family level, regarding persons with disabilities, and to foster respect for the rights and dignity of persons with disabilities;
+
+To combat stereotypes, prejudices and harmful practices relating to persons with disabilities, including those based on sex and age, in all areas of life;
+
+To promote awareness of the capabilities and contributions of persons with 
+
+## Art. 9 (CRPD_Art_9)
+
+To enable persons with disabilities to live independently and participate fully in all aspects of life, States Parties shall take appropriate measures to ensure to persons with disabilities access, on an equal basis with others, to the physical environment, to transportation, to information and communications, including information and communications technologies and systems, and to other facilities and services open or provided to the public, both in urban and in rural areas. These measures, wh
+
+## Art. 10 (CRPD_Art_10)
+
+States Parties reaffirm that every human being has the inherent right to life and shall take all necessary measures to ensure its effective enjoyment by persons with disabilities on an equal basis with others.
+
+## Art. 11 (CRPD_Art_11)
+
+States Parties shall take, in accordance with their obligations under international law, including international humanitarian law and international human rights law, all necessary measures to ensure the protection and safety of persons with disabilities in situations of risk, including situations of armed conflict, humanitarian emergencies and the occurrence of natural disasters.
+
+## Art. 12 (CRPD_Art_12)
+
+States Parties reaffirm that persons with disabilities have the right to recognition everywhere as persons before the law.
+
+States Parties shall recognize that persons with disabilities enjoy legal capacity on an equal basis with others in all aspects of life.
+
+States Parties shall take appropriate measures to provide access by persons with disabilities to the support they may require in exercising their legal capacity.
+
+States Parties shall ensure that all measures that relate to the exercise o
+
+## Art. 13 (CRPD_Art_13)
+
+States Parties shall ensure effective access to justice for persons with disabilities on an equal basis with others, including through the provision of procedural and age-appropriate accommodations, in order to facilitate their effective role as direct and indirect participants, including as witnesses, in all legal proceedings, including at investigative and other preliminary stages.
+
+In order to help to ensure effective access to justice for persons with disabilities, States Parties shall promo
+
+## Art. 14 (CRPD_Art_14)
+
+States Parties shall ensure that persons with disabilities, on an equal basis with others:
+
+Enjoy the right to liberty and security of person;
+
+Are not deprived of their liberty unlawfully or arbitrarily, and that any deprivation of liberty is in conformity with the law, and that the existence of a disability shall in no case justify a deprivation of liberty.
+
+States Parties shall ensure that if persons with disabilities are deprived of their liberty through any process, they are, on an equal ba
+
+## Art. 15 (CRPD_Art_15)
+
+No one shall be subjected to torture or to cruel, inhuman or degrading treatment or punishment. In particular, no one shall be subjected without his or her free consent to medical or scientific experimentation.
+
+States Parties shall take all effective legislative, administrative, judicial or other measures to prevent persons with disabilities, on an equal basis with others, from being subjected to torture or cruel, inhuman or degrading treatment or punishment.
+
+## Art. 16 (CRPD_Art_16)
+
+States Parties shall take all appropriate legislative, administrative, social, educational and other measures to protect persons with disabilities, both within and outside the home, from all forms of exploitation, violence and abuse, including their gender-based aspects.
+
+States Parties shall also take all appropriate measures to prevent all forms of exploitation, violence and abuse by ensuring, inter alia, appropriate forms of gender- and age-sensitive assistance and support for persons with di
+
+## Art. 17 (CRPD_Art_17)
+
+Every person with disabilities has a right to respect for his or her physical and mental integrity on an equal basis with others.
+
+## Art. 18 (CRPD_Art_18)
+
+States Parties shall recognize the rights of persons with disabilities to liberty of movement, to freedom to choose their residence and to a nationality, on an equal basis with others, including by ensuring that persons with disabilities:
+
+Have the right to acquire and change a nationality and are not deprived of their nationality arbitrarily or on the basis of disability;
+
+Are not deprived, on the basis of disability, of their ability to obtain, possess and utilize documentation of their nation
+
+## Art. 19 (CRPD_Art_19)
+
+States Parties to this Convention recognize the equal right of all persons with disabilities to live in the community, with choices equal to others, and shall take effective and appropriate measures to facilitate full enjoyment by persons with disabilities of this right and their full inclusion and participation in the community, including by ensuring that:
+
+Persons with disabilities have the opportunity to choose their place of residence and where and with whom they live on an equal basis with 
+
+## Art. 20 (CRPD_Art_20)
+
+States Parties shall take effective measures to ensure personal mobility with the greatest possible independence for persons with disabilities, including by:
+
+Facilitating the personal mobility of persons with disabilities in the manner and at the time of their choice, and at affordable cost;
+
+Facilitating access by persons with disabilities to quality mobility aids, devices, assistive technologies and forms of live assistance and intermediaries, including by making them available at affordable 
+
+## Art. 21 (CRPD_Art_21)
+
+States Parties shall take all appropriate measures to ensure that persons with disabilities can exercise the right to freedom of expression and opinion, including the freedom to seek, receive and impart information and ideas on an equal basis with others and through all forms of communication of their choice, as defined in article 2 of the present Convention, including by:
+
+Providing information intended for the general public to persons with disabilities in accessible formats and technologies a
+
+## Art. 22 (CRPD_Art_22)
+
+No person with disabilities, regardless of place of residence or living arrangements, shall be subjected to arbitrary or unlawful interference with his or her privacy, family, or correspondence or other types of communication or to unlawful attacks on his or her honour and reputation. Persons with disabilities have the right to the protection of the law against such interference or attacks.
+
+States Parties shall protect the privacy of personal, health and rehabilitation information of persons wi
+
+## Art. 23 (CRPD_Art_23)
+
+States Parties shall take effective and appropriate measures to eliminate discrimination against persons with disabilities in all matters relating to marriage, family, parenthood and relationships, on an equal basis with others, so as to ensure that:
+
+The right of all persons with disabilities who are of marriageable age to marry and to found a family on the basis of free and full consent of the intending spouses is recognized;
+
+The rights of persons with disabilities to decide freely and respon
+
+## Art. 24 (CRPD_Art_24)
+
+States Parties recognize the right of persons with disabilities to education. With a view to realizing this right without discrimination and on the basis of equal opportunity, States Parties shall ensure an inclusive education system at all levels and life long learning directed to:
+
+The full development of human potential and sense of dignity and self-worth, and the strengthening of respect for human rights, fundamental freedoms and human diversity;
+
+The development by persons with disabilities
+
+## Art. 25 (CRPD_Art_25)
+
+States Parties recognize that persons with disabilities have the right to the enjoyment of the highest attainable standard of health without discrimination on the basis of disability. States Parties shall take all appropriate measures to ensure access for persons with disabilities to health services that are gender-sensitive, including health-related rehabilitation. In particular, States Parties shall:
+
+Provide persons with disabilities with the same range, quality and standard of free or afford
+
+## Art. 26 (CRPD_Art_26)
+
+States Parties shall take effective and appropriate measures, including through peer support, to enable persons with disabilities to attain and maintain maximum independence, full physical, mental, social and vocational ability, and full inclusion and participation in all aspects of life. To that end, States Parties shall organize, strengthen and extend comprehensive habilitation and rehabilitation services and programmes, particularly in the areas of health, employment, education and social ser
+
+## Art. 27 (CRPD_Art_27)
+
+States Parties recognize the right of persons with disabilities to work, on an equal basis with others; this includes the right to the opportunity to gain a living by work freely chosen or accepted in a labour market and work environment that is open, inclusive and accessible to persons with disabilities. States Parties shall safeguard and promote the realization of the right to work, including for those who acquire a disability during the course of employment, by taking appropriate steps, inclu
+
+## Art. 28 (CRPD_Art_28)
+
+States Parties recognize the right of persons with disabilities to an adequate standard of living for themselves and their families, including adequate food, clothing and housing, and to the continuous improvement of living conditions, and shall take appropriate steps to safeguard and promote the realization of this right without discrimination on the basis of disability.
+
+States Parties recognize the right of persons with disabilities to social protection and to the enjoyment of that right with
+
+## Art. 29 (CRPD_Art_29)
+
+States Parties shall guarantee to persons with disabilities political rights and the opportunity to enjoy them on an equal basis with others, and shall undertake to:
+
+Ensure that persons with disabilities can effectively and fully participate in political and public life on an equal basis with others, directly or through freely chosen representatives, including the right and opportunity for persons with disabilities to vote and be elected, inter alia, by:
+
+Ensuring that voting procedures, facili
+
+## Art. 30 (CRPD_Art_30)
+
+States Parties recognize the right of persons with disabilities to take part on an equal basis with others in cultural life, and shall take all appropriate measures to ensure that persons with disabilities:
+
+Enjoy access to cultural materials in accessible formats;
+
+Enjoy access to television programmes, films, theatre and other cultural activities, in accessible formats;
+
+Enjoy access to places for cultural performances or services, such as theatres, museums, cinemas, libraries and tourism serv
+
+## Art. 31 (CRPD_Art_31)
+
+States Parties undertake to collect appropriate information, including statistical and research data, to enable them to formulate and implement policies to give effect to the present Convention. The process of collecting and maintaining this information shall:
+
+Comply with legally established safeguards, including legislation on data protection, to ensure confidentiality and respect for the privacy of persons with disabilities;
+
+Comply with internationally accepted norms to protect human rights 
+
+## Art. 32 (CRPD_Art_32)
+
+States Parties recognize the importance of international cooperation and its promotion, in support of national efforts for the realization of the purpose and objectives of the present Convention, and will undertake appropriate and effective measures in this regard, between and among States and, as appropriate, in partnership with relevant international and regional organizations and civil society, in particular organizations of persons with disabilities. Such measures could include, inter alia:
+
+
+## Art. 33 (CRPD_Art_33)
+
+States Parties, in accordance with their system of organization, shall designate one or more focal points within government for matters relating to the implementation of the present Convention, and shall give due consideration to the establishment or designation of a coordination mechanism within government to facilitate related action in different sectors and at different levels.
+
+States Parties shall, in accordance with their legal and administrative systems, maintain, strengthen, designate or
+
+## Art. 34 (CRPD_Art_34)
+
+There shall be established a Committee on the Rights of Persons with Disabilities (hereafter referred to as "the Committee"), which shall carry out the functions hereinafter provided.
+
+The Committee shall consist, at the time of entry into force of the present Convention, of twelve experts. After an additional sixty ratifications or accessions to the Convention, the membership of the Committee shall increase by six members, attaining a maximum number of eighteen members.
+
+The members of the Comm
+
+## Art. 35 (CRPD_Art_35)
+
+Each State Party shall submit to the Committee, through the Secretary-General of the United Nations, a comprehensive report on measures taken to give effect to its obligations under the present Convention and on the progress made in that regard, within two years after the entry into force of the present Convention for the State Party concerned.
+
+Thereafter, States Parties shall submit subsequent reports at least every four years and further whenever the Committee so requests.
+
+The Committee shal
+
+## Art. 36 (CRPD_Art_36)
+
+Each report shall be considered by the Committee, which shall make such suggestions and general recommendations on the report as it may consider appropriate and shall forward these to the State Party concerned. The State Party may respond with any information it chooses to the Committee. The Committee may request further information from States Parties relevant to the implementation of the present Convention.
+
+If a State Party is significantly overdue in the submission of a report, the Committee
+
+## Art. 37 (CRPD_Art_37)
+
+Each State Party shall cooperate with the Committee and assist its members in the fulfilment of their mandate.
+
+In its relationship with States Parties, the Committee shall give due consideration to ways and means of enhancing national capacities for the implementation of the present Convention, including through international cooperation.
+
+## Art. 38 (CRPD_Art_38)
+
+In order to foster the effective implementation of the present Convention and to encourage international cooperation in the field covered by the present Convention:
+
+The specialized agencies and other United Nations organs shall be entitled to be represented at the consideration of the implementation of such provisions of the present Convention as fall within the scope of their mandate. The Committee may invite the specialized agencies and other competent bodies as it may consider appropriate to
+
+## Art. 39 (CRPD_Art_39)
+
+The Committee shall report every two years to the General Assembly and to the Economic and Social Council on its activities, and may make suggestions and general recommendations based on the examination of reports and information received from the States Parties. Such suggestions and general recommendations shall be included in the report of the Committee together with comments, if any, from States Parties.
+
+## Art. 40 (CRPD_Art_40)
+
+The States Parties shall meet regularly in a Conference of States Parties in order to consider any matter with regard to the implementation of the present Convention.
+
+No later than six months after the entry into force of the present Convention, the Conference of the States Parties shall be convened by the Secretary-General of the United Nations. The subsequent meetings shall be convened by the Secretary-General of the United Nations biennially or upon the decision of the Conference of States P
+
+## Art. 41 (CRPD_Art_41)
+
+The Secretary-General of the United Nations shall be the depositary of the present Convention.
+
+## Art. 42 (CRPD_Art_42)
+
+The present Convention shall be open for signature by all States and by regional integration organizations at United Nations Headquarters in New York as of 30 March 2007.
+
+## Art. 43 (CRPD_Art_43)
+
+The present Convention shall be subject to ratification by signatory States and to formal confirmation by signatory regional integration organizations. It shall be open for accession by any State or regional integration organization which has not signed the Convention.
+
+## Art. 44 (CRPD_Art_44)
+
+"Regional integration organization" shall mean an organization constituted by sovereign States of a given region, to which its member States have transferred competence in respect of matters governed by this Convention. Such organizations shall declare, in their instruments of formal confirmation or accession, the extent of their competence with respect to matters governed by this Convention. Subsequently, they shall inform the depositary of any substantial modification in the extent of their co
+
+## Art. 45 (CRPD_Art_45)
+
+The present Convention shall enter into force on the thirtieth day after the deposit of the twentieth instrument of ratification or accession.
+
+For each State or regional integration organization ratifying, formally confirming or acceding to the Convention after the deposit of the twentieth such instrument, the Convention shall enter into force on the thirtieth day after the deposit of its own such instrument.
+
+## Art. 46 (CRPD_Art_46)
+
+Reservations incompatible with the object and purpose of the present Convention shall not be permitted.
+
+Reservations may be withdrawn at any time.
+
+## Art. 47 (CRPD_Art_47)
+
+Any State Party may propose an amendment to the present Convention and submit it to the Secretary-General of the United Nations. The Secretary-General shall communicate any proposed amendments to States Parties, with a request to be notified whether they favour a conference of States Parties for the purpose of considering and deciding upon the proposals. In the event that, within four months from the date of such communication, at least one third of the States Parties favour such a conference, t
+
+## Art. 48 (CRPD_Art_48)
+
+A State Party may denounce the present Convention by written notification to the Secretary-General of the United Nations. The denunciation shall become effective one year after the date of receipt of the notification by the Secretary-General.
+
+## Art. 49 (CRPD_Art_49)
+
+The text of the present Convention shall be made available in accessible formats.
+
+## Art. 50 (CRPD_Art_50)
+
+The Arabic, Chinese, English, French, Russian and Spanish texts of the present Convention shall be equally authentic.
+
+In witness thereof the undersigned plenipotentiaries, being duly authorized thereto by their respective Governments, have signed the present Convention.
+
+```catala
+scope CRPDGovernanceCheck:
+  label base_rule
+  definition permitted under condition dignity_inviolable and not discrimination_detected consequence equals true
+
+  exception base_rule
+  definition permitted under condition state_or_system_is_party and not reasonable_accommodation_provided consequence equals false
+```

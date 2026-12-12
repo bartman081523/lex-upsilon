@@ -1,0 +1,668 @@
+{
+  "instrument_id": "REFUGEE_CONV",
+  "abbreviation": "GFK",
+  "title_de": "Abkommen über die Rechtsstellung der Flüchtlinge (Genfer Flüchtlingskonvention)",
+  "title_en": "Convention relating to the Status of Refugees",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/refugee.json",
+    "retrieved_utc": "2026-12-11T06:06:28+00:00",
+    "raw_file": "raw/un_expanded/refugee.json",
+    "raw_sha256": "56b83b0263b44af6c7d45372783e81eb5acdc501455d2bdd6951e0d6957ec16d",
+    "raw_bytes": 63815,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 46,
+  "articles": [
+    {
+      "id": "REFUGEE_CONV_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "Definition of the term \"refugee\"",
+      "language": "en",
+      "paragraphs": [
+        "A. For the purposes of the present Convention, the term \"refugee,,shall apply to any person who:",
+        "(1) Has been considered a refugee under the Arrangements of12 May 1926 and 30 June 1928 or under the Conventions of 28 October1933 and 10 February 1938, the Protocol of 14 September 1939 orthe Constitution of the International Refugee Organization;Decisions of non-eligibility taken by the International RefugeeOrganization during the period of its activities shall not preventthe status of refugee being accorded to persons who fulfil theconditions of paragraph 2 of this section;",
+        "(2) As a result of events occurring before I January 1951 andowing to well-founded fear of being persecuted for reasons ofrace, religion, nationality, membership of a particular socialgroup or political opinion, is outside the country of his nationalityand is unable, or owing to such fear, is unwilling to avail himselfof the protection of that country; or who, not having a nationalityand being outside the country of his former habitual residenceas a result of such events, is unable or, owing to such fear,is unwilling to return to it.In the case of a person who has more than one nationality,the term \"the country of his nationality\" shall meaneach of the countries of which he is a national, and a personshall not be deemed to be lacking the protection of the countryof his nationality if, without any valid reason based on well-foundedfear, he has not availed himself of the protection of one of thecountries of which he is a national.",
+        "B. (1) For the purposes of this Convention, the words \"eventsoccurring before I January 1951\" in article 1, section A,shall be understood to mean either (a) \"events occurringin Europe before I January 1951\"; or (b) \"events occurringin Europe or elsewhere before I January 1951\"; and each ContractingState shall make a declaration at the time of signature, ratificationor accession, specifying which of these meanings it applies forthe purpose of its obligations under this Convention.",
+        "(2) Any Contracting State which has adopted alternative (a)may at any time extend its obligations by adopting alternative(b) by means of a notification addressed to the Secretary-Generalof the United Nations.",
+        "C. This Convention shall cease to apply to any person fallingunder the terms of section A if:",
+        "(1) He has voluntarily re-availed himself of the protectionof the country of his nationality; or",
+        "(2) Having lost his nationality, he has voluntarily reacquiredit; or",
+        "(3) He has acquired a new nationality, and enjoys the protectionof the country of his new nationality; or",
+        "(4) He has voluntarily re-established himself in the countrywhich he left or outside which he remained owing to fear of persecution;or",
+        "(5) He can no longer, because the circumstances in connectionwith which he has been recognized as a refugee have ceased toexist, continue to refuse to avail himself of the protection ofthe country of his nationality;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to availhimself of the protection of the country of nationality;",
+        "(6) Being a person who has no nationality he is, because thecircumstances in connection with which he has been recognizedas a refugee have ceased to exist, able to return to the countryof his former habitual residence;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to returnto the country of his former habitual residence.",
+        "D. This Convention shall not apply to persons who are at presentreceiving from organs or agencies of the United Nations otherthan the United Nations High Commissioner for Refugees protectionor assistance.When such protection or assistance has ceased for any reason,without the position of such persons being definitively settledin accordance with the relevant resolutions adopted by the GeneralAssembly of the United Nations, these persons shall ipso factobe entitled to the benefits of this Convention.",
+        "E. This Convention shall not apply to a person who is recognizedby the competent authorities of the country in which he has takenresidence as having the rights and obligations which are attachedto the possession of the nationality of that country.",
+        "F. The provisions of this Convention shall not apply to any person with respectto whom there are serious reasons for considering that:(a) He has committed a crime against peace, a war crime, ora crime against humanity, as defined in the international instrumentsdrawn up to make provision in respect of such crimes;(b) He has committed a serious non-political crime outsidethe country of refuge prior to his admission to that country asa refugee;(c) He has been guilty of acts contrary to the purposes andprinciples of the United Nations."
+      ],
+      "text": "A. For the purposes of the present Convention, the term \"refugee,,shall apply to any person who:\n(1) Has been considered a refugee under the Arrangements of12 May 1926 and 30 June 1928 or under the Conventions of 28 October1933 and 10 February 1938, the Protocol of 14 September 1939 orthe Constitution of the International Refugee Organization;Decisions of non-eligibility taken by the International RefugeeOrganization during the period of its activities shall not preventthe status of refugee being accorded to persons who fulfil theconditions of paragraph 2 of this section;\n(2) As a result of events occurring before I January 1951 andowing to well-founded fear of being persecuted for reasons ofrace, religion, nationality, membership of a particular socialgroup or political opinion, is outside the country of his nationalityand is unable, or owing to such fear, is unwilling to avail himselfof the protection of that country; or who, not having a nationalityand being outside the country of his former habitual residenceas a result of such events, is unable or, owing to such fear,is unwilling to return to it.In the case of a person who has more than one nationality,the term \"the country of his nationality\" shall meaneach of the countries of which he is a national, and a personshall not be deemed to be lacking the protection of the countryof his nationality if, without any valid reason based on well-foundedfear, he has not availed himself of the protection of one of thecountries of which he is a national.\nB. (1) For the purposes of this Convention, the words \"eventsoccurring before I January 1951\" in article 1, section A,shall be understood to mean either (a) \"events occurringin Europe before I January 1951\"; or (b) \"events occurringin Europe or elsewhere before I January 1951\"; and each ContractingState shall make a declaration at the time of signature, ratificationor accession, specifying which of these meanings it applies forthe purpose of its obligations under this Convention.\n(2) Any Contracting State which has adopted alternative (a)may at any time extend its obligations by adopting alternative(b) by means of a notification addressed to the Secretary-Generalof the United Nations.\nC. This Convention shall cease to apply to any person fallingunder the terms of section A if:\n(1) He has voluntarily re-availed himself of the protectionof the country of his nationality; or\n(2) Having lost his nationality, he has voluntarily reacquiredit; or\n(3) He has acquired a new nationality, and enjoys the protectionof the country of his new nationality; or\n(4) He has voluntarily re-established himself in the countrywhich he left or outside which he remained owing to fear of persecution;or\n(5) He can no longer, because the circumstances in connectionwith which he has been recognized as a refugee have ceased toexist, continue to refuse to avail himself of the protection ofthe country of his nationality;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to availhimself of the protection of the country of nationality;\n(6) Being a person who has no nationality he is, because thecircumstances in connection with which he has been recognizedas a refugee have ceased to exist, able to return to the countryof his former habitual residence;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to returnto the country of his former habitual residence.\nD. This Convention shall not apply to persons who are at presentreceiving from organs or agencies of the United Nations otherthan the United Nations High Commissioner for Refugees protectionor assistance.When such protection or assistance has ceased for any reason,without the position of such persons being definitively settledin accordance with the relevant resolutions adopted by the GeneralAssembly of the United Nations, these persons shall ipso factobe entitled to the benefits of this Convention.\nE. This Convention shall not apply to a person who is recognizedby the competent authorities of the country in which he has takenresidence as having the rights and obligations which are attachedto the possession of the nationality of that country.\nF. The provisions of this Convention shall not apply to any person with respectto whom there are serious reasons for considering that:(a) He has committed a crime against peace, a war crime, ora crime against humanity, as defined in the international instrumentsdrawn up to make provision in respect of such crimes;(b) He has committed a serious non-political crime outsidethe country of refuge prior to his admission to that country asa refugee;(c) He has been guilty of acts contrary to the purposes andprinciples of the United Nations.",
+      "text_en": "A. For the purposes of the present Convention, the term \"refugee,,shall apply to any person who:\n(1) Has been considered a refugee under the Arrangements of12 May 1926 and 30 June 1928 or under the Conventions of 28 October1933 and 10 February 1938, the Protocol of 14 September 1939 orthe Constitution of the International Refugee Organization;Decisions of non-eligibility taken by the International RefugeeOrganization during the period of its activities shall not preventthe status of refugee being accorded to persons who fulfil theconditions of paragraph 2 of this section;\n(2) As a result of events occurring before I January 1951 andowing to well-founded fear of being persecuted for reasons ofrace, religion, nationality, membership of a particular socialgroup or political opinion, is outside the country of his nationalityand is unable, or owing to such fear, is unwilling to avail himselfof the protection of that country; or who, not having a nationalityand being outside the country of his former habitual residenceas a result of such events, is unable or, owing to such fear,is unwilling to return to it.In the case of a person who has more than one nationality,the term \"the country of his nationality\" shall meaneach of the countries of which he is a national, and a personshall not be deemed to be lacking the protection of the countryof his nationality if, without any valid reason based on well-foundedfear, he has not availed himself of the protection of one of thecountries of which he is a national.\nB. (1) For the purposes of this Convention, the words \"eventsoccurring before I January 1951\" in article 1, section A,shall be understood to mean either (a) \"events occurringin Europe before I January 1951\"; or (b) \"events occurringin Europe or elsewhere before I January 1951\"; and each ContractingState shall make a declaration at the time of signature, ratificationor accession, specifying which of these meanings it applies forthe purpose of its obligations under this Convention.\n(2) Any Contracting State which has adopted alternative (a)may at any time extend its obligations by adopting alternative(b) by means of a notification addressed to the Secretary-Generalof the United Nations.\nC. This Convention shall cease to apply to any person fallingunder the terms of section A if:\n(1) He has voluntarily re-availed himself of the protectionof the country of his nationality; or\n(2) Having lost his nationality, he has voluntarily reacquiredit; or\n(3) He has acquired a new nationality, and enjoys the protectionof the country of his new nationality; or\n(4) He has voluntarily re-established himself in the countrywhich he left or outside which he remained owing to fear of persecution;or\n(5) He can no longer, because the circumstances in connectionwith which he has been recognized as a refugee have ceased toexist, continue to refuse to avail himself of the protection ofthe country of his nationality;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to availhimself of the protection of the country of nationality;\n(6) Being a person who has no nationality he is, because thecircumstances in connection with which he has been recognizedas a refugee have ceased to exist, able to return to the countryof his former habitual residence;Provided that this paragraph shall not apply to a refugee fallingunder section A (I) of this article who is able to invoke compellingreasons arising out of previous persecution for refusing to returnto the country of his former habitual residence.\nD. This Convention shall not apply to persons who are at presentreceiving from organs or agencies of the United Nations otherthan the United Nations High Commissioner for Refugees protectionor assistance.When such protection or assistance has ceased for any reason,without the position of such persons being definitively settledin accordance with the relevant resolutions adopted by the GeneralAssembly of the United Nations, these persons shall ipso factobe entitled to the benefits of this Convention.\nE. This Convention shall not apply to a person who is recognizedby the competent authorities of the country in which he has takenresidence as having the rights and obligations which are attachedto the possession of the nationality of that country.\nF. The provisions of this Convention shall not apply to any person with respectto whom there are serious reasons for considering that:(a) He has committed a crime against peace, a war crime, ora crime against humanity, as defined in the international instrumentsdrawn up to make provision in respect of such crimes;(b) He has committed a serious non-political crime outsidethe country of refuge prior to his admission to that country asa refugee;(c) He has been guilty of acts contrary to the purposes andprinciples of the United Nations."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "General obligations",
+      "language": "en",
+      "paragraphs": [
+        "Every refugee has duties to the country in which he finds himself,which require in particular that he conform to its laws and regulationsas well as to measures taken for the maintenance of public order."
+      ],
+      "text": "Every refugee has duties to the country in which he finds himself,which require in particular that he conform to its laws and regulationsas well as to measures taken for the maintenance of public order.",
+      "text_en": "Every refugee has duties to the country in which he finds himself,which require in particular that he conform to its laws and regulationsas well as to measures taken for the maintenance of public order."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "Non-discrimination",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall apply the provisions of this Conventionto refugees without discrimination as to race, religion or countryof origin."
+      ],
+      "text": "The Contracting States shall apply the provisions of this Conventionto refugees without discrimination as to race, religion or countryof origin.",
+      "text_en": "The Contracting States shall apply the provisions of this Conventionto refugees without discrimination as to race, religion or countryof origin."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "Religion",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall accord to refugees within theirterritories treatment at least as favourable as that accordedto their nationals with respect to freedom to practise their religionand freedom as regards the religious education of their children."
+      ],
+      "text": "The Contracting States shall accord to refugees within theirterritories treatment at least as favourable as that accordedto their nationals with respect to freedom to practise their religionand freedom as regards the religious education of their children.",
+      "text_en": "The Contracting States shall accord to refugees within theirterritories treatment at least as favourable as that accordedto their nationals with respect to freedom to practise their religionand freedom as regards the religious education of their children."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "Rights granted apart from this Convention",
+      "language": "en",
+      "paragraphs": [
+        "Nothing in this Convention shall be deemed to impair any rightsand benefits granted by a Contracting State to refugees apartfrom this Convention."
+      ],
+      "text": "Nothing in this Convention shall be deemed to impair any rightsand benefits granted by a Contracting State to refugees apartfrom this Convention.",
+      "text_en": "Nothing in this Convention shall be deemed to impair any rightsand benefits granted by a Contracting State to refugees apartfrom this Convention."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "The term \"in the same circumstances\"",
+      "language": "en",
+      "paragraphs": [
+        "For the purposes of this Convention, the term \"in the same circumstances\"implies that any requirements (including requirements as to length and conditionsof sojourn or residence) which the particular individual would have to fulfilfor the enjoyment of the right in question, if he were not a refugee, must befulfilled by him, with the exception of requirements which by their nature arefugee is incapable of fulfilling."
+      ],
+      "text": "For the purposes of this Convention, the term \"in the same circumstances\"implies that any requirements (including requirements as to length and conditionsof sojourn or residence) which the particular individual would have to fulfilfor the enjoyment of the right in question, if he were not a refugee, must befulfilled by him, with the exception of requirements which by their nature arefugee is incapable of fulfilling.",
+      "text_en": "For the purposes of this Convention, the term \"in the same circumstances\"implies that any requirements (including requirements as to length and conditionsof sojourn or residence) which the particular individual would have to fulfilfor the enjoyment of the right in question, if he were not a refugee, must befulfilled by him, with the exception of requirements which by their nature arefugee is incapable of fulfilling."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "Exemption from reciprocity",
+      "language": "en",
+      "paragraphs": [
+        "1. Except where this Convention contains more favourable provisions,a Contracting State shall accord to refugees the same treatmentas is accorded to aliens generally.",
+        "2. After a period of three years' residence, all refugees shallenjoy exemption from legislative reciprocity in the territoryof the Contracting States.",
+        "3. Each Contracting State shall continue to accord to refugeesthe rights and benefits to which they were already entitled, inthe absence of reciprocity, at the date of entry into force ofthis Convention for that State.",
+        "4. The Contracting States shall consider favourably the possibilityof according to refugees, in the absence of reciprocity, rightsand benefits beyond those to which they are entitled accordingto paragraphs 2 and 3, and to extending exemption from reciprocityto refugees who do not fulfil the conditions provided for in paragraphs2 and 3.",
+        "5. The provisions of paragraphs 2 and 3 apply both to the rightsand benefits referred to in articles 13, 18, 19, 21 and 22 ofthis Convention and to rights and benefits for which this Conventiondoes not provide."
+      ],
+      "text": "1. Except where this Convention contains more favourable provisions,a Contracting State shall accord to refugees the same treatmentas is accorded to aliens generally.\n2. After a period of three years' residence, all refugees shallenjoy exemption from legislative reciprocity in the territoryof the Contracting States.\n3. Each Contracting State shall continue to accord to refugeesthe rights and benefits to which they were already entitled, inthe absence of reciprocity, at the date of entry into force ofthis Convention for that State.\n4. The Contracting States shall consider favourably the possibilityof according to refugees, in the absence of reciprocity, rightsand benefits beyond those to which they are entitled accordingto paragraphs 2 and 3, and to extending exemption from reciprocityto refugees who do not fulfil the conditions provided for in paragraphs2 and 3.\n5. The provisions of paragraphs 2 and 3 apply both to the rightsand benefits referred to in articles 13, 18, 19, 21 and 22 ofthis Convention and to rights and benefits for which this Conventiondoes not provide.",
+      "text_en": "1. Except where this Convention contains more favourable provisions,a Contracting State shall accord to refugees the same treatmentas is accorded to aliens generally.\n2. After a period of three years' residence, all refugees shallenjoy exemption from legislative reciprocity in the territoryof the Contracting States.\n3. Each Contracting State shall continue to accord to refugeesthe rights and benefits to which they were already entitled, inthe absence of reciprocity, at the date of entry into force ofthis Convention for that State.\n4. The Contracting States shall consider favourably the possibilityof according to refugees, in the absence of reciprocity, rightsand benefits beyond those to which they are entitled accordingto paragraphs 2 and 3, and to extending exemption from reciprocityto refugees who do not fulfil the conditions provided for in paragraphs2 and 3.\n5. The provisions of paragraphs 2 and 3 apply both to the rightsand benefits referred to in articles 13, 18, 19, 21 and 22 ofthis Convention and to rights and benefits for which this Conventiondoes not provide."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "Exemption from exceptional measures",
+      "language": "en",
+      "paragraphs": [
+        "With regard to exceptional measures which may be taken againstthe person, property or interests of nationals of a foreign State,the Contracting States shall not apply such measures to a refugeewho is formally a national of the said State solely on accountof such nationality. Contracting States which, under their legislation,are prevented from applying the general principle expressed inthis article, shall, in appropriate cases, grant exemptions infavour of such refugees."
+      ],
+      "text": "With regard to exceptional measures which may be taken againstthe person, property or interests of nationals of a foreign State,the Contracting States shall not apply such measures to a refugeewho is formally a national of the said State solely on accountof such nationality. Contracting States which, under their legislation,are prevented from applying the general principle expressed inthis article, shall, in appropriate cases, grant exemptions infavour of such refugees.",
+      "text_en": "With regard to exceptional measures which may be taken againstthe person, property or interests of nationals of a foreign State,the Contracting States shall not apply such measures to a refugeewho is formally a national of the said State solely on accountof such nationality. Contracting States which, under their legislation,are prevented from applying the general principle expressed inthis article, shall, in appropriate cases, grant exemptions infavour of such refugees."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "Provisional measures",
+      "language": "en",
+      "paragraphs": [
+        "Nothing in this Convention shall prevent a Contracting State,in time of war or other grave and exceptional circumstances, fromtaking provisionally measures which it considers to be essentialto the national security in the case of a particular person, pendinga determination by the Contracting State that that person is infact a refugee and that the continuance of such measures is necessaryin his case in the interests of national security."
+      ],
+      "text": "Nothing in this Convention shall prevent a Contracting State,in time of war or other grave and exceptional circumstances, fromtaking provisionally measures which it considers to be essentialto the national security in the case of a particular person, pendinga determination by the Contracting State that that person is infact a refugee and that the continuance of such measures is necessaryin his case in the interests of national security.",
+      "text_en": "Nothing in this Convention shall prevent a Contracting State,in time of war or other grave and exceptional circumstances, fromtaking provisionally measures which it considers to be essentialto the national security in the case of a particular person, pendinga determination by the Contracting State that that person is infact a refugee and that the continuance of such measures is necessaryin his case in the interests of national security."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "Continuity of residence",
+      "language": "en",
+      "paragraphs": [
+        "1. Where a refugee has been forcibly displaced during the SecondWorld War and removed to the territory of a Contracting State,and is resident there, the period of such enforced sojourn shallbe considered to have been lawful residence within that territory.",
+        "2. Where a refugee has been forcibly displaced during the SecondWorld War from the territory of a Contracting State and has, priorto the date of entry into force of this Convention, returned therefor the purpose of taking up residence, the period of residencebefore and after such enforced displacement shall be regardedas one uninterrupted period for any purposes for which uninterruptedresidence is required."
+      ],
+      "text": "1. Where a refugee has been forcibly displaced during the SecondWorld War and removed to the territory of a Contracting State,and is resident there, the period of such enforced sojourn shallbe considered to have been lawful residence within that territory.\n2. Where a refugee has been forcibly displaced during the SecondWorld War from the territory of a Contracting State and has, priorto the date of entry into force of this Convention, returned therefor the purpose of taking up residence, the period of residencebefore and after such enforced displacement shall be regardedas one uninterrupted period for any purposes for which uninterruptedresidence is required.",
+      "text_en": "1. Where a refugee has been forcibly displaced during the SecondWorld War and removed to the territory of a Contracting State,and is resident there, the period of such enforced sojourn shallbe considered to have been lawful residence within that territory.\n2. Where a refugee has been forcibly displaced during the SecondWorld War from the territory of a Contracting State and has, priorto the date of entry into force of this Convention, returned therefor the purpose of taking up residence, the period of residencebefore and after such enforced displacement shall be regardedas one uninterrupted period for any purposes for which uninterruptedresidence is required."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "Refugee seamen",
+      "language": "en",
+      "paragraphs": [
+        "In the case of refugees regularly serving as crew members onboard a ship flying the flag of a Contracting State, that Stateshall give sympathetic consideration to their establishment onits territory and the issue of travel documents to them or theirtemporary admission to its territory particularly with a viewto facilitating their establishment in another country.CHAPTER IIJURIDICAL STATUS"
+      ],
+      "text": "In the case of refugees regularly serving as crew members onboard a ship flying the flag of a Contracting State, that Stateshall give sympathetic consideration to their establishment onits territory and the issue of travel documents to them or theirtemporary admission to its territory particularly with a viewto facilitating their establishment in another country.CHAPTER IIJURIDICAL STATUS",
+      "text_en": "In the case of refugees regularly serving as crew members onboard a ship flying the flag of a Contracting State, that Stateshall give sympathetic consideration to their establishment onits territory and the issue of travel documents to them or theirtemporary admission to its territory particularly with a viewto facilitating their establishment in another country.CHAPTER IIJURIDICAL STATUS"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "",
+      "title_en": "Personal status",
+      "language": "en",
+      "paragraphs": [
+        "1. The personal status of a refugee shall be governed by thelaw of the country of his domicile or, if he has no domicile,by the law of the country of his residence.",
+        "2. Rights previously acquired by a refugee and dependent onpersonal status, more particularly rights attaching to marriage,shall be respected by a Contracting State, subject to compliance,if this be necessary, with the formalities required by the lawof that State, provided that the right in question is one whichwould have been recognized by the law of that State had he notbecome a refugee."
+      ],
+      "text": "1. The personal status of a refugee shall be governed by thelaw of the country of his domicile or, if he has no domicile,by the law of the country of his residence.\n2. Rights previously acquired by a refugee and dependent onpersonal status, more particularly rights attaching to marriage,shall be respected by a Contracting State, subject to compliance,if this be necessary, with the formalities required by the lawof that State, provided that the right in question is one whichwould have been recognized by the law of that State had he notbecome a refugee.",
+      "text_en": "1. The personal status of a refugee shall be governed by thelaw of the country of his domicile or, if he has no domicile,by the law of the country of his residence.\n2. Rights previously acquired by a refugee and dependent onpersonal status, more particularly rights attaching to marriage,shall be respected by a Contracting State, subject to compliance,if this be necessary, with the formalities required by the lawof that State, provided that the right in question is one whichwould have been recognized by the law of that State had he notbecome a refugee."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "",
+      "title_en": "Movable and immovable property",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall accord to a refugee treatmentas favourable as possible and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,as regards the acquisition of movable and immovable property andother rights pertaining thereto, and to leases and other contractsrelating to movable and immovable property."
+      ],
+      "text": "The Contracting States shall accord to a refugee treatmentas favourable as possible and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,as regards the acquisition of movable and immovable property andother rights pertaining thereto, and to leases and other contractsrelating to movable and immovable property.",
+      "text_en": "The Contracting States shall accord to a refugee treatmentas favourable as possible and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,as regards the acquisition of movable and immovable property andother rights pertaining thereto, and to leases and other contractsrelating to movable and immovable property."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "",
+      "title_en": "Artistic rights and industrial property",
+      "language": "en",
+      "paragraphs": [
+        "In respect of the protection of industrial property, such asinventions, designs or models, trade marks, trade names, and ofrights in literary, artistic and scientific works, a refugee shallbe accorded in the country in which he has his habitual residencethe same protection as is accorded to nationals of that country.In the territory of any other Contracting States, he shall beaccorded the same protection as is accorded in that territoryto nationals of the country in which he has his habitual residence."
+      ],
+      "text": "In respect of the protection of industrial property, such asinventions, designs or models, trade marks, trade names, and ofrights in literary, artistic and scientific works, a refugee shallbe accorded in the country in which he has his habitual residencethe same protection as is accorded to nationals of that country.In the territory of any other Contracting States, he shall beaccorded the same protection as is accorded in that territoryto nationals of the country in which he has his habitual residence.",
+      "text_en": "In respect of the protection of industrial property, such asinventions, designs or models, trade marks, trade names, and ofrights in literary, artistic and scientific works, a refugee shallbe accorded in the country in which he has his habitual residencethe same protection as is accorded to nationals of that country.In the territory of any other Contracting States, he shall beaccorded the same protection as is accorded in that territoryto nationals of the country in which he has his habitual residence."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_15",
+      "label": "Artikel 15",
+      "article_number": "15",
+      "title_de": "",
+      "title_en": "Right of association",
+      "language": "en",
+      "paragraphs": [
+        "As regards non-political and non-profit-making associationsand trade unions the Contracting States shall accord to refugeeslawfully staying in their territory the most favourable treatmentaccorded to nationals of a foreign country, in the same circumstances."
+      ],
+      "text": "As regards non-political and non-profit-making associationsand trade unions the Contracting States shall accord to refugeeslawfully staying in their territory the most favourable treatmentaccorded to nationals of a foreign country, in the same circumstances.",
+      "text_en": "As regards non-political and non-profit-making associationsand trade unions the Contracting States shall accord to refugeeslawfully staying in their territory the most favourable treatmentaccorded to nationals of a foreign country, in the same circumstances."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_16",
+      "label": "Artikel 16",
+      "article_number": "16",
+      "title_de": "",
+      "title_en": "Access to courts",
+      "language": "en",
+      "paragraphs": [
+        "1. A refugee shall have free access to the courts of law onthe territory of all Contracting States.",
+        "2. A refugee shall enjoy in the Contracting State in whichhe has his habitual residence the same treatment as a nationalin matters pertaining to access to the courts, including legalassistance and exemption from cautio judicatum solvi.",
+        "3. A refugee shall be accorded in the matters referred to inparagraph 2 in countries other than that in which he has his habitualresidence the treatment granted to a national of the country ofhis habitual residence.CHAPTER IIIGAINFUL EMPLOYMENT"
+      ],
+      "text": "1. A refugee shall have free access to the courts of law onthe territory of all Contracting States.\n2. A refugee shall enjoy in the Contracting State in whichhe has his habitual residence the same treatment as a nationalin matters pertaining to access to the courts, including legalassistance and exemption from cautio judicatum solvi.\n3. A refugee shall be accorded in the matters referred to inparagraph 2 in countries other than that in which he has his habitualresidence the treatment granted to a national of the country ofhis habitual residence.CHAPTER IIIGAINFUL EMPLOYMENT",
+      "text_en": "1. A refugee shall have free access to the courts of law onthe territory of all Contracting States.\n2. A refugee shall enjoy in the Contracting State in whichhe has his habitual residence the same treatment as a nationalin matters pertaining to access to the courts, including legalassistance and exemption from cautio judicatum solvi.\n3. A refugee shall be accorded in the matters referred to inparagraph 2 in countries other than that in which he has his habitualresidence the treatment granted to a national of the country ofhis habitual residence.CHAPTER IIIGAINFUL EMPLOYMENT"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_17",
+      "label": "Artikel 17",
+      "article_number": "17",
+      "title_de": "",
+      "title_en": "Wage-earning employment",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall accord to refugees lawfullystaying in their territory the most favourable treatment accordedto nationals of a foreign country in the same circumstances, asregards the right to engage in wage-earning employment.",
+        "2. In any case, restrictive measures imposed on aliens or theemployment of aliens for the protection of the national labourmarket shall not be applied to a refugee who was already exemptfrom them at the date of entry into force of this Convention forthe Contracting State concerned, or who fulfils one of the followingconditions:(a) He has completed three years' residence in the country;(b) He has a spouse possessing the nationality of the countryof residence. A refugee may not invoke the benefit of this provisionif he has abandoned his spouse;(c) He has one or more children possessing the nationalityof the country of residence.",
+        "3. The Contracting States shall give sympathetic considerationto assimilating the rights of all refugees with regard to wage-earningemployment to those of nationals, and in particular of those refugeeswho have entered their territory pursuant to programmes of labourrecruitment or under immigration schemes."
+      ],
+      "text": "1. The Contracting States shall accord to refugees lawfullystaying in their territory the most favourable treatment accordedto nationals of a foreign country in the same circumstances, asregards the right to engage in wage-earning employment.\n2. In any case, restrictive measures imposed on aliens or theemployment of aliens for the protection of the national labourmarket shall not be applied to a refugee who was already exemptfrom them at the date of entry into force of this Convention forthe Contracting State concerned, or who fulfils one of the followingconditions:(a) He has completed three years' residence in the country;(b) He has a spouse possessing the nationality of the countryof residence. A refugee may not invoke the benefit of this provisionif he has abandoned his spouse;(c) He has one or more children possessing the nationalityof the country of residence.\n3. The Contracting States shall give sympathetic considerationto assimilating the rights of all refugees with regard to wage-earningemployment to those of nationals, and in particular of those refugeeswho have entered their territory pursuant to programmes of labourrecruitment or under immigration schemes.",
+      "text_en": "1. The Contracting States shall accord to refugees lawfullystaying in their territory the most favourable treatment accordedto nationals of a foreign country in the same circumstances, asregards the right to engage in wage-earning employment.\n2. In any case, restrictive measures imposed on aliens or theemployment of aliens for the protection of the national labourmarket shall not be applied to a refugee who was already exemptfrom them at the date of entry into force of this Convention forthe Contracting State concerned, or who fulfils one of the followingconditions:(a) He has completed three years' residence in the country;(b) He has a spouse possessing the nationality of the countryof residence. A refugee may not invoke the benefit of this provisionif he has abandoned his spouse;(c) He has one or more children possessing the nationalityof the country of residence.\n3. The Contracting States shall give sympathetic considerationto assimilating the rights of all refugees with regard to wage-earningemployment to those of nationals, and in particular of those refugeeswho have entered their territory pursuant to programmes of labourrecruitment or under immigration schemes."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_18",
+      "label": "Artikel 18",
+      "article_number": "18",
+      "title_de": "",
+      "title_en": "Self-employment",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall accord to a refugee lawfully intheir territory treatment as favourable as possible and, in anyevent, not less favourable than that accorded to aliens generallyin the same circumstances, as regards the right to engage on hisown account in agriculture, industry, handicrafts and commerceand to establish commercial and industrial companies."
+      ],
+      "text": "The Contracting States shall accord to a refugee lawfully intheir territory treatment as favourable as possible and, in anyevent, not less favourable than that accorded to aliens generallyin the same circumstances, as regards the right to engage on hisown account in agriculture, industry, handicrafts and commerceand to establish commercial and industrial companies.",
+      "text_en": "The Contracting States shall accord to a refugee lawfully intheir territory treatment as favourable as possible and, in anyevent, not less favourable than that accorded to aliens generallyin the same circumstances, as regards the right to engage on hisown account in agriculture, industry, handicrafts and commerceand to establish commercial and industrial companies."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_19",
+      "label": "Artikel 19",
+      "article_number": "19",
+      "title_de": "",
+      "title_en": "Liberal professions",
+      "language": "en",
+      "paragraphs": [
+        "1. Each Contracting State shall accord to refugees lawfullystaying in their territory who hold diplomas recognized by thecompetent authorities of that State, and who are desirous of practisinga liberal profession, treatment as favourable as possible and,in any event, not less favourable than that accorded to aliensgenerally in the same circumstances.",
+        "2. The Contracting States shall use their best endeavours consistentlywith their laws and constitutions to secure the settlement ofsuch refugees in the territories, other than the metropolitanterritory, for whose international relations they are responsible.CHAPTER IVWELFARE"
+      ],
+      "text": "1. Each Contracting State shall accord to refugees lawfullystaying in their territory who hold diplomas recognized by thecompetent authorities of that State, and who are desirous of practisinga liberal profession, treatment as favourable as possible and,in any event, not less favourable than that accorded to aliensgenerally in the same circumstances.\n2. The Contracting States shall use their best endeavours consistentlywith their laws and constitutions to secure the settlement ofsuch refugees in the territories, other than the metropolitanterritory, for whose international relations they are responsible.CHAPTER IVWELFARE",
+      "text_en": "1. Each Contracting State shall accord to refugees lawfullystaying in their territory who hold diplomas recognized by thecompetent authorities of that State, and who are desirous of practisinga liberal profession, treatment as favourable as possible and,in any event, not less favourable than that accorded to aliensgenerally in the same circumstances.\n2. The Contracting States shall use their best endeavours consistentlywith their laws and constitutions to secure the settlement ofsuch refugees in the territories, other than the metropolitanterritory, for whose international relations they are responsible.CHAPTER IVWELFARE"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_20",
+      "label": "Artikel 20",
+      "article_number": "20",
+      "title_de": "",
+      "title_en": "Rationing",
+      "language": "en",
+      "paragraphs": [
+        "Where a rationing system exists, which applies to the populationat large and regulates the general distribution of products inshort supply, refugees shall be accorded the same treatment asnationals."
+      ],
+      "text": "Where a rationing system exists, which applies to the populationat large and regulates the general distribution of products inshort supply, refugees shall be accorded the same treatment asnationals.",
+      "text_en": "Where a rationing system exists, which applies to the populationat large and regulates the general distribution of products inshort supply, refugees shall be accorded the same treatment asnationals."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_21",
+      "label": "Artikel 21",
+      "article_number": "21",
+      "title_de": "",
+      "title_en": "Housing",
+      "language": "en",
+      "paragraphs": [
+        "As regards housing, the Contracting States, in so far as thematter is regulated by laws or regulations or is subject to thecontrol of public authorities, shall accord to refugees lawfullystaying in their territory treatment as favourable as possibleand, in any event, not less favourable than that accorded to aliensgenerally in the same circumstances."
+      ],
+      "text": "As regards housing, the Contracting States, in so far as thematter is regulated by laws or regulations or is subject to thecontrol of public authorities, shall accord to refugees lawfullystaying in their territory treatment as favourable as possibleand, in any event, not less favourable than that accorded to aliensgenerally in the same circumstances.",
+      "text_en": "As regards housing, the Contracting States, in so far as thematter is regulated by laws or regulations or is subject to thecontrol of public authorities, shall accord to refugees lawfullystaying in their territory treatment as favourable as possibleand, in any event, not less favourable than that accorded to aliensgenerally in the same circumstances."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_22",
+      "label": "Artikel 22",
+      "article_number": "22",
+      "title_de": "",
+      "title_en": "Public education",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall accord to refugees the sametreatment as is accorded to nationals with respect to elementaryeducation.",
+        "2. The Contracting States shall accord to refugees treatmentas favourable as possible, and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,with respect to education other than elementary education and,in particular, as regards access to studies, the recognition offoreign school certificates, diplomas and degrees, the remissionof fees and charges and the award of scholarships."
+      ],
+      "text": "1. The Contracting States shall accord to refugees the sametreatment as is accorded to nationals with respect to elementaryeducation.\n2. The Contracting States shall accord to refugees treatmentas favourable as possible, and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,with respect to education other than elementary education and,in particular, as regards access to studies, the recognition offoreign school certificates, diplomas and degrees, the remissionof fees and charges and the award of scholarships.",
+      "text_en": "1. The Contracting States shall accord to refugees the sametreatment as is accorded to nationals with respect to elementaryeducation.\n2. The Contracting States shall accord to refugees treatmentas favourable as possible, and, in any event, not less favourablethan that accorded to aliens generally in the same circumstances,with respect to education other than elementary education and,in particular, as regards access to studies, the recognition offoreign school certificates, diplomas and degrees, the remissionof fees and charges and the award of scholarships."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_23",
+      "label": "Artikel 23",
+      "article_number": "23",
+      "title_de": "",
+      "title_en": "Public relief",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall accord to refugees lawfully stayingin their territory the same treatment with respect to public reliefand assistance as is accorded to their nationals."
+      ],
+      "text": "The Contracting States shall accord to refugees lawfully stayingin their territory the same treatment with respect to public reliefand assistance as is accorded to their nationals.",
+      "text_en": "The Contracting States shall accord to refugees lawfully stayingin their territory the same treatment with respect to public reliefand assistance as is accorded to their nationals."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_24",
+      "label": "Artikel 24",
+      "article_number": "24",
+      "title_de": "",
+      "title_en": "Labour legislation and social security",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall accord to refugees lawfullystaying in their territory the same treatment as is accorded tonationals in respect of the following matters;(a) In so far as such matters are governed by laws or regulationsor are subject to the control of administrative authorities: remuneration,including family allowances where these form part of remuneration,hours of work, overtime arrangements, holidays with pay, restrictionson home work, minimum age of employment, apprenticeship and training,women's work and the work of young persons, and the enjoymentof the benefits of collective bargaining;(b) Social security (legal provisions in respect of employmentinjury, occupational diseases, maternity, sickness, disability,old age, death, unemployment, family responsibilities and anyother contingency which, according to national laws or regulations,is covered by a social security scheme), subject to the followinglimitations:(i) There may be appropriate arrangements for the maintenanceof acquired rights and rights in course of acquisition;(ii) National laws or regulations of the country of residencemay prescribe special arrangements concerning benefits or portionsof benefits which are payable wholly out of public funds, andconcerning allowances paid to persons who do not fulfil the contributionconditions prescribed for the award of a normal pension.",
+        "2. The right to compensation for the death of a refugee resultingfrom employment injury or from occupational disease shall notbe affected by the fact that the residence of the beneficiaryis outside the territory of the Contracting State.",
+        "3. The Contracting States shall extend to refugees the benefitsof agreements concluded between them, or which may be concludedbetween them in the future, concerning the maintenance of acquiredrights and rights in the process of acquisition in regard to socialsecurity, subject only to the conditions which apply to nationalsof the States signatory to the agreements in question.",
+        "4. The Contracting States will give sympathetic considerationto extending to refugees so far as possible the benefits of similaragreements which may at any time be in force between such ContractingStates and non- contracting States.CHAPTER VADMINISTRATIVE MEASURES"
+      ],
+      "text": "1. The Contracting States shall accord to refugees lawfullystaying in their territory the same treatment as is accorded tonationals in respect of the following matters;(a) In so far as such matters are governed by laws or regulationsor are subject to the control of administrative authorities: remuneration,including family allowances where these form part of remuneration,hours of work, overtime arrangements, holidays with pay, restrictionson home work, minimum age of employment, apprenticeship and training,women's work and the work of young persons, and the enjoymentof the benefits of collective bargaining;(b) Social security (legal provisions in respect of employmentinjury, occupational diseases, maternity, sickness, disability,old age, death, unemployment, family responsibilities and anyother contingency which, according to national laws or regulations,is covered by a social security scheme), subject to the followinglimitations:(i) There may be appropriate arrangements for the maintenanceof acquired rights and rights in course of acquisition;(ii) National laws or regulations of the country of residencemay prescribe special arrangements concerning benefits or portionsof benefits which are payable wholly out of public funds, andconcerning allowances paid to persons who do not fulfil the contributionconditions prescribed for the award of a normal pension.\n2. The right to compensation for the death of a refugee resultingfrom employment injury or from occupational disease shall notbe affected by the fact that the residence of the beneficiaryis outside the territory of the Contracting State.\n3. The Contracting States shall extend to refugees the benefitsof agreements concluded between them, or which may be concludedbetween them in the future, concerning the maintenance of acquiredrights and rights in the process of acquisition in regard to socialsecurity, subject only to the conditions which apply to nationalsof the States signatory to the agreements in question.\n4. The Contracting States will give sympathetic considerationto extending to refugees so far as possible the benefits of similaragreements which may at any time be in force between such ContractingStates and non- contracting States.CHAPTER VADMINISTRATIVE MEASURES",
+      "text_en": "1. The Contracting States shall accord to refugees lawfullystaying in their territory the same treatment as is accorded tonationals in respect of the following matters;(a) In so far as such matters are governed by laws or regulationsor are subject to the control of administrative authorities: remuneration,including family allowances where these form part of remuneration,hours of work, overtime arrangements, holidays with pay, restrictionson home work, minimum age of employment, apprenticeship and training,women's work and the work of young persons, and the enjoymentof the benefits of collective bargaining;(b) Social security (legal provisions in respect of employmentinjury, occupational diseases, maternity, sickness, disability,old age, death, unemployment, family responsibilities and anyother contingency which, according to national laws or regulations,is covered by a social security scheme), subject to the followinglimitations:(i) There may be appropriate arrangements for the maintenanceof acquired rights and rights in course of acquisition;(ii) National laws or regulations of the country of residencemay prescribe special arrangements concerning benefits or portionsof benefits which are payable wholly out of public funds, andconcerning allowances paid to persons who do not fulfil the contributionconditions prescribed for the award of a normal pension.\n2. The right to compensation for the death of a refugee resultingfrom employment injury or from occupational disease shall notbe affected by the fact that the residence of the beneficiaryis outside the territory of the Contracting State.\n3. The Contracting States shall extend to refugees the benefitsof agreements concluded between them, or which may be concludedbetween them in the future, concerning the maintenance of acquiredrights and rights in the process of acquisition in regard to socialsecurity, subject only to the conditions which apply to nationalsof the States signatory to the agreements in question.\n4. The Contracting States will give sympathetic considerationto extending to refugees so far as possible the benefits of similaragreements which may at any time be in force between such ContractingStates and non- contracting States.CHAPTER VADMINISTRATIVE MEASURES"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_25",
+      "label": "Artikel 25",
+      "article_number": "25",
+      "title_de": "",
+      "title_en": "Administrative assistance",
+      "language": "en",
+      "paragraphs": [
+        "1. When the exercise of a right by a refugee would normallyrequire the assistance of authorities of a foreign country towhom he cannot have recourse, the Contracting States in whoseterritory he is residing shall arrange that such assistance beafforded to him by their own authorities or by an internationalauthority.",
+        "2. The authority or authorities mentioned in paragraph 1 shall deliver or causeto be delivered under their supervision to refugees such documents or certificationsas would normally be delivered to aliens by or through their national authorities.",
+        "3. Documents or certifications so delivered shall stand inthe stead of the official instruments delivered to aliens by orthrough their national authorities, and shall be given credencein the absence of proof to the contrary.",
+        "4. Subject to such exceptional treatment as may be grantedto indigent persons, fees may be charged for the services mentionedherein, but such fees shall be moderate and commensurate withthose charged to nationals for similar services.",
+        "5. The provisions of this article shall be without prejudiceto articles 27 and 28."
+      ],
+      "text": "1. When the exercise of a right by a refugee would normallyrequire the assistance of authorities of a foreign country towhom he cannot have recourse, the Contracting States in whoseterritory he is residing shall arrange that such assistance beafforded to him by their own authorities or by an internationalauthority.\n2. The authority or authorities mentioned in paragraph 1 shall deliver or causeto be delivered under their supervision to refugees such documents or certificationsas would normally be delivered to aliens by or through their national authorities.\n3. Documents or certifications so delivered shall stand inthe stead of the official instruments delivered to aliens by orthrough their national authorities, and shall be given credencein the absence of proof to the contrary.\n4. Subject to such exceptional treatment as may be grantedto indigent persons, fees may be charged for the services mentionedherein, but such fees shall be moderate and commensurate withthose charged to nationals for similar services.\n5. The provisions of this article shall be without prejudiceto articles 27 and 28.",
+      "text_en": "1. When the exercise of a right by a refugee would normallyrequire the assistance of authorities of a foreign country towhom he cannot have recourse, the Contracting States in whoseterritory he is residing shall arrange that such assistance beafforded to him by their own authorities or by an internationalauthority.\n2. The authority or authorities mentioned in paragraph 1 shall deliver or causeto be delivered under their supervision to refugees such documents or certificationsas would normally be delivered to aliens by or through their national authorities.\n3. Documents or certifications so delivered shall stand inthe stead of the official instruments delivered to aliens by orthrough their national authorities, and shall be given credencein the absence of proof to the contrary.\n4. Subject to such exceptional treatment as may be grantedto indigent persons, fees may be charged for the services mentionedherein, but such fees shall be moderate and commensurate withthose charged to nationals for similar services.\n5. The provisions of this article shall be without prejudiceto articles 27 and 28."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_26",
+      "label": "Artikel 26",
+      "article_number": "26",
+      "title_de": "",
+      "title_en": "Freedom of movement",
+      "language": "en",
+      "paragraphs": [
+        "Each Contracting State shall accord to refugees lawfully inits territory the right to choose their place of residence andto move freely within its territory subject to any regulationsapplicable to aliens generally in the same circumstances."
+      ],
+      "text": "Each Contracting State shall accord to refugees lawfully inits territory the right to choose their place of residence andto move freely within its territory subject to any regulationsapplicable to aliens generally in the same circumstances.",
+      "text_en": "Each Contracting State shall accord to refugees lawfully inits territory the right to choose their place of residence andto move freely within its territory subject to any regulationsapplicable to aliens generally in the same circumstances."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_27",
+      "label": "Artikel 27",
+      "article_number": "27",
+      "title_de": "",
+      "title_en": "Identity papers",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall issue identity papers to any refugeein their territory who does not possess a valid travel document."
+      ],
+      "text": "The Contracting States shall issue identity papers to any refugeein their territory who does not possess a valid travel document.",
+      "text_en": "The Contracting States shall issue identity papers to any refugeein their territory who does not possess a valid travel document."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_28",
+      "label": "Artikel 28",
+      "article_number": "28",
+      "title_de": "",
+      "title_en": "Travel documents",
+      "language": "en",
+      "paragraphs": [
+        "1 . The Contracting States shall issue to refugees lawfullystaying in their territory travel documents for the purpose oftravel outside their territory, unless compelling reasons of nationalsecurity or public order otherwise require, and the provisionsof the"
+      ],
+      "text": "1 . The Contracting States shall issue to refugees lawfullystaying in their territory travel documents for the purpose oftravel outside their territory, unless compelling reasons of nationalsecurity or public order otherwise require, and the provisionsof the",
+      "text_en": "1 . The Contracting States shall issue to refugees lawfullystaying in their territory travel documents for the purpose oftravel outside their territory, unless compelling reasons of nationalsecurity or public order otherwise require, and the provisionsof the"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_29",
+      "label": "Artikel 29",
+      "article_number": "29",
+      "title_de": "",
+      "title_en": "Fiscal charges",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall not impose upon refugees duties,charges or taxes, of any description whatsoever, other or higherthan those which are or may be levied on their nationals in similarsituations.",
+        "2. Nothing in the above paragraph shall prevent the applicationto refugees of the laws and regulations concerning charges inrespect of the issue to aliens of administrative documents includingidentity papers."
+      ],
+      "text": "1. The Contracting States shall not impose upon refugees duties,charges or taxes, of any description whatsoever, other or higherthan those which are or may be levied on their nationals in similarsituations.\n2. Nothing in the above paragraph shall prevent the applicationto refugees of the laws and regulations concerning charges inrespect of the issue to aliens of administrative documents includingidentity papers.",
+      "text_en": "1. The Contracting States shall not impose upon refugees duties,charges or taxes, of any description whatsoever, other or higherthan those which are or may be levied on their nationals in similarsituations.\n2. Nothing in the above paragraph shall prevent the applicationto refugees of the laws and regulations concerning charges inrespect of the issue to aliens of administrative documents includingidentity papers."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_30",
+      "label": "Artikel 30",
+      "article_number": "30",
+      "title_de": "",
+      "title_en": "Transfer of assets",
+      "language": "en",
+      "paragraphs": [
+        "1. A Contracting State shall, in conformity with its laws andregulations, permit refugees to transfer assets which they havebrought into its territory, to another country where they havebeen admitted for the purposes of resettlement.",
+        "2. A Contracting State shall give sympathetic considerationto the application of refugees for permission to transfer assetswherever they may be and which are necessary for their resettlementin another country to which they have been admitted."
+      ],
+      "text": "1. A Contracting State shall, in conformity with its laws andregulations, permit refugees to transfer assets which they havebrought into its territory, to another country where they havebeen admitted for the purposes of resettlement.\n2. A Contracting State shall give sympathetic considerationto the application of refugees for permission to transfer assetswherever they may be and which are necessary for their resettlementin another country to which they have been admitted.",
+      "text_en": "1. A Contracting State shall, in conformity with its laws andregulations, permit refugees to transfer assets which they havebrought into its territory, to another country where they havebeen admitted for the purposes of resettlement.\n2. A Contracting State shall give sympathetic considerationto the application of refugees for permission to transfer assetswherever they may be and which are necessary for their resettlementin another country to which they have been admitted."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_31",
+      "label": "Artikel 31",
+      "article_number": "31",
+      "title_de": "",
+      "title_en": "Refugees unlawfully in the country of refuge",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall not impose penalties, on accountof their illegal entry or presence, on refugees who, coming directlyfrom a territory where their life or freedom was threatened inthe sense of article 1, enter or are present in their territorywithout authorization, provided they present themselves withoutdelay to the authorities and show good cause for their illegalentry or presence.",
+        "2. The Contracting States shall not apply to the movementsof such refugees restrictions other than those which are necessaryand such restrictions shall only be applied until their statusin the country is regularized or they obtain admission into anothercountry. The Contracting States shall allow such refugees a reasonableperiod and all the necessary facilities to obtain admission intoanother country."
+      ],
+      "text": "1. The Contracting States shall not impose penalties, on accountof their illegal entry or presence, on refugees who, coming directlyfrom a territory where their life or freedom was threatened inthe sense of article 1, enter or are present in their territorywithout authorization, provided they present themselves withoutdelay to the authorities and show good cause for their illegalentry or presence.\n2. The Contracting States shall not apply to the movementsof such refugees restrictions other than those which are necessaryand such restrictions shall only be applied until their statusin the country is regularized or they obtain admission into anothercountry. The Contracting States shall allow such refugees a reasonableperiod and all the necessary facilities to obtain admission intoanother country.",
+      "text_en": "1. The Contracting States shall not impose penalties, on accountof their illegal entry or presence, on refugees who, coming directlyfrom a territory where their life or freedom was threatened inthe sense of article 1, enter or are present in their territorywithout authorization, provided they present themselves withoutdelay to the authorities and show good cause for their illegalentry or presence.\n2. The Contracting States shall not apply to the movementsof such refugees restrictions other than those which are necessaryand such restrictions shall only be applied until their statusin the country is regularized or they obtain admission into anothercountry. The Contracting States shall allow such refugees a reasonableperiod and all the necessary facilities to obtain admission intoanother country."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_32",
+      "label": "Artikel 32",
+      "article_number": "32",
+      "title_de": "",
+      "title_en": "Expulsion",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States shall not expel a refugee lawfullyin their territory save on grounds of national security or publicorder.",
+        "2. The expulsion of such a refugee shall be only in pursuanceof a decision reached in accordance with due process of law. Exceptwhere compelling reasons of national security otherwise require,the refugee shall be allowed to submit evidence to clear himself,and to appeal to and be represented for the purpose before competentauthority or a person or persons specially designated by the competentauthority.",
+        "3. The Contracting States shall allow such a refugee a reasonableperiod within which to seek legal admission into another country.The Contracting States reserve the right to apply during thatperiod such internal measures as they may deem necessary."
+      ],
+      "text": "1. The Contracting States shall not expel a refugee lawfullyin their territory save on grounds of national security or publicorder.\n2. The expulsion of such a refugee shall be only in pursuanceof a decision reached in accordance with due process of law. Exceptwhere compelling reasons of national security otherwise require,the refugee shall be allowed to submit evidence to clear himself,and to appeal to and be represented for the purpose before competentauthority or a person or persons specially designated by the competentauthority.\n3. The Contracting States shall allow such a refugee a reasonableperiod within which to seek legal admission into another country.The Contracting States reserve the right to apply during thatperiod such internal measures as they may deem necessary.",
+      "text_en": "1. The Contracting States shall not expel a refugee lawfullyin their territory save on grounds of national security or publicorder.\n2. The expulsion of such a refugee shall be only in pursuanceof a decision reached in accordance with due process of law. Exceptwhere compelling reasons of national security otherwise require,the refugee shall be allowed to submit evidence to clear himself,and to appeal to and be represented for the purpose before competentauthority or a person or persons specially designated by the competentauthority.\n3. The Contracting States shall allow such a refugee a reasonableperiod within which to seek legal admission into another country.The Contracting States reserve the right to apply during thatperiod such internal measures as they may deem necessary."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_33",
+      "label": "Artikel 33",
+      "article_number": "33",
+      "title_de": "",
+      "title_en": "Prohibition of expulsion or return (\"refoulement\")",
+      "language": "en",
+      "paragraphs": [
+        "1. No Contracting State shall expel or return (\"refouler\")a refugee in any manner whatsoever to the frontiers of territorieswhere his life or freedom would be threatened on account of hisrace, religion, nationality, membership of a particular socialgroup or political opinion.",
+        "2. The benefit of the present provision may not, however, beclaimed by a refugee whom there are reasonable grounds for regardingas a danger to the security of the country in which he is, orwho, having been convicted by a final judgement of a particularlyserious crime, constitutes a danger to the community of that country."
+      ],
+      "text": "1. No Contracting State shall expel or return (\"refouler\")a refugee in any manner whatsoever to the frontiers of territorieswhere his life or freedom would be threatened on account of hisrace, religion, nationality, membership of a particular socialgroup or political opinion.\n2. The benefit of the present provision may not, however, beclaimed by a refugee whom there are reasonable grounds for regardingas a danger to the security of the country in which he is, orwho, having been convicted by a final judgement of a particularlyserious crime, constitutes a danger to the community of that country.",
+      "text_en": "1. No Contracting State shall expel or return (\"refouler\")a refugee in any manner whatsoever to the frontiers of territorieswhere his life or freedom would be threatened on account of hisrace, religion, nationality, membership of a particular socialgroup or political opinion.\n2. The benefit of the present provision may not, however, beclaimed by a refugee whom there are reasonable grounds for regardingas a danger to the security of the country in which he is, orwho, having been convicted by a final judgement of a particularlyserious crime, constitutes a danger to the community of that country."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_34",
+      "label": "Artikel 34",
+      "article_number": "34",
+      "title_de": "",
+      "title_en": "Naturalization",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall as far as possible facilitatethe assimilation and naturalization of refugees. They shall inparticular make every effort to expedite naturalization proceedingsand to reduce as far as possible the charges and costs of suchproceedings.CHAPTER VIEXECUTORY AND TRANSITORY PROVISIONS"
+      ],
+      "text": "The Contracting States shall as far as possible facilitatethe assimilation and naturalization of refugees. They shall inparticular make every effort to expedite naturalization proceedingsand to reduce as far as possible the charges and costs of suchproceedings.CHAPTER VIEXECUTORY AND TRANSITORY PROVISIONS",
+      "text_en": "The Contracting States shall as far as possible facilitatethe assimilation and naturalization of refugees. They shall inparticular make every effort to expedite naturalization proceedingsand to reduce as far as possible the charges and costs of suchproceedings.CHAPTER VIEXECUTORY AND TRANSITORY PROVISIONS"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_35",
+      "label": "Artikel 35",
+      "article_number": "35",
+      "title_de": "",
+      "title_en": "Co-operation of the national authorities with the United Nations",
+      "language": "en",
+      "paragraphs": [
+        "1. The Contracting States undertake to co-operate with theOffice of the United Nations High Commissioner for Refugees, orany other agency of the United Nations which may succeed it, inthe exercise of its functions, and shall in particular facilitateits duty of supervising the application of the provisions of thisConvention.",
+        "2. In order to enable the Office of the High Commissioner orany other agency of the United Nations which may succeed it, tomake reports to the competent organs of the United Nations, theContracting States undertake to provide them in the appropriateform with information and statistical data requested concerning:(a) The condition of refugees,(b) The implementation of this Convention, and(c) Laws, regulations and decrees which are, or may hereafterbe, in force relating to refugees."
+      ],
+      "text": "1. The Contracting States undertake to co-operate with theOffice of the United Nations High Commissioner for Refugees, orany other agency of the United Nations which may succeed it, inthe exercise of its functions, and shall in particular facilitateits duty of supervising the application of the provisions of thisConvention.\n2. In order to enable the Office of the High Commissioner orany other agency of the United Nations which may succeed it, tomake reports to the competent organs of the United Nations, theContracting States undertake to provide them in the appropriateform with information and statistical data requested concerning:(a) The condition of refugees,(b) The implementation of this Convention, and(c) Laws, regulations and decrees which are, or may hereafterbe, in force relating to refugees.",
+      "text_en": "1. The Contracting States undertake to co-operate with theOffice of the United Nations High Commissioner for Refugees, orany other agency of the United Nations which may succeed it, inthe exercise of its functions, and shall in particular facilitateits duty of supervising the application of the provisions of thisConvention.\n2. In order to enable the Office of the High Commissioner orany other agency of the United Nations which may succeed it, tomake reports to the competent organs of the United Nations, theContracting States undertake to provide them in the appropriateform with information and statistical data requested concerning:(a) The condition of refugees,(b) The implementation of this Convention, and(c) Laws, regulations and decrees which are, or may hereafterbe, in force relating to refugees."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_36",
+      "label": "Artikel 36",
+      "article_number": "36",
+      "title_de": "",
+      "title_en": "Information on national legislation",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting States shall communicate to the Secretary-Generalof the United Nations the laws and regulations which they mayadopt to ensure the application of this Convention."
+      ],
+      "text": "The Contracting States shall communicate to the Secretary-Generalof the United Nations the laws and regulations which they mayadopt to ensure the application of this Convention.",
+      "text_en": "The Contracting States shall communicate to the Secretary-Generalof the United Nations the laws and regulations which they mayadopt to ensure the application of this Convention."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_37",
+      "label": "Artikel 37",
+      "article_number": "37",
+      "title_de": "",
+      "title_en": "Relation to previous conventions",
+      "language": "en",
+      "paragraphs": [
+        "Without prejudice to article 28, paragraph 2, of this Convention,this Convention replaces, as between Parties to it, the Arrangementsof 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30July 1935, the Conventions of 28 October 1933 and 10 February1938, the Protocol of 14 September 1939 and the Agreement of 15October 1946.CHAPTER VIIFINAL CLAUSES"
+      ],
+      "text": "Without prejudice to article 28, paragraph 2, of this Convention,this Convention replaces, as between Parties to it, the Arrangementsof 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30July 1935, the Conventions of 28 October 1933 and 10 February1938, the Protocol of 14 September 1939 and the Agreement of 15October 1946.CHAPTER VIIFINAL CLAUSES",
+      "text_en": "Without prejudice to article 28, paragraph 2, of this Convention,this Convention replaces, as between Parties to it, the Arrangementsof 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30July 1935, the Conventions of 28 October 1933 and 10 February1938, the Protocol of 14 September 1939 and the Agreement of 15October 1946.CHAPTER VIIFINAL CLAUSES"
+    },
+    {
+      "id": "REFUGEE_CONV_Art_38",
+      "label": "Artikel 38",
+      "article_number": "38",
+      "title_de": "",
+      "title_en": "Settlement of disputes",
+      "language": "en",
+      "paragraphs": [
+        "Any dispute between Parties to this Convention relating toits interpretation or application, which cannot be settled byother means, shall be referred to the International Court of Justiceat the request of any one of the parties to the dispute."
+      ],
+      "text": "Any dispute between Parties to this Convention relating toits interpretation or application, which cannot be settled byother means, shall be referred to the International Court of Justiceat the request of any one of the parties to the dispute.",
+      "text_en": "Any dispute between Parties to this Convention relating toits interpretation or application, which cannot be settled byother means, shall be referred to the International Court of Justiceat the request of any one of the parties to the dispute."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_39",
+      "label": "Artikel 39",
+      "article_number": "39",
+      "title_de": "",
+      "title_en": "Signature, ratification and accession",
+      "language": "en",
+      "paragraphs": [
+        "1. This Convention shall be opened for signature at Genevaon 28 July 1951 and shall thereafter be deposited with the Secretary-Generalof the United Nations. It shall be open for signature at the EuropeanOffice of the United Nations from 28 July to 31 August 1951 andshall be re-opened for signature at the Headquarters of the UnitedNations from 17 September 1951 to 31 December 1952.",
+        "2. This Convention shall be open for signature on behalf ofall States Members of the United Nations, and also on behalf ofany other State invited to attend the Conference of Plenipotentiarieson the Status of Refugees and Stateless Persons or to which aninvitation to sign will have been addressed by the General Assembly.It shall be ratified and the instruments of ratification shallbe deposited with the Secretary-General of the United Nations.",
+        "3. This Convention shall be open from 28 July 1951 for accessionby the States referred to in paragraph 2 of this article. Accessionshall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations."
+      ],
+      "text": "1. This Convention shall be opened for signature at Genevaon 28 July 1951 and shall thereafter be deposited with the Secretary-Generalof the United Nations. It shall be open for signature at the EuropeanOffice of the United Nations from 28 July to 31 August 1951 andshall be re-opened for signature at the Headquarters of the UnitedNations from 17 September 1951 to 31 December 1952.\n2. This Convention shall be open for signature on behalf ofall States Members of the United Nations, and also on behalf ofany other State invited to attend the Conference of Plenipotentiarieson the Status of Refugees and Stateless Persons or to which aninvitation to sign will have been addressed by the General Assembly.It shall be ratified and the instruments of ratification shallbe deposited with the Secretary-General of the United Nations.\n3. This Convention shall be open from 28 July 1951 for accessionby the States referred to in paragraph 2 of this article. Accessionshall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations.",
+      "text_en": "1. This Convention shall be opened for signature at Genevaon 28 July 1951 and shall thereafter be deposited with the Secretary-Generalof the United Nations. It shall be open for signature at the EuropeanOffice of the United Nations from 28 July to 31 August 1951 andshall be re-opened for signature at the Headquarters of the UnitedNations from 17 September 1951 to 31 December 1952.\n2. This Convention shall be open for signature on behalf ofall States Members of the United Nations, and also on behalf ofany other State invited to attend the Conference of Plenipotentiarieson the Status of Refugees and Stateless Persons or to which aninvitation to sign will have been addressed by the General Assembly.It shall be ratified and the instruments of ratification shallbe deposited with the Secretary-General of the United Nations.\n3. This Convention shall be open from 28 July 1951 for accessionby the States referred to in paragraph 2 of this article. Accessionshall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_40",
+      "label": "Artikel 40",
+      "article_number": "40",
+      "title_de": "",
+      "title_en": "Territorial application clause",
+      "language": "en",
+      "paragraphs": [
+        "1. Any State may, at the time of signature, ratification oraccession, declare that this Convention shall extend to all orany of the territories for the international relations of whichit is responsible. Such a declaration shall take effect when theConvention enters into force for the State concerned.",
+        "2. At any time thereafter any such extension shall be madeby notification addressed to the Secretary-General of the UnitedNations and shall take effect as from the ninetieth day afterthe day of receipt by the Secretary- General of the United Nationsof this notification, or as from the date of entry into forceof the Convention for the State concerned, whichever is the later.",
+        "3. With respect to those territories to which this Conventionis not extended at the time of signature, ratification or accession,each State concerned shall consider the possibility of takingthe necessary steps in order to extend the application of thisConvention to such territories, subject, where necessary for constitutionalreasons, to the consent of the Governments of such territories."
+      ],
+      "text": "1. Any State may, at the time of signature, ratification oraccession, declare that this Convention shall extend to all orany of the territories for the international relations of whichit is responsible. Such a declaration shall take effect when theConvention enters into force for the State concerned.\n2. At any time thereafter any such extension shall be madeby notification addressed to the Secretary-General of the UnitedNations and shall take effect as from the ninetieth day afterthe day of receipt by the Secretary- General of the United Nationsof this notification, or as from the date of entry into forceof the Convention for the State concerned, whichever is the later.\n3. With respect to those territories to which this Conventionis not extended at the time of signature, ratification or accession,each State concerned shall consider the possibility of takingthe necessary steps in order to extend the application of thisConvention to such territories, subject, where necessary for constitutionalreasons, to the consent of the Governments of such territories.",
+      "text_en": "1. Any State may, at the time of signature, ratification oraccession, declare that this Convention shall extend to all orany of the territories for the international relations of whichit is responsible. Such a declaration shall take effect when theConvention enters into force for the State concerned.\n2. At any time thereafter any such extension shall be madeby notification addressed to the Secretary-General of the UnitedNations and shall take effect as from the ninetieth day afterthe day of receipt by the Secretary- General of the United Nationsof this notification, or as from the date of entry into forceof the Convention for the State concerned, whichever is the later.\n3. With respect to those territories to which this Conventionis not extended at the time of signature, ratification or accession,each State concerned shall consider the possibility of takingthe necessary steps in order to extend the application of thisConvention to such territories, subject, where necessary for constitutionalreasons, to the consent of the Governments of such territories."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_41",
+      "label": "Artikel 41",
+      "article_number": "41",
+      "title_de": "",
+      "title_en": "Federal clause",
+      "language": "en",
+      "paragraphs": [
+        "In the case of a Federal or non-unitary State, the followingprovisions shall apply:(a) With respect to those articles of this Convention thatcome within the legislative jurisdiction of the federal legislativeauthority, the obligations of the Federal Government shall tothis extent be the same as those of parties which are not FederalStates;(b) With respect to those articles of this Convention thatcome within the legislative jurisdiction of constituent States,provinces or cantons which are not, under the constitutional systemof the Federation, bound to take legislative action, the FederalGovernment shall bring such articles with a favourable recommendationto the notice of the appropriate authorities of States, provincesor cantons at the earliest possible moment;(c) A Federal State Party to this Convention shall, at therequest of any other Contracting State transmitted through theSecretary-General of the United Nations, supply a statement ofthe law and practice of the Federation and its constituent unitsin regard to any particular provision of the Convention showingthe extent to which effect has been given to that provision bylegislative or other action."
+      ],
+      "text": "In the case of a Federal or non-unitary State, the followingprovisions shall apply:(a) With respect to those articles of this Convention thatcome within the legislative jurisdiction of the federal legislativeauthority, the obligations of the Federal Government shall tothis extent be the same as those of parties which are not FederalStates;(b) With respect to those articles of this Convention thatcome within the legislative jurisdiction of constituent States,provinces or cantons which are not, under the constitutional systemof the Federation, bound to take legislative action, the FederalGovernment shall bring such articles with a favourable recommendationto the notice of the appropriate authorities of States, provincesor cantons at the earliest possible moment;(c) A Federal State Party to this Convention shall, at therequest of any other Contracting State transmitted through theSecretary-General of the United Nations, supply a statement ofthe law and practice of the Federation and its constituent unitsin regard to any particular provision of the Convention showingthe extent to which effect has been given to that provision bylegislative or other action.",
+      "text_en": "In the case of a Federal or non-unitary State, the followingprovisions shall apply:(a) With respect to those articles of this Convention thatcome within the legislative jurisdiction of the federal legislativeauthority, the obligations of the Federal Government shall tothis extent be the same as those of parties which are not FederalStates;(b) With respect to those articles of this Convention thatcome within the legislative jurisdiction of constituent States,provinces or cantons which are not, under the constitutional systemof the Federation, bound to take legislative action, the FederalGovernment shall bring such articles with a favourable recommendationto the notice of the appropriate authorities of States, provincesor cantons at the earliest possible moment;(c) A Federal State Party to this Convention shall, at therequest of any other Contracting State transmitted through theSecretary-General of the United Nations, supply a statement ofthe law and practice of the Federation and its constituent unitsin regard to any particular provision of the Convention showingthe extent to which effect has been given to that provision bylegislative or other action."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_42",
+      "label": "Artikel 42",
+      "article_number": "42",
+      "title_de": "",
+      "title_en": "Reservations",
+      "language": "en",
+      "paragraphs": [
+        "1. At the time of signature, ratification or accession, anyState may make reservations to articles of the Convention otherthan to articles 1, 3, 4, 16 (1), 33, 36-46 inclusive.",
+        "2. Any State making a reservation in accordance with paragraphI of this article may at any time withdraw the reservation bya communication to that effect addressed to the Secretary-Generalof the United Nations."
+      ],
+      "text": "1. At the time of signature, ratification or accession, anyState may make reservations to articles of the Convention otherthan to articles 1, 3, 4, 16 (1), 33, 36-46 inclusive.\n2. Any State making a reservation in accordance with paragraphI of this article may at any time withdraw the reservation bya communication to that effect addressed to the Secretary-Generalof the United Nations.",
+      "text_en": "1. At the time of signature, ratification or accession, anyState may make reservations to articles of the Convention otherthan to articles 1, 3, 4, 16 (1), 33, 36-46 inclusive.\n2. Any State making a reservation in accordance with paragraphI of this article may at any time withdraw the reservation bya communication to that effect addressed to the Secretary-Generalof the United Nations."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_43",
+      "label": "Artikel 43",
+      "article_number": "43",
+      "title_de": "",
+      "title_en": "Entry into force",
+      "language": "en",
+      "paragraphs": [
+        "1. This Convention shall come into force on the ninetieth dayfollowing the day of deposit of the sixth instrument of ratificationor accession.",
+        "2. For each State ratifying or acceding to the Convention afterthe deposit of the sixth instrument of ratification or accession,the Convention shall enter into force on the ninetieth day followingthe date of deposit by such State of its instrument of ratificationor accession."
+      ],
+      "text": "1. This Convention shall come into force on the ninetieth dayfollowing the day of deposit of the sixth instrument of ratificationor accession.\n2. For each State ratifying or acceding to the Convention afterthe deposit of the sixth instrument of ratification or accession,the Convention shall enter into force on the ninetieth day followingthe date of deposit by such State of its instrument of ratificationor accession.",
+      "text_en": "1. This Convention shall come into force on the ninetieth dayfollowing the day of deposit of the sixth instrument of ratificationor accession.\n2. For each State ratifying or acceding to the Convention afterthe deposit of the sixth instrument of ratification or accession,the Convention shall enter into force on the ninetieth day followingthe date of deposit by such State of its instrument of ratificationor accession."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_44",
+      "label": "Artikel 44",
+      "article_number": "44",
+      "title_de": "",
+      "title_en": "Denunciation",
+      "language": "en",
+      "paragraphs": [
+        "1. Any Contracting State may denounce this Convention at anytime by a notification addressed to the Secretary-General of theUnited Nations.",
+        "2. Such denunciation shall take effect for the ContractingState concerned one year from the date upon which it is receivedby the Secretary-General of the United Nations.",
+        "3. Any State which has made a declaration or notification underarticle 40 may, at any time thereafter, by a notification to theSecretary-General of the United Nations, declare that the Conventionshall cease to extend to such territory one year after the dateof receipt of the notification by the Secretary-General."
+      ],
+      "text": "1. Any Contracting State may denounce this Convention at anytime by a notification addressed to the Secretary-General of theUnited Nations.\n2. Such denunciation shall take effect for the ContractingState concerned one year from the date upon which it is receivedby the Secretary-General of the United Nations.\n3. Any State which has made a declaration or notification underarticle 40 may, at any time thereafter, by a notification to theSecretary-General of the United Nations, declare that the Conventionshall cease to extend to such territory one year after the dateof receipt of the notification by the Secretary-General.",
+      "text_en": "1. Any Contracting State may denounce this Convention at anytime by a notification addressed to the Secretary-General of theUnited Nations.\n2. Such denunciation shall take effect for the ContractingState concerned one year from the date upon which it is receivedby the Secretary-General of the United Nations.\n3. Any State which has made a declaration or notification underarticle 40 may, at any time thereafter, by a notification to theSecretary-General of the United Nations, declare that the Conventionshall cease to extend to such territory one year after the dateof receipt of the notification by the Secretary-General."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_45",
+      "label": "Artikel 45",
+      "article_number": "45",
+      "title_de": "",
+      "title_en": "Revision",
+      "language": "en",
+      "paragraphs": [
+        "1. Any Contracting State may request revision of this Conventionat any time by a notification addressed to the Secretary-Generalof the United Nations.",
+        "2. The General Assembly of the United Nations shall recommendthe steps, if any, to be taken in respect of such request."
+      ],
+      "text": "1. Any Contracting State may request revision of this Conventionat any time by a notification addressed to the Secretary-Generalof the United Nations.\n2. The General Assembly of the United Nations shall recommendthe steps, if any, to be taken in respect of such request.",
+      "text_en": "1. Any Contracting State may request revision of this Conventionat any time by a notification addressed to the Secretary-Generalof the United Nations.\n2. The General Assembly of the United Nations shall recommendthe steps, if any, to be taken in respect of such request."
+    },
+    {
+      "id": "REFUGEE_CONV_Art_46",
+      "label": "Artikel 46",
+      "article_number": "46",
+      "title_de": "",
+      "title_en": "Notifications by the Secretary-General of the United Nations",
+      "language": "en",
+      "paragraphs": [
+        "The Secretary-General of the United Nations shall inform allMembers of the United Nations and non-member States referred toin article 39:(a) Of declarations and notifications in accordance with sectionB of article 1;(b) Of signatures, ratifications and accessions in accordancewith article 39;(c) Of declarations and notifications in accordance with article40;(d) Of reservations and withdrawals in accordance with article42;(e) Of the date on which this Convention will come into forcein accordance with article 43;(f) Of denunciations and notifications in accordance with article44;(g) Of requests for revision in accordance with article 45.IN FAITH WHEREOF the undersigned, duly authorized, have signedthis Convention on behalf of their respective Governments.DONE at Geneva, this twenty-eighth day of July, one thousandnine hundred and fifty-one, in a single copy, of which the Englishand French texts are equally authentic and which shall remaindeposited in the archives of the United Nations, and certifiedtrue copies of which shall be delivered to all Members of theUnited Nations and to the non-member States referred to in article",
+        "39."
+      ],
+      "text": "The Secretary-General of the United Nations shall inform allMembers of the United Nations and non-member States referred toin article 39:(a) Of declarations and notifications in accordance with sectionB of article 1;(b) Of signatures, ratifications and accessions in accordancewith article 39;(c) Of declarations and notifications in accordance with article40;(d) Of reservations and withdrawals in accordance with article42;(e) Of the date on which this Convention will come into forcein accordance with article 43;(f) Of denunciations and notifications in accordance with article44;(g) Of requests for revision in accordance with article 45.IN FAITH WHEREOF the undersigned, duly authorized, have signedthis Convention on behalf of their respective Governments.DONE at Geneva, this twenty-eighth day of July, one thousandnine hundred and fifty-one, in a single copy, of which the Englishand French texts are equally authentic and which shall remaindeposited in the archives of the United Nations, and certifiedtrue copies of which shall be delivered to all Members of theUnited Nations and to the non-member States referred to in article\n39.",
+      "text_en": "The Secretary-General of the United Nations shall inform allMembers of the United Nations and non-member States referred toin article 39:(a) Of declarations and notifications in accordance with sectionB of article 1;(b) Of signatures, ratifications and accessions in accordancewith article 39;(c) Of declarations and notifications in accordance with article40;(d) Of reservations and withdrawals in accordance with article42;(e) Of the date on which this Convention will come into forcein accordance with article 43;(f) Of denunciations and notifications in accordance with article44;(g) Of requests for revision in accordance with article 45.IN FAITH WHEREOF the undersigned, duly authorized, have signedthis Convention on behalf of their respective Governments.DONE at Geneva, this twenty-eighth day of July, one thousandnine hundred and fifty-one, in a single copy, of which the Englishand French texts are equally authentic and which shall remaindeposited in the archives of the United Nations, and certifiedtrue copies of which shall be delivered to all Members of theUnited Nations and to the non-member States referred to in article\n39."
+    }
+  ]
+}

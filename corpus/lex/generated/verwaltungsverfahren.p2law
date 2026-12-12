@@ -1,0 +1,89 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "verwaltungsverfahren", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Verwaltungsverfahren @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "§ 28 VwVfG" : "[Auszug] (1) Bevor ein Verwaltungsakt erlassen wird, der in Rechte eines Beteiligten eingreift, ist diesem Gelegenheit zu geben, sich zu den für die Entscheidung erheblichen Tatsachen zu äußern. …";
+    law "§ 41 VwVfG" : "[Auszug] (1) Ein Verwaltungsakt ist demjenigen Beteiligten bekannt zu geben, für den er bestimmt ist oder der von ihm betroffen wird. …";
+    law "§ 43 VwVfG" : "[Auszug] (1) Ein Verwaltungsakt wird gegenüber demjenigen, für den er bestimmt ist oder der von ihm betroffen wird, in dem Zeitpunkt wirksam, in dem er ihm bekannt gegeben wird. …";
+    law "§ 44 VwVfG" : "[Auszug] (1) Ein Verwaltungsakt ist nichtig, soweit er an einem besonders schwerwiegenden Fehler leidet und dies bei verständiger Würdigung aller in Betracht kommenden Umstände offensichtlich ist. …";
+    law "§ 48 VwVfG" : "[Auszug] (1) Ein rechtswidriger Verwaltungsakt kann, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise mit Wirkung für die Zukunft oder für die Vergangenheit zurückgenommen werden. …";
+    law "§ 49 VwVfG" : "[Auszug] (1) Ein rechtmäßiger nicht begünstigender Verwaltungsakt kann, auch nachdem er unanfechtbar geworden ist, ganz oder teilweise mit Wirkung für die Zukunft widerrufen werden, …";
+    law "§ 80 VwGO" : "[Auszug] (1) Widerspruch und Anfechtungsklage haben aufschiebende Wirkung. Das gilt auch bei rechtsgestaltenden und feststellenden Verwaltungsakten sowie bei Verwaltungsakten mit Doppelwirkung (§ …";
+    law "§ 123 VwGO" : "[Auszug] (1) Auf Antrag kann das Gericht, auch schon vor Klageerhebung, eine einstweilige Anordnung in bezug auf den Streitgegenstand treffen, wenn die Gefahr besteht, …";
+    law "§ 37 VwVfG" : "[Auszug] (1) Ein Verwaltungsakt muss inhaltlich hinreichend bestimmt sein. (2) Ein Verwaltungsakt kann schriftlich, elektronisch, mündlich oder in anderer Weise erlassen werden. …";
+
+    ::normanker() : Bool ↦ {
+        // Verwaltungsverfahren: Anhoerung, Bekanntgabe, Nichtigkeit, Aufhebung (VwVfG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["VWVFG_Sec_28", "VWVFG_Sec_41", "VWVFG_Sec_43", "VWVFG_Sec_44", "VWVFG_Sec_48", "VWVFG_Sec_49", "VWGO_Sec_80", "VWGO_Sec_123", "VWVFG_Sec_37"];
+        return true;
+    }
+
+    ::anhoerung() : Bool stage 0 ↦ {
+        // Der Betroffene ist vor der Entscheidung angehoert worden (VWVFG_Sec_28)
+        ⊢ ℧.evidence.anhoerung_erfolgt_oder_entbehrlich else ⊥(ANHOERUNG_UNTERLASSEN, "§ 28 VwVfG: Anhoerung vor belastendem VA; Entbehrlichkeit nur aus gesetzlichem Grund");
+        ℧.trace.anhoerung ⇾ true;
+        return true;
+    }
+
+    ::bekanntgabe() : Bool stage 1 ↦ {
+        // Der Verwaltungsakt ist wirksam bekannt gegeben (VWVFG_Sec_41)
+        ⊢ ℧.evidence.bekanntgabe_wirksam else ⊥(BEKANNTGABE_UNWIRKSAM, "§ 41 VwVfG: Wirksamkeit tritt mit Bekanntgabe ein");
+        ℧.trace.bekanntgabe ⇾ true;
+        return true;
+    }
+
+    ::bestimmtheit_und_form() : Bool stage 2 ↦ {
+        // Der Verwaltungsakt ist hinreichend bestimmt und in der richtigen Form (VWVFG_Sec_37)
+        ⊢ ℧.evidence.hinreichend_bestimmt else ⊥(BESTIMMTHEIT_FEHLT, "§ 37 VwVfG: hinreichende Bestimmtheit der Regelung");
+        ℧.trace.bestimmtheit_und_form ⇾ true;
+        return true;
+    }
+
+    ::nichtigkeit() : Bool stage 3 ↦ {
+        // Es liegt kein Nichtigkeitsgrund vor (VWVFG_Sec_44)
+        ⊢ ℧.evidence.kein_nichtigkeitsgrund else ⊥(VERWALTUNGSAKT_NICHTIG, "§ 44 VwVfG: Nichtigkeit bei besonders schweren Fehlern");
+        ℧.trace.nichtigkeit ⇾ true;
+        return true;
+    }
+
+    ::ruecknahme_ermessen() : Bool stage 4 ↦ {
+        // Bei Ruecknahme ist Vertrauensschutz und Ermessen geprueft (VWVFG_Sec_48)
+        ⊢ ℧.evidence.ruecknahme_ermessen_geprueft else ⊥(RUECKNAHME_ERMESSENSAUSFALL, "§ 48 VwVfG: Ruecknahme im Ermessen, Vertrauensschutz zu pruefen");
+        ℧.trace.ruecknahme_ermessen ⇾ true;
+        return true;
+    }
+
+    ::aufhebung_gegenleistung() : Bool stage 5 ↦ {
+        // Bei Widerruf ist die Gegenleistung abgewaegt (VWVFG_Sec_49)
+        ⊢ ℧.evidence.gegenleistung_abgewogen else ⊥(WIDERRUF_OHNE_ABWAEGUNG, "§ 49 VwVfG: Widerruf nur bei gesetzlich benannten Gruenden");
+        ℧.trace.aufhebung_gegenleistung ⇾ true;
+        return true;
+    }
+
+    ::aufschiebende_wirkung() : Bool stage 6 ↦ {
+        // Der Rechtsbehelf hat aufschiebende Wirkung oder ist sofort vollziehbar (VWGO_Sec_80)
+        ⊢ ℧.evidence.aufschiebende_wirkung_beachtet else ⊥(SOFORTVOLLZUG_UNGERECHTFERTIGT, "§ 80 VwGO: Widerspruch und Anfechtungsklage haben aufschiebende Wirkung");
+        ℧.trace.aufschiebende_wirkung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        anhoerung,
+        bekanntgabe,
+        bestimmtheit_und_form,
+        nichtigkeit,
+        ruecknahme_ermessen,
+        aufhebung_gegenleistung,
+        aufschiebende_wirkung
+    }
+}

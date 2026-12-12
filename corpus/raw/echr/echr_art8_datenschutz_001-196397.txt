@@ -1,0 +1,962 @@
+NLMR 5/2018-EGMR
+1
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Übersetzung wurde bereits in Newsletter Menschenrech-
+te 2018/5 veröffentlicht] Die erneute Veröffentlichung wurde allein für die Aufnahme in die HUDOC-Datenbank des
+EGMR gestattet. Diese Übersetzung bindet den EGMR nicht.
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Translation already published in Newsletter Menschen-
+rechte 2018/5] Permission to republish this translation has been granted for the sole purpose of its inclusion in the
+Court's database HUDOC. This translation does not bind the Court.
+© Jan Sramek Verlag (http://www.jan-sramek-verlag.at). [Traduction déjà publiée dans Newsletter Menschenrechte
+2018/5] L’autorisation de republier cette traduction a été accordée dans le seul but de son inclusion dans la base de
+données HUDOC de la Cour. La présente traduction ne lie pas la Cour.
+Sachverhalt
+Die drei vorliegenden Beschwerden wurden nach den
+Wesentlicher Bestandteil des nationalen Rechts über
+Enthüllungen von Edward Snowden betreffend die elekt- Massenüberwachungen ist das Gesetz über Ermittlungs-
+ronischen Überwachungsprogramme der Geheimdienste befugnisse (Regulation of Investigatory Powers Act 2000,
+der USA und des Vereinigten Königreichs erhoben. Die 16 im Folgenden: »RIPA«). Dessen § 8 Abs. 4 erlaubt es dem
+Bf. halten es für wahrscheinlich, dass ihre elektronische Secretary of State, Ermächtigungen für die »Überwachung
+Kommunikation aufgrund ihrer Aktivitäten (sie sind alle ausländischer Kommunikation« zu erteilen. Maßnah-
+Journalisten oder Personen bzw. Organisationen, die sich men nach dem RIPA konnten von Betroffenen vor dem
+für Bürgerrechte einsetzen) entweder (1) von den Geheim- unabhängigen Spezialgericht zur Kontrolle von Ermitt-
+diensten des Vereinigten Königreichs überwacht wurde, lungsbefugnissen (Investigatory Powers Tribunal, im Fol-
+(2) von ausländischen Regierungen überwacht und dann genden: »IPT«) gerügt werden. Das RIPA sieht auch einen
+von diesen Geheimdiensten erlangt wurde und/oder (3) sogenannten Beauftragten für die Kommunikations-
+durch die Behörden des Vereinigten Königreichs von überwachung (Interception of Communications Commis-
+Kommunikationsdienstleistern (»KDL«) erlangt wurde.
+sioner, im Folgenden: »ICC«) vor, der eine unabhängige
+Edward Snowden hatte enthüllt, dass das Govern- Kontrolle der Wahrnehmung der Befugnisse und Pﬂich-
+ment Communications Headquarter (»GCHQ«, einer der ten unter diesem Gesetz zu gewährleisten hat. Der Inves-
+Geheimdienste des Vereinigten Königreichs) eine Ope- tigatory Powers Act (»IPA«) 2016 ersetzte Teile des RIPA.
+ration betrieb, mit der es Kommunikationsleitungen
+Der Secretary of State hat zudem von der im RIPA vor-
+anzapfte und große Mengen von Daten speicherte. Eben- gesehenen Ermächtigung Gebrauch gemacht, die Befug-
+so kam heraus, dass das GCHQ geheimdienstliche Infor- nisse unter diesem Gesetz in einem Code of Practice
+mationen über das PRISM- und das Upstream-Programm (Interception of Communication Code of Practice, im Fol-
+der amerikanischen NSA bezog. Über PRISM wurde genden: »IC Code«) näher auszuführen.
+geheimdienstliches Material von Internetserviceprovi-
+Die Bf. des ersten und zweiten Falles gingen inner-
+dern, über Upstream wurden Inhalte und Kommunikati- staatlich nicht gerichtlich gegen die Verletzungen von
+onsdaten von Glasfaserkabeln und Infrastrukturen der Art. 8 EMRK vor, die durch die Überwachungsmaßnah-
+amerikanischen KDL gesammelt. Durch letztgenanntes men angeblich bewirkt worden waren. Die zehn Bf. des
+Programm bestand ein weitreichender Zugang auch auf dritten Falles erhoben diesbezüglich hingegen jeweils
+Daten von nichtamerikanischen Staatsbürgern.
+Beschwerden an das IPT, blieben damit aber weitgehend
+erfolglos.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+2
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+Rechtsausführungen
+ist (mehrheitlich im Hinblick auf die Bf. des ersten und
+zweiten Falles; einstimmig im Hinblick auf die Bf. des
+Die Bf. rügten eine Verletzung von Art. 8 EMRK (hier: Recht dritten Falles).
+auf Achtung des Privatlebens) durch drei verschiedene
+(307) In seiner Rechtsprechung zur Überwachung von
+Regime, nämlich das Regime zur Massenüberwachung Kommunikation im Strafverfahren entwickelte der GH
+von Kommunikation nach § 8 Abs. 4 RIPA, das Regime die folgenden Mindestanforderungen, die gesetzlich
+zum Austausch geheimdienstlicher Informationen mit festgelegt werden sollten, um einen Machtmissbrauch
+ausländischen Regierungen und das Regime zur Erlan- zu vermeiden: die Natur der Straftaten, die eine Überwa-
+gung von Kommunikationsdaten unter Kapitel II RIPA. chungsanordnung bewirken können; eine Deﬁnition der
+Ein Teil der Bf. rügte zudem eine Verletzung von Art. 10 Personenkategorien, deren Kommunikation überwacht
+EMRK (hier: Pressefreiheit), weil die Überwachungsregime werden kann; eine Begrenzung der Dauer der Überwa-
+keinen ausreichenden Schutz journalistischer Quellen chung; das bei der Prüfung, Verwendung und Speiche-
+oder vertraulichen journalistischen Materials vorsehen rung der erlangten Daten einzuhaltende Verfahren; die
+würden. Unter Art. 6 EMRK (Recht auf ein faires Verfahren) zu treffenden Vorkehrungen, wenn die Daten an andere
+rügten die Bf. des dritten Falles überdies, dass die im IPT- mitgeteilt werden; und die Umstände, unter denen abge-
+Verfahren vorgesehenen Beschränkungen unverhältnis- fangene Daten gelöscht oder zerstört werden können
+mäßig gewesen seien und den Wesensgehalt des Rechts oder müssen. In Roman Zakharov/RUS bestätigte der GH,
+auf ein faires Verfahren beeinträchtigt hätten.
+dass diese sechs Mindestanforderungen auch in Fällen
+gelten, wo die Überwachung aus Gründen der nationalen
+Sicherheit erfolgt. Bei der Entscheidung, ob die strittige
+Gesetzgebung gegen Art. 8 EMRK verstieß, berücksich-
+tigte er allerdings auch die Vorkehrungen für die Kont-
+I. Nichterschöpfung des innerstaatlichen
+Instanzenzugs
+(238) Die Regierung brachte vor, dass die Bf. des ersten rolle der Durchführung von Maßnahmen zur geheimen
+und zweiten Falles den innerstaatlichen Instanzenzug Überwachung, die Mechanismen zur Mitteilung und die
+nicht erschöpft hätten, da sie es verabsäumt hätten, ihre vom nationalen Recht vorgesehenen Rechtsbehelfe.
+Rügen an das IPT heranzutragen. [...]
+(314) Der GH hat ausdrücklich anerkannt, dass die
+(268) [...] Der GH erkennt an, dass das IPT sich seit nationalen Behörden bei der Wahl, wie sie das legiti-
+der Entscheidung im Fall Kennedy/GB im Jahr 2010 als me Ziel des Schutzes der nationalen Sicherheit am bes-
+ein wirksamer Rechtsweg erwiesen hat, den Bf., die sich ten erreichen, einen weiten Ermessensspielraum genie-
+über Handlungen der Geheimdienste und/oder den all- ßen. Zudem hat er in Weber und Saravia/D und in Liberty
+gemeinen Betrieb von Überwachungsregimen beschwe- u.a./GB akzeptiert, dass Regime zur Massenüberwa-
+ren, zunächst erschöpfen sollten, um den Anforderun- chung nicht per se aus diesem Spielraum herausfallen.
+gen des Art. 35 Abs. 1 EMRK zu genügen. Er akzeptiert Obwohl beide Fälle mittlerweile mehr als zehn Jahre alt
+dennoch, dass den Bf. des ersten und zweiten Falles sind, beﬁndet der GH angesichts seiner Begründung in
+zur Zeit, als sie ihre Beschwerden erhoben, nicht vor- diesen Urteilen und der gegenwärtigen Bedrohungen,
+geworfen werden konnte, sich auf Kennedy/GB gestützt denen sich viele Vertragsstaaten gegenübersehen (ein-
+und behauptet zu haben, das IPT wäre kein wirksamer schließlich der Geißel des globalen Terrorismus und
+Rechtsbehelf für eine Rüge betreffend die allgemei- anderer schwerwiegender Verbrechen wie Drogenhan-
+ne Konventionskonformität eines Überwachungsre- del, Menschenhandel, die sexuelle Ausbeutung von Kin-
+gimes. Er beﬁndet daher, dass es spezielle Umstände dern und Cybercrime), technologischer Fortschritte, die
+gab, welche die Bf. von dem Erfordernis befreiten, ihre es den Terroristen und Verbrechern leichter machen,
+Rügen zuerst an das IPT heranzutragen, und dass ihre der Entdeckung im Internet zu entkommen, und der
+Beschwerden folglich nicht gemäß Art. 35 Abs. 1 EMRK Unvorhersehbarkeit der Wege, über die elektronische
+für unzulässig erklärt werden können [, sondern für Kommunikation übermittelt wird, dass die Entschei-
+zulässig zu erklären sind] (mehrheitlich; gemeinsames dung, ein Regime zur Massenüberwachung in Betrieb zu
+abweichendes Sondervotum der Richterin Pardalos und des nehmen, um bislang unbekannte Bedrohungen für die
+Richters Eicke).
+nationale Sicherheit zu identiﬁzieren, weiterhin in den
+staatlichen Ermessensspielraum fällt.
+(315) Dennoch ist es [...] aus der Rechtsprechung des
+GH [...] offenkundig, dass sowohl massenweise als auch
+gezielte Überwachungsregime potentiell missbraucht
+werden können, vor allem, wenn die wahre Weite des
+II. Zur behaupteten Verletzung von Art. 8 EMRK
+1. Das Regime nach § 8 Abs. 4 RIPA
+(272) Der GH hält fest, dass diese Rüge nicht offensicht- Ermessens der Behörden zur Überwachung aus der ein-
+lich unbegründet [...] und auch aus keinem anderen schlägigen Gesetzgebung nicht erkennbar ist. Während
+Grund unzulässig und deshalb für zulässig zu erklären die Staaten daher ein weites Ermessen dahingehend
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+3
+genießen, welche Art von Überwachungsregime notwen-
+dig ist, um die nationale Sicherheit zu schützen, muss
+das ihnen beim Betrieb eines Überwachungsregimes
+gewährte Ermessen notwendigerweise enger sein. [...]
+(320) [...] Demgemäß wird der GH die Rechtfertigung
+eines Eingriffs im vorliegenden Fall mit Bezugnahme auf
+Selektoren zutreffen, behalten wird und die restli-
+che ausgeschieden;
+4. die Prüfung eines Teils oder des gesamten behalte-
+nen Materials durch einen Analysten.
+(330) [...] Der GH wird zuerst prüfen, ob die Grün-
+die sechs Mindestanforderungen prüfen, die er falls not- de, aus denen eine Ermächtigung erteilt werden kann,
+wendig adaptiert, damit sie den Betrieb eines Regimes ausreichend klar sind; zweitens, ob das innerstaatliche
+zur Massenüberwachung widerspiegeln. Er wird auch Recht den Bürgern einen angemessenen Hinweis auf die
+die zusätzlichen relevanten Faktoren aus Roman Zakha- Umstände gibt, unter denen ihre Kommunikation über-
+rov/RUS berücksichtigen, die er nicht als »Mindestanfor- wacht werden kann; und drittens, ob das innerstaatliche
+derungen« klassiﬁzierte [...] (siehe oben Rn.307).
+Recht den Bürgern einen angemessenen Hinweis auf die
+Umstände gibt, unter denen ihre Kommunikation zur
+Prüfung ausgewählt werden kann.
+a. Vorliegen eines Eingriffs
+(331) Gemäß dem RIPA und dem IC Code kann der Sec-
+(321) Die Regierung bestreitet nicht, dass es einen Ein- retary of State eine Ermächtigung nur erteilen, wenn er
+griff in die Rechte der Bf. nach Art. 8 EMRK gab.
+davon überzeugt ist, dass sie im Interesse der nationalen
+Sicherheit, zur Verhinderung oder Aufdeckung schwer-
+wiegender Verbrechen oder zum Schutz des wirtschaft-
+lichen Wohles des Vereinigten Königreichs – sofern
+b. Rechtfertigung des Eingriffs
+(323) Die Parteien bestreiten nicht, dass das § 8 diese ebenfalls im Interesse der nationalen Sicherheit
+Abs. 4-Regime eine Grundlage im nationalen Recht liegt – notwendig ist und dass das durch die Ermächti-
+hatte oder dass es die legitimen Ziele des Schutzes der gung genehmigte Verhalten verhältnismäßig zum ange-
+nationalen Sicherheit, der Verhütung von Verbrechen strebten Zweck ist. Laut dem innerstaatlichen Recht ist
+und des Schutzes des wirtschaftlichen Wohles des Lan- bei der Beurteilung der Notwendigkeit und Verhältnis-
+des verfolgte. Die Bf. bestreiten hingegen die Qualität mäßigkeit zu berücksichtigen, ob die unter der Ermäch-
+des innerstaatlichen Rechts und insbesondere seine [...] tigung begehrten Informationen angemessen durch
+Vorhersehbarkeit.
+andere Mittel erlangt werden könnten (§ 5 Abs. 3 RIPA
+und Kapitel 6 des IC Codes). [...]
+i. Der Anwendungsbereich von geheimen
+Überwachungsmaßnahmen
+(333) In Kennedy/GB hatte der GH zu prüfen, ob die
+Gründe in § 5 Abs. 3 (die sowohl auf Ermächtigungen
+(328) [...] In Roman Zakharov/RUS hat der GH klar nach § 8 Abs. 12 als auch nach Abs. 4 Anwendung ﬁnden)
+gemacht, dass »das nationale Recht« laut [den beiden ausreichend Details über die Natur der Straftaten boten,
+ersten der oben genannten Mindestanforderungen] die eine Überwachungsanordnung zur Folge haben kön-
+»den Anwendungsbereich von Überwachungsmaßnah- nen. Er befand, dass der Begriff der »nationalen Sicher-
+men festlegen muss, indem es Bürgern einen ange- heit« in der nationalen und internationalen Gesetzge-
+messenen Hinweis auf die Umstände gibt, unter denen bung häuﬁg verwendet wurde und eines der legitimen
+Behörden befugt sind, auf solche Maßnahmen zurück- Ziele nach Art. 8 Abs. 2 EMRK darstellte. Er hielt auch
+zugreifen«.
+(329) [...] Im vorliegenden Fall [...] ist klar, dass sich das denziell im Charakter variieren und unvorhersehbar
+§ 8 Abs. 4-Regime in vier verschiedene Stufen gliedert: oder im Vorhinein schwer zu deﬁnieren sein können.
+fest, dass Bedrohungen der nationalen Sicherheit ten-
+1. Die Überwachung eines geringen Prozentsatzes Schließlich hatte der ICC bereits klargestellt, dass die
+der Internetübertragungsleitungen, wobei diejeni- »nationale Sicherheit« in der Praxis die Überwachung
+gen ausgewählt werden, die am wahrscheinlichsten von Aktivitäten erlaubte, die die Sicherheit oder das
+ausländische1 Kommunikationen von Interesse für Wohl des Staates bedrohten, sowie von Aktivitäten, die
+den Geheimdienst transportieren;
+beabsichtigten, die parlamentarische Demokratie [...]
+2. das Filtern und automatische Ausscheiden (in bei- zu untergraben oder zu stürzen. Der GH erachtete den
+nahe Echtzeit) eines bedeutenden Prozentsatzes Begriff daher für ausreichend klar.
+der abgefangenen Kommunikation [...];
+(334) Zudem beobachtet der GH, dass der Begriff
+3. die computergestützte Anwendung von einfachen »schwerwiegende Verbrechen« in § 81 RIPA eindeutig
+und komplexen Suchkriterien auf die übrige Kom- deﬁniert ist und dass der IC Code klargestellt hat, dass
+munikation, wobei jene, auf die die relevanten
+2
+§ 8 Abs. 1 RIPA ermächtigt zur Ausstellung gezielter (das heißt
+auf bestimmte Personen oder Örtlichkeiten zugeschnittener)
+Überwachungsanordnungen.
+1
+Als ausländische Kommunikation gilt außerhalb der Briti-
+schen Inseln abgesendete oder empfangene Kommunikation.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+4
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+der Zweck der Garantie des wirtschaftlichen Wohles des Anwendung von einfachen Selektoren (wie Emailadres-
+Vereinigten Königreichs auf die Interessen beschränkt se oder Telefonnummer) und anfänglichen Suchkrite-
+ist, die auch für die nationale Sicherheit relevant sind.
+rien [...] und in der Folge durch die Verwendung einer
+(335) Der GH beﬁndet daher, dass § 5 Abs. 3 [RIPA] komplexen Suche [...].
+ausreichend klar ist und den Bürgern angemessene
+(340) [...] Im Liberty-Verfahren stellte das IPT fest, dass
+Hinweise auf die Umstände bzw. Voraussetzungen gibt, die Aufnahme der Selektoren in die Ermächtigung oder
+unter denen eine Ermächtigung nach § 8 Abs. 4 [RIPA] das Begleitzertiﬁkat »die Durchführung der Ermächti-
+erteilt werden kann.
+gung unnötig untergraben und einschränken und jeden-
+(336) Was den Kreis der Personen betrifft, deren Kom- falls völlig unrealistisch sein würde«. Der GH sieht kei-
+munikation überwacht werden kann, ist klar, dass die- nen Grund, diese Schlussfolgerung in Frage zu stellen.
+ser weit ist. § 8 Abs. 4 erlaubt es dem Secretary of State Trotzdem sollten die zur Filterung abgefangener Kom-
+nur, eine Ermächtigung für die Überwachung auslän- munikation verwendeten Suchkriterien und Selektoren
+discher Kommunikation zu erteilen. Das schließt Kom- unabhängiger Kontrolle unterworfen sein – eine Garan-
+munikation grundsätzlich aus, bei der sich beide Partei- tie, die im § 8 Abs. 4-Regime zu fehlen scheint. [...]
+en auf den Britischen Inseln beﬁnden. [...] Doch auch
+(341) Als Folge der Anwendung von Selektoren und
+wenn klar ist, dass eine Kommunikation »inländisch« automatischen Durchsuchungen wird ein Index erstellt.
+ist [...], kann sie in der Praxis teilweise oder vollständig Nicht in den Index aufgenommenes Material wird aus-
+durch eines oder mehrere andere Länder geleitet wer- geschieden. Nur das in den Index aufgenommene Mate-
+den und liefe daher Gefahr, unter dem § 8 Abs. 4-Regime rial darf von einem Analysten geprüft werden und nur,
+abgefangen zu werden. Das wird von § 5 Abs. 6 RIPA aus- wenn es die zwei Kriterien in § 16 RIPA erfüllt, nämlich
+drücklich gestattet [...].
+die Bescheinigung der Notwendigkeit durch den Sec-
+(337) Abgesehen davon ist klar, dass die anvisierten retary of State [...] und die vorläuﬁge Anwesenheit [des
+Übertragungsleitungen nicht zufällig ausgewählt werden. betroffenen Individuums] auf den Britischen Inseln [...].
+Sie werden ausgewählt, weil angenommen wird, dass sie
+(342) Was die Bescheinigung [...] angeht, beobach-
+am wahrscheinlichsten ausländische Kommunikation tete der Geheimdienst- und Sicherheitsausschuss des
+von geheimdienstlichem Interesse beinhalten [...]. Wäh- Parlaments (»GSA«), dass die Kategorien in diesen sehr
+rend unter dem § 8 Abs. 4-Regime potentiell die Kommu- allgemein angegeben wurden [...] [und nicht mit Bezug-
+nikation eines jeden überwacht werden konnte, ist daher nahme auf spezielle Operationen wie etwa konkre-
+klar, dass die Geheimdienste weder die Kommunikation te Terroranschläge]. Der GH stimmt zu, dass es für die
+aller überwachen noch ein uneingeschränktes Interesse tatsächliche Wirksamkeit dieser Garantie höchst wün-
+genießen, jede Kommunikation zu überwachen, die sie schenswert wäre, wenn die Bescheinigung speziﬁscher
+überwachen möchten. In der Praxis muss einer der Grün- formuliert würde als dies aktuell der Fall zu sein scheint.
+de in § 5 Abs. 3 RIPA vorliegen, die Massenüberwachung
+(343) Auf der anderen Seite stellt der Ausschluss
+muss verhältnismäßig zum angestrebten Ziel sein und es der Kommunikation von Individuen, die sich aktuell
+kann – zumindest auf der Makroebene der Auswahl der bekanntermaßen auf den Britischen Inseln beﬁnden,
+Übertragungsleitungen für die Überwachung – nur aus- nach Ansicht des GH eine wichtige Garantie dar, da Per-
+ländische Kommunikation ins Visier genommen werden. sonen, die für die Geheimdienste von Interesse sind und
+(338) [...] Der GH hat bereits festgehalten, dass ein von denen bekannt ist, dass sie sich auf den Britischen
+Regime zur Massenüberwachung den Behörden seiner Inseln aufhalten, einer gezielten Ermächtigung nach § 8
+Natur nach ein weites Ermessen zur Überwachung von Abs. 1 RIPA unterworfen werden konnten. Den Geheim-
+Kommunikation einräumen wird und er beﬁndet, dass diensten sollte es nicht gestattet sein, mit einer Massen-
+dieser Umstand für sich alleine nicht in einem Wider- ermächtigung zu erhalten, was sie über eine gezielte
+spruch zu Art. 8 EMRK steht. Das Ermessen zur Überwa- Ermächtigung erhalten konnten.
+chung darf zwar nicht unbeschränkt sein, da die Über-
+(344) Gemäß § 7.18 des IC Codes mussten periodische
+wachung und Filterung von Kommunikation – auch Prüfungen erfolgen um sicherzustellen, dass die Anfor-
+wenn die Ausscheidung in der Folge beinahe in Echtzeit derungen von § 16 RIPA erfüllt sind. Alle Verstöße gegen
+erfolgt – für einen Eingriff in die Rechte einer Person Garantien mussten dem ICC mitgeteilt werden. In sei-
+nach Art. 8 EMRK ausreicht. Allerdings werden für die nem Jahresbericht 2016 [...] hielt dieser fest, dass das Ver-
+dritte und vierte der oben in Rn. 329 identiﬁzierten Stu- fahren, mit dem Analysten Material für die Prüfung aus-
+fen stärkere Garantien verlangt, nachdem ein Eingriff in wählten, das keine vorherige Genehmigung durch einen
+solchen Fällen bedeutend größer sein wird.
+(339) Was die Auswahl von Kommunikation zur Über- auf das fachliche Urteil der Analysten [...] gestützt war.
+prüfung nach dem Abfangen und Filtern angeht, wird (345) Alles in allem wäre es für die Auswahl von Mate-
+ranghöheren operativen Leiter erforderte, hauptsächlich
+jene, die nicht [...] ausgeschieden wurde, weiter durch- rial durch Analysten zu bevorzugen, diese zumindest
+sucht. Zunächst geschieht dies durch die automatische der vorherigen Genehmigung durch einen ranghöhe-
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+5
+ren operativen Leiter zu unterwerfen. Da Analysten stellen. Sie können rasch analysiert werden, um Mus-
+allerdings sorgfältig ausgebildet und geprüft sind, Auf- ter herauszuﬁnden, die besonderes Online-Verhalten
+zeichnungen geführt werden und diese Aufzeichnun- im Zusammenhang mit Aktivitäten wie Terrorattacken
+gen unabhängiger Kontrolle und Prüfung unterworfen widerspiegeln, und die Netzwerke und Verbindungen
+sind, stellt das Fehlen einer vorherigen Genehmigung von in solche Attacken verwickelten Personen erhellen
+nicht bereits für sich ein Versäumnis dar, angemessene [...]. Zudem sind sie anders als viele Inhaltsdaten nicht
+Garantien gegen Missbrauch zu gewähren.
+allgemein verschlüsselt.
+(346) Dennoch muss der GH die Handhabung des § 8
+(354) Außerdem akzeptiert der GH, dass die Wirksam-
+Abs. 4-Regimes als Ganzes berücksichtigen und insbe- keit der Garantie des § 16 Abs. 2 [RIPA] davon abhängt,
+sondere den Umstand, dass die Liste, aus der die Ana- dass Geheimdienste ein Mittel besitzen um festzustel-
+lysten Material auswählen, selbst durch die Anwendung len, ob eine Person sich auf den Britischen Inseln beﬁn-
+von Selektoren und Auswahlkriterien erstellt wird, die det, und der Zugang zu dazugehörigen Kommunikati-
+zuvor keiner unabhängigen Kontrolle unterworfen wur- onsdaten ihnen ein solches Mittel bietet.
+den. In der Praxis ist die einzige unabhängige Kontrol-
+(355) Trotzdem ist es in gewisser Weise besorgniser-
+le des Verfahrens zur Filterung und Auswahl abgefan- regend, dass die Geheimdienste »dazugehörige Kom-
+gener Daten zur Prüfung die post factum-Überprüfung munikationsdaten« offenkundig ohne Beschränkun-
+durch den ICC und das IPT, falls eine Beschwerde an die- gen durchsuchen und prüfen können. Während solche
+ses erhoben wird. [...]
+Daten nicht mit der viel breiteren Kategorie der »Kom-
+(347) Obwohl es keine Beweise dafür gibt, dass die munikationsdaten« verwechselt werden dürfen, bilden
+Geheimdienste ihre Befugnisse missbrauchen – ganz im sie dennoch eine bedeutende Datenmenge. Die Regie-
+Gegenteil hielt der ICC fest, dass das Auswahlverfahren rung versicherte [...], dass unter § 8 Abs. 4 [RIPA] erlang-
+von den Analysten sorgfältig und gewissenhaft durch- te »dazugehörige Kommunikationsdaten« immer Ver-
+geführt wurde –, ist der GH nicht überzeugt davon, dass kehrsdaten sein werden. Gemäß den §§ 2.24-2.27 des
+die Garantien für die Auswahl der Übertragungsleitun- Code of Practice über den Erwerb und die Offenlegung
+gen zur Überwachung und für die Auswahl von abgefan- von Kommunikationsdaten (Acquisition and Disclosure
+genem Material zur Prüfung ausreichend stark sind, um of Communications Data Code of Practice, im Folgenden:
+angemessen vor Missbrauch zu schützen. Zu den größ- »ACD Code«) schließen Verkehrsdaten allerdings sol-
+ten Bedenken veranlasst jedoch das Fehlen einer star- che Informationen ein, die den Ort des [für eine Kom-
+ken Kontrolle der zur Filterung der abgefangenen Kom- munikation verwendeten] Geräts identiﬁzieren [...] (wie
+munikation verwendeten Selektoren und Suchkriterien. den Ort eines Mobiltelefons); die den Absender oder
+Empfänger [...] einer Kommunikation aus Daten, die
+ii. Die Ausnahme dazugehöriger Kommuni-
+kationsdaten von den Garantien für die
+Durchsuchung und Prüfung des Inhalts
+in der Kommunikation enthalten oder ihr beigefügt
+sind, identiﬁzieren; Routing-Informationen, die Gerä-
+te identiﬁzieren, über die eine Kommunikation über-
+(348) Das Regime des Art. 8 Abs. 4 erlaubt die Massen- tragen wird oder wurde (z.B. zugewiesene dynamische
+überwachung sowohl von Inhalten als auch von dazuge- IP-Adressen, Datenübertragungsprotokolle und Email-
+hörigen Kommunikationsdaten (das »Wer, Wann und Header [...]); Webbrowsing-Informationen, soweit nur
+Wo« einer Kommunikation). § 16 ﬁndet hingegen nur ein Host-Rechner, Server, Domainname oder eine IP-
+auf »abgefangenes Material« Anwendung, das [...] als Adresse offengelegt werden (anders gesagt sind Web-
+Inhalt der abgefangenen Kommunikation deﬁniert ist. site-Adressen und [...] »URLs« bis zum ersten Slash
+Die abgefangenen dazugehörigen Kommunikations- Kommunikationsdaten, nach dem ersten Slash aber
+daten [...] können daher ohne Beschränkungen durch- Inhalte); [...] und die Online-Verfolgung von Kommuni-
+sucht und für eine Prüfung ausgewählt werden.
+kation [...].
+(352) [...] [Der GH] wird sich darauf konzentrieren, ob
+(356) Zudem ist der GH nicht überzeugt davon, dass
+die von der Regierung gelieferte Erklärung, um dazuge- der Erwerb von dazugehörigen Kommunikationsda-
+hörige Kommunikationsdaten von den Garantien [des ten notwendigerweise weniger eingriffsintensiv ist als
+§ 16] auszunehmen (nämlich um die Wirksamkeit die- der Erwerb von Inhalten. So kann der Inhalt einer elek-
+ser Garantie im Hinblick auf Inhalte sicherzustellen)3, tronischen Kommunikation etwa verschlüsselt sein
+zum verfolgten legitimen Ziel verhältnismäßig ist.
+und selbst wenn er entschlüsselt werden sollte, nichts
+(353) Es unterliegt keinem Zweifel, dass Kommunika- Bemerkenswertes über den Sender oder Empfänger
+tionsdaten eine wertvolle Quelle für Geheimdienste dar- enthüllen. Die dazugehörigen Kommunikationsdaten
+andererseits können die Identität und die geograﬁsche
+Lage des Senders und Empfängers [...] offenlegen. In
+größeren Mengen wird das Ausmaß des Eingriffs ver-
+stärkt, da die auftauchenden Muster durch die Abbil-
+3
+Die Regierung brachte vor, dass der Zugang zu Kommunikati-
+onsdaten nötig sei um zu bestimmen, ob sich eine Person auf
+den Britischen Inseln beﬁndet oder nicht.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+6
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+dung sozialer Netzwerke, Standortortungen, die Nach- ne Garantien gegen Missbrauch zu gewähren. Insbeson-
+verfolgung von Internetbrowsing, die Abbildung von dere hielt er fest, dass die Pﬂicht des Secretary of State,
+Kommunikationsmustern und Einblicke dahingehend, Ermächtigungen aufzuheben, die nicht länger notwen-
+mit wem eine Person interagierte, ein intimes Bild einer dig waren, praktisch bedeutete, dass die Geheimdienste
+Person zeichnen können.
+ihre Ermächtigungen einer fortdauernden Überprüfung
+(357) Während der GH nicht daran zweifelt, dass dazu- unterziehen mussten. Im Lichte der vorangehenden
+gehörige Kommunikationsdaten für die Geheimdiens- Erwägungen sieht der GH keine Gründe, aus denen er
+te ein wesentliches Werkzeug im Kampf gegen den Ter- im vorliegenden Fall zu einem anderen Schluss kom-
+rorismus und schwere Verbrechen sind, beﬁndet er men könnte. [...]
+daher nicht, dass die Behörden einen fairen Ausgleich
+zwischen den widerstreitenden öffentlichen und priva-
+iv. Zum einzuhaltenden Verfahren
+ten Interessen geschaffen haben, indem sie diese Daten (361) [...] Analysten können nur Material untersuchen,
+vollständig von den Garantien ausnahmen, die auf die das auf dem automatisch generierten Index erscheint.
+Durchsuchung und Prüfung von Inhalten angewendet Bevor sie Material auf dem Index lesen, ansehen oder
+werden. Der GH empﬁehlt zwar nicht, dass dazugehörige anhören können, müssen sie aufzeichnen, warum der
+Kommunikationsdaten nur dafür zugänglich sein sollen, Zugang zu dem Material für einen der in § 5 Abs. 3 RIPA
+um festzustellen, ob ein Individuum sich auf den Briti- vorgesehenen Zwecke notwendig und [...] verhältnismä-
+schen Inseln beﬁndet, da dies bedeuten würde, auf dazu- ßig ist [...]. Gemäß § 16 Abs. 2 können sie kein Materi-
+gehörige Kommunikationsdaten strengere Standards al zur Prüfung auswählen, indem sie Kriterien verwen-
+anzuwenden als auf Inhalte, doch müssen ausreichende den, die sich auf die Kommunikation von Individuen
+Garantien eingerichtet sein um sicherzustellen, dass die beziehen, von denen bekannt ist, dass sie sich aktuell
+Ausnahme von dazugehörigen Kommunikationsdaten auf den Britischen Inseln aufhalten. § 7.16 des IC Codes
+von den Erfordernissen des § 16 RIPA auf das notwendige verlangt vom Analysten auch, Umstände anzugeben,
+Ausmaß beschränkt wird um festzustellen, ob ein Indi- die wahrscheinlich eine gewisse begleitende Verletzung
+viduum vorübergehend auf den Britischen Inseln weilt.
+der Privatsphäre bewirken, zusammen mit den Maß-
+nahmen, die gesetzt wurden, um das Ausmaß des Ein-
+griffs zu reduzieren. Der folgende Zugriff des Analys-
+ten ist auf eine festgelegte Zeitspanne begrenzt. Diese
+iii. Dauer der geheimen Überwachungs-
+maßnahme
+(358) Gemäß § 9 RIPA verlor eine Ermächtigung nach Periode kann zwar verlängert werden, doch müssen die
+§ 8 Abs. 4 ihre Wirkung am Ende des »betreffenden Zeit- Aufzeichnungen auf den neuesten Stand gebracht und
+raums«, wenn sie nicht erneuert wurde. Für Ermächti- Gründe für die Verlängerung angeführt werden.
+gungen, die vom Secretary of State aus Gründen der natio-
+(362) § 7.15 verlangt ferner, dass Analysten, die abge-
+nalen oder wirtschaftlichen Sicherheit gewährt wurden, fangenes Material untersuchen, dazu speziell autorisiert
+beträgt der »betreffende Zeitraum« sechs Monate, und sein müssen, regelmäßiges verpﬂichtendes Training im
+bei solchen, die vom Secretary of State aus Gründen der Hinblick auf die Bestimmungen des RIPA und spezi-
+Verhütung schwerwiegender Verbrechen gewährt wur- ell die Umsetzung von § 16 sowie die Erfordernisse der
+den, drei Monate. Diese Ermächtigungen können jeweils Notwendigkeit und Verhältnismäßigkeit erhalten und
+für Zeitspannen von sechs bzw. drei Monaten verlängert kontrolliert werden müssen. Zudem werden regelmä-
+werden. Ermächtigungen können zu jedem Zeitpunkt ßige Prüfungen durchgeführt, die Kontrollen einschlie-
+vor ihrem Ablaufdatum durch Antrag an den Secretary of ßen müssen um sicherzustellen, dass die Aufzeichnun-
+State erneuert werden. Der Antrag muss dieselben Infor- gen im Zusammenhang mit dem Zugang zu Material
+mationen wie der ursprüngliche Antrag und auch eine korrekt erstellt wurden und dass das verlangte Material
+Einschätzung des Nutzens der bisherigen Überwachung unter die Angelegenheiten fällt, die der Secretary of State
+enthalten und erklären, warum deren Fortsetzung not- bescheinigt hat [...].
+wendig [...] und verhältnismäßig ist. § 6.7 des IC-Codes
+verlangt die regelmäßige Überprüfung entsprechender rial anbelangt, verlangt § 7.7 des IC Codes, dass es vor
+Kommunikationsverbindungen. [...] seiner Vernichtung sicher gelagert werden muss und
+(363) Was die Speicherung von abgefangenem Mate-
+(359) Zudem muss der Secretary of State eine Ermäch- keiner Person zugänglich sein darf, die nicht die erfor-
+tigung widerrufen, wenn er überzeugt davon ist, dass sie derliche Sicherheitsfreigabe hat.
+[...] nicht länger notwendig ist [...].
+(364) Angesichts des Vorgesagten und seiner Schluss-
+(360) Im Fall Kennedy/GB prüfte der GH dieselben folgerungen in den Rn. 347 und 357 oben akzeptiert der
+Bestimmungen über die Dauer und Erneuerung von GH, dass die Bestimmungen betreffend die Speicherung
+Ermächtigungen zur Überwachung [...] und befand, dass abgefangener Daten, den Zugang zu ihnen sowie ihre
+die Regelungen ausreichend klar waren, um angemesse- Prüfung und Verwendung ausreichend klar sind.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+7
+v. Mitteilung der abgefangenen Daten an andere
+noch ist klar, dass auch wenn eine Offenlegung oder
+(365) Während das Material gespeichert ist, verlangen Kopie für einen »erlaubten Zweck« »wahrscheinlich not-
+§ 15 Abs. 2 RIPA und § 7.2 des IC Codes, dass Folgen- wendig wird«, das Material trotzdem nur einer Person
+des auf das für die erlaubten Zwecke notwendige Mini- offengelegt werden kann, die über die angemessene
+mum beschränkt wird: Die Zahl der Personen, denen Sicherheitsfreigabe verfügt und ein Interesse nach dem
+das Material oder Daten offengelegt oder verfügbar need-to-know-Grundsatz hat. Zudem ist nur so viel des
+gemacht werden; das Ausmaß, in dem das Material oder abgefangenen Materials offenzulegen, wie das Individu-
+Daten offengelegt oder verfügbar gemacht werden; das um wissen muss [...].
+Ausmaß, in dem das Material oder Daten kopiert wer-
+(369) Während es daher wünschenswert wäre, dass
+den; und die Zahl der gemachten Kopien. Gemäß § 15 der Begriff »wahrscheinlich notwendig werden« entwe-
+Abs. 4 und § 7.2 des IC Codes ist etwas für die erlaub- der im RIPA oder IC Code genauer deﬁniert wird, beﬁn-
+ten Zwecke nur notwendig, wenn es weiterhin notwen- det der GH dennoch, dass § 15 RIPA und Kapitel 7 des
+dig ist oder wahrscheinlich notwendig werden wird für IC Code insgesamt gesehen angemessene Garantien für
+die in § 5 Abs. 3 RIPA erwähnten Ziele; für die Erleichte- den Schutz der erlangten Daten gewähren.
+rung der Durchführung einer der Überwachungsfunkti-
+onen des Secretary of State; zur Erleichterung der Durch-
+führung von Funktionen des ICC oder des IPT; für die
+vi. Die Umstände, unter denen abgefangenes
+Material gelöscht oder vernichtet werden muss
+Sicherstellung, dass jemand, der eine Strafverfolgung (370) § 15 Abs. 3 RIPA und § 7.8 des IC Code verlangen,
+durchführt, die Informationen hat, die er benötigt [...], dass jede Kopie von abgefangenem Material oder abge-
+um die Fairness des Verfahrens zu garantieren [...].
+fangenen Daten [...] verlässlich gelöscht wird, sobald
+(366) § 7.3 des IC Codes verbietet die Offenlegung die Speicherung nicht länger für einen der Zwecke in
+gegenüber Personen, die nicht angemessen überprüft § 5 Abs. 3 notwendig ist. In der Praxis bedeutet das, dass
+wurden und auch durch den need-to-know-Grundsatz: abgefangenes Material, das beinahe in Echtzeit herausge-
+Abgefangenes Material darf niemandem offengelegt ﬁltert wird, zerstört wird. Ähnlich wird nach der Anwen-
+werden, außer die Aufgaben desjenigen, die in Verbin- dung von Selektoren und Suchkriterien Material vernich-
+dung mit einem der genehmigten Zwecke stehen müs- tet, das nicht dem Index des Analysten hinzugefügt wird.
+sen, verlangen für ihre Wahrnehmung, dass dieser
+(371) § 7.9 sieht vor, dass ein Geheimdienst, der nicht
+Kenntnis von dem abgefangenen Material hat. Gleich- analysiertes abgefangenes Material und dazugehörige
+falls darf nur so viel von dem abgefangenen Materi- Kommunikationsdaten über eine Überwachung nach
+al offengelegt werden, wie der Empfänger braucht. einer Ermächtigung unter § 8 Abs. 4 erhält, Maximalspei-
+§ 7.3 ﬁndet gleichermaßen auf die Offenlegung gegen- cherperioden für verschiedene Datenkategorien festle-
+über weiteren Personen innerhalb der Behörde und gen muss, die ihre Natur und den Umfang ihres Eingriffs
+die Offenlegung außerhalb der Behörde Anwendung. widerspiegeln. Diese Perioden sollten normalerweise
+Gemäß § 7.4 ist er nicht nur auf das ursprünglich über- nicht länger als zwei Jahre sein und mit dem ICC abge-
+wachende Organ anzuwenden, sondern auch auf jeden, stimmt werden. Soweit möglich, sollten alle Speicherzeit-
+dem das abgefangene Material später offengelegt wird.
+räume durch einen Prozess automatischer Löschung rea-
+(367) Wenn abgefangenes Material Behörden eines lisiert werden, der ausgelöst wird, sobald die anwendbare
+Landes oder Hoheitsgebietes außerhalb des Vereinigten Maximalspeicherdauer für das fragliche Datum erreicht
+Königreichs offengelegt wird, muss die Behörde gemäß wird. Gemäß § 7.8 ist abgefangenes Material, das behal-
+§ 7.5 des IC Codes angemessene Schritte setzen um ten wird, in angemessenen Intervallen zu überprüfen, um
+sicherzustellen, dass die fraglichen Behörden die nöti- sich zu vergewissern, dass die Rechtfertigung für seine
+gen Verfahren haben und beibehalten, um das abgefan- Speicherung immer noch iSd. § 15 Abs. 3 RIPA gültig ist.
+gene Material zu schützen, und dass es nur in dem nöti-
+(372) Gemäß dem Jahresbericht 2016 des ICC hatte
+gen Mindestumfang offengelegt, kopiert, weitergegeben jede Überwachungsbehörde eine andere Sichtweise,
+und gespeichert wird. Es darf nicht Behörden eines drit- was eine angemessene Speicherdauer für abgefangenes
+ten Landes oder Hoheitsgebietes offengelegt werden, Material und dazugehörige Kommunikationsdaten dar-
+außer dies wurde mit der herausgebenden Behörde aus- stellte. Die Speicherdauer für Inhalte reichte von dreißig
+drücklich vereinbart. Es muss zudem an die herausge- Tagen bis zu einem Jahr und jene für dazugehörige Kom-
+bende Behörde zurückgegeben oder sicher vernichtet munikationsdaten von sechs Monaten bis zu einem Jahr.
+werden, wenn es nicht länger gebraucht wird.
+[...] Es ist daher klar, dass [die festgelegten Speicherzeit-
+(368) [...] Da »wahrscheinlich notwendig werden« im räume] zwei Jahre nicht übersteigen können und in der
+RIPA oder IC Code oder woanders nicht genauer deﬁ- Praxis ein Jahr nicht übersteigen [...].
+niert wird, konnte den Behörden dadurch in der Praxis
+(373) Zudem kann das IPT, wenn an dieses eine
+eine weitgreifende Befugnis eingeräumt werden, abge- Beschwerde erhoben wird, prüfen, ob die Speicherfris-
+fangenes Material offenzulegen und zu kopieren. Den- ten eingehalten wurden, und – wenn dies nicht der Fall
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+8
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+ist – feststellen, dass eine Verletzung von Art. 8 EMRK teilung der Überwachung an das Subjekt ab, was bedeu-
+erfolgt ist, und die Vernichtung des betreffenden Mate- tet, dass jede Person, die glaubt, geheimer Überwachung
+rials anordnen. Wenn die Speicherung zu einem Scha- unterworfen worden zu sein, sich bei ihm beschweren
+den oder Nachteil geführt hat, kann auch eine Entschä- kann. Seine Mitglieder müssen ein hohes richterliches
+digung zugesprochen werden. [...]
+Amt innehaben oder innegehabt haben oder qualiﬁzier-
+(374) Deshalb sind nach Ansicht des GH die Bestim- te Anwälte [...] sein. Die an der Genehmigung und Durch-
+mungen über die Löschung und Vernichtung von abge- führung einer Überwachungsermächtigung Beteiligten
+fangenem Material ebenfalls ausreichend klar.
+sind verpﬂichtet, ihm alle Dokumente offenzulegen, die
+es verlangt – auch [...] Dokumente, die aus Gründen der
+nationalen Sicherheit nicht öffentlich gemacht werden
+vii. Kontrolle, Mitteilung und Rechtsbehelfe
+(375) Eine Kontrolle des Regimes erfolgt auf einer Reihe konnten. Es hat Ermessen, mündliche und wenn mög-
+von Ebenen. Erstens wird gemäß dem ICC »vom Perso- lich öffentliche Verhandlungen abzuhalten. In nicht
+nal und von den Juristen innerhalb der überwachenden öffentlichen Verfahren kann es den Counsel to the Tribu-
+Behörde oder der die Ermächtigungen erteilenden Abtei- nal4 dazu bevollmächtigen, auch Eingaben im Namen von
+lung anfangs eine kritische qualitätssichernde Funktion Bf. zu tätigen, die nicht vertreten werden können. Wenn
+wahrgenommen«. Die Ermächtigungen gewährenden es über eine Beschwerde entscheidet, hat es die Befug-
+Abteilungen bieten dem Secretary of State eine unabhän- nis, eine Entschädigung zuzusprechen und jede ande-
+gige Beratung und führen eine wichtige Überprüfung re Anordnung zu treffen, die es für angebracht erachtet,
+von Anträgen auf Ermächtigungen und Erneuerungen einschließlich der Aufhebung oder Annullierung einer
+vor deren Genehmigung durch um sicherzustellen, dass Ermächtigung und des Verlangens, Aufzeichnungen zu
+sie notwendig und verhältnismäßig sind und bleiben.
+(376) Zweitens müssen Ermächtigungen nach § 8 Abs. 4 gen des IPT verstärkt das Maß an Überprüfung weiter [...].
+durch den Secretary of State genehmigt werden. [...] Wäh- (381) Während der GH eine gerichtliche Genehmi-
+vernichten. Die Veröffentlichung der [...] Entscheidun-
+rend der GH anerkannt hat, dass eine gerichtliche Geneh- gung für höchst wünschenswert erachtet [...], akzeptiert
+migung eine »wichtige Garantie gegen Willkür« ist, hat er er im vorliegenden Fall [insbesondere] angesichts der
+diese bislang nicht als »notwendiges Erfordernis« ange- Überprüfung von Anträgen auf Ermächtigungen vor der
+sehen. Obwohl sie grundsätzlich wünschenswert ist, ist Genehmigung, der umfassenden Überprüfung nach der
+sie für sich weder notwendig noch ausreichend, um eine Genehmigung durch das (unabhängige) Büro des Com-
+Beachtung von Art. 8 EMRK sicherzustellen.
+missioners und das IPT [...], dass die Genehmigung von
+(378) Im vorliegenden Fall gibt es keinen Beweis dafür, Ermächtigungen nach § 8 Abs. 4 durch den Secretary of
+dass der Secretary of State Ermächtigungen ohne gebüh- State für sich keine Verletzung von Art. 8 EMRK bewirkt.
+rende Überprüfung erteilt. Das Genehmigungsverfah-
+(382) Schließlich erinnert der GH daran, dass vor dem
+ren war einer unabhängigen Kontrolle durch den ICC [...] Hintergrund der Enthüllungen durch Edward Snow-
+unterworfen. Dieser war von der Exekutive und Legisla- den gründliche unabhängige Überprüfungen der beste-
+tive unabhängig, hatte ein hohes richterliches Amt inne henden Überwachungsregime erfolgten und keines der
+oder innegehabt und war mit der Aufgabe betraut, die all- Überprüfungsorgane einen Beweis dafür entdeckte,
+gemeine Funktion des Überwachungsregimes sowie die dass ein bewusster Missbrauch von Überwachungsbe-
+Erteilung von Überwachungsermächtigungen in speziel- fugnissen stattfand.
+len Fällen zu beaufsichtigen. Der Commissioner berichte-
+(383) Im Lichte der vorangehenden Erwägungen ist
+te jährlich an den Premierminister. Sein Bericht war ein der GH der Ansicht, dass die Kontrolle der Massenüber-
+öffentliches Dokument [...], das dem Parlament vorge- wachungen geeignet ist, angemessene und wirksame
+legt wurde. Bei der Wahrnehmung seiner Überprüfung Garantien gegen Missbrauch zu gewähren.
+von Überwachungspraktiken wurde ihm Zugang zu allen
+relevanten Dokumenten gewährt [...]. Die Verpﬂichtung
+viii. Verhältnismäßigkeit
+der Geheimdienste, Aufzeichnungen zu führen, stellte (384) [...] Der GH bemerkt, dass der Independent Review-
+sicher, dass er wirksamen Zugang zu den Details der vor- er of Terrorism Legislation5 eine große Menge an gesperr-
+genommenen Überwachungsaktivitäten hatte. [...] Als tem Material überprüfte und zum Schluss kam, dass der
+Folge akzeptierte der GH in Kennedy/GB, dass trotz des Massenüberwachung ein wesentliches Potential inne-
+Umstands, dass die Ermächtigung nach § 8 Abs. 1 durch wohnte. Obwohl er [...] nach Alternativen zur Massen-
+den Secretary of State erteilt wurde, durch den ICC eine
+ausreichende Unabhängigkeit gewährt wurde.
+4
+Dieser kann vom IPT in Fällen bestellt werden, in denen die
+Interessen bestimmter Parteien nicht wahrgenommen wer-
+den können, damit er aus deren Perspektive Eingaben tätigt.
+Die Aufgabe dieser unabhängigen Person ist es, an den Innen-
+minister und das Parlament über die Durchführung von Anti-
+terrorgesetzen im Vereinigten Königreich zu berichten.
+(379) Zudem hat das IPT umfassende Jurisdiktions-
+befugnis, um jede Beschwerde wegen unrechtmäßiger
+Überwachung zu untersuchen: Anders als in vielen ande-
+ren Staaten hängt seine Jurisdiktion nicht von der Mit-
+5
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+9
+überwachung Ausschau hielt [...], kam er zum Schluss, nen sie behaupten, [...] Opfer der behaupteten Verlet-
+dass die Stärke der Massenüberwachung durch keine zung aufgrund dieses Regimes zu sein.
+Alternative oder Kombination von Alternativen ersetzt
+werden konnte.
+(397) Diese Rüge ist nicht offensichtlich unbegründet
+[...] und auch aus keinem anderen Grund unzulässig und
+(385) Ähnlich [...] anerkannte die Venedig-Kommis- deshalb für zulässig zu erklären (einstimmig).
+sion den immanenten Wert [der Massenüberwachung]
+für Sicherheitsoperationen [...].
+(386) Der GH sieht keinen Grund, um der gründlichen
+a. Umfang der Rügen der Bf.
+Prüfung durch diese beiden Organe und den von ihnen (416) Dies ist das erste Mal, dass der GH ersucht wurde,
+erreichten Schlussfolgerungen nicht zuzustimmen. Es die Konventionskonformität eines Regimes zum Infor-
+ist klar, dass Massenüberwachung ein wertvolles Mittel mationsaustausch zu prüfen. Während der Betrieb eines
+ist, um die verfolgten legitimen Ziele zu erreichen [...].
+solchen Systems eine Reihe von Fragen unter der Kon-
+vention aufwerfen kann, konzentrieren sich die Rügen
+der Bf. betreffend das Regime, mit dem die Behörden
+des Vereinigten Königreichs ausländische Regierungen
+c. Ergebnis
+(387) Im Lichte der vorangegangenen Erwägungen beﬁn- um Geheimdienstinformationen ersuchen und diese
+det der GH, dass die Entscheidung, ein Regime zur Mas- erhalten, im vorliegenden Fall auf Art. 8 EMRK. Die Bf.
+senüberwachung zu betreiben, in den weiten Ermes- rügen nicht die Weitergabe von solchen Informationen
+sensspielraum des Vertragsstaates ﬁel. Zudem ist er [...] durch die Geheimdienste des Vereinigten Königreichs
+überzeugt davon, dass die Geheimdienste des Vereinig- an ausländische Gegenüber und berufen sich auch nicht
+ten Königreichs ihre Konventionsverpﬂichtungen ernst auf andere Konventionsbestimmungen.
+nehmen und ihre Befugnisse unter § 8 Abs. 4 RIPA nicht
+(417) [...] Der GH wird seine Prüfung auf jenes Mate-
+missbrauchen. Dennoch hat eine Prüfung dieser Befug- rial beschränken, das [...] Kommunikation betrifft, wel-
+nisse [folgende] Bedenken [...] hervorgerufen: Erstens che die Geheimdienste des Vereinigten Königreichs die
+das Fehlen von Kontrolle für den gesamten Auswahlpro- NSA gebeten haben abzufangen oder ihnen – soweit
+zess, einschließlich der Auswahl von Übertragungslei- bereits abgefangen – zur Verfügung zu stellen.
+tungen für die Überwachung, der Selektoren und Such-
+kriterien zur Filterung abgefangener Kommunikation
+und der Auswahl von Material zur Prüfung durch einen
+b. Die Natur des Eingriffs
+Analysten, und zweitens das Fehlen von wirklichen (420) Obwohl das strittige Regime abgefangene Kom-
+Garantien, die auf die Auswahl von dazugehörigen Kom- munikation betrifft, liegt der zu berücksichtigende Ein-
+munikationsdaten zur Prüfung Anwendung ﬁnden.
+griff in diesem Fall nicht in der Überwachung selbst, die
+(388) Angesichts dieser Mängel und im soeben jedenfalls nicht unter der Hoheitsgewalt des Vereinigten
+dargelegten Ausmaß beﬁndet der GH, dass das § 8 Königreichs erfolgte und diesem nach Völkerrecht nicht
+Abs. 4-Regime die Anforderungen an die »Qualität des zugerechnet werden konnte. [...]
+Gesetzes« nicht erfüllt und den »Eingriff« nicht auf
+(421) Der Eingriff liegt in der Annahme des abgefange-
+das beschränken kann, was »in einer demokratischen nen Materials und der folgenden Speicherung, Prüfung
+Gesellschaft notwendig« ist. Es erfolgte daher eine Ver- und Verwendung durch dessen Geheimdienste.
+letzung von Art. 8 EMRK (5:2 Stimmen; gemeinsames
+abweichendes Sondervotum der Richterin Pardalos und des
+Richters Eicke; im Ergebnis übereinstimmendes Sondervo-
+c. Der anwendbare Test
+tum von Richter Koskelo, gefolgt von Richter Turković).
+(423) Die Parteien sind sich nicht einig dahingehend, ob
+die sechs Mindestanforderungen [siehe oben Rn. 307],
+die gemeinhin in Fällen betreffend die Überwachung von
+Kommunikation Anwendung ﬁnden [...], im vorliegen-
+2. Das Regime zum Informationsaustausch
+(389) Die Bf. des dritten Falles rügen, dass der Erhalt den Fall ebenfalls anwendbar sein sollen. Es trifft zu, dass
+von durch die NSA unter PRISM und Upstream abgefan- der Eingriff in diesem Fall nicht durch die Überwachung
+genem Material durch den belangten Staat ihre Rech- von Kommunikation durch den belangten Staat erfolgte.
+te unter Art. 8 EMRK verletzte. Die Bf. des ersten Falles Da das erlangte Material aber Produkt von Überwachun-
+beschweren sich mehr allgemein über den Erhalt von gen ist, müssen die Voraussetzungen, die sich auf seine
+Informationen von ausländischen Geheimdiensten.
+(396) [...] Der GH akzeptiert, dass die Bf. potenti- Löschung und Vernichtung beziehen, gegeben sein. [...]
+ell Gefahr liefen, dass ihre Kommunikation durch die (424) [...] Der GH bedenkt [...], dass dann, wenn die
+Speicherung, Prüfung, Verwendung, weitere Verbreitung,
+Geheimdienste des belangten Staates unter dem Regime Vertragsstaaten ein unbegrenztes Ermessen genießen
+zum Informationsaustausch erlangt wurden. Daher kön- würden, um entweder die Überwachung von Kommu-
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+10
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+nikation oder die Übermittlung von abgefangener Kom-
+munikation durch Nichtvertragsstaaten zu verlangen,
+ii. Die Umstände, unter denen abgefangenes
+Material verlangt werden kann
+sie ihre Verpﬂichtungen unter der Konvention leicht (428) Kapitel 12 des IC Codes hält fest, dass die Geheim-
+umgehen könnten. Folglich müssen die Umstände, dienste außer unter außergewöhnlichen Umständen
+unter denen abgefangenes Material von ausländischen lediglich dann ein Ersuchen an eine ausländische Regie-
+Geheimdiensten verlangt werden kann, auch im inner- rung im Hinblick auf nicht ausgewertete abgefangene
+staatlichen Recht festgelegt sein, um den Missbrauch Kommunikation und/oder dazugehörige Kommunika-
+von Macht zu vermeiden. Während die Umstände, unter tionsdaten stellen dürfen, wenn vom Secretary of State
+denen ein solches Ersuchen ergehen kann, nicht mit bereits eine Ermächtigung zur Überwachung unter dem
+den Umständen identisch sein mögen, unter denen ein RIPA erteilt wurde, die Unterstützung der ausländischen
+Staat selbst solche Maßnahmen vornimmt [...], müs- Regierung notwendig ist, um die besondere Kommuni-
+sen sie doch ausreichend umschrieben sein, um Staaten kation zu erlangen, weil sie nicht unter der bestehenden
+soweit wie möglich davon abzuhalten, diese Befugnis zu Ermächtigung erlangt werden kann, und es für die über-
+verwenden, um entweder das innerstaatliche Recht oder wachende Behörde notwendig und verhältnismäßig ist,
+ihre Konventionsverpﬂichtungen zu umgehen.
+diese Kommunikationen zu erlangen. [...]
+(429) Wenn außergewöhnliche Umstände vorlie-
+gen, kann ein Ersuchen um Kommunikation ohne eine
+einschlägige Ermächtigung nach dem RIPA nur dann
+gestellt werden, wenn es keine bewusste Umgehung des
+d. Anwendung des Tests auf das fragliche Material
+i. Zugänglichkeit
+(425) Der gesetzliche Rahmen, der es den Geheimdiens- RIPA darstellt oder dessen Ziele auf andere Weise verei-
+ten des Vereinigten Königreichs erlaubt, abgefangenes telt [...] und es für die überwachende Behörde notwen-
+Material von ausländischen Geheimdiensten zu ver- dig und verhältnismäßig ist, diese Kommunikationen zu
+langen, ist nicht im RIPA enthalten. Das britisch-ame- erlangen. In einem solchen Fall muss das Ersuchen vom
+rikanische Communication Intelligence Agreement vom Secretary of State persönlich geprüft und von diesem dar-
+5.3.19466 erlaubt speziell den Austausch von Material über entschieden werden. Gemäß dem geänderten IC
+zwischen den Vereinigten Staaten und dem Vereinig- Code muss es auch dem ICC mitgeteilt werden. [...]
+ten Königreich. Allgemeiner legen das Gesetz über die
+(430) Angesichts der obigen Erwägungen beﬁndet der
+Sicherheitsdienste (Security Services Act, »SSA«) und das GH, dass die Umstände, unter denen der belangte Staat
+Gesetz über die Geheimdienste (Intelligence Services Act, eine Überwachung oder die Übermittlung von abgefan-
+»ISA«) die Funktion der Geheimdienste dar und verlan- genem Material verlangen kann, im innerstaatlichen
+gen, dass Regelungen getroffen werden um sicherzustel- Recht ausreichend umschrieben sind, um den Staat
+len, dass von ihnen nur Informationen erlangt werden, davon abzuhalten, diese Befugnis dazu zu verwenden,
+die für die ordentliche Erfüllung ihrer Aufgaben notwen- entweder das innerstaatliche Recht oder seine Konven-
+dig sind; und dass von ihnen keine Informationen offen- tionsverpﬂichtungen zu umgehen.
+gelegt werden, außer soweit dies zu diesem Zweck oder
+für den Zweck von Strafverfahren notwendig ist.
+iii. Das einzuhaltende Verfahren
+(426) Details der internen Regelungen, auf die im SSA (431) Gemäß § 19 Abs. 2 des Antiterror-Gesetzes (Coun-
+und ISA Bezug genommen wird [...], wurden nun in den ter-Terrorism Act, »CTA«) 2008 dürfen Informationen,
+jüngsten IC Code aufgenommen.
+die von Geheimdiensten in Verbindung mit der Aus-
+(427) Folglich beﬁndet der GH, dass es nun eine recht- übung ihrer Funktionen erlangt werden, in Verbindung
+liche Grundlage für das Ersuchen um Geheimdienst- mit der Ausübung ihrer anderen Funktionen verwendet
+informationen von ausländischen Geheimdiensten werden. Die Geheimdienste sind jedoch verpﬂichtet,
+gibt und dass dieses Recht ausreichend zugänglich ist. die Datenschutzgrundsätze nach Teil 1 Anhang 1 zum
+Zudem verfolgt dieses Regime eindeutig mehrere legi- Datenschutzgesetz (Data Protection Act) einzuhalten.
+time Ziele, einschließlich der nationalen und öffentli- [...] Sie können keine Ausnahmen von der Verpﬂichtung
+chen Sicherheit, des wirtschaftlichen Wohles des Lan- erhalten, [...] persönliche Daten, die für einen bestimm-
+des, der Aufrechterhaltung der Ordnung, der Verhütung ten Zweck verarbeitet werden, nicht länger aufzube-
+von Straftaten und des Schutzes der Rechte und Freihei- wahren als für diesen Zweck nötig ist. Zudem sind ange-
+ten anderer. Es obliegt dem GH daher, die Vorhersehbar- messene technische und organisatorische Maßnahmen
+keit und Notwendigkeit des Regimes zu beurteilen. [...]
+gegen die nicht genehmigte oder unrechtmäßige Verar-
+beitung von persönlichen Daten und gegen den unbe-
+absichtigten Verlust oder die unbeabsichtigte Vernich-
+tung oder Beschädigung von persönlichen Daten zu
+setzen. [...]
+6
+Dieses Abkommen beinhaltet Regelungen zum Austausch von
+Geheimdienstinformationen im Zusammenhang mit Kom-
+munikation aus Drittstaaten.
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+11
+(432) [...] Die Garantien in den §§ 15 und 16 RIPA in dass der Secretary of State (und nach Inkrafttreten des
+ihrer Ergänzung durch Kapitel 7 des IC Codes ﬁnden IPA 2016 ein richterlicher Beauftragter) die Überwa-
+gleichermaßen auf abgefangene Kommunikationen chung bereits genehmigt hat. Unter außergewöhnlichen
+und Kommunikationsdaten Anwendung, die von aus- Umständen – wenn keine Ermächtigung besteht – muss
+ländischen Regierungen erlangt wurden.
+der Secretary of State das Ersuchen persönlich prüfen
+(433) Der GH hat die Garantien in den §§ 15 und 16 und darüber entscheiden und der ICC (nun der Inves-
+RIPA in ihrer Ergänzung durch Kapitel 7 des IC Codes tigatory Power Commissioner) muss benachrichtigt wer-
+bereits sorgfältig geprüft, als er das § 8 Abs. 4-Regime den. Daher wird der Secretary of State in jedem Fall, in
+beurteilt hat (siehe oben Rn. 361-363). [...]
+dem ein Ersuchen gestellt wurde, befunden haben, dass
+(435) Im Lichte des Vorgesagten akzeptiert der GH, die Überwachung notwendig und verhältnismäßig im
+dass die Bestimmungen betreffend die Speicherung sol- Sinne der Konvention ist.
+chen Materials, den Zugang zu ihm sowie seine Prüfung
+und Verwendung ausreichend klar sind.
+(442) Eine weitere Kontrolle des Regimes zum Infor-
+mationsaustausch wird durch den GSA gewährt, einen
+parteiübergreifenden Ausschuss von Mitgliedern des
+Parlaments mit weiten Befugnissen. [...]
+iv. Mitteilung des erlangten Materials an andere
+Parteien
+(443) Eine zusätzliche Kontrolle wurde vom ICC gebo-
+(436) Wie bei Material, das direkt aufgrund einer ten, der von der Regierung und den Geheimdiensten
+Ermächtigung unter dem RIPA abgefangen wird (siehe unabhängig war. Er war nach § 58 Abs. 4 RIPA verpﬂich-
+oben Rn. 365-367), muss die Offenlegung von Material, tet, dem Premierminister einen jährlichen Bericht [...]
+das von ausländischen Geheimdiensten erlangt wurde, zu erstatten, der dem Parlament vorzulegen war. [...]
+auf das Minimum beschränkt werden, das für die in § 5
+(444) Eine letzte Stufe der Kontrolle wird vom IPT
+Abs. 3 RIPA erwähnten erlaubten Zwecke notwendig ist. gewährt. [...] [Deren Wirksamkeit wurde in der Praxis
+Zusätzlich ist die Offenlegung gegenüber Personen ver- bereits gezeigt.]
+boten, die nicht angemessen überprüft wurden, und
+Material darf nur gegenüber einer Person offengelegt
+vii. Verhältnismäßigkeit
+werden, deren Aufgaben in Bezug zu einem der erlaub- (446) [...] Der GH akzeptiert, dass das Beziehen einer [kla-
+ten Zwecke stehen und es notwendig machen, dass sie ren] Stellung [gegen jene, die zu Terrorakten beitragen,]
+Kenntnis von diesem Material hat [...].
+und damit die Verhinderung der Verübung gewalttätiger
+(437) § 19 Abs. 3-5 des CTA sehen weiters vor, dass vom Akte, welche das Leben unschuldiger Personen gefähr-
+MI5 oder MI6 im Hinblick auf ihre Funktionen erlang- den, einen Informationsﬂuss zwischen den Sicherheits-
+te Informationen von ihnen zum Zweck der ordnungs- diensten vieler Länder in allen Teilen der Welt erfordert.
+gemäßen Wahrnehmung ihrer Funktionen offengelegt Wenn dieser »Informationsﬂuss« wie im vorliegenden
+werden dürfen; im Interesse der nationalen Sicherheit, Fall in einen gesetzlichen Rahmen gebettet wurde, der
+zum Zweck der Verhinderung oder Aufdeckung von beträchtliche Garantien gegen Missbrauch vorsieht,
+schwerwiegenden Verbrechen; oder für den Zweck eines akzeptiert der GH, dass der daraus resultierende Ein-
+Strafverfahrens. Vom GCHQ erhaltene Informationen griff auf das beschränkt wurde, was »in einer demokra-
+dürfen von diesem zum Zweck der ordnungsgemäßen tischen Gesellschaft notwendig« ist.
+Wahrnehmung seiner Funktionen oder für den Zweck
+eines Strafverfahrens offengelegt werden.
+viii. Ergebnis
+(439) Angesichts des Vorgesagten akzeptiert der GH (447) Im Lichte der vorangehenden Erwägungen beﬁn-
+ebenfalls, dass die Bestimmungen betreffend das Ver- det der GH, dass das innerstaatliche Recht zusam-
+fahren, das für die Kommunikation des erlangten Mate- men mit den Klarstellungen durch die Änderung des
+rials an andere Parteien zu verfolgen ist, ausreichend IC Codes das Verfahren für das Ersuchen an ausländi-
+klar sind.
+sche Geheimdienste um Überwachung oder Übermitt-
+lung von abgefangenem Material mit ausreichender
+Deutlichkeit angibt. Diesbezüglich hält er fest, dass die
+hohe von der Venedig-Kommission empfohlene Schwel-
+v. Die Umstände, unter denen das erlangte Mate-
+rial gelöscht oder vernichtet werden muss
+(440) § 15 Abs. 3 RIPA und § 7.8 des IC Codes verlan- le – nämlich dass das übertragene Material nur durch-
+gen, dass jede Kopie [...] sicher vernichtet werden muss, sucht werden können sollte, wenn alle materiellen Vor-
+sobald die Speicherung für die Zwecke des § 5 Abs. 3 aussetzungen für eine nationale Durchsuchung erfüllt
+nicht länger notwendig ist.
+sind und dies ordnungsgemäß und auf die gleiche Weise
+genehmigt wurde wie die Durchsuchung von Massen-
+material, das von der Signalaufklärungsbehörde unter
+vi. Überwachung und Rechtsmittel
+(441) In beinahe jedem Fall wird eine Ermächtigung Verwendung ihrer eigenen Techniken erlangt wurde –
+nach § 8 Abs. 1 oder Abs. 4 vorliegen, was bedeutet, vom Regime des belangten Staates erfüllt wird. Der GH
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+12
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+beobachtet weiter, dass es keinen Beweis für wesentli- schaft in jene des Vereinigten Königreichs integriert,
+che Mängel bei der Anwendung und Durchführung des und wenn es einen Konﬂikt zwischen dem innerstaat-
+Regimes gibt. Ganz im Gegenteil konnte der GSA nach lichen Recht und dem EU-Recht gibt, hat Letzteres Vor-
+einer Untersuchung überhaupt kein Zeichen von Miss- rang. Konsequenterweise hat die Regierung zugestan-
+brauch erkennen.
+den, dass Teil 4 des IPA mit dem EU-Recht unvereinbar
+Es erfolgte daher keine Verletzung von Art. 8 EMRK war, weil der Zugang zu gespeicherten Daten nicht auf
+(5:2 Stimmen; abweichendes Sondervotum von Richter den Zweck der Bekämpfung »schwerwiegender Verbre-
+Koskelo, gefolgt von Richter Turković).
+chen« eingeschränkt und der Zugang zu gespeicherten
+Daten keiner vorangehenden Überprüfung durch ein
+Gericht oder unabhängiges Verwaltungsorgan unter-
+worfen war. Nach diesem Eingeständnis ordnete der
+3. Das Kapitel II-Regime
+(450) Die Bf. des zweiten Falles rügten, das Regime zur High Court an, dass die einschlägigen Bestimmungen
+Erlangung von Kommunikationsdaten unter Kapitel des IPA mit 1.11.2018 geändert werden sollten.
+II des RIPA wäre nicht mit ihren Rechten unter Art. 8
+EMRK vereinbar.
+(467) [...] Da das Kapitel II-Regime Zugang zu gespei-
+cherten Daten zum Zweck der Bekämpfung von Verbre-
+chen (statt »schwerwiegender Verbrechen«) erlaubt und
+außer für den Zugang zum Zweck der Bestimmung einer
+journalistischen Quelle keiner vorherigen Überprüfung
+a. Zulässigkeit
+(451) [...] Die Regierung brachte vor, die Bf. wären nicht durch ein Gericht oder unabhängiges Verwaltungsorgan
+Opfer der gerügten Verletzung iSd. Art. 34 EMRK. unterworfen ist, kann es nicht iSd. Art. 8 EMRK gesetz-
+(453) Die Bf. können nur behaupten, schon aufgrund lich vorgesehen sein.
+der Existenz des Regimes nach Kapitel II Opfer zu sein,
+(468) Es erfolgte daher eine Verletzung von Art. 8
+wenn sie zeigen können, dass sie aufgrund ihrer persön- EMRK (6:1 Stimmen; abweichendes Sondervotum von
+lichen Situation potentiell Gefahr liefen, dass ihre Kom- Richterin Pardalos).
+munikationsdaten durch die Behörden des Vereinigten
+Königreichs über Ersuchen an einen KDL erlangt wurden.
+III. Zur behaupteten Verletzung von Art. 10 EMRK
+(454) Diesbezüglich bemerkt der GH, dass das Regime
+nach Kapitel II kein Regime zur massenweisen Erlan-
+gung von Kommunikationsdaten ist, sondern [...] es
+1. Zulässigkeit
+Behörden erlaubt, spezielle Kommunikationsdaten (471-474) [Was die Bf. des dritten Falles angeht, so haben
+zu verlangen. Trotzdem ist eine große Zahl an Behör- diese im Hinblick auf einen Teil der Rügen den inner-
+den befugt, solche Ersuchen zu stellen, und die Grün- staatlichen Instanzenzug nicht erschöpft. Ihre Beschwer-
+de, aus denen ein Ersuchen gestellt werden kann, sind de muss deshalb diesbezüglich für unzulässig erklärt
+relativ weit. Nachdem die Bf. des zweiten Falles Investi- werden (einstimmig). Im Hinblick auf die übrigen von
+gativjournalisten sind, die über Themen wie CIA-Folter, ihnen erhobenen Rügen ist eine gesonderte Prüfung
+Terrorismusbekämpfung, Drohnenkrieg und die iraki- nicht notwendig, da dadurch keine Fragen aufgeworfen
+schen Kriegstagebücher berichteten, akzeptiert der GH, werden, die über die unter Art. 8 EMRK behandelten hin-
+dass sie potentiell Gefahr liefen, dass die Behörden des ausgehen.]
+Vereinigten Königreichs ihre Kommunikation erlangen,
+(475) Da der GH anerkannt hat, dass die Bf. des zwei-
+entweder direkt, indem sie einen KDL um die Kommu- ten Falles ausnahmsweise vom Erfordernis befreit
+nikationsdaten ersuchen, oder indirekt, indem sie einen waren, ihre Rügen zunächst an das IPT heranzutragen
+KDL um die Kommunikationsdaten einer Person oder [siehe oben Rn. 268], kann nicht gesagt werden, dass sie
+Organisation ersuchen, mit der sie in Kontakt gestan- es verabsäumt hätten, den Instanzenzug [...] zu erschöp-
+den waren.
+fen. Nachdem ihre Rügen auch nicht aus anderen Grün-
+(455) Der GH akzeptiert daher, dass sie [...] Opfer iSd. den unzulässig sind, müssen sie daher für zulässig
+Konvention waren. Da diese Beschwerde auch nicht aus erklärt werden (mehrheitlich).
+anderen Gründen unzulässig ist, muss sie für zulässig
+erklärt werden (mehrheitlich).
+(476) Bei den Bf. des zweiten Falles handelt es sich
+außerdem um einen Journalisten und eine Organisa-
+tion, die Nachrichten sammelt, die sich über den Ein-
+griff in vertrauliches journalistisches Material durch
+den Betrieb sowohl des § 8 Abs. 4-Regimes als auch des
+b. In der Sache
+(466) Der GH beobachtet, dass das Kapitel II-Regime in Kapitel II-Regimes beschweren. Deshalb werfen ihre
+§ 22 RIPA und dem ACD Code eine eindeutige Grund- Beschwerden im Vergleich zu jenen unter Art. 8 EMRK
+lage hat. Da das Vereinigte Königreich jedoch ein Mit- gesonderte Fragen auf [...].
+gliedstaat der EU ist, ist die Rechtsordnung der Gemein-
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+NLMR 5/2018-EGMR
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+13
+(495) [...] Angesichts der potentiellen abschrecken-
+den Wirkung, die jeder wahrgenommene Eingriff in die
+2. In der Sache
+a. Das § 8 Abs. 4-Regime
+(492) Was die Notwendigkeit betrifft, wiederholt der Vertraulichkeit ihrer Kommunikation und insbesonde-
+GH, dass ein Eingriff unter Berücksichtigung der Bedeu- re ihrer Quellen auf die Freiheit der Presse haben kann,
+tung des Schutzes journalistischer Quellen für die Pres- und des Fehlens irgendwelcher [...] Vorkehrungen, die
+sefreiheit in einer demokratischen Gesellschaft nicht die Möglichkeit der Geheimdienste eingrenzen, solches
+im Einklang mit Art. 10 EMRK stehen kann, wenn er Material zu durchsuchen und zu prüfen, auch wenn es
+nicht durch ein vorrangiges Erfordernis im öffentli- nicht »durch ein vorrangiges Erfordernis im öffentli-
+chen Interesse gerechtfertigt ist. Diesbezüglich bemerkt chen Interesse gerechtfertigt ist«, stellt der GH fest, dass
+er, dass die Überwachungsmaßnahmen nach dem § 8 auch eine Verletzung von Art. 10 EMRK erfolgte.
+Abs. 4-Regime [...] nicht darauf abzielen, Journalisten zu
+überwachen oder journalistische Quellen offenzulegen.
+Allgemein wissen die Behörden erst, ob die Kommuni-
+b. Das Kapitel II-Regime
+kation eines Journalisten abgefangen wurde, wenn sie (498) Der GH anerkennt, dass das Kapitel II-Regime
+die abgefangene Kommunikation prüfen. Daher bestä- einen verstärkten Schutz gewährt, wenn Daten mit dem
+tigt er, dass das Abfangen solcher Kommunikationen Zweck begehrt werden, eine journalistische Quelle zu
+nicht bereits für sich als ein besonders schwerer Eingriff identiﬁzieren. Insbesondere sieht § 3.77 des ACD Codes
+in die Meinungsäußerungsfreiheit charakterisiert wer- vor, dass dann, wenn ein Antrag beabsichtigt, die Quel-
+den kann. Der Eingriff wird jedoch stärker, wenn diese le einer journalistischen Information zu bestimmen, ein
+Kommunikation zur Prüfung ausgewählt wird. Er kann vorrangiges Erfordernis im öffentlichen Interesse gege-
+nach Ansicht des GH nur »durch ein vorrangiges Erfor- ben sein muss und solche Anträge das Verfahren des
+dernis im öffentlichen Interesse gerechtfertigt« sein, Polizei- und Strafrechtlichen Beweisgesetzes (Police and
+wenn er von ausreichenden Garantien begleitet wird, Criminal Evidence Act) verwenden müssen, bei einem
+und zwar sowohl im Hinblick auf die Umstände, unter Gericht eine Herausgabeanordnung zur Erlangung die-
+denen sie bewusst zur Prüfung ausgewählt werden darf, ser Daten zu beantragen. [...] Wenn der Antrag sich auf
+als auch im Hinblick auf den Schutz der Vertraulichkeit, journalistisches Material [...] bezieht, [...] hat der Antrag
+wenn sie – sei es bewusst oder nicht – zur Prüfung ausge- inter partes zu erfolgen. [...]
+wählt wurde.
+(499) Dennoch ﬁnden diese Bestimmungen nur
+(493) Diesbezüglich verlangen die §§ 4.1-4.8 des IC Anwendung, wenn es der Zweck des Antrags ist, eine
+Codes eine spezielle Berücksichtigung der Überwa- Quelle zu bestimmen, nicht aber in jedem Fall, in dem
+chung von Kommunikationen, die vertrauliches journa- um die Kommunikationsdaten eines Journalisten
+listisches Material und vertrauliche persönliche Infor- ersucht wird oder ein solcher begleitender Eingriff wahr-
+mationen betreffen. Diese Bestimmungen scheinen scheinlich ist. Zudem gibt es in Fällen betreffend den
+sich jedoch nur auf die Entscheidung zur Ausstellung Zugang zu den Kommunikationsdaten eines Journalis-
+einer Überwachungsermächtigung zu beziehen. Deshalb ten keine speziellen Bestimmungen, die den Zugang auf
+mögen sie zwar angemessene Garantien im Hinblick auf den Zweck der Bekämpfung »schwerwiegender Verbre-
+eine gezielte Ermächtigung unter § 8 Abs. 1 RIPA bieten, chen« beschränken. Folglich erwägt der GH, dass das
+scheinen aber keine Bedeutung für ein Regime der Mas- Regime nicht »gesetzlich vorgesehen« [...] ist.
+senüberwachung zu haben. Zudem hat der GH bereits
+die fehlende Transparenz und Kontrolle der Kriterien
+für die Durchsuchung und Auswahl von Kommunikation
+c. Gesamtschlussfolgerung
+zur Prüfung kritisiert (siehe oben Rn. 339, 340, 345 und (500) [...] Der GH stellt [...] eine Verletzung von Art. 10
+387). Im Kontext des Art. 10 EMRK ist es von besonderem EMRK fest (6:1 Stimmen; abweichendes Sondervotum von
+Interesse, dass es keine Voraussetzungen für die Befug- Richterin Pardalos).
+nis der Geheimdienste gibt, nach vertraulichem journa-
+listischem oder anderem Material zu suchen (z.B. durch
+die Verwendung der Emailadresse eines Journalisten als
+IV. Zur behaupteten Verletzung von Art. 6 EMRK
+Auswahlkriterium), oder Anforderungen, die von Ana-
+lysten verlangen, bei der Auswahl von Material zur Prü- (506) Bislang haben weder die EKMR noch der GH
+fung besonders zu beachten, ob solches Material betrof- befunden, dass Art. 6 Abs. 1 EMRK auf Verfahren Anwen-
+fen ist oder sein kann. Folglich scheint es, dass Analysten dung ﬁndet, die eine Entscheidung betreffen, eine Per-
+sowohl den Inhalt als auch die dazugehörigen Kommu- son unter Überwachung zu stellen. [...]
+nikationsdaten dieser abgefangenen Kommunikation
+ohne Beschränkung durchsuchen und prüfen konnten.
+(508) Im vorliegenden Fall ist es für den GH [...] nicht
+nötig, eine fundierte Schlussfolgerung zur Frage der
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag
+14
+Big Brother Watch u.a. gg. das Vereinigte Königreich
+NLMR 5/2018-EGMR
+Anwendbarkeit von Art. 6 EMRK zu treffen, da er aus den
+unten angeführten Gründen beﬁndet, dass die Rüge der
+Bf. offensichtlich unbegründet ist.
+(509) Was die allgemeinen Rügen der Bf. betreffend
+das Verfahren vor dem IPT angeht, einschließlich der
+Beschränkungen der Offenlegung [von Informationen]
+und der Abhaltung von öffentlichen Verhandlungen im
+Interesse der nationalen Sicherheit, erinnert der GH
+daran, dass im Fall Kennedy/GB ähnliche Rügen erhoben
+wurden. Dort kam der GH unter Berücksichtigung der
+einschlägigen Verfahrensbestimmungen zum Schluss,
+dass die Beschränkungen der Verfahrensrechte des Bf.
+zur Sicherstellung der Wirksamkeit des geheimen Über-
+wachungsregimes [...] sowohl notwendig als auch ver-
+hältnismäßig waren und das Wesen seiner Rechte unter
+Art. 6 EMRK nicht beeinträchtigten.
+(510) Der GH sieht keinen Grund, im vorliegenden
+Fall zu einem anderen Ergebnis zu kommen. Er hat
+oben in den Rn. 250-265 bereits festgehalten, dass mit
+der umfassenden Befugnis des IPT, Beschwerden betref-
+fend den unrechtmäßigen Eingriff in Kommunikati-
+on nach dem RIPA zu prüfen, ein wirksames Rechtsmit-
+tel existierte, das in Theorie und Praxis zur Verfügung
+stand und geeignet war, Personen Wiedergutmachung
+zu gewähren, die sich über spezielle Fälle von Über-
+wachung oder die allgemeine Konventionskonformi-
+tät eines Überwachungsregimes beschwerten. Zudem
+wurde diese umfassende Befugnis im Fall der Bf. ein-
+gesetzt, um die Fairness des Verfahrens sicherzustel-
+len: Insbesondere wurde sämtliches relevantes (freige-
+gebenes und gesperrtes) Material durch das IPT geprüft;
+wurde den Bf. Material nur dann vorenthalten, wenn
+das IPT überzeugt war, dass es angemessene öffentliche
+Interessen und Gründe der nationalen Sicherheit dafür
+gab; und bestellte das IPT schließlich einen Counsel to
+the Tribunal, um im nichtöffentlichen Verfahren Einga-
+ben im Namen der Bf. zu tätigen.
+(513) Aus diesem Grund beﬁndet der GH, dass die
+Rüge unter Art. 6 Abs. 1 EMRK als offensichtlich unbe-
+gründet [...] [und daher unzulässig] zurückzuweisen ist
+(einstimmig).
+V. Entschädigung nach Art. 41 EMRK
+€ 150.000,– an die Bf. des ersten Falles, € 35.000,– an die
+Bf. des zweiten Falles für Kosten und Auslagen (6:1 Stim-
+men).
+Österreichisches Institut für Menschenrechte
+© Jan Sramek Verlag

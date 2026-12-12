@@ -1,0 +1,267 @@
+{
+  "instrument_id": "GENOCIDE_CONV",
+  "abbreviation": "Völkermord-Konv",
+  "title_de": "Konvention über die Verhütung und Bestrafung des Völkermordes",
+  "title_en": "Convention on the Prevention and Punishment of the Crime of Genocide",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/genocide.json",
+    "retrieved_utc": "2026-12-11T06:06:28+00:00",
+    "raw_file": "raw/un_expanded/genocide.json",
+    "raw_sha256": "4256672ac2582a5225bf72993a00f60d9ac687d461f79cf9ef51b8084f857ba6",
+    "raw_bytes": 13922,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 19,
+  "articles": [
+    {
+      "id": "GENOCIDE_CONV_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting Parties confirm that genocide, whether committedin time of peace or in time of war, is a crime under internationallaw which they undertake to prevent and to punish."
+      ],
+      "text": "The Contracting Parties confirm that genocide, whether committedin time of peace or in time of war, is a crime under internationallaw which they undertake to prevent and to punish.",
+      "text_en": "The Contracting Parties confirm that genocide, whether committedin time of peace or in time of war, is a crime under internationallaw which they undertake to prevent and to punish."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "In the present Convention, genocide means any of the followingacts committed with intent to destroy, in whole or in part, anational, ethnical, racial or religious group, as such:(a) Killing members of the group;(b) Causing serious bodily or mental harm to members of thegroup;(c) Deliberately inflicting on the group conditions of lifecalculated to bring about its physical destruction in whole orin part;(d) Imposing measures intended to prevent births within thegroup;(e) Forcibly transferring children of the group to anothergroup."
+      ],
+      "text": "In the present Convention, genocide means any of the followingacts committed with intent to destroy, in whole or in part, anational, ethnical, racial or religious group, as such:(a) Killing members of the group;(b) Causing serious bodily or mental harm to members of thegroup;(c) Deliberately inflicting on the group conditions of lifecalculated to bring about its physical destruction in whole orin part;(d) Imposing measures intended to prevent births within thegroup;(e) Forcibly transferring children of the group to anothergroup.",
+      "text_en": "In the present Convention, genocide means any of the followingacts committed with intent to destroy, in whole or in part, anational, ethnical, racial or religious group, as such:(a) Killing members of the group;(b) Causing serious bodily or mental harm to members of thegroup;(c) Deliberately inflicting on the group conditions of lifecalculated to bring about its physical destruction in whole orin part;(d) Imposing measures intended to prevent births within thegroup;(e) Forcibly transferring children of the group to anothergroup."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The following acts shall be punishable:(a) Genocide;(b) Conspiracy to commit genocide;(c) Direct and public incitement to commit genocide;(d ) Attempt to commit genocide;(e) Complicity in genocide."
+      ],
+      "text": "The following acts shall be punishable:(a) Genocide;(b) Conspiracy to commit genocide;(c) Direct and public incitement to commit genocide;(d ) Attempt to commit genocide;(e) Complicity in genocide.",
+      "text_en": "The following acts shall be punishable:(a) Genocide;(b) Conspiracy to commit genocide;(c) Direct and public incitement to commit genocide;(d ) Attempt to commit genocide;(e) Complicity in genocide."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Persons committing genocide or any of the other acts enumeratedin article III shall be punished, whether they are constitutionallyresponsible rulers, public officials or private individuals."
+      ],
+      "text": "Persons committing genocide or any of the other acts enumeratedin article III shall be punished, whether they are constitutionallyresponsible rulers, public officials or private individuals.",
+      "text_en": "Persons committing genocide or any of the other acts enumeratedin article III shall be punished, whether they are constitutionallyresponsible rulers, public officials or private individuals."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Contracting Parties undertake to enact, in accordance withtheir respective Constitutions, the necessary legislation to giveeffect to the provisions of the present Convention, and, in particular,to provide effective penalties for persons guilty of genocideor any of the other acts enumerated in article III."
+      ],
+      "text": "The Contracting Parties undertake to enact, in accordance withtheir respective Constitutions, the necessary legislation to giveeffect to the provisions of the present Convention, and, in particular,to provide effective penalties for persons guilty of genocideor any of the other acts enumerated in article III.",
+      "text_en": "The Contracting Parties undertake to enact, in accordance withtheir respective Constitutions, the necessary legislation to giveeffect to the provisions of the present Convention, and, in particular,to provide effective penalties for persons guilty of genocideor any of the other acts enumerated in article III."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Persons charged with genocide or any of the other acts enumeratedin article III shall be tried by a competent tribunal of the Statein the territory of which the act was committed, or by such internationalpenal tribunal as may have jurisdiction with respect to thoseContracting Parties which shall have accepted its jurisdiction."
+      ],
+      "text": "Persons charged with genocide or any of the other acts enumeratedin article III shall be tried by a competent tribunal of the Statein the territory of which the act was committed, or by such internationalpenal tribunal as may have jurisdiction with respect to thoseContracting Parties which shall have accepted its jurisdiction.",
+      "text_en": "Persons charged with genocide or any of the other acts enumeratedin article III shall be tried by a competent tribunal of the Statein the territory of which the act was committed, or by such internationalpenal tribunal as may have jurisdiction with respect to thoseContracting Parties which shall have accepted its jurisdiction."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Genocide and the other acts enumerated in article III shallnot be considered as political crimes for the purpose of extradition.The Contracting Parties pledge themselves in such cases togrant extradition in accordance with their laws and treaties inforce."
+      ],
+      "text": "Genocide and the other acts enumerated in article III shallnot be considered as political crimes for the purpose of extradition.The Contracting Parties pledge themselves in such cases togrant extradition in accordance with their laws and treaties inforce.",
+      "text_en": "Genocide and the other acts enumerated in article III shallnot be considered as political crimes for the purpose of extradition.The Contracting Parties pledge themselves in such cases togrant extradition in accordance with their laws and treaties inforce."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Any Contracting Party may call upon the competent organs ofthe United Nations to take such action under the Charter of theUnited Nations as they consider appropriate for the preventionand suppression of acts of genocide or any of the other acts enumeratedin article III."
+      ],
+      "text": "Any Contracting Party may call upon the competent organs ofthe United Nations to take such action under the Charter of theUnited Nations as they consider appropriate for the preventionand suppression of acts of genocide or any of the other acts enumeratedin article III.",
+      "text_en": "Any Contracting Party may call upon the competent organs ofthe United Nations to take such action under the Charter of theUnited Nations as they consider appropriate for the preventionand suppression of acts of genocide or any of the other acts enumeratedin article III."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Disputes between the Contracting Parties relating to the interpretation,application or fulfilment of the present Convention, includingthose relating to the responsibility of a State for genocide orfor any of the other acts enumerated in article III, shall besubmitted to the International Court of Justice at the requestof any of the parties to the dispute."
+      ],
+      "text": "Disputes between the Contracting Parties relating to the interpretation,application or fulfilment of the present Convention, includingthose relating to the responsibility of a State for genocide orfor any of the other acts enumerated in article III, shall besubmitted to the International Court of Justice at the requestof any of the parties to the dispute.",
+      "text_en": "Disputes between the Contracting Parties relating to the interpretation,application or fulfilment of the present Convention, includingthose relating to the responsibility of a State for genocide orfor any of the other acts enumerated in article III, shall besubmitted to the International Court of Justice at the requestof any of the parties to the dispute."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The present Convention, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall bear thedate of 9 December 1948."
+      ],
+      "text": "The present Convention, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall bear thedate of 9 December 1948.",
+      "text_en": "The present Convention, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall bear thedate of 9 December 1948."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The present Convention shall be open until 31 December 1949for signature on behalf of any Member of the United Nations andof any nonmember State to which an invitation to sign has beenaddressed by the General Assembly.The present Convention shall be ratified, and the instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.After 1 January 1950, the present Convention may be accededto on behalf of any Member of the United Nations and of any non-memberState which has received an invitation as aforesaid. Instrumentsof accession shall be deposited with the Secretary-General ofthe United Nations."
+      ],
+      "text": "The present Convention shall be open until 31 December 1949for signature on behalf of any Member of the United Nations andof any nonmember State to which an invitation to sign has beenaddressed by the General Assembly.The present Convention shall be ratified, and the instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.After 1 January 1950, the present Convention may be accededto on behalf of any Member of the United Nations and of any non-memberState which has received an invitation as aforesaid. Instrumentsof accession shall be deposited with the Secretary-General ofthe United Nations.",
+      "text_en": "The present Convention shall be open until 31 December 1949for signature on behalf of any Member of the United Nations andof any nonmember State to which an invitation to sign has beenaddressed by the General Assembly.The present Convention shall be ratified, and the instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.After 1 January 1950, the present Convention may be accededto on behalf of any Member of the United Nations and of any non-memberState which has received an invitation as aforesaid. Instrumentsof accession shall be deposited with the Secretary-General ofthe United Nations."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Any Contracting Party may at any time, by notification addressedto the Secretary-General of the United Nations, extend the applicationof the present Convention to all or any of the territories forthe conduct of whose foreign relations that Contracting Partyis responsible."
+      ],
+      "text": "Any Contracting Party may at any time, by notification addressedto the Secretary-General of the United Nations, extend the applicationof the present Convention to all or any of the territories forthe conduct of whose foreign relations that Contracting Partyis responsible.",
+      "text_en": "Any Contracting Party may at any time, by notification addressedto the Secretary-General of the United Nations, extend the applicationof the present Convention to all or any of the territories forthe conduct of whose foreign relations that Contracting Partyis responsible."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "On the day when the first twenty instruments of ratificationor accession have been deposited, the Secretary-General shalldraw up a proces-verbal and transmit a copy thereof to each Memberof the United Nations and to each of the non-member States contemplatedin article 11.The present Convention shall come into force on the ninetiethday following the date of deposit of the twentieth instrumentof ratification or accession.Any ratification or accession effected, subsequent to the latterdate shall become effective on the ninetieth day following thedeposit of the instrument of ratification or accession."
+      ],
+      "text": "On the day when the first twenty instruments of ratificationor accession have been deposited, the Secretary-General shalldraw up a proces-verbal and transmit a copy thereof to each Memberof the United Nations and to each of the non-member States contemplatedin article 11.The present Convention shall come into force on the ninetiethday following the date of deposit of the twentieth instrumentof ratification or accession.Any ratification or accession effected, subsequent to the latterdate shall become effective on the ninetieth day following thedeposit of the instrument of ratification or accession.",
+      "text_en": "On the day when the first twenty instruments of ratificationor accession have been deposited, the Secretary-General shalldraw up a proces-verbal and transmit a copy thereof to each Memberof the United Nations and to each of the non-member States contemplatedin article 11.The present Convention shall come into force on the ninetiethday following the date of deposit of the twentieth instrumentof ratification or accession.Any ratification or accession effected, subsequent to the latterdate shall become effective on the ninetieth day following thedeposit of the instrument of ratification or accession."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The present Convention shall remain in effect for a periodof ten years as from the date of its coming into force.It shall thereafter remain in force for successive periodsof five years for such Contracting Parties as have not denouncedit at least six months before the expiration of the current period.Denunciation shall be effected by a written notification addressedto the Secretary-General of the United Nations."
+      ],
+      "text": "The present Convention shall remain in effect for a periodof ten years as from the date of its coming into force.It shall thereafter remain in force for successive periodsof five years for such Contracting Parties as have not denouncedit at least six months before the expiration of the current period.Denunciation shall be effected by a written notification addressedto the Secretary-General of the United Nations.",
+      "text_en": "The present Convention shall remain in effect for a periodof ten years as from the date of its coming into force.It shall thereafter remain in force for successive periodsof five years for such Contracting Parties as have not denouncedit at least six months before the expiration of the current period.Denunciation shall be effected by a written notification addressedto the Secretary-General of the United Nations."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_15",
+      "label": "Artikel 15",
+      "article_number": "15",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "If, as a result of denunciations, the number of Parties tothe present Convention should become less than sixteen, the Conventionshall cease to be in force as from the date on which the lastof these denunciations shall become effective."
+      ],
+      "text": "If, as a result of denunciations, the number of Parties tothe present Convention should become less than sixteen, the Conventionshall cease to be in force as from the date on which the lastof these denunciations shall become effective.",
+      "text_en": "If, as a result of denunciations, the number of Parties tothe present Convention should become less than sixteen, the Conventionshall cease to be in force as from the date on which the lastof these denunciations shall become effective."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_16",
+      "label": "Artikel 16",
+      "article_number": "16",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "A request for the revision of the present Convention may bemade at any time by any Contracting Party by means of a notificationin writing addressed to the Secretary-General.The General Assembly shall decide upon the steps, if any, tobe taken in respect of such request."
+      ],
+      "text": "A request for the revision of the present Convention may bemade at any time by any Contracting Party by means of a notificationin writing addressed to the Secretary-General.The General Assembly shall decide upon the steps, if any, tobe taken in respect of such request.",
+      "text_en": "A request for the revision of the present Convention may bemade at any time by any Contracting Party by means of a notificationin writing addressed to the Secretary-General.The General Assembly shall decide upon the steps, if any, tobe taken in respect of such request."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_17",
+      "label": "Artikel 17",
+      "article_number": "17",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Secretary-General of the United Nations shall notify allMembers of the United Nations and the non-member States contemplatedin article XI of the following:(a) Signatures, ratifications and accessions received in accordancewith article 11;(b) Notifications received in accordance with article 12;(c) The date upon which the present Convention comes into forcein accordance with article 13;(d) Denunciations received in accordance with article 14;(e) The abrogation of the Convention in accordance with article15;(f) Notifications received in accordance with article 16."
+      ],
+      "text": "The Secretary-General of the United Nations shall notify allMembers of the United Nations and the non-member States contemplatedin article XI of the following:(a) Signatures, ratifications and accessions received in accordancewith article 11;(b) Notifications received in accordance with article 12;(c) The date upon which the present Convention comes into forcein accordance with article 13;(d) Denunciations received in accordance with article 14;(e) The abrogation of the Convention in accordance with article15;(f) Notifications received in accordance with article 16.",
+      "text_en": "The Secretary-General of the United Nations shall notify allMembers of the United Nations and the non-member States contemplatedin article XI of the following:(a) Signatures, ratifications and accessions received in accordancewith article 11;(b) Notifications received in accordance with article 12;(c) The date upon which the present Convention comes into forcein accordance with article 13;(d) Denunciations received in accordance with article 14;(e) The abrogation of the Convention in accordance with article15;(f) Notifications received in accordance with article 16."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_18",
+      "label": "Artikel 18",
+      "article_number": "18",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The original of the present Convention shall be deposited inthe archives of the United Nations.A certified copy of the Convention shall be transmitted toeach Member of the United Nations and to each of the non-memberStates contemplated in article XI."
+      ],
+      "text": "The original of the present Convention shall be deposited inthe archives of the United Nations.A certified copy of the Convention shall be transmitted toeach Member of the United Nations and to each of the non-memberStates contemplated in article XI.",
+      "text_en": "The original of the present Convention shall be deposited inthe archives of the United Nations.A certified copy of the Convention shall be transmitted toeach Member of the United Nations and to each of the non-memberStates contemplated in article XI."
+    },
+    {
+      "id": "GENOCIDE_CONV_Art_19",
+      "label": "Artikel 19",
+      "article_number": "19",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The present Convention shall be registered by the Secretary-Generalof the United Nations on the date of its coming into force."
+      ],
+      "text": "The present Convention shall be registered by the Secretary-Generalof the United Nations on the date of its coming into force.",
+      "text_en": "The present Convention shall be registered by the Secretary-Generalof the United Nations on the date of its coming into force."
+    }
+  ]
+}

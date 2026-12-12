@@ -1,0 +1,53 @@
+Centrum för rättvisa t. Zweden (35252/08, 25 mei 2021)
+Verzoeker, een niet-gouvernementele organisatie, klaagt over de Zweedse wetgeving
+inzake massa-surveillance door veiligheidsdiensten. Hierbij beroept verzoeker zich
+op artikel 8 EVRM (recht op eerbieding van privé-, familie- en gezinsleven).
+De regering heeft in de onderhavige zaak als derde partij geïntervenieerd en een
+interventie ingediend op een aantal zaaksoverstijgende punten die in algemene zin
+spelen bij bulkinterceptie van gegevens.
+Het EHRM overweegt dat de keuze van nationale autoriteiten voor bulkinterceptie op
+zich niet in strijd is met artikel 8 EVRM. Wel vormt bulkinterceptie een geleidelijke
+inmenging (gradual interference) in privacyrechten naarmate het proces van bulkinter-
+ceptie verder gaat. Hierin onderscheidt het EHRM vier stadia: 1) interceptie; 2)
+applicatie van selectors op data; 3) onderzoek van geselecteerde data; en 4) opslag en
+gebruik van data (incl. delen met derden). Volgens het EHRM vallen alle vier de stadia
+onder de reikwijdte van artikel 8 EVRM. In het licht van het veranderende karakter van
+moderne communicatietechnologie, moet de gebruikelijke wijze van toetsing voor
+surveillancesystemen worden aangepast aan de specifieke eigenschappen van een
+bulkinterceptiesysteem, waarbij het inherente risico bestaat op misbruik en
+tegelijkertijd een legitieme behoefte bestaat voor geheimhouding.
+Het EHRM overweegt dat de nationale wetgeving die bulkinterceptie regelt voldoende
+duidelijk moet zijn om burgers een indicatie te geven van de voorwaarden waaronder
+nationale autoriteiten mogen overgaan tot deze maatregelen. Daarbij moet de
+reikwijdte van het mandaat van de nationale autoriteiten voldoende duidelijk zijn om
+het individu te beschermen tegen arbitraire inmenging. Het EHRM formuleert,
+uitgaande van de zes eisen die zij eerder heeft ontwikkeld voor toepassing in
+strafrechtelijke zaken en later ook in zaken betreffende de nationale veiligheid heeft
+toegepast, een achttal eisen:
+i.
+The grounds on which bulk interception may be authorized;
+ii. The circumstances in which an individual’s communications may be intercepted;
+iii. The procedure to be followed for granting authorisation;
+iv. The procedures to be followed for selecting, examining and using intercept material;
+v. The precautions to be taken when communicating the material to other parties;
+vi. The limits on the duration of interception, the storage of intercept material and the
+circumstances in which such material must be erased and destroyed;
+vii. The procedures and modalities for supervision by an independent
+authority of compliance with the above safeguards and its powers to
+address non-compliance;
+viii. The procedures for independent ex post facto review of such
+compliance and the powers vested in the competent body addressing
+instances of non-compliance.
+Het Hof concludeert dat het Zweedse systeem gebaseerd is op gedetailleerde wettelijke
+regels, duidelijk gelimiteerd is in omvang en omkleed met waarborgen. De Zweedse
+autoriteiten hebben veel inspanningen geleverd om ervoor te zorgen dat het Zweedse
+regime voor bulkinterceptie voldoet aan de eisen van het EVRM. Desondanks stelt het
+EHRM vast dat aan het regime drie gebreken kleven, namelijk: (i) het ontbreken van een
+duidelijke regel over het vernietigen van verzameld materiaal dat geen persoons-
+gegevens bevatte; (ii) het ontbreken van een vereiste in relevante wetgeving dat bij een
+besluit omtrent het delen van materiaal met buitenlandse partners de privacybelangen
+van individuen moeten worden afgewogen, en; (iii) het ontbreken van een effectieve
+toetsing na afloop. Gelet hierop gaat het Zweedse regime voor bulkinterceptie de
+beoordelingsmarge (margin of appreciation) die nationale autoriteiten hebben in dit soort
+situaties te buiten en zijn er onvoldoende waarborgen tegen willekeur en misbruik.
+Daarom komt het Hof tot een schending van artikel 8 EVRM.

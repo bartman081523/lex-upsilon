@@ -1,0 +1,217 @@
+℧ Upstream_catala_code_construction_legislatif @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "catala",
+            module: "code_construction_legislatif.catala_fr",
+            source_path: "dsl_raw/catala/code_construction_legislatif.catala_fr",
+            source_sha256: "4d57c13b52783872a61a8d3bced059fbccc30c0aa329ec48686462345e7d3e90",
+            norm_anchor: "Code-as-Law Upstream Benchmark (catala: code_construction_legislatif.catala_fr) anchored in GG Art. 1, 20",
+            declarations_count: 2,
+            rules_count: 4,
+            articles_count: 82,
+            declarations: [
+                { name: "TypeAidesPersonnelleLogement", kind: "enumeration", field_count: 3 },
+                { name: "SituationFamiliale", kind: "enumeration", field_count: 6 }
+            ],
+            rules: [
+                { id: "CalculAidePersonnalis_traitement_aide_finale_1", kind: "definition", target: "traitement_aide_finale", condition: "éeLogementLocatif", body: "soit aide_finale_contributions_sociales_arrondi égal à traitement_aide_finale de aide_finale dans si aide_finale_contributions_sociales_arrondi - réduction_loyer_solidarité * fraction_l832_3 >= 0€ alors aide_finale_contributions_sociales_arrondi - réduction_loyer_solidarité * fraction_l832_3 sinon 0€", defeasible: false, exception_of: "" },
+                { id: "CalculetteAidesAuLogement_calcul_allocation_logement.type_aide_2", kind: "definition", target: "calcul_allocation_logement.type_aide", condition: "true", body: "( selon éligibilité_allocation_logement.éligibilité sous forme -- PasÉligible : TypeAidesPersonnelleLogement.AllocationLogementSociale -- TypeÉligibilitéAllocationLogement.AllocationLogementFamiliale : TypeAidesPersonnelleLogement.AllocationLogementFamiliale -- TypeÉligibilitéAllocationLogement.AllocationLogementSociale : TypeAidesPersonnelleLogement.AllocationLogementSociale )", defeasible: true, exception_of: "" },
+                { id: "CalculetteAidesAuLogement_aide_finale_formule_initiale_3", kind: "definition", target: "aide_finale_formule_initiale", condition: "true", body: "si non éligibilité alors 0 € sinon si éligibilité_aide_personnalisée_logement.éligibilité et non (éligibilité_allocation_logement.éligibilité sous forme PasÉligible) alors ( si calcul_aide_personnalisée_logement.traitement_aide_finale de calcul_aide_personnalisée_logement.aide_finale_formule_initiale > calcul_allocation_logement.traitement_aide_finale de calcul_allocation_logement.aide_finale_formule_initiale alors calcul_aide_personnalisée_logement.aide_finale_formule_initiale sinon calcul_allocation_logement.aide_finale_formule_initiale ) sinon si éligibilité_aide_personnalisée_logement.éligibilité alors calcul_aide_personnalisée_logement.aide_finale_formule_initiale sinon calcul_allocation_logement.aide_finale_formule_initiale", defeasible: false, exception_of: "" },
+                { id: "CalculetteAidesAuLogement_traitement_aide_finale de aide_finale_4", kind: "definition", target: "traitement_aide_finale de aide_finale", condition: "true", body: "soit aide_finale_apl égal à calcul_aide_personnalisée_logement.traitement_aide_finale de aide_finale dans soit aide_finale_al égal à calcul_allocation_logement.traitement_aide_finale de aide_finale dans si non éligibilité alors aide_finale sinon si éligibilité_aide_personnalisée_logement.éligibilité et non (éligibilité_allocation_logement.éligibilité sous forme PasÉligible) alors ( si aide_finale_apl > aide_finale_al alors aide_finale_apl sinon aide_finale_al ) sinon si éligibilité_aide_personnalisée_logement.éligibilité alors aide_finale_apl sinon aide_finale_al", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

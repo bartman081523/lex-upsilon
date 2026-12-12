@@ -1,0 +1,168 @@
+℧ Upstream_blawx_bird @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "blawx",
+            module: "New Bird Act",
+            source_path: "dsl_raw/blawx/bird.yaml",
+            source_sha256: "23cfffcc678ed5952e715b55f1f5d71693544c591a4fab08dfad503e803f12f6",
+            norm_anchor: "Code-as-Law Upstream Benchmark (blawx: bird.yaml) anchored in GG Art. 1, 20",
+            declarations_count: 12,
+            rules_count: 21,
+            articles_count: 6,
+            declarations: [
+                { name: "penguin", kind: "category", field_count: 0 },
+                { name: "bird", kind: "category", field_count: 0 },
+                { name: "penguin", kind: "blawx_category", field_count: 0 },
+                { name: "bird", kind: "blawx_category", field_count: 0 },
+                { name: "thing", kind: "category", field_count: 0 },
+                { name: "flies", kind: "attribute", field_count: 0 },
+                { name: "thing", kind: "blawx_category", field_count: 0 },
+                { name: "thing,flies,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "on_plane", kind: "attribute", field_count: 0 },
+                { name: "penguin,on_plane,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "cartoon_jetpack", kind: "attribute", field_count: 0 },
+                { name: "penguin,cartoon_jetpack,boolean", kind: "blawx_attribute", field_count: 0 }
+            ],
+            rules: [
+                { id: "sec_1_section_1", kind: "according_to", target: "according_to(sec_1_section,bird,A)", condition: "penguin(A)", body: "according_to(sec_1_section,bird,A)", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_2", kind: "holds", target: "holds(sec_1_section,bird,A)", condition: "according_to(sec_1_section,bird,A)", body: "holds(sec_1_section,bird,A)", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_3", kind: "defeasible_clause", target: "bird(A)", condition: "holds(sec_1_section,bird,A)", body: "bird(A)", defeasible: false, exception_of: "" },
+                { id: "sec_2_section_4", kind: "according_to", target: "according_to(sec_2_section,flies,A)", condition: "bird(A)", body: "according_to(sec_2_section,flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_2_section_5", kind: "holds", target: "holds(sec_2_section,flies,A)", condition: "according_to(sec_2_section,flies,A), not blawx_defeated(sec_2_section,flies,A)", body: "holds(sec_2_section,flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_2_section_6", kind: "defeasible_clause", target: "flies(A)", condition: "holds(sec_2_section,flies,A)", body: "flies(A)", defeasible: true, exception_of: "" },
+                { id: "sec_3_section_7", kind: "defeater", target: "blawx_defeated(sec_2_section,flies,A)", condition: "holds(sec_3_section,-flies,A)", body: "blawx_defeated(sec_2_section,flies,A)", defeasible: true, exception_of: "sec_2_section" },
+                { id: "sec_3_section_8", kind: "defeater", target: "blawx_defeated(sec_3_section,-flies,A)", condition: "holds(sec_4_section,flies,A)", body: "blawx_defeated(sec_3_section,-flies,A)", defeasible: true, exception_of: "sec_3_section" },
+                { id: "sec_3_section_9", kind: "according_to", target: "according_to(sec_3_section,-flies,A)", condition: "penguin(A)", body: "according_to(sec_3_section,-flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_3_section_10", kind: "holds", target: "holds(sec_3_section,-flies,A)", condition: "according_to(sec_3_section,-flies,A), not blawx_defeated(sec_3_section,-flies,A)", body: "holds(sec_3_section,-flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_3_section_11", kind: "defeasible_clause", target: "-flies(A)", condition: "holds(sec_3_section,-flies,A)", body: "-flies(A)", defeasible: true, exception_of: "" },
+                { id: "sec_4_section_12", kind: "according_to", target: "according_to(sec_4_section,flies,A)", condition: "penguin(A), on_plane(A)", body: "according_to(sec_4_section,flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_4_section_13", kind: "holds", target: "holds(sec_4_section,flies,A)", condition: "according_to(sec_4_section,flies,A), not blawx_defeated(sec_4_section,flies,A)", body: "holds(sec_4_section,flies,A)", defeasible: true, exception_of: "" },
+                { id: "sec_4_section_14", kind: "defeasible_clause", target: "flies(A)", condition: "holds(sec_4_section,flies,A)", body: "flies(A)", defeasible: true, exception_of: "" },
+                { id: "sec_5_section_15", kind: "defeater", target: "blawx_defeated(sec_3_section,-flies,A)", condition: "holds(sec_5_section,flies,A)", body: "blawx_defeated(sec_3_section,-flies,A)", defeasible: true, exception_of: "sec_3_section" },
+                { id: "sec_5_section_16", kind: "defeasible_clause", target: "blawx_applies(sec_5_section,A)", condition: "not -blawx_applies(sec_5_section,A)", body: "blawx_applies(sec_5_section,A)", defeasible: false, exception_of: "" },
+                { id: "sec_5_section_17", kind: "according_to", target: "according_to(sec_5_section,flies,A)", condition: "blawx_applies(sec_5_section,A), penguin(A), cartoon_jetpack(A)", body: "according_to(sec_5_section,flies,A)", defeasible: false, exception_of: "" },
+                { id: "sec_5_section_18", kind: "holds", target: "holds(sec_5_section,flies,A)", condition: "according_to(sec_5_section,flies,A)", body: "holds(sec_5_section,flies,A)", defeasible: false, exception_of: "" },
+                { id: "sec_5_section_19", kind: "defeasible_clause", target: "flies(A)", condition: "holds(sec_5_section,flies,A)", body: "flies(A)", defeasible: false, exception_of: "" },
+                { id: "sec_5__span_pingu_section_20", kind: "defeasible_clause", target: "penguin(pingu)", condition: "true", body: "penguin(pingu)", defeasible: false, exception_of: "" },
+                { id: "sec_5__span_pingu_section_21", kind: "holds", target: "holds(sec_5__span_pingu_section,-blawx_applies,sec_5_section,pingu)", condition: "true", body: "holds(sec_5__span_pingu_section,-blawx_applies,sec_5_section,pingu)", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

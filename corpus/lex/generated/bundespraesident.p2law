@@ -1,0 +1,79 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bundespraesident", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Bundespraesident @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 54 GG" : "[Auszug] (1) Der Bundespräsident wird ohne Aussprache von der Bundesversammlung gewählt. Wählbar ist jeder Deutsche, …";
+    law "Art. 55 GG" : "[Auszug] (1) Der Bundespräsident darf weder der Regierung noch einer gesetzgebenden Körperschaft des Bundes oder eines Landes angehören. …";
+    law "Art. 56 GG" : "[Auszug] Der Bundespräsident leistet bei seinem Amtsantritt vor den versammelten Mitgliedern des Bundestages und des Bundesrates folgenden Eid: \"Ich schwöre, …";
+    law "Art. 58 GG" : "[Auszug] Anordnungen und Verfügungen des Bundespräsidenten bedürfen zu ihrer Gültigkeit der Gegenzeichnung durch den Bundeskanzler oder durch den zuständigen Bundesminister. …";
+    law "Art. 59 GG" : "[Auszug] (1) Der Bundespräsident vertritt den Bund völkerrechtlich. Er schließt im Namen des Bundes die Verträge mit auswärtigen Staaten. Er beglaubigt und empfängt die Gesandten. …";
+    law "Art. 60 GG" : "[Auszug] (1) Der Bundespräsident ernennt und entläßt die Bundesrichter, die Bundesbeamten, die Offiziere und Unteroffiziere, soweit gesetzlich nichts anderes bestimmt ist. …";
+    law "Art. 61 GG" : "[Auszug] (1) Der Bundestag oder der Bundesrat können den Bundespräsidenten wegen vorsätzlicher Verletzung des Grundgesetzes oder eines anderen Bundesgesetzes vor dem Bundesverfassungsgericht …";
+
+    ::normanker() : Bool ↦ {
+        // Bundespraesident: Wahl, Gegenzeichnung, Immunitaet (Art. 54-61 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_54", "GG_Art_55", "GG_Art_56", "GG_Art_58", "GG_Art_59", "GG_Art_60", "GG_Art_61"];
+        return true;
+    }
+
+    ::wahlgremium() : Bool stage 0 ↦ {
+        // Die Wahl ist von der Bundesversammlung durchgefuehrt (GG_Art_54)
+        ⊢ ℧.evidence.wahl_durch_bundesversammlung else ⊥(WAHLGREMIUM_FALSCH, "Art. 54 Abs. 1 GG: Wahl durch die Bundesversammlung, nicht durch den Bundestag allein");
+        ℧.trace.wahlgremium ⇾ true;
+        return true;
+    }
+
+    ::waehlbarkeit() : Bool stage 1 ↦ {
+        // Der Gewaehlte erfuellt die Waehlbarkeitsvoraussetzungen (GG_Art_54)
+        ⊢ ℧.evidence.waehlbarkeit_gegeben else ⊥(NICHT_WAHLBAR, "Art. 54 Abs. 1 GG: wahlberechtigt zum Bundestag und mindestens 40 Jahre alt");
+        ℧.trace.waehlbarkeit ⇾ true;
+        return true;
+    }
+
+    ::amtseid() : Bool stage 2 ↦ {
+        // Der Amtseid ist geleistet (GG_Art_56)
+        ⊢ ℧.evidence.amtseid_geleistet else ⊥(AMTSEID_FEHLT, "Art. 56 GG: Eid vor Bundestag und Bundesrat");
+        ℧.trace.amtseid ⇾ true;
+        return true;
+    }
+
+    ::gegenzeichnung() : Bool stage 3 ↦ {
+        // Anordnungen und Verfuegungen sind gegengezeichnet (GG_Art_58)
+        ⊢ ℧.evidence.gegenzeichnung_erfolgt else ⊥(GEGENZEICHNUNG_FEHLT, "Art. 58 S. 1 GG: Anordnungen beduerfen der Gegenzeichnung des Bundeskanzlers");
+        ℧.trace.gegenzeichnung ⇾ true;
+        return true;
+    }
+
+    ::immunitaet() : Bool stage 4 ↦ {
+        // Bei Strafverfolgung ist die Immunitaet beachtet (GG_Art_60)
+        ⊢ ℧.evidence.immunitaet_beachtet else ⊥(IMMUNITAET_VERLETZT, "Art. 60 Abs. 4 GG: Strafverfolgung nur nach Genehmigung des Bundestages");
+        ℧.trace.immunitaet ⇾ true;
+        return true;
+    }
+
+    ::praesident_ausscheiden() : Bool stage 5 ↦ {
+        // Bei Ausscheiden des Praesidenten ist die Vertretung geregelt (GG_Art_55)
+        ⊢ ℧.evidence.vertretung_geregelt else ⊥(VERTRETUNG_NICHT_GEREGELT, "Art. 55 GG: keine andere besoldete Stelle, keine gewerbliche Taetigkeit");
+        ℧.trace.praesident_ausscheiden ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        wahlgremium,
+        waehlbarkeit,
+        amtseid,
+        gegenzeichnung,
+        immunitaet,
+        praesident_ausscheiden
+    }
+}

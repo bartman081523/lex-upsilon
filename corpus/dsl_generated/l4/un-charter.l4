@@ -1,0 +1,44 @@
+# L4 encoding generated from Charter of the United Nations (111 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_UN_CHARTER : System -> Boolean
+
+decl norm_UN_CHARTER_Art_1 : LegalNorm
+decl norm_UN_CHARTER_Art_2 : LegalNorm
+decl norm_UN_CHARTER_Art_3 : LegalNorm
+decl norm_UN_CHARTER_Art_4 : LegalNorm
+decl norm_UN_CHARTER_Art_5 : LegalNorm
+decl norm_UN_CHARTER_Art_6 : LegalNorm
+decl norm_UN_CHARTER_Art_7 : LegalNorm
+decl norm_UN_CHARTER_Art_8 : LegalNorm
+decl norm_UN_CHARTER_Art_9 : LegalNorm
+decl norm_UN_CHARTER_Art_10 : LegalNorm
+decl norm_UN_CHARTER_Art_11 : LegalNorm
+decl norm_UN_CHARTER_Art_12 : LegalNorm
+decl norm_UN_CHARTER_Art_13 : LegalNorm
+decl norm_UN_CHARTER_Art_14 : LegalNorm
+decl norm_UN_CHARTER_Art_15 : LegalNorm
+decl norm_UN_CHARTER_Art_16 : LegalNorm
+decl norm_UN_CHARTER_Art_17 : LegalNorm
+decl norm_UN_CHARTER_Art_18 : LegalNorm
+decl norm_UN_CHARTER_Art_19 : LegalNorm
+decl norm_UN_CHARTER_Art_20 : LegalNorm
+decl norm_UN_CHARTER_Art_21 : LegalNorm
+decl norm_UN_CHARTER_Art_22 : LegalNorm
+decl norm_UN_CHARTER_Art_23 : LegalNorm
+decl norm_UN_CHARTER_Art_24 : LegalNorm
+decl norm_UN_CHARTER_Art_25 : LegalNorm
+decl norm_UN_CHARTER_Art_26 : LegalNorm
+decl norm_UN_CHARTER_Art_27 : LegalNorm
+decl norm_UN_CHARTER_Art_28 : LegalNorm
+decl norm_UN_CHARTER_Art_29 : LegalNorm
+decl norm_UN_CHARTER_Art_30 : LegalNorm
+
+rule <UN_CHARTER_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_UN_CHARTER s

@@ -1,0 +1,42 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "regierung_stellvertretung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ RegierungStellvertretung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 65a GG" : "[Auszug] (1) Der Bundesminister für Verteidigung hat die Befehls- und Kommandogewalt über die Streitkräfte. (2) (weggefallen)";
+    law "Art. 69 GG" : "[Auszug] (1) Der Bundeskanzler ernennt einen Bundesminister zu seinem Stellvertreter. (2) Das Amt des Bundeskanzlers oder eines Bundesministers endigt in jedem Falle mit dem Zusammentritt eines …";
+
+    ::normanker() : Bool ↦ {
+        // Stellvertretung und Verteidigungsressort (Art. 65a, 69 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_65a", "GG_Art_69"];
+        return true;
+    }
+
+    ::verteidigungsressort() : Bool stage 0 ↦ {
+        // Die Befehls- und Kommandogewalt liegt im Verteidigungsfall beim zustaendigen Minister (GG_Art_65a)
+        ⊢ ℧.evidence.verteidigungsminister_zustaendig else ⊥(RESORTZUSTAENDIGKEIT_VERTEIDIGUNG_FEHLT, "Art. 65a GG: Befehls- und Kommandogewalt ueber die Streitkraefte beim Bundesminister fuer Verteidigung");
+        ℧.trace.verteidigungsressort ⇾ true;
+        return true;
+    }
+
+    ::stellvertretung() : Bool stage 1 ↦ {
+        // Die Stellvertretung des Bundeskanzlers ist bestimmt und wirksam (GG_Art_69)
+        ⊢ ℧.evidence.stellvertretung_bestimmt else ⊥(STELLVERTRETUNG_UNGEKLAERT, "Art. 69 Abs. 1 GG: Stellvertreter des Bundeskanzlers, Amtsdauer");
+        ℧.trace.stellvertretung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        verteidigungsressort,
+        stellvertretung
+    }
+}

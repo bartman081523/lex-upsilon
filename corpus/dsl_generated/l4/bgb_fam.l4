@@ -1,0 +1,44 @@
+# L4 encoding generated from German Civil Code - Book 4 Family Law (491 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_BGB_FAM : System -> Boolean
+
+decl norm_BGB_FAM_Sec_1297 : LegalNorm
+decl norm_BGB_FAM_Sec_1298 : LegalNorm
+decl norm_BGB_FAM_Sec_1299 : LegalNorm
+decl norm_BGB_FAM_Sec_1300 : LegalNorm
+decl norm_BGB_FAM_Sec_1301 : LegalNorm
+decl norm_BGB_FAM_Sec_1302 : LegalNorm
+decl norm_BGB_FAM_Sec_1303 : LegalNorm
+decl norm_BGB_FAM_Sec_1304 : LegalNorm
+decl norm_BGB_FAM_Sec_1305 : LegalNorm
+decl norm_BGB_FAM_Sec_1306 : LegalNorm
+decl norm_BGB_FAM_Sec_1307 : LegalNorm
+decl norm_BGB_FAM_Sec_1308 : LegalNorm
+decl norm_BGB_FAM_Sec_1309 : LegalNorm
+decl norm_BGB_FAM_Sec_1310 : LegalNorm
+decl norm_BGB_FAM_Sec_1311 : LegalNorm
+decl norm_BGB_FAM_Sec_1312 : LegalNorm
+decl norm_BGB_FAM_Sec_1313 : LegalNorm
+decl norm_BGB_FAM_Sec_1314 : LegalNorm
+decl norm_BGB_FAM_Sec_1315 : LegalNorm
+decl norm_BGB_FAM_Sec_1316 : LegalNorm
+decl norm_BGB_FAM_Sec_1317 : LegalNorm
+decl norm_BGB_FAM_Sec_1318 : LegalNorm
+decl norm_BGB_FAM_Sec_1319 : LegalNorm
+decl norm_BGB_FAM_Sec_1320 : LegalNorm
+decl norm_BGB_FAM_Sec_1353 : LegalNorm
+decl norm_BGB_FAM_Sec_1354 : LegalNorm
+decl norm_BGB_FAM_Sec_1355 : LegalNorm
+decl norm_BGB_FAM_Sec_1355a : LegalNorm
+decl norm_BGB_FAM_Sec_1355b : LegalNorm
+decl norm_BGB_FAM_Sec_1356 : LegalNorm
+
+rule <BGB_FAM_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_BGB_FAM s

@@ -1,0 +1,237 @@
+# Übereinkommen über die Rechte des Kindes (UN-KRK)
+
+> Module CRC_DSL
+
+```catala-metadata
+declaration scope CRCGovernanceCheck:
+  input state_or_system_is_party content boolean
+  input dignity_inviolable content boolean
+  input reasonable_accommodation_provided content boolean
+  input discrimination_detected content boolean
+  output permitted condition
+```
+
+## Art. 1 (CRC_Art_1)
+
+For the purposes of the present Convention, a child means every human being below the age of eighteen years unless under the law applicable to the child, majority is attained earlier.
+
+## Art. 2 (CRC_Art_2)
+
+States Parties shall respect and ensure the rights set forth in the present Convention to each child within their jurisdiction without discrimination of any kind, irrespective of the child's or his or her parent's or legal guardian's race, colour, sex, language, religion, political or other opinion, national, ethnic or social origin, property, disability, birth or other status.States Parties shall take all appropriate measures to ensure that the child is protected against all forms of discrimina
+
+## Art. 3 (CRC_Art_3)
+
+In all actions concerning children, whether undertaken by public or private social welfare institutions, courts of law, administrative authorities or legislative bodies, the best interests of the child shall be a primary consideration.States Parties undertake to ensure the child such protection and care as is necessary for his or her well-being, taking into account the rights and duties of his or her parents, legal guardians, or other individuals legally responsible for him or her, and, to this 
+
+## Art. 4 (CRC_Art_4)
+
+States Parties shall undertake all appropriate legislative, administrative, and other measures for the implementation of the rights recognized in the present Convention. With regard to economic, social and cultural rights, States Parties shall undertake such measures to the maximum extent of their available resources and, where needed, within the framework of international co-operation.
+
+## Art. 5 (CRC_Art_5)
+
+States Parties shall respect the responsibilities, rights and duties of parents or, where applicable, the members of the extended family or community as provided for by local custom, legal guardians or other persons legally responsible for the child, to provide, in a manner consistent with the evolving capacities of the child, appropriate direction and guidance in the exercise by the child of the rights recognized in the present Convention.
+
+## Art. 6 (CRC_Art_6)
+
+States Parties recognize that every child has the inherent right to life.States Parties shall ensure to the maximum extent possible the survival and development of the child.
+
+## Art. 7 (CRC_Art_7)
+
+The child shall be registered immediately after birth and shall have the right from birth to a name, the right to acquire a nationality and, as far as possible, the right to know and be cared for by his or her parents.States Parties shall ensure the implementation of these rights in accordance with their national law and their obligations under the relevant international instruments in this field, in particular where the child would otherwise be stateless.
+
+## Art. 8 (CRC_Art_8)
+
+States Parties undertake to respect the right of the child to preserve his or her identity, including nationality, name and family relations as recognized by law without unlawful interference.Where a child is illegally deprived of some or all of the elements of his or her identity, States Parties shall provide appropriate assistance and protection, with a view to re-establishing speedily his or her identity.
+
+## Art. 9 (CRC_Art_9)
+
+States Parties shall ensure that a child shall not be separated from his or her parents against their will, except when competent authorities subject to judicial review determine, in accordance with applicable law and procedures, that such separation is necessary for the best interests of the child. Such determination may be necessary in a particular case such as one involving abuse or neglect of the child by the parents, or one where the parents are living separately and a decision must be made
+
+## Art. 10 (CRC_Art_10)
+
+In accordance with the obligation of States Parties under article 9, paragraph 1, applications by a child or his or her parents to enter or leave a State Party for the purpose of family reunification shall be dealt with by States Parties in a positive, humane and expeditious manner. States Parties shall further ensure that the submission of such a request shall entail no adverse consequences for the applicants and for the members of their family.A child whose parents reside in different States s
+
+## Art. 11 (CRC_Art_11)
+
+States Parties shall take measures to combat the illicit transfer and non-return of children abroad.To this end, States Parties shall promote the conclusion of bilateral or multilateral agreements or accession to existing agreements.
+
+## Art. 12 (CRC_Art_12)
+
+States Parties shall assure to the child who is capable of forming his or her own views the right to express those views freely in all matters affecting the child, the views of the child being given due weight in accordance with the age and maturity of the child.For this purpose, the child shall in particular be provided the opportunity to be heard in any judicial and administrative proceedings affecting the child, either directly, or through a representative or an appropriate body, in a manner 
+
+## Art. 13 (CRC_Art_13)
+
+The child shall have the right to freedom of expression; this right shall include freedom to seek, receive and impart information and ideas of all kinds, regardless of frontiers, either orally, in writing or in print, in the form of art, or through any other media of the child's choice.The exercise of this right may be subject to certain restrictions, but these shall only be such as are provided by law and are necessary:For respect of the rights or reputations of others; orFor the protection of 
+
+## Art. 14 (CRC_Art_14)
+
+States Parties shall respect the right of the child to freedom of thought, conscience and religion.States Parties shall respect the rights and duties of the parents and, when applicable, legal guardians, to provide direction to the child in the exercise of his or her right in a manner consistent with the evolving capacities of the child.Freedom to manifest one's religion or beliefs may be subject only to such limitations as are prescribed by law and are necessary to protect public safety, order,
+
+## Art. 15 (CRC_Art_15)
+
+States Parties recognize the rights of the child to freedom of association and to freedom of peaceful assembly.No restrictions may be placed on the exercise of these rights other than those imposed in conformity with the law and which are necessary in a democratic society in the interests of national security or public safety, public order (ordre public), the protection of public health or morals or the protection of the rights and freedoms of others.
+
+## Art. 16 (CRC_Art_16)
+
+No child shall be subjected to arbitrary or unlawful interference with his or her privacy, family, home or correspondence, nor to unlawful attacks on his or her honour and reputation.The child has the right to the protection of the law against such interference or attacks.
+
+## Art. 17 (CRC_Art_17)
+
+States Parties recognize the important function performed by the mass media and shall ensure that the child has access to information and material from a diversity of national and international sources, especially those aimed at the promotion of his or her social, spiritual and moral well-being and physical and mental health. To this end, States Parties shall:Encourage the mass media to disseminate information and material of social and cultural benefit to the child and in accordance with the sp
+
+## Art. 18 (CRC_Art_18)
+
+States Parties shall use their best efforts to ensure recognition of the principle that both parents have common responsibilities for the upbringing and development of the child. Parents or, as the case may be, legal guardians, have the primary responsibility for the upbringing and development of the child. The best interests of the child will be their basic concern.For the purpose of guaranteeing and promoting the rights set forth in the present Convention, States Parties shall render appropria
+
+## Art. 19 (CRC_Art_19)
+
+States Parties shall take all appropriate legislative, administrative, social and educational measures to protect the child from all forms of physical or mental violence, injury or abuse, neglect or negligent treatment, maltreatment or exploitation, including sexual abuse, while in the care of parent(s), legal guardian(s) or any other person who has the care of the child.Such protective measures should, as appropriate, include effective procedures for the establishment of social programmes to pr
+
+## Art. 20 (CRC_Art_20)
+
+A child temporarily or permanently deprived of his or her family environment, or in whose own best interests cannot be allowed to remain in that environment, shall be entitled to special protection and assistance provided by the State.States Parties shall in accordance with their national laws ensure alternative care for such a child.Such care could include, inter alia, foster placement, kafalah of Islamic law, adoption or if necessary placement in suitable institutions for the care of children.
+
+## Art. 21 (CRC_Art_21)
+
+States Parties that recognize and/or permit the system of adoption shall ensure that the best interests of the child shall be the paramount consideration and they shall:Ensure that the adoption of a child is authorized only by competent authorities who determine, in accordance with applicable law and procedures and on the basis of all pertinent and reliable information, that the adoption is permissible in view of the child's status concerning parents, relatives and legal guardians and that, if r
+
+## Art. 22 (CRC_Art_22)
+
+States Parties shall take appropriate measures to ensure that a child who is seeking refugee status or who is considered a refugee in accordance with applicable international or domestic law and procedures shall, whether unaccompanied or accompanied by his or her parents or by any other person, receive appropriate protection and humanitarian assistance in the enjoyment of applicable rights set forth in the present Convention and in other international human rights or humanitarian instruments to 
+
+## Art. 23 (CRC_Art_23)
+
+States Parties recognize that a mentally or physically disabled child should enjoy a full and decent life, in conditions which ensure dignity, promote self-reliance and facilitate the child's active participation in the community.States Parties recognize the right of the disabled child to special care and shall encourage and ensure the extension, subject to available resources, to the eligible child and those responsible for his or her care, of assistance for which application is made and which 
+
+## Art. 24 (CRC_Art_24)
+
+States Parties recognize the right of the child to the enjoyment of the highest attainable standard of health and to facilities for the treatment of illness and rehabilitation of health. States Parties shall strive to ensure that no child is deprived of his or her right of access to such health care services.States Parties shall pursue full implementation of this right and, in particular, shall take appropriate measures:To diminish infant and child mortality;To ensure the provision of necessary 
+
+## Art. 25 (CRC_Art_25)
+
+States Parties recognize the right of a child who has been placed by the competent authorities for the purposes of care, protection or treatment of his or her physical or mental health, to a periodic review of the treatment provided to the child and all other circumstances relevant to his or her placement.
+
+## Art. 26 (CRC_Art_26)
+
+States Parties shall recognize for every child the right to benefit from social security, including social insurance, and shall take the necessary measures to achieve the full realization of this right in accordance with their national law.The benefits should, where appropriate, be granted, taking into account the resources and the circumstances of the child and persons having responsibility for the maintenance of the child, as well as any other consideration relevant to an application for benef
+
+## Art. 27 (CRC_Art_27)
+
+States Parties recognize the right of every child to a standard of living adequate for the child's physical, mental, spiritual, moral and social development.The parent(s) or others responsible for the child have the primary responsibility to secure, within their abilities and financial capacities, the conditions of living necessary for the child's development.States Parties, in accordance with national conditions and within their means, shall take appropriate measures to assist parents and other
+
+## Art. 28 (CRC_Art_28)
+
+States Parties recognize the right of the child to education, and with a view to achieving this right progressively and on the basis of equal opportunity, they shall, in particular:Make primary education compulsory and available free to all;Encourage the development of different forms of secondary education, including general and vocational education, make them available and accessible to every child, and take appropriate measures such as the introduction of free education and offering financial
+
+## Art. 29 (CRC_Art_29)
+
+General comment on its implementationStates Parties agree that the education of the child shall be directed to:The development of the child's personality, talents and mental and physical abilities to their fullest potential;The development of respect for human rights and fundamental freedoms, and for the principles enshrined in the Charter of the United Nations;The development of respect for the child's parents, his or her own cultural identity, language and values, for the national values of th
+
+## Art. 30 (CRC_Art_30)
+
+In those States in which ethnic, religious or linguistic minorities or persons of indigenous origin exist, a child belonging to such a minority or who is indigenous shall not be denied the right, in community with other members of his or her group, to enjoy his or her own culture, to profess and practise his or her own religion, or to use his or her own language.
+
+## Art. 31 (CRC_Art_31)
+
+States Parties recognize the right of the child to relaxation and leisure, to engage in play and recreational activities appropriate to the age of the child and to participate freely in cultural life and the arts.States Parties shall respect and promote the right of the child to participate fully in cultural and artistic life and shall encourage the provision of appropriate and equal opportunities for cultural, artistic, recreational and leisure activity.
+
+## Art. 32 (CRC_Art_32)
+
+States Parties recognize the right of the child to be protected from economic exploitation and from performing any work that is likely to be hazardous or to interfere with the child's education, or to be harmful to the child's health or physical, mental, spiritual, moral or social development.States Parties shall take legislative, administrative, social and educational measures to ensure the implementation of the present article. To this end, and having regard to the relevant provisions of other
+
+## Art. 33 (CRC_Art_33)
+
+States Parties shall take all appropriate measures, including legislative, administrative, social and educational measures, to protect children from the illicit use of narcotic drugs and psychotropic substances as defined in the relevant international treaties, and to prevent the use of children in the illicit production and trafficking of such substances.
+
+## Art. 34 (CRC_Art_34)
+
+States Parties undertake to protect the child from all forms of sexual exploitation and sexual abuse. For these purposes, States Parties shall in particular take all appropriate national, bilateral and multilateral measures to prevent:The inducement or coercion of a child to engage in any unlawful sexual activity;The exploitative use of children in prostitution or other unlawful sexual practices;The exploitative use of children in pornographic performances and materials.
+
+## Art. 35 (CRC_Art_35)
+
+States Parties shall take all appropriate national, bilateral and multilateral measures to prevent the abduction of, the sale of or traffic in children for any purpose or in any form.
+
+## Art. 36 (CRC_Art_36)
+
+States Parties shall protect the child against all other forms of exploitation prejudicial to any aspects of the child's welfare.
+
+## Art. 37 (CRC_Art_37)
+
+States Parties shall ensure that:No child shall be subjected to torture or other cruel, inhuman or degrading treatment or punishment. Neither capital punishment nor life imprisonment without possibility of release shall be imposed for offences committed by persons below eighteen years of age;No child shall be deprived of his or her liberty unlawfully or arbitrarily. The arrest, detention or imprisonment of a child shall be in conformity with the law and shall be used only as a measure of last re
+
+## Art. 38 (CRC_Art_38)
+
+States Parties undertake to respect and to ensure respect for rules of international humanitarian law applicable to them in armed conflicts which are relevant to the child.States Parties shall take all feasible measures to ensure that persons who have not attained the age of fifteen years do not take a direct part in hostilities.States Parties shall refrain from recruiting any person who has not attained the age of fifteen years into their armed forces. In recruiting among those persons who have
+
+## Art. 39 (CRC_Art_39)
+
+States Parties shall take all appropriate measures to promote physical and psychological recovery and social reintegration of a child victim of: any form of neglect, exploitation, or abuse; torture or any other form of cruel, inhuman or degrading treatment or punishment; or armed conflicts. Such recovery and reintegration shall take place in an environment which fosters the health, self-respect and dignity of the child.
+
+## Art. 40 (CRC_Art_40)
+
+States Parties recognize the right of every child alleged as, accused of, or recognized as having infringed the penal law to be treated in a manner consistent with the promotion of the child's sense of dignity and worth, which reinforces the child's respect for the human rights and fundamental freedoms of others and which takes into account the child's age and the desirability of promoting the child's reintegration and the child's assuming a constructive role in society.To this end, and having r
+
+## Art. 41 (CRC_Art_41)
+
+Nothing in the present Convention shall affect any provisions which are more conducive to the realization of the rights of the child and which may be contained in:The law of a State party; orInternational law in force for that State.
+
+## Art. 42 (CRC_Art_42)
+
+States Parties undertake to make the principles and provisions of the Convention widely known, by appropriate and active means, to adults and children alike.
+
+## Art. 43 (CRC_Art_43)
+
+For the purpose of examining the progress made by States Parties in achieving the realization of the obligations undertaken in the present Convention, there shall be established a Committee on the Rights of the Child, which shall carry out the functions hereinafter provided.The Committee shall consist of eighteen1 experts of high moral standing and recognized competence in the field covered by this Convention. The members of the Committee shall be elected by States Parties from among their natio
+
+## Art. 44 (CRC_Art_44)
+
+States Parties undertake to submit to the Committee, through the Secretary-General of the United Nations, reports on the measures they have adopted which give effect to the rights recognized herein and on the progress made on the enjoyment of those rights:Within two years of the entry into force of the Convention for the State Party concerned;Thereafter every five years.Reports made under the present article shall indicate factors and difficulties, if any, affecting the degree of fulfilment of t
+
+## Art. 45 (CRC_Art_45)
+
+In order to foster the effective implementation of the Convention and to encourage international co-operation in the field covered by the Convention:The specialized agencies, the United Nations Children's Fund, and other United Nations organs shall be entitled to be represented at the consideration of the implementation of such provisions of the present Convention as fall within the scope of their mandate. The Committee may invite the specialized agencies, the United Nations Children's Fund and 
+
+## Art. 46 (CRC_Art_46)
+
+The present Convention shall be open for signature by all States.
+
+## Art. 47 (CRC_Art_47)
+
+The present Convention is subject to ratification. Instruments of ratification shall be deposited with the Secretary-General of the United Nations.
+
+## Art. 48 (CRC_Art_48)
+
+The present Convention shall remain open for accession by any State. The instruments of accession shall be deposited with the Secretary-General of the United Nations.
+
+## Art. 49 (CRC_Art_49)
+
+The present Convention shall enter into force on the thirtieth day following the date of deposit with the Secretary-General of the United Nations of the twentieth instrument of ratification or accession.For each State ratifying or acceding to the Convention after the deposit of the twentieth instrument of ratification or accession, the Convention shall enter into force on the thirtieth day after the deposit by such State of its instrument of ratification or accession.
+
+## Art. 50 (CRC_Art_50)
+
+Any State Party may propose an amendment and file it with the Secretary-General of the United Nations. The Secretary-General shall thereupon communicate the proposed amendment to States Parties, with a request that they indicate whether they favour a conference of States Parties for the purpose of considering and voting upon the proposals. In the event that, within four months from the date of such communication, at least one third of the States Parties favour such a conference, the Secretary-Ge
+
+## Art. 51 (CRC_Art_51)
+
+The Secretary-General of the United Nations shall receive and circulate to all States the text of reservations made by States at the time of ratification or accession.A reservation incompatible with the object and purpose of the present Convention shall not be permitted.Reservations may be withdrawn at any time by notification to that effect addressed to the Secretary-General of the United Nations, who shall then inform all States. Such notification shall take effect on the date on which it is r
+
+## Art. 52 (CRC_Art_52)
+
+A State Party may denounce the present Convention by written notification to the Secretary-General of the United Nations. Denunciation becomes effective one year after the date of receipt of the notification by the Secretary-General.
+
+## Art. 53 (CRC_Art_53)
+
+The Secretary-General of the United Nations is designated as the depositary of the present Convention.
+
+## Art. 54 (CRC_Art_54)
+
+The original of the present Convention, of which the Arabic, Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited with the Secretary-General of the United Nations.
+
+```catala
+scope CRCGovernanceCheck:
+  label base_rule
+  definition permitted under condition dignity_inviolable and not discrimination_detected consequence equals true
+
+  exception base_rule
+  definition permitted under condition state_or_system_is_party and not reasonable_accommodation_provided consequence equals false
+```

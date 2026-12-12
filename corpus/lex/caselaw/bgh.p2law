@@ -1,0 +1,40 @@
+℧ CaselawBucket_BGH_Rechtsprechung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::bucket_meta() : Lex stage 0 ↦ {
+        return {
+            slug: "bgh",
+            instrument_id: "BGH_Rechtsprechung",
+            abbr: "BGH",
+            title_de: "Bundesgerichtshof Leitentscheidungen (§§ 1666 BGB / § 162 FamFG / § 42 SGB VIII)",
+            total_cases: 3,
+            source_sha256: "c348a831c01d1b190544510379d10a73542739c9b383b41c28da3d54bcc4338e"
+        };
+    }
+
+    ::decisions() : List<Lex> stage 0 ↦ {
+        return [
+            { id: "CASE_BGH_2016_11_23_XII_ZB_14916", court: "Bundesgerichtshof", date: "2016-11-23", file_number: "XII ZB 149/16", ecli: "ECLI:DE:BGH:2016:231116BXIIZB149.16.0", topic: "BGH XII ZB 149/16 (§ 1666 BGB / Jugendamt Beteiligung)", cited_norms: ["§ 1666 Abs. 1 BGB", "§ 1666 BGB", "§ 26 FamFG", "§ 1666 Abs. 3 BGB", "Art. 13 Abs. 7 GG", "Art. 14 GG", "§ 166 Abs. 2 FamFG", "§ 1696 Abs. 2 BGB", "§ 74 FamFG", "§ 74 Abs. 7 FamFG"], raw_sha256: "8b65bcfad8a759ad5c40186669c0e382c2bca5c9f90b002d6a4ddb8a81bff303", excerpt: "Die Rechtsbeschwerde der weiteren Beteiligten zu 2 gegen den Beschluss des 20. Zivilsenats - Senat für Familiensachen - des Oberlandesgerichts Karlsruhe vom 19. Februar 2016 wird zurückgewiesen.\nDie Kosten des Rechtsbeschwerdeverfahrens tragen die weitere Beteiligte zu 2 und der weitere Beteiligte zu 5 je zur Hälfte, mit Ausnahme ihrer eigenen außergerichtlichen Kosten, die sie jeweils selbst tragen.\nWert: 3.000 €" },
+            { id: "CASE_BGH_2016_09_28_XII_ZB_25116", court: "Bundesgerichtshof", date: "2016-09-28", file_number: "XII ZB 251/16", ecli: "ECLI:DE:BGH:2016:280916BXIIZB251.16.0", topic: "BGH XII ZB 251/16 (§ 162 FamFG / Jugendamt & FamFG)", cited_norms: ["§ 81 Abs. 2 FamFG", "§ 81 FamFG", "§ 81 Abs. 3 FamFG", "§ 7 FamFG", "§ 162 Abs. 1 FamFG", "§ 162 Abs. 2 FamFG", "§ 59 Abs. 1 FamFG", "§ 162 FamFG", "§ 81 Abs. 1 FamFG", "§ 69 Abs. 1 SGB VIII", "§ 69 Abs. 3 SGB VIII", "§ 74 Abs. 5 FamFG"], raw_sha256: "7b09ae27e5663c6ca00f8907beac687ff04b592026e4e8d6aeb99aba8de63a6c", excerpt: "Auf die Rechtsbeschwerde des weiteren Beteiligten zu 2 wird der Beschluss des 12. Senats für Familiensachen des Oberlandesgerichts Hamm vom 6. Mai 2016 aufgehoben.\nDie Sache wird zur erneuten Behandlung und Entscheidung, auch über die Kosten des Rechtsbeschwerdeverfahrens, an das Oberlandesgericht zurückverwiesen.\nWert: bis 1.000 €" },
+            { id: "CASE_BGH_2026_10_08_III_ZR_3425", court: "Bundesgerichtshof", date: "2026-10-08", file_number: "III ZR 34/25", ecli: "ECLI:DE:BGH:2026:081026UIIIZR34.25.0", topic: "BGH III ZR 34/25 (Inobhutnahme § 42 SGB VIII & Amtshaftung)", cited_norms: ["§ 42 SGB VIII", "§ 839 Abs. 3 BGB", "§ 1666 BGB", "§ 562 Abs. 1 ZPO", "§ 563 Abs. 3 ZPO"], raw_sha256: "3645fb101b97f7af5a14aed579f2cfa210b26b2e50f6f964a601a382b6572b0e", excerpt: "Sozialrechtliche Inobhutnahme eines Kindes; Einwand rechtmäßigen Alternativverhaltens\n1. Eine Inobhutnahme gemäß § 42 Abs. 1 Satz 1 Nr. 2 Buchst. a SGB VIII setzt voraus, dass die Personensorgeberechtigten der Inobhutnahme \"nicht widersprechen\". Dies erfordert, dass die Eltern vor der Inobhutnahme Gelegenheit zum Widerspruch hatten. Sie müssen dementsprechend vor der Inobhutnahme vollständig unterrichtet worden sein, und es muss sichergestellt sein, dass alle Personensorgeberechtigten die Bedeutung und die möglichen Folgen der Maßnahme verstanden haben.Rn. 19 Rn. 22\n2. Die Inobhutnahme eines Kindes erfordert es, die dem Kind drohenden Schäden ihrer Art, Schwere und Eintrittswahrscheinlichkeit nach konkret zu benennen und sie vor dem Hintergrund des grundrechtlichen Schutzes vor der Trennung des Kindes von seinen Eltern zu bewerten. Dabei sind auch die negativen Folgen einer Trennung des Kindes von den Eltern durch eine Fremdunterbringung zu berücksichtigen und müssen durch die hinreichend gewisse Aussicht auf Beseitigung der festgestellten Gefahr aufgewogen werden, so dass sich die Situation des Kindes in der Gesamtbetrachtung verbessert (Anschluss an BVerfG, Beschluss vom 27. Nove" }
+        ];
+    }
+
+    ::anchor_precedents() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.binding_precedent_respected else ⊥(GROUNDING_ANCHOR_INVALID, "BVerfG § 31 BVerfGG / Art. 20 Abs. 3 GG binding precedent ignored");
+        ℧.trace.caselaw_anchor ⇾ {
+            instrument_id: "BGH_Rechtsprechung",
+            case_count: 3,
+            sha256: "c348a831c01d1b190544510379d10a73542739c9b383b41c28da3d54bcc4338e"
+        };
+        return true;
+    }
+
+    pipeline { bucket_meta, decisions, anchor_precedents }
+}

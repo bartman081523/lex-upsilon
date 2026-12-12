@@ -1,0 +1,97 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bundesrat_foederation", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ BundesratFoederation @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 50 GG" : "[Auszug] Durch den Bundesrat wirken die Länder bei der Gesetzgebung und Verwaltung des Bundes und in Angelegenheiten der Europäischen Union mit.";
+    law "Art. 51 GG" : "[Auszug] (1) Der Bundesrat besteht aus Mitgliedern der Regierungen der Länder, die sie bestellen und abberufen. Sie können durch andere Mitglieder ihrer Regierungen vertreten werden. …";
+    law "Art. 52 GG" : "[Auszug] (1) Der Bundesrat wählt seinen Präsidenten auf ein Jahr. (2) Der Präsident beruft den Bundesrat ein. …";
+    law "Art. 53 GG" : "[Auszug] Die Mitglieder der Bundesregierung haben das Recht und auf Verlangen die Pflicht, an den Verhandlungen des Bundesrates und seiner Ausschüsse teilzunehmen. …";
+    law "Art. 28 GG" : "[Auszug] (1) Die verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen, demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen. …";
+    law "Art. 30 GG" : "[Auszug] Die Ausübung der staatlichen Befugnisse und die Erfüllung der staatlichen Aufgaben ist Sache der Länder, soweit dieses Grundgesetz keine andere Regelung trifft oder zuläßt.";
+    law "Art. 83 GG" : "[Auszug] Die Länder führen die Bundesgesetze als eigene Angelegenheit aus, soweit dieses Grundgesetz nichts anderes bestimmt oder zuläßt.";
+    law "Art. 84 GG" : "[Auszug] (1) Führen die Länder die Bundesgesetze als eigene Angelegenheit aus, so regeln sie die Einrichtung der Behörden und das Verwaltungsverfahren. …";
+    law "Art. 85 GG" : "[Auszug] (1) Führen die Länder die Bundesgesetze im Auftrage des Bundes aus, so bleibt die Einrichtung der Behörden Angelegenheit der Länder, …";
+
+    ::normanker() : Bool ↦ {
+        // Bundesrat und foederale Kompetenzordnung (Art. 50-53, 28, 30, 83-85 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_50", "GG_Art_51", "GG_Art_52", "GG_Art_53", "GG_Art_28", "GG_Art_30", "GG_Art_83", "GG_Art_84", "GG_Art_85"];
+        return true;
+    }
+
+    ::laenderbeteiligung() : Bool stage 0 ↦ {
+        // Die Laender sind durch den Bundesrat beteiligt (GG_Art_50)
+        ⊢ ℧.evidence.laender_durch_bundesrat_beteiligt else ⊥(LAENDERBETEILIGUNG_FEHLT, "Art. 50 GG: Mitwirkung der Laender bei Gesetzgebung und Verwaltung des Bundes");
+        ℧.trace.laenderbeteiligung ⇾ true;
+        return true;
+    }
+
+    ::stimmengewichtung() : Bool stage 1 ↦ {
+        // Die Stimmen sind gewichtet und einheitlich abgegeben (GG_Art_51)
+        ⊢ ℧.evidence.stimmen_gewichtet_und_einheitlich else ⊥(STIMMENGEWICHTUNG_FALSCH, "Art. 51 Abs. 2/3 GG: mindestens drei Stimmen je Land, einheitliche Abgabe");
+        ℧.trace.stimmengewichtung ⇾ true;
+        return true;
+    }
+
+    ::kommunale_selbstverwaltung() : Bool stage 2 ↦ {
+        // Die kommunale Selbstverwaltung ist nicht ausgehoehlt (GG_Art_28)
+        ⊢ ℧.evidence.selbstverwaltung_gewahrt else ⊥(SELBSTVERWALTUNG_AUSGEHOEHLT, "Art. 28 Abs. 2 GG: Gemeinden haben das Recht, Angelegenheiten der oertlichen Gemeinschaft selbst zu regeln");
+        ℧.trace.kommunale_selbstverwaltung ⇾ true;
+        return true;
+    }
+
+    ::verwaltungstraeger() : Bool stage 3 ↦ {
+        // Der handelnde Verwaltungstraeger ist zustaendig (GG_Art_30)
+        ⊢ ℧.evidence.verwaltungstraeger_zustaendig else ⊥(UNZUSTAENDIGE_VERWALTUNG, "Art. 30 GG: Ausuebung staatlicher Befugnisse ist grundsaetzlich Sache der Laender");
+        ℧.trace.verwaltungstraeger ⇾ true;
+        return true;
+    }
+
+    ::landesausfuehrung() : Bool stage 4 ↦ {
+        // Bei Ausfuehrung von Bundesgesetzen ist die Bundesaufsicht gewahrt (GG_Art_84)
+        ⊢ ℧.evidence.bundesaufsicht_gewahrt else ⊥(BUNDESAUFSICHT_VERLETZT, "Art. 84 GG: Ausfuehrung durch die Laender, Bundesaufsicht nur bei Gesetzesverstoss");
+        ℧.trace.landesausfuehrung ⇾ true;
+        return true;
+    }
+
+    ::auftragsverwaltung() : Bool stage 5 ↦ {
+        // Bei Auftragsverwaltung ist die Weisungsbindung beachtet (GG_Art_85)
+        ⊢ ℧.evidence.weisungsbindung_beachtet else ⊥(WEISUNGSBINDUNG_VERLETZT, "Art. 85 GG: Auftragsverwaltung unter Weisung der zustaendigen Bundesbehoerde");
+        ℧.trace.auftragsverwaltung ⇾ true;
+        return true;
+    }
+
+    ::bundesrat_verfahren() : Bool stage 6 ↦ {
+        // Die Verfahrensordnung des Bundesrates ist angewandt (GG_Art_52)
+        ⊢ ℧.evidence.verfahrensordnung_angewandt else ⊥(VERFAHRENSORDNUNG_VERLETZT, "Art. 52 GG: Geschaeftsordnung, Vorsitz, Einberufung, Beschlussfassung");
+        ℧.trace.bundesrat_verfahren ⇾ true;
+        return true;
+    }
+
+    ::ausschuesse_bundesrat() : Bool stage 7 ↦ {
+        // Die Ausschuesse des Bundesrates sind beteiligt (GG_Art_53)
+        ⊢ ℧.evidence.ausschuesse_beteiligt else ⊥(AUSSCHUESSE_NICHT_BETEILIGT, "Art. 53 GG: Ausschuesse aus Mitgliedern der Laenderregierungen");
+        ℧.trace.ausschuesse_bundesrat ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        laenderbeteiligung,
+        stimmengewichtung,
+        kommunale_selbstverwaltung,
+        verwaltungstraeger,
+        landesausfuehrung,
+        auftragsverwaltung,
+        bundesrat_verfahren,
+        ausschuesse_bundesrat
+    }
+}

@@ -1,0 +1,129 @@
+℧ GewaltenteilungJugendamt @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        // Doppelrolle § 8a/§ 42/§ 50 SGB VIII + § 162 FamFG: Exekutive ist Verfahrensbeteiligte und Vor-Akteur
+        is_dual_actor ≔ ℧.evidence.jugendamt_is_prior_actor_or_party;
+        ℧.trace.lambda ⇾ is_dual_actor;
+        if is_dual_actor {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ ℧.evidence.dual_role_disclosed;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_dual_actor;
+    }
+
+    ::anchor_constitutional_norms() : Bool stage 1 ↦ {
+        // Art. 20 Abs. 2 S. 2, Art. 6 Abs. 2/3, Art. 19 Abs. 4, Art. 92, 97 GG + SGB VIII + FamFG + BGB + UN-KRK
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ⊢ ℧.lex.separation_of_powers_intact else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 20 Abs. 2 S. 2 / Art. 92 GG Gewaltenteilung durchbrochen");
+        ℧.trace.constitutional_anchors ⇾ [
+            "GG_Art_6", "GG_Art_19", "GG_Art_20", "GG_Art_92", "GG_Art_97",
+            "SGB_VIII_Sec_8a", "SGB_VIII_Sec_42", "SGB_VIII_Sec_50", "SGB_VIII_Sec_70",
+            "FAMFG_Sec_26", "FAMFG_Sec_64", "FAMFG_Sec_155", "FAMFG_Sec_158", "FAMFG_Sec_162",
+            "BGB_FAM_Sec_1626", "BGB_FAM_Sec_1666", "BGB_FAM_Sec_1666a", "BGB_FAM_Sec_1684",
+            "CRC_Art_3", "CRC_Art_9", "CRC_Art_12"
+        ];
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        // Erkennt zirkuläre Selbstbestätigung (petitio principii / aktenbasierter Selbstbeweis)
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Zirkulärer Fehlschluss / unmitigierte Selbstreferenz (Γ >= 4) blockiert Eingriff");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        // Erzwingt § 26 FamFG eigenständige Amtsermittlung + Steelman-Prüfung (§ 1666a BGB Vorrang öffentlicher Hilfen)
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Gegenprüfung milderer Hilfen (§ 1666a BGB) fehlt");
+        ⊢ ℧.audit.crucis_defined else ⊥(UNMITIGATED_FALLACY_GATE, "Unabhängige Amtsermittlung (§ 26 FamFG) fehlt");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            ex_officio_investigation_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E / bloße Zirkular-Akte trägt keine Trennung nach § 1666 BGB");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        // Quantum-Cognition-Abwägung: staatliches Wächteramt vs. Elternrecht + Verhältnismäßigkeit
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_autonomy ≔ born_prob(℧.evidence.amp_autonomy_re, ℧.evidence.amp_autonomy_im);
+        ℧.trace.psi ⇾ p_autonomy;
+        cands ≔ q_amp(℧.evidence.amp_intervene_re, ℧.evidence.amp_intervene_im, "JUDICIAL_MEASURE_SEC_1666")
+              ⨁ q_amp(℧.evidence.amp_autonomy_re, ℧.evidence.amp_autonomy_im, "UPHOLD_PARENTAL_CARE_AND_SUPPORT_SGB8");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        // Wick-gedämpfte Kontraktionsprüfung gegen exogene Verfassungsanker (verhindert operative Schließung)
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        // Rolleninvarianz Φ: Würde Begründung auch gelten, wenn exekutive Stellungnahme wie Parteivortrag geprüft wird?
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.independent_judicial_review;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_aut ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_int ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_int, "JUDICIAL_MEASURE_SEC_1666")
+            ⨁ weighted(score_aut, "UPHOLD_PARENTAL_CARE_AND_SUPPORT_SGB8");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_constitutional_norms,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

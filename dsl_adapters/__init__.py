@@ -1,0 +1,43 @@
+"""Multi-DSL parser, evaluator, and LEX-℧ bridge adapters."""
+
+from dsl_adapters.bridge import (
+    DslDocument,
+    DslParseError,
+    compile_dsl_to_lex_upsilon,
+    enumerate_stable_answer_sets,
+    evaluate_blawx_defeasible,
+    evaluate_catala_default_logic,
+    evaluate_cedar_policies,
+    evaluate_rego_policy,
+    parse_blawx,
+    parse_catala,
+    parse_cedar,
+    parse_clean,
+    parse_dsl,
+    parse_dsl_file,
+    parse_l4,
+    parse_rego,
+    parse_xml_legal_dsl,
+    solve_scasp_query,
+)
+
+__all__ = [
+    "DslDocument",
+    "DslParseError",
+    "parse_dsl",
+    "parse_dsl_file",
+    "parse_catala",
+    "evaluate_catala_default_logic",
+    "parse_rego",
+    "evaluate_rego_policy",
+    "parse_cedar",
+    "evaluate_cedar_policies",
+    "parse_blawx",
+    "evaluate_blawx_defeasible",
+    "solve_scasp_query",
+    "enumerate_stable_answer_sets",
+    "parse_clean",
+    "parse_l4",
+    "parse_xml_legal_dsl",
+    "compile_dsl_to_lex_upsilon",
+]

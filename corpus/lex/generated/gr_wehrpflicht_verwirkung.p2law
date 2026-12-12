@@ -1,0 +1,76 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_wehrpflicht_verwirkung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrWehrpflichtVerwirkung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 12a GG" : "[Auszug] (1) Männer können vom vollendeten achtzehnten Lebensjahr an zum Dienst in den Streitkräften, im Bundesgrenzschutz oder in einem Zivilschutzverband verpflichtet werden. …";
+    law "Art. 17a GG" : "[Auszug] (1) Gesetze über Wehrdienst und Ersatzdienst können bestimmen, daß für die Angehörigen der Streitkräfte und des Ersatzdienstes während der Zeit des Wehr- oder Ersatzdienstes das Grundrecht, …";
+    law "Art. 18 GG" : "[Auszug] Wer die Freiheit der Meinungsäußerung, insbesondere die Pressefreiheit (Artikel 5 Abs. 1), die Lehrfreiheit (Artikel 5 Abs. …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Wehrpflicht, Ersatzdienst und Grundrechtsverwirkung (Art. 12a, 17a, 18 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_12a", "GG_Art_17a", "GG_Art_18", "GG_Art_19"];
+        return true;
+    }
+
+    ::wehrpflicht_schutzbereich() : Bool stage 0 ↦ {
+        // Die Heranziehung zum Dienst beruht auf dem Wehrpflichtgesetz (GG_Art_12a)
+        ⊢ ℧.evidence.heranziehung_gesetzlich_gedeckt else ⊥(WEHRPFLICHT_OHNE_GRUNDLAGE, "Art. 12a Abs. 1 GG: Maenner koennen zum Dienst in Streitkraeften verpflichtet werden");
+        ℧.trace.wehrpflicht_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::gewissenspruefung() : Bool stage 1 ↦ {
+        // Bei Kriegsdienstverweigerung ist die Gewissenspruefung durchgefuehrt (GG_Art_12a)
+        ⊢ ℧.evidence.gewissenspruefung_durchgefuehrt else ⊥(GEWISSENSPRUEFUNG_UNTERLASSEN, "Art. 12a Abs. 2 GG: Kriegsdienst mit der Waffe verweigern; Ersatzdienst");
+        ℧.trace.gewissenspruefung ⇾ true;
+        return true;
+    }
+
+    ::ersatzdienst() : Bool stage 2 ↦ {
+        // Der Ersatzdienst ist gesetzlich geregelt und nicht laenger als der Wehrdienst (GG_Art_12a)
+        ⊢ ℧.evidence.ersatzdienst_geregelt else ⊥(ERSATZDIENST_RECHTSWIDRIG, "Art. 12a Abs. 2 GG: Ersatzdienst nicht laenger als der Wehrdienst");
+        ℧.trace.ersatzdienst ⇾ true;
+        return true;
+    }
+
+    ::verwirkung_nur_durch_bverfg() : Bool stage 3 ↦ {
+        // Eine Grundrechtsverwirkung ist nur durch das BVerfG ausgesprochen (GG_Art_18)
+        ⊢ ℧.evidence.verwirkung_durch_bverfg else ⊥(VERWIRKUNG_OHNE_BVERFG, "Art. 18 S. 2 GG: die Verwirkung wird nur durch das BVerfG ausgesprochen");
+        ℧.trace.verwirkung_nur_durch_bverfg ⇾ true;
+        return true;
+    }
+
+    ::verwirkung_begrenzt() : Bool stage 4 ↦ {
+        // Die Verwirkung ist auf das engere Sachgebiet begrenzt (GG_Art_18)
+        ⊢ ℧.evidence.verwirkung_begrenzt else ⊥(VERWIRKUNG_UNBEGRENZT, "Art. 18 S. 3 GG: Verwirkung auf bestimmte Dauer oder auf ein engeres Sachgebiet");
+        ℧.trace.verwirkung_begrenzt ⇾ true;
+        return true;
+    }
+
+    ::schutz_wehrdienst_im_verteidigungsfall() : Bool stage 5 ↦ {
+        // Der Dienst im Verteidigungsfall ist gesetzlich und nur fuer Maenner zulaessig (GG_Art_17a)
+        ⊢ ℧.evidence.wehrdienst_verteidigungsfall_gesetzlich else ⊥(WEHRDIENST_IM_VERTEIDIGUNGSFALL_UNZULAESSIG, "Art. 17a Abs. 1 GG: Beschraenkung von Grundrechten im Verteidigungsfall durch Gesetz");
+        ℧.trace.schutz_wehrdienst_im_verteidigungsfall ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        wehrpflicht_schutzbereich,
+        gewissenspruefung,
+        ersatzdienst,
+        verwirkung_nur_durch_bverfg,
+        verwirkung_begrenzt,
+        schutz_wehrdienst_im_verteidigungsfall
+    }
+}

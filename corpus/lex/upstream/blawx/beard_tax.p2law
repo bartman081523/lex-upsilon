@@ -1,0 +1,172 @@
+℧ Upstream_blawx_beard_tax @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "blawx",
+            module: "Beard Tax Act",
+            source_path: "dsl_raw/blawx/beard_tax.yaml",
+            source_sha256: "c70bed309e69ace05923ade5bdba258054af12f094a1763c81f59c917d120b38",
+            norm_anchor: "Code-as-Law Upstream Benchmark (blawx: beard_tax.yaml) anchored in GG Art. 1, 20",
+            declarations_count: 13,
+            rules_count: 25,
+            articles_count: 5,
+            declarations: [
+                { name: "person", kind: "category", field_count: 0 },
+                { name: "bearded", kind: "attribute", field_count: 0 },
+                { name: "facial_hair_length_mm", kind: "attribute", field_count: 0 },
+                { name: "person", kind: "blawx_category", field_count: 0 },
+                { name: "person,bearded,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "person,facial_hair_length_mm,number", kind: "blawx_attribute", field_count: 0 },
+                { name: "facial_hair_on_chin", kind: "attribute", field_count: 0 },
+                { name: "facial_hair_below_chin", kind: "attribute", field_count: 0 },
+                { name: "qualifies_s1a", kind: "attribute", field_count: 0 },
+                { name: "person,facial_hair_on_chin,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "facial_hair_continuous", kind: "attribute", field_count: 0 },
+                { name: "qualifies_s1b", kind: "attribute", field_count: 0 },
+                { name: "person,facial_hair_continuous,boolean", kind: "blawx_attribute", field_count: 0 }
+            ],
+            rules: [
+                { id: "sec_1_section_1", kind: "defeasible_clause", target: "", condition: "dynamic person/1", body: "", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_2", kind: "defeasible_clause", target: "blawx_as_of(person(X),datetime(Time))", condition: "blawx_becomes(person(X),datetime(BeforeT)), not blawx_becomes(-person(X), datetime(BetweenT)), BeforeT #< Time,BeforeT #< BetweenT, BetweenT #< Time", body: "blawx_as_of(person(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_3", kind: "defeasible_clause", target: "blawx_as_of(person(X),datetime(Time))", condition: "blawx_initially(person(X)), not blawx_becomes(-person(X), datetime(BetweenT)), BetweenT #< Time", body: "blawx_as_of(person(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_4", kind: "defeasible_clause", target: "blawx_during(datetime(Start),person(X),datetime(End))", condition: "blawx_becomes(person(X),datetime(Start)), not blawx_becomes(-person(X),datetime(BeforeEnd)), blawx_becomes(-person(X),datetime(End)), BeforeEnd #< End, Start #< End", body: "blawx_during(datetime(Start),person(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_5", kind: "defeasible_clause", target: "blawx_during(datetime(bot),person(X),datetime(End))", condition: "blawx_initially(person(X)), not blawx_becomes(-person(X),datetime(BeforeEnd)), blawx_becomes(-person(X),datetime(End)), BeforeEnd #< End", body: "blawx_during(datetime(bot),person(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_6", kind: "defeasible_clause", target: "blawx_during(datetime(Start),person(X),datetime(eot))", condition: "blawx_becomes(person(X),datetime(Start)), not blawx_becomes(-person(X),datetime(AfterStart)), blawx_ultimately(person(X)), AfterStart #> Start", body: "blawx_during(datetime(Start),person(X),datetime(eot))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_7", kind: "defeasible_clause", target: "blawx_as_of(-person(X),datetime(Time))", condition: "blawx_becomes(-person(X),datetime(BeforeT)), not blawx_becomes(person(X), datetime(BetweenT)), BeforeT #< Time,BeforeT #< BetweenT, BetweenT #< Time", body: "blawx_as_of(-person(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_8", kind: "defeasible_clause", target: "blawx_as_of(-person(X),datetime(Time))", condition: "blawx_initially(-person(X)), not blawx_becomes(person(X), datetime(BetweenT)), BetweenT #< Time", body: "blawx_as_of(-person(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_9", kind: "defeasible_clause", target: "blawx_during(datetime(Start),-person(X),datetime(End))", condition: "blawx_becomes(-person(X),datetime(Start)), not blawx_becomes(person(X),datetime(BeforeEnd)), blawx_becomes(person(X),datetime(End)), BeforeEnd #< End, Start #< End", body: "blawx_during(datetime(Start),-person(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_10", kind: "defeasible_clause", target: "blawx_during(datetime(bot),-person(X),datetime(End))", condition: "blawx_initially(-person(X)), not blawx_becomes(person(X),datetime(BeforeEnd)), blawx_becomes(person(X),datetime(End)), BeforeEnd #< End", body: "blawx_during(datetime(bot),-person(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_11", kind: "defeasible_clause", target: "blawx_during(datetime(Start),-person(X),datetime(eot))", condition: "blawx_becomes(-person(X),datetime(Start)), not blawx_becomes(person(X),datetime(AfterStart)), blawx_ultimately(-person(X)), AfterStart #> Start", body: "blawx_during(datetime(Start),-person(X),datetime(eot))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_12", kind: "defeasible_clause", target: "", condition: "dynamic bearded/1", body: "", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_13", kind: "defeasible_clause", target: "blawx_as_of(bearded(X),datetime(Time))", condition: "blawx_becomes(bearded(X),datetime(BeforeT)), not blawx_becomes(-bearded(X), datetime(BetweenT)), BeforeT #< Time,BeforeT #< BetweenT, BetweenT #< Time", body: "blawx_as_of(bearded(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_14", kind: "defeasible_clause", target: "blawx_as_of(bearded(X),datetime(Time))", condition: "blawx_initially(bearded(X)), not blawx_becomes(-bearded(X), datetime(BetweenT)), BetweenT #< Time", body: "blawx_as_of(bearded(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_15", kind: "defeasible_clause", target: "blawx_during(datetime(Start),bearded(X),datetime(End))", condition: "blawx_becomes(bearded(X),datetime(Start)), not blawx_becomes(-bearded(X),datetime(BeforeEnd)), blawx_becomes(-bearded(X),datetime(End)), BeforeEnd #< End, Start #< End", body: "blawx_during(datetime(Start),bearded(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_16", kind: "defeasible_clause", target: "blawx_during(datetime(bot),bearded(X),datetime(End))", condition: "blawx_initially(bearded(X)), not blawx_becomes(-bearded(X),datetime(BeforeEnd)), blawx_becomes(-bearded(X),datetime(End)), BeforeEnd #< End", body: "blawx_during(datetime(bot),bearded(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_17", kind: "defeasible_clause", target: "blawx_during(datetime(Start),bearded(X),datetime(eot))", condition: "blawx_becomes(bearded(X),datetime(Start)), not blawx_becomes(-bearded(X),datetime(AfterStart)), blawx_ultimately(bearded(X)), AfterStart #> Start", body: "blawx_during(datetime(Start),bearded(X),datetime(eot))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_18", kind: "defeasible_clause", target: "blawx_as_of(-bearded(X),datetime(Time))", condition: "blawx_becomes(-bearded(X),datetime(BeforeT)), not blawx_becomes(bearded(X), datetime(BetweenT)), BeforeT #< Time,BeforeT #< BetweenT, BetweenT #< Time", body: "blawx_as_of(-bearded(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_19", kind: "defeasible_clause", target: "blawx_as_of(-bearded(X),datetime(Time))", condition: "blawx_initially(-bearded(X)), not blawx_becomes(bearded(X), datetime(BetweenT)), BetweenT #< Time", body: "blawx_as_of(-bearded(X),datetime(Time))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_20", kind: "defeasible_clause", target: "blawx_during(datetime(Start),-bearded(X),datetime(End))", condition: "blawx_becomes(-bearded(X),datetime(Start)), not blawx_becomes(bearded(X),datetime(BeforeEnd)), blawx_becomes(bearded(X),datetime(End)), BeforeEnd #< End, Start #< End", body: "blawx_during(datetime(Start),-bearded(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_21", kind: "defeasible_clause", target: "blawx_during(datetime(bot),-bearded(X),datetime(End))", condition: "blawx_initially(-bearded(X)), not blawx_becomes(bearded(X),datetime(BeforeEnd)), blawx_becomes(bearded(X),datetime(End)), BeforeEnd #< End", body: "blawx_during(datetime(bot),-bearded(X),datetime(End))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_22", kind: "defeasible_clause", target: "blawx_during(datetime(Start),-bearded(X),datetime(eot))", condition: "blawx_becomes(-bearded(X),datetime(Start)), not blawx_becomes(bearded(X),datetime(AfterStart)), blawx_ultimately(-bearded(X)), AfterStart #> Start", body: "blawx_during(datetime(Start),-bearded(X),datetime(eot))", defeasible: false, exception_of: "" },
+                { id: "sec_1_section_23", kind: "defeasible_clause", target: "", condition: "dynamic facial_hair_length_mm/2", body: "", defeasible: false, exception_of: "" },
+                { id: "sec_1__para_a_section_24", kind: "defeasible_clause", target: "", condition: "dynamic facial_hair_on_chin/1", body: "", defeasible: false, exception_of: "" },
+                { id: "sec_1__para_b_section_25", kind: "defeasible_clause", target: "", condition: "dynamic facial_hair_continuous/1", body: "", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

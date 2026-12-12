@@ -1,0 +1,128 @@
+{
+  "generated_utc": "2026-12-11T04:30:17+00:00",
+  "provider": "Publications Office of the European Union (Cellar / EUR-Lex)",
+  "total_instruments": 8,
+  "total_articles": 858,
+  "normalized_json": {
+    "eu_grch": {
+      "instrument_id": "EU_GRCH",
+      "abbreviation": "GRCh",
+      "title_de": "Charta der Grundrechte der Europäischen Union",
+      "path": "eu_de_json/eu_grch.json",
+      "sha256": "23b64520d81f2e2d588c0db94e5af494e74e598ebc448a58871f712a46d6f9b2",
+      "total_articles": 54,
+      "source": {
+        "url": "https://publications.europa.eu/resource/oj/JOC_2016_202_R_0002",
+        "retrieved_utc": "2026-12-11T04:30:12+00:00",
+        "raw_file": "raw/eu/eu_grch.xhtml",
+        "raw_sha256": "18b17a930f1893b8ece923cbdfa930c880f465ace6cc3b818d8b561a6107c284",
+        "raw_bytes": 42349
+      }
+    },
+    "eu_euv": {
+      "instrument_id": "EU_EUV",
+      "abbreviation": "EUV",
+      "title_de": "Vertrag über die Europäische Union (konsolidierte Fassung)",
+      "path": "eu_de_json/eu_euv.json",
+      "sha256": "c2fc3d8bac8c17c83d2d995f4562dfcd9a2a9211a5c7a278b0ba49a8670a2f88",
+      "total_articles": 55,
+      "source": {
+        "url": "https://publications.europa.eu/resource/oj/JOC_2016_202_R_0001",
+        "retrieved_utc": "2026-12-11T04:30:14+00:00",
+        "raw_file": "raw/eu/eu_euv.xhtml",
+        "raw_sha256": "01891208b680886f92b6bf5c9e44b8a431d7eb53ce36e1495452a6e5b6db69c1",
+        "raw_bytes": 1743932
+      }
+    },
+    "aeuv": {
+      "instrument_id": "AEUV",
+      "abbreviation": "AEUV",
+      "title_de": "Vertrag über die Arbeitsweise der Europäischen Union (konsolidierte Fassung)",
+      "path": "eu_de_json/aeuv.json",
+      "sha256": "396c6c9023dbbb74485d6e01517442d9c2ddc31654c9e23d124254974a57b9cb",
+      "total_articles": 358,
+      "source": {
+        "url": "https://publications.europa.eu/resource/oj/JOC_2016_202_R_0001",
+        "retrieved_utc": "2026-12-11T04:30:14+00:00",
+        "raw_file": "raw/eu/eu_euv.xhtml",
+        "raw_sha256": "01891208b680886f92b6bf5c9e44b8a431d7eb53ce36e1495452a6e5b6db69c1",
+        "raw_bytes": 1743932
+      }
+    },
+    "dsgvo": {
+      "instrument_id": "DSGVO",
+      "abbreviation": "DSGVO",
+      "title_de": "Datenschutz-Grundverordnung (EU) 2016/679",
+      "path": "eu_de_json/dsgvo.json",
+      "sha256": "cfa4099a90d41eafe3b8a32d92a4e2f0be0041c17659299ca92fe25a98ce6476",
+      "total_articles": 99,
+      "source": {
+        "url": "https://publications.europa.eu/resource/celex/32016R0679",
+        "retrieved_utc": "2026-12-11T04:30:14+00:00",
+        "raw_file": "raw/eu/dsgvo.xhtml",
+        "raw_sha256": "219040a03cea829785c9f9752dcab9bfcee7b3c012092f5da8567640a816116d",
+        "raw_bytes": 862613
+      }
+    },
+    "ji_rl_2016_680": {
+      "instrument_id": "JI_RL_2016_680",
+      "abbreviation": "JI-RL",
+      "title_de": "Richtlinie (EU) 2016/680 (Datenschutz bei Strafverfolgung)",
+      "path": "eu_de_json/ji_rl_2016_680.json",
+      "sha256": "6f539818681bb9dbdf80e1cb142f42b347fa56abf61b3c9648b411a4ade704d3",
+      "total_articles": 65,
+      "source": {
+        "url": "https://publications.europa.eu/resource/celex/32016L0680",
+        "retrieved_utc": "2026-12-11T04:30:15+00:00",
+        "raw_file": "raw/eu/ji_rl_2016_680.xhtml",
+        "raw_sha256": "0cdd7d9c863e9287d259ce9b1208d944e325f89a2163c79ff32a99d94e0ed4c3",
+        "raw_bytes": 432261
+      }
+    },
+    "eprivacy_2002_58": {
+      "instrument_id": "EPRIVACY",
+      "abbreviation": "ePrivacy-RL",
+      "title_de": "Richtlinie 2002/58/EG (Datenschutz elektronische Kommunikation)",
+      "path": "eu_de_json/eprivacy_2002_58.json",
+      "sha256": "9194f142083003069a090c40315186de4615442ec5f5bc32027aa81dabb314b9",
+      "total_articles": 21,
+      "source": {
+        "url": "https://publications.europa.eu/resource/celex/32002L0058",
+        "retrieved_utc": "2026-12-11T04:30:16+00:00",
+        "raw_file": "raw/eu/eprivacy_2002_58.xhtml",
+        "raw_sha256": "555fc31383dce649dc19124a7bafaa7dd53893f5588f91d5a790d38af7a6237f",
+        "raw_bytes": 66454
+      }
+    },
+    "dsa_2022_2065": {
+      "instrument_id": "DSA",
+      "abbreviation": "DSA",
+      "title_de": "Verordnung (EU) 2022/2065 (Digital Services Act)",
+      "path": "eu_de_json/dsa_2022_2065.json",
+      "sha256": "25ea3dbf812019c8fe76dc7506c082018723036fc99c1d24f9833ce034c46235",
+      "total_articles": 93,
+      "source": {
+        "url": "https://publications.europa.eu/resource/celex/32022R2065",
+        "retrieved_utc": "2026-12-11T04:30:16+00:00",
+        "raw_file": "raw/eu/dsa_2022_2065.xhtml",
+        "raw_sha256": "6df8ce92d6f6ce95ad7f8fa6705644d02c53336866dea61501369cb53f156bc4",
+        "raw_bytes": 884361
+      }
+    },
+    "eu_ai_act_2024_1689": {
+      "instrument_id": "EU_AI_ACT",
+      "abbreviation": "KI-VO",
+      "title_de": "Verordnung (EU) 2024/1689 (KI-Verordnung / AI Act) — amtlicher Volltext",
+      "path": "eu_de_json/eu_ai_act_2024_1689.json",
+      "sha256": "cbdfed24d528524a0878d240aa3ff5daaa2cf3b0075e8f6b3339a4cdccd1713c",
+      "total_articles": 113,
+      "source": {
+        "url": "https://publications.europa.eu/resource/celex/32024R1689",
+        "retrieved_utc": "2026-12-11T04:30:17+00:00",
+        "raw_file": "raw/eu/eu_ai_act_2024_1689.xhtml",
+        "raw_sha256": "126daa7d62d9b0e9f4700d9ba5504b4a59ca9205b8764a1a27e40817d3144b3b",
+        "raw_bytes": 1338179
+      }
+    }
+  }
+}

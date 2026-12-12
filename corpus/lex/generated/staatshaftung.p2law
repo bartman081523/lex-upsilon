@@ -1,0 +1,57 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "staatshaftung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Staatshaftung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 34 GG" : "[Auszug] Verletzt jemand in Ausübung eines ihm anvertrauten öffentlichen Amtes die ihm einem Dritten gegenüber obliegende Amtspflicht, …";
+
+    ::normanker() : Bool ↦ {
+        // Staatshaftung und Amtshaftung (Art. 34 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_34"];
+        return true;
+    }
+
+    ::amtsausuebung() : Bool stage 0 ↦ {
+        // Die Person handelte in Ausuebung eines ihr anvertrauten oeffentlichen Amtes (GG_Art_34)
+        ⊢ ℧.evidence.handeln_in_ausuebung_des_amtes else ⊥(KEIN_HANDELN_IM_AMT, "Art. 34 S. 1 GG: Verletzung einer Amtspflicht in Ausuebung eines oeffentlichen Amtes");
+        ℧.trace.amtsausuebung ⇾ true;
+        return true;
+    }
+
+    ::pflichtverletzung() : Bool stage 1 ↦ {
+        // Eine drittbezogene Amtspflicht ist verletzt (GG_Art_34)
+        ⊢ ℧.evidence.amtspflicht_drittbezogen_verletzt else ⊥(KEINE_AMTSPFLICHTVERLETZUNG, "Art. 34 S. 1 GG i.V.m. § 839 BGB: drittbezogene Amtspflicht verletzt. § 839 BGB liegt in Buch 2 und ist im Korpus nicht als Volltext gefuehrt; der Pruefpfad stuetzt sich auf Art. 34 GG.");
+        ℧.trace.pflichtverletzung ⇾ true;
+        return true;
+    }
+
+    ::haftungsueberleitung() : Bool stage 2 ↦ {
+        // Die Haftung ist auf den Staat uebergeleitet (GG_Art_34)
+        ⊢ ℧.evidence.haftung_auf_staat_uebergeleitet else ⊥(HAFTUNG_NICHT_UEBERGELEITET, "Art. 34 S. 1 GG: Haftung trifft grundsaetzlich den Staat oder die Koerperschaft");
+        ℧.trace.haftungsueberleitung ⇾ true;
+        return true;
+    }
+
+    ::rechtsweg_zum_ordentlichen_gericht() : Bool stage 3 ↦ {
+        // Der Rechtsweg ist zum ordentlichen Gericht und nicht zur Verwaltungsgerichtsbarkeit (GG_Art_34)
+        ⊢ ℧.evidence.rechtsweg_ordentliches_gericht else ⊥(FALSCHER_RECHTSWEG, "Art. 34 S. 3 GG: der ordentliche Rechtsweg ist nicht ausgeschlossen");
+        ℧.trace.rechtsweg_zum_ordentlichen_gericht ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        amtsausuebung,
+        pflichtverletzung,
+        haftungsueberleitung,
+        rechtsweg_zum_ordentlichen_gericht
+    }
+}

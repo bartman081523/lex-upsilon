@@ -1,0 +1,41 @@
+℧ CaselawBucket_BVerwG_BSG_Rechtsprechung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::bucket_meta() : Lex stage 0 ↦ {
+        return {
+            slug: "bverwg_bsg",
+            instrument_id: "BVerwG_BSG_Rechtsprechung",
+            abbr: "BVerwG/BSG",
+            title_de: "BVerwG & BSG Rechtsprechung (Inobhutnahme & UN-BRK)",
+            total_cases: 4,
+            source_sha256: "578274e411767e550c4ee2286c994443fd69acd8d4f812b365a10bd8b5f8bf46"
+        };
+    }
+
+    ::decisions() : List<Lex> stage 0 ↦ {
+        return [
+            { id: "CASE_BVERWG_2026_01_27_5_C_324", court: "Bundesverwaltungsgericht", date: "2026-01-27", file_number: "5 C 3.24", ecli: "ECLI:DE:BVerwG:2026:270126U5C3.24.0", topic: "BVerwG 5 C 3/24 (§ 42 SGB VIII Inobhutnahme)", cited_norms: ["§ 88a Abs. 2 SGB VIII", "§ 89b Abs. 1 SGB VIII", "§ 89b Abs. 2 SGB VIII", "§ 42b SGB VIII", "§ 42 SGB VIII", "§ 86 SGB VIII", "§ 2 Abs. 2 SGB VIII", "§ 42a SGB VIII", "§ 42b Abs. 4 SGB VIII", "§ 88a SGB VIII", "§ 88a Abs. 1 SGB VIII", "§ 2 Abs. 3 SGB VIII", "§ 88a Abs. 3 SGB VIII", "§ 89b SGB VIII", "§ 89b Abs. 3 SGB VIII", "§ 87 SGB VIII", "§ 86 Abs. 7 SGB VIII", "§ 19 SGB VIII", "§ 86d SGB VIII"], raw_sha256: "89631bc55e8a5e1aba8ba5975ba3e73eb8d4fae1fb255af1d6a5dbf98f78f9f7", excerpt: "1. Die örtliche Zuständigkeit für die Inobhutnahme eines unbegleitet eingereisten minderjährigen Ausländers richtet sich auch dann grundsätzlich allein nach § 88a Abs. 2 SGB VIII, wenn der Minderjährige sich aus einer Jugendhilfemaßnahme, die sich an eine erste reguläre Inobhutnahme anschließt, entfernt hat und erneut in Obhut genommen werden muss. Rn. 15\n2. Unbeschadet dessen kann sich bei Gefahr im Verzug auch in diesen Fällen eine örtliche Zuständigkeit aus § 2 Abs. 4 Satz 1 SGB X ergeben. Rn. 18\n3. Nimmt ein örtlicher Träger der Jugendhilfe einen unbegleitet eingereisten ausländischen Minderjährigen in Obhut, der sich aus der Einrichtung entfernt hat, in der er von dem örtlich zuständigen Jugendhilfeträger untergebracht worden war, kann er von diesem Jugendhilfeträger eine Erstattung der Kosten der Inobhutnahme weder unmittelbar aus § 89b Abs. 1 SGB VIII Rn. 21 noch aus einer analogen Anwendung dieser Vorschrift Rn. 30 verlangen. Ihm kann aber ein Kostenerstattungsanspruch aus § 89b Abs. 2 SGB VIII gegen den überörtlichen Träger der Jugendhilfe zustehenRn. 32." },
+            { id: "CASE_BVERWG_2018_04_26_5_C_1117", court: "Bundesverwaltungsgericht", date: "2018-04-26", file_number: "5 C 11/17", ecli: "ECLI:DE:BVerwG:2018:260418U5C11.17.0", topic: "BVerwG 5 C 11/17 (§ 42 SGB VIII Zuständigkeit)", cited_norms: ["§ 42a SGB VIII", "§ 42 SGB VIII", "§ 34 SGB VIII", "§ 42f SGB VIII", "§ 42b SGB VIII", "§ 42a Abs. 6 SGB VIII"], raw_sha256: "7eb19b23aada2bc18a981884126ee115c289a69bfb8b71ea31220603aa77b86c", excerpt: "1" },
+            { id: "CASE_BVERWG_2013_07_11_5_C_2412", court: "Bundesverwaltungsgericht", date: "2013-07-11", file_number: "5 C 24/12", ecli: "", topic: "BVerwG 5 C 24/12 (§ 42 SGB VIII Jugendhilfe)", cited_norms: ["§ 42 SGB VIII", "§ 2 Abs. 2 SGB VIII", "§ 86 SGB VIII", "§ 87 SGB VIII", "§ 76 Abs. 1 SGB VIII", "§ 4 Abs. 2 SGB VIII", "§ 78a Abs. 1 SGB VIII", "§ 78a Abs. 2 SGB VIII"], raw_sha256: "366a41ca561a845ce17718fa144355dcdbec5c22a785355d023750324cef3a6d", excerpt: "1" },
+            { id: "CASE_BSG_2014_10_15_B_12_KR_1712_R", court: "Bundessozialgericht", date: "2014-10-15", file_number: "B 12 KR 17/12 R", ecli: "", topic: "BSG B 12 KR 17/12 R (UN-BRK / Sozialrecht)", cited_norms: ["Art 25 UN-BRK", "Art 3 Abs 1 GG", "Art 2 Abs 1 GG", "Art 12 Abs 1 GG", "Art 1 Abs 1 GG", "Art 50 Abs 1 UN-BRK", "Art 5 Abs 2 UN-BRK", "Art 2 UN-BRK", "Art 5 Abs 3 UN-BRK", "Art 2 GG", "§ 33 SGB IX"], raw_sha256: "cae8b351c35acc76964dd589753b75a3d19e423bac77032ff50081f0aa086b6a", excerpt: "Die Revision des Klägers gegen das Urteil des Landessozialgerichts Baden-Württemberg vom 29. September 2011 wird zurückgewiesen.\nKosten des Revisionsverfahrens sind nicht zu erstatten." }
+        ];
+    }
+
+    ::anchor_precedents() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.binding_precedent_respected else ⊥(GROUNDING_ANCHOR_INVALID, "BVerfG § 31 BVerfGG / Art. 20 Abs. 3 GG binding precedent ignored");
+        ℧.trace.caselaw_anchor ⇾ {
+            instrument_id: "BVerwG_BSG_Rechtsprechung",
+            case_count: 4,
+            sha256: "578274e411767e550c4ee2286c994443fd69acd8d4f812b365a10bd8b5f8bf46"
+        };
+        return true;
+    }
+
+    pipeline { bucket_meta, decisions, anchor_precedents }
+}

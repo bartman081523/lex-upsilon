@@ -1,0 +1,79 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gerichtsverfassung", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Gerichtsverfassung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 94 GG" : "[Auszug] (1) Das Bundesverfassungsgericht entscheidet: 1.über die Auslegung dieses Grundgesetzes aus Anlass von Streitigkeiten über den Umfang der Rechte und Pflichten eines obersten Bundesorgans …";
+    law "Art. 95 GG" : "[Auszug] (1) Für die Gebiete der ordentlichen, der Verwaltungs-, der Finanz-, der Arbeits- und der Sozialgerichtsbarkeit errichtet der Bund als oberste Gerichtshöfe den Bundesgerichtshof, …";
+    law "Art. 96 GG" : "[Auszug] (1) Der Bund kann für Angelegenheiten des gewerblichen Rechtsschutzes ein Bundesgericht errichten. (2) Der Bund kann Wehrstrafgerichte für die Streitkräfte als Bundesgerichte errichten. …";
+    law "Art. 98 GG" : "[Auszug] (1) Die Rechtsstellung der Bundesrichter ist durch besonderes Bundesgesetz zu regeln. (2) Wenn ein Bundesrichter im Amte oder außerhalb des Amtes gegen die Grundsätze des Grundgesetzes oder …";
+    law "Art. 99 GG" : "[Auszug] Dem Bundesverfassungsgerichte kann durch Landesgesetz die Entscheidung von Verfassungsstreitigkeiten innerhalb eines Landes, den in Artikel 95 Abs. …";
+    law "Art. 102 GG" : "[Auszug] Die Todesstrafe ist abgeschafft.";
+    law "Art. 93 GG" : "[Auszug] (1) Das Bundesverfassungsgericht ist ein allen übrigen Verfassungsorganen gegenüber selbständiger und unabhängiger Gerichtshof des Bundes. …";
+
+    ::normanker() : Bool ↦ {
+        // Gerichtsverfassung: Zustaendigkeiten, Rechtswege, Instanzen (Art. 94-102 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_94", "GG_Art_95", "GG_Art_96", "GG_Art_98", "GG_Art_99", "GG_Art_102", "GG_Art_93"];
+        return true;
+    }
+
+    ::verfassungsgericht_organstreit() : Bool stage 0 ↦ {
+        // Bei Verfassungsstreit ist die Zustaendigkeit des BVerfG gegeben (GG_Art_93)
+        ⊢ ℧.evidence.bverfg_zustaendig else ⊥(BVERFG_NICHT_ZUSTAENDIG, "Art. 93 GG: Zustaendigkeitskatalog, abschliessend zu lesen");
+        ℧.trace.verfassungsgericht_organstreit ⇾ true;
+        return true;
+    }
+
+    ::oberste_gerichthoefe() : Bool stage 1 ↦ {
+        // Die Zustaendigkeit der obersten Gerichtshoefe ist nicht umgangen (GG_Art_95)
+        ⊢ ℧.evidence.oberste_gerichte_beachtet else ⊥(ZUSTAENDIGKEIT_UMGANGEN, "Art. 95 Abs. 1 GG: oberste Gerichtshoefe fuer ordentliche, Verwaltungs-, Finanz-, Arbeits- und Sozialgerichtsbarkeit");
+        ℧.trace.oberste_gerichthoefe ⇾ true;
+        return true;
+    }
+
+    ::andere_gerichte() : Bool stage 2 ↦ {
+        // Bei Gerichten kraft Bundesrecht ist die Errichtung formell gedeckt (GG_Art_96)
+        ⊢ ℧.evidence.errichtung_formell_gedeckt else ⊥(GERICHT_NICHT_VORGESEHEN, "Art. 96 GG: Errichtung durch Bundesgesetz, nur mit Zustimmung des Bundesrates");
+        ℧.trace.andere_gerichte ⇾ true;
+        return true;
+    }
+
+    ::richterrechtliche_stellung() : Bool stage 3 ↦ {
+        // Die rechtliche Stellung der Richter ist nicht verschlechtert (GG_Art_98)
+        ⊢ ℧.evidence.richterstellung_gewahrt else ⊥(RICHTERSTELLUNG_VERSCHLECHTERT, "Art. 98 GG: Rechtsstellung der Richter, Versetzung nur durch richterliche Entscheidung");
+        ℧.trace.richterrechtliche_stellung ⇾ true;
+        return true;
+    }
+
+    ::verfassungsstreitigkeit_laender() : Bool stage 4 ↦ {
+        // Bei Verfassungsstreit innerhalb eines Landes ist der Rechtsweg beachtet (GG_Art_99)
+        ⊢ ℧.evidence.landesstreit_rechtsweg_beachtet else ⊥(LANDESVERFASSUNGSSTREIT_FEHLGELEITET, "Art. 99 GG: Streitigkeiten koennen dem BVerfG oder einem anderen obersten Gericht zugewiesen werden");
+        ℧.trace.verfassungsstreitigkeit_laender ⇾ true;
+        return true;
+    }
+
+    ::abschaffung_todesstrafe() : Bool stage 5 ↦ {
+        // Die Todesstrafe wird nicht verhaengt (GG_Art_102)
+        ⊢ ℧.evidence.keine_todesstrafe else ⊥(TODESSTRAFE_VERHAENGT, "Art. 102 GG: die Todesstrafe ist abgeschafft");
+        ℧.trace.abschaffung_todesstrafe ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        verfassungsgericht_organstreit,
+        oberste_gerichthoefe,
+        andere_gerichte,
+        richterrechtliche_stellung,
+        verfassungsstreitigkeit_laender,
+        abschaffung_todesstrafe
+    }
+}

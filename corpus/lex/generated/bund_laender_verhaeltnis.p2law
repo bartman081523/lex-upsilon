@@ -1,0 +1,79 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bund_laender_verhaeltnis", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ BundLaenderVerhaeltnis @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 21 GG" : "[Auszug] (1) Die Parteien wirken bei der politischen Willensbildung des Volkes mit. Ihre Gründung ist frei. Ihre innere Ordnung muß demokratischen Grundsätzen entsprechen. …";
+    law "Art. 23 GG" : "[Auszug] (1) Zur Verwirklichung eines vereinten Europas wirkt die Bundesrepublik Deutschland bei der Entwicklung der Europäischen Union mit, die demokratischen, rechtsstaatlichen, …";
+    law "Art. 29 GG" : "[Auszug] (1) Das Bundesgebiet kann neu gegliedert werden, um zu gewährleisten, daß die Länder nach Größe und Leistungsfähigkeit die ihnen obliegenden Aufgaben wirksam erfüllen können. …";
+    law "Art. 32 GG" : "[Auszug] (1) Die Pflege der Beziehungen zu auswärtigen Staaten ist Sache des Bundes. (2) Vor dem Abschlusse eines Vertrages, der die besonderen Verhältnisse eines Landes berührt, …";
+    law "Art. 33 GG" : "[Auszug] (1) Jeder Deutsche hat in jedem Lande die gleichen staatsbürgerlichen Rechte und Pflichten. (2) Jeder Deutsche hat nach seiner Eignung, …";
+    law "Art. 35 GG" : "[Auszug] (1) Alle Behörden des Bundes und der Länder leisten sich gegenseitig Rechts- und Amtshilfe. (2) Zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Sicherheit oder Ordnung kann …";
+    law "Art. 37 GG" : "[Auszug] (1) Wenn ein Land die ihm nach dem Grundgesetze oder einem anderen Bundesgesetze obliegenden Bundespflichten nicht erfüllt, …";
+
+    ::normanker() : Bool ↦ {
+        // Bund-Laender-Verhaeltnis: Parteien, Europa, Streitigkeiten, Amtshilfe (Art. 21-37 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_21", "GG_Art_23", "GG_Art_29", "GG_Art_32", "GG_Art_33", "GG_Art_35", "GG_Art_37"];
+        return true;
+    }
+
+    ::parteienfreiheit() : Bool stage 0 ↦ {
+        // Die Gruendung und Betaetigung der Partei ist frei und die Parteien sind gleich behandelt (GG_Art_21)
+        ⊢ ℧.evidence.parteienfreiheit_und_gleichbehandlung else ⊥(PARTEIENUNRECHT, "Art. 21 Abs. 1 GG: Gruendung frei, gleiche Behandlung; Verbot nur durch das BVerfG");
+        ℧.trace.parteienfreiheit ⇾ true;
+        return true;
+    }
+
+    ::europaartikel() : Bool stage 1 ↦ {
+        // Bei Uebertragung von Hoheitsrechten ist die Struktursicherung beachtet (GG_Art_23)
+        ⊢ ℧.evidence.struktursicherung_beachtet else ⊥(INTEGRATIONSGRENZE_UEBERSCHRITTEN, "Art. 23 Abs. 1 S. 3 GG: nur bei Wahrung der Grundsatzstrukturen, Subsidiaritaet");
+        ℧.trace.europaartikel ⇾ true;
+        return true;
+    }
+
+    ::neuordnung_des_bundesgebiets() : Bool stage 2 ↦ {
+        // Bei Gebietsaenderung ist das Verfahren nach Art. 29 GG gewahrt (GG_Art_29)
+        ⊢ ℧.evidence.gebietsaenderung_verfahren_gewahrt else ⊥(GEBIETSAENDERUNG_VERFAHRENSFEHLER, "Art. 29 GG: Volksabstimmung, Bundesgesetz mit Zustimmung des Bundesrates");
+        ℧.trace.neuordnung_des_bundesgebiets ⇾ true;
+        return true;
+    }
+
+    ::amtshilfe() : Bool stage 3 ↦ {
+        // Die Amtshilfe ist rechtmaessig ersucht und geleistet (GG_Art_35)
+        ⊢ ℧.evidence.amtshilfe_rechtmaessig else ⊥(AMTSHILFE_RECHTSWIDRIG, "Art. 35 GG: Amtshilfe nur im Rahmen der Gesetze, Grenzen bei besonderen Gewaltverhaeltnissen");
+        ℧.trace.amtshilfe ⇾ true;
+        return true;
+    }
+
+    ::bundestreue() : Bool stage 4 ↦ {
+        // Beide Ebenen haben die Bundestreue beachtet (GG_Art_37)
+        ⊢ ℧.evidence.bundestreue_beachtet else ⊥(VERSTOSS_GEGEN_BUNDESTREUE, "Art. 37 GG: Bundeszwang als letztes Mittel, Treuepflicht zuerst");
+        ℧.trace.bundestreue ⇾ true;
+        return true;
+    }
+
+    ::berufsbeamtentum() : Bool stage 5 ↦ {
+        // Die hergebrachten Grundsaetze des Berufsbeamtentums sind beachtet (GG_Art_33)
+        ⊢ ℧.evidence.hergebrachte_grundsaetze_beachtet else ⊥(BERUFSBEAMTENTUM_VERLETZT, "Art. 33 Abs. 5 GG: hergebrachte Grundsaetze des Berufsbeamtentums sind zu beruecksichtigen");
+        ℧.trace.berufsbeamtentum ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        parteienfreiheit,
+        europaartikel,
+        neuordnung_des_bundesgebiets,
+        amtshilfe,
+        bundestreue,
+        berufsbeamtentum
+    }
+}

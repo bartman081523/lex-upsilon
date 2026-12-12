@@ -1,0 +1,100 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_beruf_eigentum", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrBerufEigentum @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 12 GG" : "[Auszug] (1) Alle Deutschen haben das Recht, Beruf, Arbeitsplatz und Ausbildungsstätte frei zu wählen. Die Berufsausübung kann durch Gesetz oder auf Grund eines Gesetzes geregelt werden. …";
+    law "Art. 14 GG" : "[Auszug] (1) Das Eigentum und das Erbrecht werden gewährleistet. Inhalt und Schranken werden durch die Gesetze bestimmt. (2) Eigentum verpflichtet. …";
+    law "Art. 15 GG" : "[Auszug] Grund und Boden, Naturschätze und Produktionsmittel können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß der Entschädigung regelt, …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Berufsfreiheit, Eigentum und Sozialisierung (Art. 12, 14, 15 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_12", "GG_Art_14", "GG_Art_15", "GG_Art_19"];
+        return true;
+    }
+
+    ::beruf_schutzbereich() : Bool stage 0 ↦ {
+        // Die Berufsausuebung, die Berufswahl oder die Ausbildungsstaette ist betroffen (GG_Art_12)
+        ⊢ ℧.evidence.berufsausuebung_oder_berufswahl_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 12 Abs. 1 GG: Beruf, Arbeitsplatz und Ausbildungsstaette sind frei waehlbar");
+        ℧.trace.beruf_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::eigentum_schutzbereich() : Bool stage 1 ↦ {
+        // Eine Eigentumsposition oder ein vermoegenswertes Recht ist betroffen (GG_Art_14)
+        ⊢ ℧.evidence.eigentumsposition_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 14 Abs. 1 GG: Eigentum und Erbrecht sind gewaehrleistet");
+        ℧.trace.eigentum_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::inhaltsbestimmung_oder_enteignung() : Bool stage 2 ↦ {
+        // Die Massnahme ist Inhaltsbestimmung oder Enteignung, nicht faktische Aushoehlung (GG_Art_14)
+        ⊢ ℧.evidence.inhaltsbestimmung_oder_enteignung else ⊥(FAKTISCHE_ENTEIGNUNG, "Art. 14 GG: zwischen Inhaltsbestimmung und Enteignung muss die gesetzliche Form stimmen");
+        ℧.trace.inhaltsbestimmung_oder_enteignung ⇾ true;
+        return true;
+    }
+
+    ::ausgleich_bei_enteignung() : Bool stage 3 ↦ {
+        // Bei Enteignung ist die Entschaedigung geregelt (GG_Art_14)
+        ⊢ ℧.evidence.entschaedigung_geregelt else ⊥(ENTEIGNUNG_OHNE_ENTSCHAEDIGUNG, "Art. 14 Abs. 3 S. 2 GG: Entschaedigung unter gerechter Abwaegung");
+        ℧.trace.ausgleich_bei_enteignung ⇾ true;
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Staatliches Handeln verkuerzt das Schutzgut final und unmittelbar (GG_Art_14)
+        ⊢ ℧.evidence.eingriff_final_und_unmittelbar else ⊥(KEIN_EINGRIFF, "Ohne Eingriff ist die Grundrechtspruefung nicht anwendbar");
+        ℧.trace.eingriff ⇾ true;
+        return true;
+    }
+
+    ::schranke() : Bool stage 2 ↦ {
+        // Die Schranke ist vorhanden (einfacher Vorbehalt / Inhaltsbestimmung (Art. 14 Abs. 1 S. 2)) (GG_Art_14)
+        ⊢ ℧.evidence.schranke_vorhanden else ⊥(SCHRANKE_FEHLT, "Vorbehaltstyp einfacher Vorbehalt / Inhaltsbestimmung (Art. 14 Abs. 1 S. 2): Eingriff ohne tragende Schranke");
+        ℧.trace.schranke ⇾ true;
+        return true;
+    }
+
+    ::schranken_schranke() : Bool stage 3 ↦ {
+        // Die Schranke ist verhaeltnismaessig: legitimer Zweck, geeignet, erforderlich, angemessen (GG_Art_14)
+        ⊢ ℧.evidence.schranke_verhaeltnismaessig else ⊥(UNVERHAELTNISMAESSIG, "Schranken-Schranke: eine der vier Stufen traegt nicht");
+        ℧.trace.schranken_schranke ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 4 ↦ {
+        // Der Wesensgehalt des Grundrechts ist unangetastet (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    ::sozialisierung() : Bool stage 4 ↦ {
+        // Eine Sozialisierung ist durch Gesetz erfolgt und entgeltlich geregelt (GG_Art_15)
+        ⊢ ℧.evidence.sozialisierung_durch_gesetz_entgeltlich else ⊥(SOZIALISIERUNG_OHNE_ENTGELTREGELUNG, "Art. 15 GG: Ueberfuehrung in Gemeineigentum nur durch Gesetz, Entschaedigung geregelt");
+        ℧.trace.sozialisierung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        beruf_schutzbereich,
+        eigentum_schutzbereich,
+        inhaltsbestimmung_oder_enteignung,
+        ausgleich_bei_enteignung,
+        eingriff,
+        schranke,
+        schranken_schranke,
+        wesensgehalt,
+        sozialisierung
+    }
+}

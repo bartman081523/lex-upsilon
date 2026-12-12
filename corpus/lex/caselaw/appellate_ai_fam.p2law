@@ -1,0 +1,42 @@
+℧ CaselawBucket_EuGH_OVG_OLG_Rechtsprechung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::bucket_meta() : Lex stage 0 ↦ {
+        return {
+            slug: "appellate_ai_fam",
+            instrument_id: "EuGH_OVG_OLG_Rechtsprechung",
+            abbr: "EuGH/OVG/OLG",
+            title_de: "EuGH, VGH/OVG & OLG (Art. 22 DSGVO, § 35a VwVfG, FamFG)",
+            total_cases: 5,
+            source_sha256: "329ef25384ef83f9b12c151eedc431d5ffba5b759002abb8fe821e40189ac936"
+        };
+    }
+
+    ::decisions() : List<Lex> stage 0 ↦ {
+        return [
+            { id: "CASE_EUGH_2026_10_15_C_56825", court: "Europäischer Gerichtshof", date: "2026-10-15", file_number: "C-568/25", ecli: "ECLI:EU:C:2026:871", topic: "EuGH C-568/25 (Art. 22 DSGVO automatisierte Entscheidung)", cited_norms: ["Art. 22 Abs. 1 DSGVO", "Art. 22 Abs. 2 DSGVO", "Art. 22 DSGVO", "Art. 5 DSGVO", "Art. 25 DSGVO", "Art. 5 Abs. 2 DSGVO"], raw_sha256: "db1e813d3cda92e0c384aeed207800937953d3c3a63e625be8d60ce3d585a3f6", excerpt: "SCHLUSSANTRÄGE DER GENERALANWÄLTIN" },
+            { id: "CASE_VGHBW_2025_10_08_14_S_205424", court: "Verwaltungsgerichtshof Baden-Württemberg", date: "2025-10-08", file_number: "14 S 2054/24", ecli: "ECLI:DE:VGHBW:2025:1008.14S2054.24.00", topic: "VGH BW 14 S 2054/24 (§ 35a VwVfG automatisierter Verwaltungsakt)", cited_norms: ["§ 49 VwVfG", "§ 49a VwVfG", "§ 35a VwVfG", "Art. 3 Abs. 1 GG", "§ 47 VwVfG", "§ 48 VwVfG"], raw_sha256: "617fa52a3cdd5d1f83b9701e7911826e59f32dd678cc427a45173ce10357b476", excerpt: "Die Berufung der Beklagten gegen das Urteil des Verwaltungsgerichts Freiburg vom 10. Juli 2024 - 14 K 3710/23 - wird zurückgewiesen.\nDie Beklagte trägt die Kosten des Berufungsverfahrens.\nDie Revision wird nicht zugelassen." },
+            { id: "CASE_OVGNRW_2021_12_10_2_A_5121", court: "Oberverwaltungsgericht Nordrhein-Westfalen", date: "2021-12-10", file_number: "2 A 51/21", ecli: "ECLI:DE:OVGNRW:2021:1210.2A51.21.00", topic: "OVG NRW 2 A 51/21 (§ 35a VwVfG & Verfahrensgarantien)", cited_norms: ["§ 35a VwVfG", "§ 46 VwVfG", "§ 35 VwVfG", "Art. 3 Abs. 1 GG"], raw_sha256: "98db429c1f0d1c828680820ddcf43860031db7e989e4332d06ac34528025dcac", excerpt: "Der Antrag wird abgelehnt.\nDer Kläger trägt die Kosten des Zulassungsverfahrens.\nDer Streitwert wird auch für das Zulassungsverfahren auf 60,50 Euro festgesetzt." },
+            { id: "CASE_OLGHE_2025_12_01_6_UF_24225", court: "Oberlandesgericht Frankfurt am Main", date: "2025-12-01", file_number: "6 UF 242/25", ecli: "ECLI:DE:OLGHE:2025:1201.6UF242.25.00", topic: "OLG Hessen 6 UF 242/25 (§§ 26, 162 FamFG Jugendamt)", cited_norms: ["§ 162 Abs. 1 FamFG", "§ 162 FamFG", "§ 155 FamFG", "§ 26 FamFG", "§ 1684 Abs. 2 BGB", "§ 159 Abs. 1 FamFG", "§ 81 FamFG"], raw_sha256: "ef6b1d0bd9e35d7b1d0ceadf04fe624daca8ec6a7ba8193542882c555e9f23ed", excerpt: "Der Beschluss des Amtsgerichts - Familiengericht - Darmstadt vom 3. September 2025 (…) wird einschließlich des ihm zugrundeliegenden Verfahrens aufgehoben und die Sache zur weiteren Behandlung und Entscheidung an das Amtsgericht zurückverwiesen.\nGerichtskosten werden für das Beschwerdeverfahren nicht erhoben. Außergerichtliche Kosten sind nicht zu erstatten." },
+            { id: "CASE_OLGD_2025_08_18_3_UF_5025", court: "Oberlandesgericht Düsseldorf", date: "2025-08-18", file_number: "3 UF 50/25", ecli: "ECLI:DE:OLGD:2025:0818.3UF50.25.00", topic: "OLG Düsseldorf 3 UF 50/25 (§§ 1666, 1666a BGB)", cited_norms: ["§ 1674 Abs. 1 BGB", "§ 1674 Abs. 2 BGB"], raw_sha256: "52bd2887aa35ec9035bdef86b0ea06aefd95bfd37c36ed37537c70ca18bebeff", excerpt: "I.\na.\nAuf die Beschwerde der Kindeseltern wird in Abänderung des Beschlusses des Amtsgerichts – Familiengericht – Kleve vom 03.02.2025 (19 F 319/24) festgestellt, dass gegenüber den Kindeseltern Maßnahmen nach §§ 1666, 1666a BGB nicht veranlasst sind, jedoch die elterliche Sorge der Kindeseltern für die am 00.00.2024 geborene A. gemäß § 1674 Abs. 1 BGB ruht.\nb.\nEs wird Vormundschaft angeordnet. Zum Vormund wird das Kreisjugendamt Kleve bestellt. Die Vormundschaft wird berufsmäßig geführt.\nII.\nGerichtskosten werden für beide Instanzen nicht erhoben. Außergerichtliche Kosten werden nicht erstattet.\nIII.\nDer Verfahrenswert für das Beschwerdeverfahren wird auf 4.000,00 € festgesetzt.\nGründe:\nDie zulässige Beschwerde ist begründet.\nI.\nDer Senat hat den Beteiligten seine Einschätzung der Sach- und Rechtslage mit Beschluss vom 08.07.2025 dargelegt und wie folgt ausgeführt:\n„Die zulässige Beschwerde der Kindeseltern hat auch in der Sache Erfolg. Die gemeinsam sorgeberechtigten Kindeseltern rügen zu Recht, dass das Amtsgericht ihnen die elterliche Sorge für ihre Tochter A. nach §§ 1666, 1666a BGB entzogen hat, da sich ein solcher Eingriff in das Elternrecht derzeit jedenfalls als unverhältn" }
+        ];
+    }
+
+    ::anchor_precedents() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.binding_precedent_respected else ⊥(GROUNDING_ANCHOR_INVALID, "BVerfG § 31 BVerfGG / Art. 20 Abs. 3 GG binding precedent ignored");
+        ℧.trace.caselaw_anchor ⇾ {
+            instrument_id: "EuGH_OVG_OLG_Rechtsprechung",
+            case_count: 5,
+            sha256: "329ef25384ef83f9b12c151eedc431d5ffba5b759002abb8fe821e40189ac936"
+        };
+        return true;
+    }
+
+    pipeline { bucket_meta, decisions, anchor_precedents }
+}

@@ -1,0 +1,44 @@
+# L4 encoding generated from German Social Code Book IX - Rehabilitation and Participation of Persons with Disabilities (249 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_SGB_IX : System -> Boolean
+
+decl norm_SGB_IX_Sec_1 : LegalNorm
+decl norm_SGB_IX_Sec_2 : LegalNorm
+decl norm_SGB_IX_Sec_3 : LegalNorm
+decl norm_SGB_IX_Sec_4 : LegalNorm
+decl norm_SGB_IX_Sec_5 : LegalNorm
+decl norm_SGB_IX_Sec_6 : LegalNorm
+decl norm_SGB_IX_Sec_7 : LegalNorm
+decl norm_SGB_IX_Sec_8 : LegalNorm
+decl norm_SGB_IX_Sec_9 : LegalNorm
+decl norm_SGB_IX_Sec_10 : LegalNorm
+decl norm_SGB_IX_Sec_11 : LegalNorm
+decl norm_SGB_IX_Sec_12 : LegalNorm
+decl norm_SGB_IX_Sec_13 : LegalNorm
+decl norm_SGB_IX_Sec_14 : LegalNorm
+decl norm_SGB_IX_Sec_15 : LegalNorm
+decl norm_SGB_IX_Sec_16 : LegalNorm
+decl norm_SGB_IX_Sec_17 : LegalNorm
+decl norm_SGB_IX_Sec_18 : LegalNorm
+decl norm_SGB_IX_Sec_19 : LegalNorm
+decl norm_SGB_IX_Sec_20 : LegalNorm
+decl norm_SGB_IX_Sec_21 : LegalNorm
+decl norm_SGB_IX_Sec_22 : LegalNorm
+decl norm_SGB_IX_Sec_23 : LegalNorm
+decl norm_SGB_IX_Sec_24 : LegalNorm
+decl norm_SGB_IX_Sec_25 : LegalNorm
+decl norm_SGB_IX_Sec_26 : LegalNorm
+decl norm_SGB_IX_Sec_27 : LegalNorm
+decl norm_SGB_IX_Sec_28 : LegalNorm
+decl norm_SGB_IX_Sec_29 : LegalNorm
+decl norm_SGB_IX_Sec_30 : LegalNorm
+
+rule <SGB_IX_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_SGB_IX s

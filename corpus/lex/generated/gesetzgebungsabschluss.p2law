@@ -1,0 +1,59 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gesetzgebungsabschluss", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Gesetzgebungsabschluss @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 79 GG" : "[Auszug] (1) Das Grundgesetz kann nur durch ein Gesetz geändert werden, das den Wortlaut des Grundgesetzes ausdrücklich ändert oder ergänzt. …";
+    law "Art. 81 GG" : "[Auszug] (1) Wird im Falle des Artikels 68 der Bundestag nicht aufgelöst, so kann der Bundespräsident auf Antrag der Bundesregierung mit Zustimmung des Bundesrates für eine Gesetzesvorlage den …";
+    law "Art. 82 GG" : "[Auszug] (1) Die nach den Vorschriften dieses Grundgesetzes zustande gekommenen Gesetze werden vom Bundespräsidenten nach Gegenzeichnung ausgefertigt und im Bundesgesetzblatt verkündet. …";
+
+    ::normanker() : Bool ↦ {
+        // Gesetzgebungsabschluss: Verkuendung, Aenderungssperre, Gesetzgebungsnotstand (Art. 79, 81, 82 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_79", "GG_Art_81", "GG_Art_82"];
+        return true;
+    }
+
+    ::verkuendung() : Bool stage 0 ↦ {
+        // Das Gesetz ist ordnungsgemaess ausgefertigt und verkuendet (GG_Art_82)
+        ⊢ ℧.evidence.verkuendung_ordnungsgemaess else ⊥(VERKUENDUNG_FEHLERHAFT, "Art. 82 GG: Ausfertigung, Verkuendung im Bundesgesetzblatt, Inkrafttreten");
+        ℧.trace.verkuendung ⇾ true;
+        return true;
+    }
+
+    ::verfassungsaenderung_erschwert() : Bool stage 1 ↦ {
+        // Bei Verfassungsaenderung ist die Zweidrittelmehrheit und die Textaenderung beachtet (GG_Art_79)
+        ⊢ ℧.evidence.verfassungsaenderung_foermlich else ⊥(VERFASSUNGSAENDERUNG_UNZULAESSIG, "Art. 79 Abs. 1/2 GG: ausdrueckliche Textaenderung, 2/3-Mehrheit; Abs. 3 unantastbar");
+        ℧.trace.verfassungsaenderung_erschwert ⇾ true;
+        return true;
+    }
+
+    ::ewigkeitsgarantie() : Bool stage 2 ↦ {
+        // Die Aenderung tastet die Grundprinzipien des Art. 79 Abs. 3 GG nicht an (GG_Art_79)
+        ⊢ ℧.evidence.ewigkeitsgarantie_beachtet else ⊥(EWIGKEITSGARANTIE_VERLETZT, "Art. 79 Abs. 3 GG: Gliederung in Laender, Mitwirkung der Laender, Art. 1 und 20 unveraenderbar");
+        ℧.trace.ewigkeitsgarantie ⇾ true;
+        return true;
+    }
+
+    ::gesetzgebungsnotstand() : Bool stage 3 ↦ {
+        // Bei Gesetzgebungsnotstand sind die Voraussetzungen des Art. 81 GG erfuellt (GG_Art_81)
+        ⊢ ℧.evidence.gesetzgebungsnotstand_voraussetzungen else ⊥(GESETZGEBUNGSNOTSTAND_UNZULAESSIG, "Art. 81 GG: Antrag, Ablehnung, Fristen, Befristung des Zustands");
+        ℧.trace.gesetzgebungsnotstand ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        verkuendung,
+        verfassungsaenderung_erschwert,
+        ewigkeitsgarantie,
+        gesetzgebungsnotstand
+    }
+}

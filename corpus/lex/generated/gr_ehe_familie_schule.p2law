@@ -1,0 +1,99 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_ehe_familie_schule", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrEheFamilieSchule @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 6 GG" : "[Auszug] (1) Ehe und Familie stehen unter dem besonderen Schutze der staatlichen Ordnung. (2) Pflege und Erziehung der Kinder sind das natürliche Recht der Eltern und die zuvörderst ihnen obliegende …";
+    law "Art. 7 GG" : "[Auszug] (1) Das gesamte Schulwesen steht unter der Aufsicht des Staates. (2) Die Erziehungsberechtigten haben das Recht, über die Teilnahme des Kindes am Religionsunterricht zu bestimmen. …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Ehe, Familie und Schulwesen (Art. 6, 7 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_6", "GG_Art_7", "GG_Art_19"];
+        return true;
+    }
+
+    ::familie_schutzbereich() : Bool stage 0 ↦ {
+        // Ehe, Familie oder elterliche Sorge sind betroffen (GG_Art_6)
+        ⊢ ℧.evidence.ehe_familie_oder_elterliche_sorge_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 6 Abs. 1 GG: Ehe und Familie stehen unter besonderem Schutz");
+        ℧.trace.familie_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::elternrecht() : Bool stage 1 ↦ {
+        // Bei schulischen Entscheidungen ist das elterliche Erziehungsrecht abgewogen (GG_Art_6)
+        ⊢ ℧.evidence.elterliches_erziehungsrecht_abgewogen else ⊥(ELTERNRECHT_VERLETZT, "Art. 6 Abs. 2 S. 1 GG: Pflege und Erziehung sind das natuerliche Recht der Eltern");
+        ℧.trace.elternrecht ⇾ true;
+        return true;
+    }
+
+    ::staatliches_waechteramt() : Bool stage 2 ↦ {
+        // Bei Eingriffen in die Familie ist das staatliche Waechteramt auf die Schwelle begrenzt (GG_Art_6)
+        ⊢ ℧.evidence.waechteramt_schwelle_beachtet else ⊥(WAECHTERAMT_UEBERSCHRITTEN, "Art. 6 Abs. 2 S. 2 GG: staatliches Waechteramt nur bei Versagen der Eltern");
+        ℧.trace.staatliches_waechteramt ⇾ true;
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Staatliches Handeln verkuerzt das Schutzgut final und unmittelbar (GG_Art_6)
+        ⊢ ℧.evidence.eingriff_final_und_unmittelbar else ⊥(KEIN_EINGRIFF, "Ohne Eingriff ist die Grundrechtspruefung nicht anwendbar");
+        ℧.trace.eingriff ⇾ true;
+        return true;
+    }
+
+    ::schranke() : Bool stage 2 ↦ {
+        // Die Schranke ist vorhanden (vorbehaltlos / einfacher Vorbehalt fuer das Schulwesen (Art. 7)) (GG_Art_6)
+        ⊢ ℧.evidence.schranke_vorhanden else ⊥(SCHRANKE_FEHLT, "Vorbehaltstyp vorbehaltlos / einfacher Vorbehalt fuer das Schulwesen (Art. 7): Eingriff ohne tragende Schranke");
+        ℧.trace.schranke ⇾ true;
+        return true;
+    }
+
+    ::schranken_schranke() : Bool stage 3 ↦ {
+        // Die Schranke ist verhaeltnismaessig: legitimer Zweck, geeignet, erforderlich, angemessen (GG_Art_6)
+        ⊢ ℧.evidence.schranke_verhaeltnismaessig else ⊥(UNVERHAELTNISMAESSIG, "Schranken-Schranke: eine der vier Stufen traegt nicht");
+        ℧.trace.schranken_schranke ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 4 ↦ {
+        // Der Wesensgehalt des Grundrechts ist unangetastet (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    ::religionsunterricht() : Bool stage 3 ↦ {
+        // Der Religionsunterricht ist als ordentliches Lehrfach eingerichtet oder die Ausnahme greift (GG_Art_7)
+        ⊢ ℧.evidence.religionsunterricht_eingerichtet_oder_ausnahme else ⊥(RELIGIONSUNTERRICHT_FEHLT, "Art. 7 Abs. 1/3 GG: ordentliches Lehrfach, Befreiung auf Antrag, keine Benachteiligung");
+        ℧.trace.religionsunterricht ⇾ true;
+        return true;
+    }
+
+    ::privatsschulen() : Bool stage 4 ↦ {
+        // Bei privaten Schulen ist die Genehmigung und die Gleichwertigkeit belegt (GG_Art_7)
+        ⊢ ℧.evidence.privatschule_genehmigt_und_gleichwertig else ⊥(PRIVATSCHULE_NICHT_GENEHMIGT, "Art. 7 Abs. 4/5 GG: Genehmigung, wirtschaftliche und rechtliche Stellung der Lehrkraefte");
+        ℧.trace.privatsschulen ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        familie_schutzbereich,
+        elternrecht,
+        staatliches_waechteramt,
+        eingriff,
+        schranke,
+        schranken_schranke,
+        wesensgehalt,
+        religionsunterricht,
+        privatsschulen
+    }
+}

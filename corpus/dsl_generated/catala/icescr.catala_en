@@ -1,0 +1,145 @@
+# Internationaler Pakt über wirtschaftliche, soziale und kulturelle Rechte (IPwskR)
+
+> Module ICESCR_DSL
+
+```catala-metadata
+declaration scope ICESCRGovernanceCheck:
+  input state_or_system_is_party content boolean
+  input dignity_inviolable content boolean
+  input reasonable_accommodation_provided content boolean
+  input discrimination_detected content boolean
+  output permitted condition
+```
+
+## Art. 1 (ICESCR_Art_1)
+
+All peoples have the right of self-determination. By virtue of that right they freely determine their political status and freely pursue their economic, social and cultural development.All peoples may, for their own ends, freely dispose of their natural wealth and resources without prejudice to any obligations arising out of international economic co-operation, based upon the principle of mutual benefit, and international law. In no case may a people be deprived of its own means of subsistence.T
+
+## Art. 2 (ICESCR_Art_2)
+
+Each State Party to the present Covenant undertakes to take steps, individually and through international assistance and co-operation, especially economic and technical, to the maximum of its available resources, with a view to achieving progressively the full realization of the rights recognized in the present Covenant by all appropriate means, including particularly the adoption of legislative measures.The States Parties to the present Covenant undertake to guarantee that the rights enunciated
+
+## Art. 3 (ICESCR_Art_3)
+
+The States Parties to the present Covenant undertake to ensure the equal right of men and women to the enjoyment of all economic, social and cultural rights set forth in the present Covenant.
+
+## Art. 4 (ICESCR_Art_4)
+
+The States Parties to the present Covenant recognize that, in the enjoyment of those rights provided by the State in conformity with the present Covenant, the State may subject such rights only to such limitations as are determined by law only in so far as this may be compatible with the nature of these rights and solely for the purpose of promoting the general welfare in a democratic society.
+
+## Art. 5 (ICESCR_Art_5)
+
+Nothing in the present Covenant may be interpreted as implying for any State, group or person any right to engage in any activity or to perform any act aimed at the destruction of any of the rights or freedoms recognized herein, or at their limitation to a greater extent than is provided for in the present Covenant.No restriction upon or derogation from any of the fundamental human rights recognized or existing in any country in virtue of law, conventions, regulations or custom shall be admitted
+
+## Art. 6 (ICESCR_Art_6)
+
+The States Parties to the present Covenant recognize the right to work, which includes the right of everyone to the opportunity to gain his living by work which he freely chooses or accepts, and will take appropriate steps to safeguard this right.The steps to be taken by a State Party to the present Covenant to achieve the full realization of this right shall include technical and vocational guidance and training programmes, policies and techniques to achieve steady economic, social and cultural
+
+## Art. 7 (ICESCR_Art_7)
+
+The States Parties to the present Covenant recognize the right of everyone to the enjoyment of just and favourable conditions of work which ensure, in particular:(a) Remuneration which provides all workers, as a minimum, with:(i) Fair wages and equal remuneration for work of equal value without distinction of any kind, in particular women being guaranteed conditions of work not inferior to those enjoyed by men, with equal pay for equal work;(ii) A decent living for themselves and their families 
+
+## Art. 8 (ICESCR_Art_8)
+
+The States Parties to the present Covenant undertake to ensure:(a) The right of everyone to form trade unions and join the trade union of his choice, subject only to the rules of the organization concerned, for the promotion and protection of his economic and social interests. No restrictions may be placed on the exercise of this right other than those prescribed by law and which are necessary in a democratic society in the interests of national security or public order or for the protection of 
+
+## Art. 9 (ICESCR_Art_9)
+
+The States Parties to the present Covenant recognize the right of everyone to social security, including social insurance.
+
+## Art. 10 (ICESCR_Art_10)
+
+The States Parties to the present Covenant recognize that:The widest possible protection and assistance should be accorded to the family, which is the natural and fundamental group unit of society, particularly for its establishment and while it is responsible for the care and education of dependent children. Marriage must be entered into with the free consent of the intending spouses.Special protection should be accorded to mothers during a reasonable period before and after childbirth. During 
+
+## Art. 11 (ICESCR_Art_11)
+
+The States Parties to the present Covenant recognize the right of everyone to an adequate standard of living for himself and his family, including adequate food, clothing and housing, and to the continuous improvement of living conditions. The States Parties will take appropriate steps to ensure the realization of this right, recognizing to this effect the essential importance of international co-operation based on free consent.The States Parties to the present Covenant, recognizing the fundamen
+
+## Art. 12 (ICESCR_Art_12)
+
+The States Parties to the present Covenant recognize the right of everyone to the enjoyment of the highest attainable standard of physical and mental health.The steps to be taken by the States Parties to the present Covenant to achieve the full realization of this right shall include those necessary for:(a) The provision for the reduction of the stillbirth-rate and of infant mortality and for the healthy development of the child;(b) The improvement of all aspects of environmental and industrial 
+
+## Art. 13 (ICESCR_Art_13)
+
+The States Parties to the present Covenant recognize the right of everyone to education. They agree that education shall be directed to the full development of the human personality and the sense of its dignity, and shall strengthen the respect for human rights and fundamental freedoms. They further agree that education shall enable all persons to participate effectively in a free society, promote understanding, tolerance and friendship among all nations and all racial, ethnic or religious group
+
+## Art. 14 (ICESCR_Art_14)
+
+Each State Party to the present Covenant which, at the time of becoming a Party, has not been able to secure in its metropolitan territory or other territories under its jurisdiction compulsory primary education, free of charge, undertakes, within two years, to work out and adopt a detailed plan of action for the progressive implementation, within a reasonable number of years, to be fixed in the plan, of the principle of compulsory education free of charge for all.
+
+## Art. 15 (ICESCR_Art_15)
+
+The States Parties to the present Covenant recognize the right of everyone:(a) To take part in cultural life;(b) To enjoy the benefits of scientific progress and its applications;(c) To benefit from the protection of the moral and material interests resulting from any scientific, literary or artistic production of which he is the author.The steps to be taken by the States Parties to the present Covenant to achieve the full realization of this right shall include those necessary for the conservat
+
+## Art. 16 (ICESCR_Art_16)
+
+The States Parties to the present Covenant undertake to submit in conformity with this part of the Covenant reports on the measures which they have adopted and the progress made in achieving the observance of the rights recognized herein.(a) All reports shall be submitted to the Secretary-General of the United Nations, who shall transmit copies to the Economic and Social Council for consideration in accordance with the provisions of the present Covenant;(b) The Secretary-General of the United Na
+
+## Art. 17 (ICESCR_Art_17)
+
+The States Parties to the present Covenant shall furnish their reports in stages, in accordance with a programme to be established by the Economic and Social Council within one year of the entry into force of the present Covenant after consultation with the States Parties and the specialized agencies concerned.Reports may indicate factors and difficulties affecting the degree of fulfilment of obligations under the present Covenant.Where relevant information has previously been furnished to the U
+
+## Art. 18 (ICESCR_Art_18)
+
+Pursuant to its responsibilities under the Charter of the United Nations in the field of human rights and fundamental freedoms, the Economic and Social Council may make arrangements with the specialized agencies in respect of their reporting to it on the progress made in achieving the observance of the provisions of the present Covenant falling within the scope of their activities. These reports may include particulars of decisions and recommendations on such implementation adopted by their comp
+
+## Art. 19 (ICESCR_Art_19)
+
+The Economic and Social Council may transmit to the Commission on Human Rights for study and general recommendation or, as appropriate, for information the reports concerning human rights submitted by States in accordance with articles 16 and 17, and those concerning human rights submitted by the specialized agencies in accordance with article 18.
+
+## Art. 20 (ICESCR_Art_20)
+
+The States Parties to the present Covenant and the specialized agencies concerned may submit comments to the Economic and Social Council on any general recommendation under article 19 or reference to such general recommendation in any report of the Commission on Human Rights or any documentation referred to therein.
+
+## Art. 21 (ICESCR_Art_21)
+
+The Economic and Social Council may submit from time to time to the General Assembly reports with recommendations of a general nature and a summary of the information received from the States Parties to the present Covenant and the specialized agencies on the measures taken and the progress made in achieving general observance of the rights recognized in the present Covenant.
+
+## Art. 22 (ICESCR_Art_22)
+
+The Economic and Social Council may bring to the attention of other organs of the United Nations, their subsidiary organs and specialized agencies concerned with furnishing technical assistance any matters arising out of the reports referred to in this part of the present Covenant which may assist such bodies in deciding, each within its field of competence, on the advisability of international measures likely to contribute to the effective progressive implementation of the present Covenant.
+
+## Art. 23 (ICESCR_Art_23)
+
+The States Parties to the present Covenant agree that international action for the achievement of the rights recognized in the present Covenant includes such methods as the conclusion of conventions, the adoption of recommendations, the furnishing of technical assistance and the holding of regional meetings and technical meetings for the purpose of consultation and study organized in conjunction with the Governments concerned.
+
+## Art. 24 (ICESCR_Art_24)
+
+Nothing in the present Covenant shall be interpreted as impairing the provisions of the Charter of the United Nations and of the constitutions of the specialized agencies which define the respective responsibilities of the various organs of the United Nations and of the specialized agencies in regard to the matters dealt with in the present Covenant.
+
+## Art. 25 (ICESCR_Art_25)
+
+Nothing in the present Covenant shall be interpreted as impairing the inherent right of all peoples to enjoy and utilize fully and freely their natural wealth and resources.
+
+## Art. 26 (ICESCR_Art_26)
+
+The present Covenant is open for signature by any State Member of the United Nations or member of any of its specialized agencies, by any State Party to the Statute of the International Court of Justice, and by any other State which has been invited by the General Assembly of the United Nations to become a party to the present Covenant.The present Covenant is subject to ratification. Instruments of ratification shall be deposited with the Secretary-General of the United Nations.The present Coven
+
+## Art. 27 (ICESCR_Art_27)
+
+The present Covenant shall enter into force three months after the date of the deposit with the Secretary-General of the United Nations of the thirty-fifth instrument of ratification or instrument of accession.For each State ratifying the present Covenant or acceding to it after the deposit of the thirty-fifth instrument of ratification or instrument of accession, the present Covenant shall enter into force three months after the date of the deposit of its own instrument of ratification or instr
+
+## Art. 28 (ICESCR_Art_28)
+
+The provisions of the present Covenant shall extend to all parts of federal States without any limitations or exceptions.
+
+## Art. 29 (ICESCR_Art_29)
+
+Any State Party to the present Covenant may propose an amendment and file it with the Secretary-General of the United Nations. The Secretary-General shall thereupon communicate any proposed amendments to the States Parties to the present Covenant with a request that they notify him whether they favour a conference of States Parties for the purpose of considering and voting upon the proposals. In the event that at least one third of the States Parties favours such a conference, the Secretary-Gene
+
+## Art. 30 (ICESCR_Art_30)
+
+Irrespective of the notifications made under article 26, paragraph 5, the Secretary-General of the United Nations shall inform all States referred to in paragraph I of the same article of the following particulars:(a) Signatures, ratifications and accessions under article 26;(b) The date of the entry into force of the present Covenant under article 27 and the date of the entry into force of any amendments under article 29.
+
+## Art. 31 (ICESCR_Art_31)
+
+The present Covenant, of which the Chinese, English, French, Russian and Spanish texts are equally authentic, shall be deposited in the archives of the United Nations.The Secretary-General of the United Nations shall transmit certified copies of the present Covenant to all States referred to in article 26.
+
+```catala
+scope ICESCRGovernanceCheck:
+  label base_rule
+  definition permitted under condition dignity_inviolable and not discrimination_detected consequence equals true
+
+  exception base_rule
+  definition permitted under condition state_or_system_is_party and not reasonable_accommodation_provided consequence equals false
+```

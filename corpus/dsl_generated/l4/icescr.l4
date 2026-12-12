@@ -1,0 +1,44 @@
+# L4 encoding generated from International Covenant on Economic, Social and Cultural Rights (31 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_ICESCR : System -> Boolean
+
+decl norm_ICESCR_Art_1 : LegalNorm
+decl norm_ICESCR_Art_2 : LegalNorm
+decl norm_ICESCR_Art_3 : LegalNorm
+decl norm_ICESCR_Art_4 : LegalNorm
+decl norm_ICESCR_Art_5 : LegalNorm
+decl norm_ICESCR_Art_6 : LegalNorm
+decl norm_ICESCR_Art_7 : LegalNorm
+decl norm_ICESCR_Art_8 : LegalNorm
+decl norm_ICESCR_Art_9 : LegalNorm
+decl norm_ICESCR_Art_10 : LegalNorm
+decl norm_ICESCR_Art_11 : LegalNorm
+decl norm_ICESCR_Art_12 : LegalNorm
+decl norm_ICESCR_Art_13 : LegalNorm
+decl norm_ICESCR_Art_14 : LegalNorm
+decl norm_ICESCR_Art_15 : LegalNorm
+decl norm_ICESCR_Art_16 : LegalNorm
+decl norm_ICESCR_Art_17 : LegalNorm
+decl norm_ICESCR_Art_18 : LegalNorm
+decl norm_ICESCR_Art_19 : LegalNorm
+decl norm_ICESCR_Art_20 : LegalNorm
+decl norm_ICESCR_Art_21 : LegalNorm
+decl norm_ICESCR_Art_22 : LegalNorm
+decl norm_ICESCR_Art_23 : LegalNorm
+decl norm_ICESCR_Art_24 : LegalNorm
+decl norm_ICESCR_Art_25 : LegalNorm
+decl norm_ICESCR_Art_26 : LegalNorm
+decl norm_ICESCR_Art_27 : LegalNorm
+decl norm_ICESCR_Art_28 : LegalNorm
+decl norm_ICESCR_Art_29 : LegalNorm
+decl norm_ICESCR_Art_30 : LegalNorm
+
+rule <ICESCR_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_ICESCR s

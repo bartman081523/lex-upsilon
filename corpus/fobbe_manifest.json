@@ -1,0 +1,79 @@
+{
+  "generated_utc": "2026-12-11T04:12:55+00:00",
+  "provider": "Zenodo (Sean Fobbe, cryptographically signed legal corpora)",
+  "total_artifacts": 6,
+  "artifacts": {
+    "c_dbr_verzeichnis": {
+      "title": "C-DBR — Verzeichnis aller Rechtsakte des Bundes",
+      "path": "fobbe_json/c_dbr_verzeichnis.json",
+      "sha256": "61ebf5c0f901c954567aec586ea6f42d24ddbbffe3ace41de55bd2f87ade43e1",
+      "archive": "C-DBR_2026-10-04_DE_Alle-Rechtsakte-Verzeichnis.csv",
+      "archive_sha256": "4e428ca1b710cbd714ec4f2ad2f5eb2a981ca05fbb8a95edcee00de76c80ce6c",
+      "archive_bytes": 886578,
+      "total_rows": 6136,
+      "total_nodes": 0,
+      "total_edges": 0,
+      "zenodo_record": 23082200
+    },
+    "ce_bverfg_metadaten": {
+      "title": "CE-BVerfG — Metadaten aller BVerfG-Entscheidungen",
+      "path": "fobbe_json/ce_bverfg_metadaten.json",
+      "sha256": "ee3649e6b0e0d6fa6afe95f03a42b46b5f99acc5cedbdaed9b3627e7ec2c29f1",
+      "archive": "CE-BVerfG_2025-09-22_DE_CSV_Metadaten.zip",
+      "archive_sha256": "238ee8a5140f6631981eb68371d4ba3f8d715b9f92a91ef1146d1765a37ec4dc",
+      "archive_bytes": 1182266,
+      "total_rows": 9302,
+      "total_nodes": 0,
+      "total_edges": 0,
+      "zenodo_record": 16932395
+    },
+    "ce_bverfg_zitationsnetz": {
+      "title": "CE-BVerfG — Zitationsnetzwerk der BVerfG-Entscheidungen",
+      "path": "fobbe_json/ce_bverfg_zitationsnetz.json",
+      "sha256": "6722ed1e0a1e31f2a928f1d3211accb55ab41615e4d3028ee0ff43de259d84f3",
+      "archive": "CE-BVerfG_2025-09-22_DE_GraphML_Zitationsnetzwerk.zip",
+      "archive_sha256": "3047d39c07f52fae12d7a34560caa54cd7f324a047f84758b7ae9cee710a1cf3",
+      "archive_bytes": 708919,
+      "total_rows": 0,
+      "total_nodes": 14674,
+      "total_edges": 99323,
+      "zenodo_record": 16932395
+    },
+    "c_bverfge_metadaten": {
+      "title": "C-BVerfGE — Metadaten der amtlichen Entscheidungssammlung",
+      "path": "fobbe_json/c_bverfge_metadaten.json",
+      "sha256": "4c251f0a8ff658379e0bdee4443ecff072b71c93908f5ea6aeef1c04e542df35",
+      "archive": "C-BVerfGE_2025-08-20_DE_CSV_Metadaten.zip",
+      "archive_sha256": "bfb3ca912e3119b91845aa24ea95eb334e7e375f9ef0989dee15ca567678cde2",
+      "archive_bytes": 234813,
+      "total_rows": 970,
+      "total_nodes": 0,
+      "total_edges": 0,
+      "zenodo_record": 16898303
+    },
+    "ce_bverwg_metadaten": {
+      "title": "CE-BVerwG — Metadaten der BVerwG-Entscheidungen",
+      "path": "fobbe_json/ce_bverwg_metadaten.json",
+      "sha256": "e34f2ddf04c35fed6d96a8af03301a748a2533ff796a26d0daadd2271c227da3",
+      "archive": "CE-BVerwG_2024-03-13_DE_CSV_Metadaten.zip",
+      "archive_sha256": "99d90226c47393499ed63ffe6f0f819114e6822ae0005d861d88f106092ac8fb",
+      "archive_bytes": 982752,
+      "total_rows": 27200,
+      "total_nodes": 0,
+      "total_edges": 0,
+      "zenodo_record": 10809039
+    },
+    "ce_bverfg_normindex": {
+      "title": "CE-BVerfG — Normzitations- und Themenindex aus den Volltexten",
+      "path": "fobbe_json/ce_bverfg_normindex.json",
+      "sha256": "7a3d17ed5d9ba79074b003acc3c7af8adbcc9b19a64e72abb531552c4d6d2b86",
+      "archive": "CE-BVerfG_2025-09-22_DE_TXT_Datensatz.zip",
+      "archive_sha256": "13fe8766016fa6b799cf5f3fa64a01541b96670e950965366b8da7b74e608738",
+      "archive_bytes": 66142879,
+      "total_rows": 9302,
+      "total_nodes": 0,
+      "total_edges": 0,
+      "zenodo_record": 16932395
+    }
+  }
+}

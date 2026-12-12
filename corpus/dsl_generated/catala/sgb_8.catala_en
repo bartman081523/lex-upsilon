@@ -1,0 +1,766 @@
+# Sozialgesetzbuch (SGB) Achtes Buch - Kinder- und Jugendhilfe (SGB VIII)
+
+> Module SGB_VIII_DSL
+
+```catala-metadata
+declaration scope SGB_VIIIGovernanceCheck:
+  input state_or_system_is_party content boolean
+  input dignity_inviolable content boolean
+  input reasonable_accommodation_provided content boolean
+  input discrimination_detected content boolean
+  output permitted condition
+```
+
+## § 1 (SGB_VIII_Sec_1)
+
+(1) Jeder junge Mensch hat ein Recht auf Förderung seiner Entwicklung und auf Erziehung zu einer selbstbestimmten, eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit.
+(2) Pflege und Erziehung der Kinder sind das natürliche Recht der Eltern und die zuvörderst ihnen obliegende Pflicht. Über ihre Betätigung wacht die staatliche Gemeinschaft.
+(3) Jugendhilfe soll zur Verwirklichung des Rechts nach Absatz 1 insbesondere 1.junge Menschen in ihrer individuellen und sozialen Entwicklung förde
+
+## § 2 (SGB_VIII_Sec_2)
+
+(1) Die Jugendhilfe umfasst Leistungen und andere Aufgaben zugunsten junger Menschen und Familien.
+(2) Leistungen der Jugendhilfe sind: 1.Angebote der Jugendarbeit, der Jugendsozialarbeit, der Schulsozialarbeit und des erzieherischen Kinder- und Jugendschutzes (§§ 11 bis 14),2.Angebote zur Förderung der Erziehung in der Familie (§§ 16 bis 21),3.Angebote zur Förderung von Kindern in Tageseinrichtungen und in Kindertagespflege (§§ 22 bis 25),4.Hilfe zur Erziehung und ergänzende Leistungen (§§ 27 b
+
+## § 3 (SGB_VIII_Sec_3)
+
+(1) Die Jugendhilfe ist gekennzeichnet durch die Vielfalt von Trägern unterschiedlicher Wertorientierungen und die Vielfalt von Inhalten, Methoden und Arbeitsformen.
+(2) Leistungen der Jugendhilfe werden von Trägern der freien Jugendhilfe und von Trägern der öffentlichen Jugendhilfe erbracht. Leistungsverpflichtungen, die durch dieses Buch begründet werden, richten sich an die Träger der öffentlichen Jugendhilfe.
+(3) Andere Aufgaben der Jugendhilfe werden von Trägern der öffentlichen Jugendhilfe
+
+## § 4 (SGB_VIII_Sec_4)
+
+(1) Die öffentliche Jugendhilfe soll mit der freien Jugendhilfe zum Wohl junger Menschen und ihrer Familien partnerschaftlich zusammenarbeiten. Sie hat dabei die Selbständigkeit der freien Jugendhilfe in Zielsetzung und Durchführung ihrer Aufgaben sowie in der Gestaltung ihrer Organisationsstruktur zu achten.
+(2) Soweit geeignete Einrichtungen, Dienste und Veranstaltungen von anerkannten Trägern der freien Jugendhilfe betrieben werden oder rechtzeitig geschaffen werden können, soll die öffentlic
+
+## § 4a (SGB_VIII_Sec_4a)
+
+(1) Selbstorganisierte Zusammenschlüsse nach diesem Buch sind solche, in denen sich nicht in berufsständische Organisationen der Kinder- und Jugendhilfe eingebundene Personen, insbesondere Leistungsberechtigte und Leistungsempfänger nach diesem Buch sowie ehrenamtlich in der Kinder- und Jugendhilfe tätige Personen, nicht nur vorübergehend mit dem Ziel zusammenschließen, Adressatinnen und Adressaten der Kinder- und Jugendhilfe zu unterstützen, zu begleiten und zu fördern, sowie Selbsthilfekontakt
+
+## § 5 (SGB_VIII_Sec_5)
+
+(1) Die Leistungsberechtigten haben das Recht, zwischen Einrichtungen und Diensten verschiedener Träger zu wählen und Wünsche hinsichtlich der Gestaltung der Hilfe zu äußern. Sie sind auf dieses Recht hinzuweisen.
+(2) Der Wahl und den Wünschen soll entsprochen werden, sofern dies nicht mit unverhältnismäßigen Mehrkosten verbunden ist. Wünscht der Leistungsberechtigte die Erbringung einer in § 78a genannten Leistung in einer Einrichtung, mit deren Träger keine Vereinbarungen nach § 78b bestehen, 
+
+## § 6 (SGB_VIII_Sec_6)
+
+(1) Leistungen nach diesem Buch werden jungen Menschen, Müttern, Vätern und Personensorgeberechtigten von Kindern und Jugendlichen gewährt, die ihren tatsächlichen Aufenthalt im Inland haben. Für die Erfüllung anderer Aufgaben gilt Satz 1 entsprechend. Umgangsberechtigte haben unabhängig von ihrem tatsächlichen Aufenthalt Anspruch auf Beratung und Unterstützung bei der Ausübung des Umgangsrechts, wenn das Kind oder der Jugendliche seinen gewöhnlichen Aufenthalt im Inland hat.
+(2) Ausländer könne
+
+## § 7 (SGB_VIII_Sec_7)
+
+(1) Im Sinne dieses Buches ist 1.Kind, wer noch nicht 14 Jahre alt ist, soweit nicht die Absätze 2 bis 4 etwas anderes bestimmen,2.Jugendlicher, wer 14, aber noch nicht 18 Jahre alt ist,3.junger Volljähriger, wer 18, aber noch nicht 27 Jahre alt ist,4.junger Mensch, wer noch nicht 27 Jahre alt ist,5.Personensorgeberechtigter, wem allein oder gemeinsam mit einer anderen Person nach den Vorschriften des Bürgerlichen Gesetzbuchs die Personensorge zusteht,6.Erziehungsberechtigter, der Personensorgeb
+
+## § 8 (SGB_VIII_Sec_8)
+
+(1) Kinder und Jugendliche sind entsprechend ihrem Entwicklungsstand an allen sie betreffenden Entscheidungen der öffentlichen Jugendhilfe zu beteiligen. Sie sind in geeigneter Weise auf ihre Rechte im Verwaltungsverfahren sowie im Verfahren vor dem Familiengericht und dem Verwaltungsgericht hinzuweisen.
+(2) Kinder und Jugendliche haben das Recht, sich in allen Angelegenheiten der Erziehung und Entwicklung an das Jugendamt zu wenden.
+(3) Kinder und Jugendliche haben Anspruch auf Beratung ohne Ke
+
+## § 8a (SGB_VIII_Sec_8a)
+
+(1) Werden dem Jugendamt gewichtige Anhaltspunkte für die Gefährdung des Wohls eines Kindes oder Jugendlichen bekannt, so hat es das Gefährdungsrisiko im Zusammenwirken mehrerer Fachkräfte einzuschätzen. Soweit der wirksame Schutz dieses Kindes oder dieses Jugendlichen nicht in Frage gestellt wird, hat das Jugendamt die Erziehungsberechtigten sowie das Kind oder den Jugendlichen in die Gefährdungseinschätzung einzubeziehen und, sofern dies nach fachlicher Einschätzung erforderlich ist, 1.sich da
+
+## § 8b (SGB_VIII_Sec_8b)
+
+(1) Personen, die beruflich in Kontakt mit Kindern oder Jugendlichen stehen, haben bei der Einschätzung einer Kindeswohlgefährdung im Einzelfall gegenüber dem örtlichen Träger der Jugendhilfe Anspruch auf Beratung durch eine insoweit erfahrene Fachkraft.
+(2) Träger von Einrichtungen, in denen sich Kinder oder Jugendliche ganztägig oder für einen Teil des Tages aufhalten oder in denen sie Unterkunft erhalten, und die zuständigen Leistungsträger, haben gegenüber dem überörtlichen Träger der Jugend
+
+## § 9 (SGB_VIII_Sec_9)
+
+Bei der Ausgestaltung der Leistungen und der Erfüllung der Aufgaben sind 1.die von den Personensorgeberechtigten bestimmte Grundrichtung der Erziehung sowie die Rechte der Personensorgeberechtigten und des Kindes oder des Jugendlichen bei der Bestimmung der religiösen Erziehung zu beachten,2.die wachsende Fähigkeit und das wachsende Bedürfnis des Kindes oder des Jugendlichen zu selbständigem, verantwortungsbewusstem Handeln sowie die jeweiligen besonderen sozialen und kulturellen Bedürfnisse und
+
+## § 9a (SGB_VIII_Sec_9a)
+
+In den Ländern wird sichergestellt, dass sich junge Menschen und ihre Familien zur Beratung in sowie Vermittlung und Klärung von Konflikten im Zusammenhang mit Aufgaben der Kinder- und Jugendhilfe nach § 2 und deren Wahrnehmung durch die öffentliche und freie Jugendhilfe an eine Ombudsstelle wenden können. Die hierzu dem Bedarf von jungen Menschen und ihren Familien entsprechend errichteten Ombudsstellen arbeiten unabhängig und sind fachlich nicht weisungsgebunden. § 17 Absatz 1 bis 2a des Erste
+
+## § 9b (SGB_VIII_Sec_9b)
+
+(1) Die nach Landesrecht zuständigen Träger der öffentlichen Kinder- und Jugendhilfe haben Personen bei Vorliegen eines berechtigten Interesses Einsicht in die sie als Minderjährige betreffenden Erziehungshilfe-, Eingliederungshilfe-, Heim- oder Vormundschaftsakten zu gestatten und Auskunft zu den betreffenden Akten zu erteilen.
+(2) In Vereinbarung mit den Trägern von Einrichtungen und Diensten, die Leistungen nach diesem Buch erbringen, ist sicherzustellen, dass 1.Erziehungshilfe-, Eingliederun
+
+## § 10 (SGB_VIII_Sec_10)
+
+(1) Verpflichtungen anderer, insbesondere der Träger anderer Sozialleistungen und der Schulen, werden durch dieses Buch nicht berührt. Auf Rechtsvorschriften beruhende Leistungen anderer dürfen nicht deshalb versagt werden, weil nach diesem Buch entsprechende Leistungen vorgesehen sind.
+(2) Unterhaltspflichtige Personen werden nach Maßgabe der §§ 90 bis 97b an den Kosten für Leistungen und vorläufige Maßnahmen nach diesem Buch beteiligt. Soweit die Zahlung des Kostenbeitrags die Leistungsfähigke
+
+## § 10a (SGB_VIII_Sec_10a)
+
+(1) Zur Wahrnehmung ihrer Rechte nach diesem Buch werden junge Menschen, Mütter, Väter, Personensorge- und Erziehungsberechtigte, die leistungsberechtigt sind oder Leistungen nach § 2 Absatz 2 erhalten sollen, in einer für sie verständlichen, nachvollziehbaren und wahrnehmbaren Form, auf ihren Wunsch auch im Beisein einer Person ihres Vertrauens, beraten.
+(2) Die Beratung umfasst insbesondere 1.die Familiensituation oder die persönliche Situation des jungen Menschen, Bedarfe, vorhandene Ressourc
+
+## § 10b (SGB_VIII_Sec_10b)
+
+(1) Junge Menschen, die Leistungen der Eingliederungshilfe wegen einer Behinderung oder wegen einer drohenden Behinderung geltend machen oder bei denen solche Leistungsansprüche in Betracht kommen, sowie ihre Mütter, Väter, Personensorge- und Erziehungsberechtigten haben bei der Antragstellung, Verfolgung und Wahrnehmung dieser Leistungen Anspruch auf Unterstützung und Begleitung durch einen Verfahrenslotsen. Der Verfahrenslotse soll die Leistungsberechtigten bei der Verwirklichung von Ansprüche
+
+## § 11 (SGB_VIII_Sec_11)
+
+(1) Jungen Menschen sind die zur Förderung ihrer Entwicklung erforderlichen Angebote der Jugendarbeit zur Verfügung zu stellen. Sie sollen an den Interessen junger Menschen anknüpfen und von ihnen mitbestimmt und mitgestaltet werden, sie zur Selbstbestimmung befähigen und zu gesellschaftlicher Mitverantwortung und zu sozialem Engagement anregen und hinführen. Dabei sollen die Zugänglichkeit und Nutzbarkeit der Angebote für junge Menschen mit Behinderungen sichergestellt werden.
+(2) Jugendarbeit 
+
+## § 12 (SGB_VIII_Sec_12)
+
+(1) Die eigenverantwortliche Tätigkeit der Jugendverbände und Jugendgruppen ist unter Wahrung ihres satzungsgemäßen Eigenlebens nach Maßgabe des § 74 zu fördern.
+(2) In Jugendverbänden und Jugendgruppen wird Jugendarbeit von jungen Menschen selbst organisiert, gemeinschaftlich gestaltet und mitverantwortet. Ihre Arbeit ist auf Dauer angelegt und in der Regel auf die eigenen Mitglieder ausgerichtet, sie kann sich aber auch an junge Menschen wenden, die nicht Mitglieder sind. Durch Jugendverbände 
+
+## § 13 (SGB_VIII_Sec_13)
+
+(1) Jungen Menschen, die zum Ausgleich sozialer Benachteiligungen oder zur Überwindung individueller Beeinträchtigungen in erhöhtem Maße auf Unterstützung angewiesen sind, sollen im Rahmen der Jugendhilfe sozialpädagogische Hilfen angeboten werden, die ihre schulische und berufliche Ausbildung, Eingliederung in die Arbeitswelt und ihre soziale Integration fördern.
+(2) Soweit die Ausbildung dieser jungen Menschen nicht durch Maßnahmen und Programme anderer Träger und Organisationen sichergestellt
+
+## § 13a (SGB_VIII_Sec_13a)
+
+Schulsozialarbeit umfasst sozialpädagogische Angebote nach diesem Abschnitt, die jungen Menschen am Ort Schule zur Verfügung gestellt werden. Die Träger der Schulsozialarbeit arbeiten bei der Erfüllung ihrer Aufgaben mit den Schulen zusammen. Das Nähere über Inhalt und Umfang der Aufgaben der Schulsozialarbeit wird durch Landesrecht geregelt. Dabei kann durch Landesrecht auch bestimmt werden, dass Aufgaben der Schulsozialarbeit durch andere Stellen nach anderen Rechtsvorschriften erbracht werden
+
+## § 14 (SGB_VIII_Sec_14)
+
+(1) Jungen Menschen und Erziehungsberechtigten sollen Angebote des erzieherischen Kinder- und Jugendschutzes gemacht werden.
+(2) Die Maßnahmen sollen 1.junge Menschen befähigen, sich vor gefährdenden Einflüssen zu schützen und sie zu Kritikfähigkeit, Entscheidungsfähigkeit und Eigenverantwortlichkeit sowie zur Verantwortung gegenüber ihren Mitmenschen führen,2.Eltern und andere Erziehungsberechtigte besser befähigen, Kinder und Jugendliche vor gefährdenden Einflüssen zu schützen.
+
+## § 15 (SGB_VIII_Sec_15)
+
+Das Nähere über Inhalt und Umfang der in diesem Abschnitt geregelten Aufgaben und Leistungen regelt das Landesrecht.
+
+## § 16 (SGB_VIII_Sec_16)
+
+(1) Müttern, Vätern, anderen Erziehungsberechtigten und jungen Menschen sollen Leistungen der allgemeinen Förderung der Erziehung in der Familie angeboten werden. Diese Leistungen sollen Erziehungsberechtigte bei der Wahrnehmung ihrer Erziehungsverantwortung unterstützen und dazu beitragen, dass Familien sich die für ihre jeweilige Erziehungs- und Familiensituation erforderlichen Kenntnisse und Fähigkeiten insbesondere in Fragen von Erziehung, Beziehung und Konfliktbewältigung, von Gesundheit, B
+
+## § 17 (SGB_VIII_Sec_17)
+
+(1) Mütter und Väter haben im Rahmen der Jugendhilfe Anspruch auf Beratung in Fragen der Partnerschaft, wenn sie für ein Kind oder einen Jugendlichen zu sorgen haben oder tatsächlich sorgen. Die Beratung soll helfen, 1.ein partnerschaftliches Zusammenleben in der Familie aufzubauen,2.Konflikte und Krisen in der Familie zu bewältigen,3.im Fall der Trennung oder Scheidung die Bedingungen für eine dem Wohl des Kindes oder des Jugendlichen förderliche Wahrnehmung der Elternverantwortung zu schaffen.
+
+## § 18 (SGB_VIII_Sec_18)
+
+(1) Mütter und Väter, die allein für ein Kind oder einen Jugendlichen zu sorgen haben oder tatsächlich sorgen, haben Anspruch auf Beratung und Unterstützung 1.bei der Ausübung der Personensorge einschließlich der Geltendmachung von Unterhalts- oder Unterhaltsersatzansprüchen des Kindes oder Jugendlichen,2.bei der Geltendmachung ihrer Unterhaltsansprüche nach § 1615l des Bürgerlichen Gesetzbuchs.
+(2) Mütter und Väter, die mit dem anderen Elternteil nicht verheiratet sind, haben Anspruch auf Berat
+
+## § 19 (SGB_VIII_Sec_19)
+
+(1) Mütter oder Väter, die allein für ein Kind unter sechs Jahren zu sorgen haben oder tatsächlich sorgen, sollen gemeinsam mit dem Kind in einer geeigneten Wohnform betreut werden, wenn und solange sie auf Grund ihrer Persönlichkeitsentwicklung dieser Form der Unterstützung bei der Pflege und Erziehung des Kindes bedürfen. Die Betreuung schließt auch ältere Geschwister ein, sofern die Mutter oder der Vater für sie allein zu sorgen hat. Die Betreuung umfasst Leistungen, die die Bedürfnisse der M
+
+## § 20 (SGB_VIII_Sec_20)
+
+(1) Eltern haben einen Anspruch auf Unterstützung bei der Betreuung und Versorgung des im Haushalt lebenden Kindes, wenn 1.ein Elternteil, der für die Betreuung des Kindes überwiegend verantwortlich ist, aus gesundheitlichen oder anderen zwingenden Gründen ausfällt,2.das Wohl des Kindes nicht anderweitig, insbesondere durch Übernahme der Betreuung durch den anderen Elternteil, gewährleistet werden kann,3.der familiäre Lebensraum für das Kind erhalten bleiben soll und4.Angebote der Förderung des 
+
+## § 21 (SGB_VIII_Sec_21)
+
+Können Personensorgeberechtigte wegen des mit ihrer beruflichen Tätigkeit verbundenen ständigen Ortswechsels die Erfüllung der Schulpflicht ihres Kindes oder Jugendlichen nicht sicherstellen und ist deshalb eine anderweitige Unterbringung des Kindes oder des Jugendlichen notwendig, so haben sie Anspruch auf Beratung und Unterstützung. In geeigneten Fällen können die Kosten der Unterbringung in einer für das Kind oder den Jugendlichen geeigneten Wohnform einschließlich des notwendigen Unterhalts 
+
+## § 22 (SGB_VIII_Sec_22)
+
+(1) Tageseinrichtungen sind Einrichtungen, in denen sich Kinder für einen Teil des Tages oder ganztägig aufhalten und in Gruppen gefördert werden. Kindertagespflege wird von einer geeigneten Kindertagespflegeperson in ihrem Haushalt, im Haushalt des Erziehungsberechtigten oder in anderen geeigneten Räumen geleistet. Nutzen mehrere Kindertagespflegepersonen Räumlichkeiten gemeinsam, ist die vertragliche und pädagogische Zuordnung jedes einzelnen Kindes zu einer bestimmten Kindertagespflegeperson 
+
+## § 22a (SGB_VIII_Sec_22a)
+
+(1) Die Träger der öffentlichen Jugendhilfe sollen die Qualität der Förderung in ihren Einrichtungen durch geeignete Maßnahmen sicherstellen und weiterentwickeln. Dazu gehören die Entwicklung und der Einsatz einer pädagogischen Konzeption als Grundlage für die Erfüllung des Förderungsauftrags sowie der Einsatz von Instrumenten und Verfahren zur Evaluation der Arbeit in den Einrichtungen.
+(2) Die Träger der öffentlichen Jugendhilfe sollen sicherstellen, dass die Fachkräfte in ihren Einrichtungen 
+
+## § 23 (SGB_VIII_Sec_23)
+
+(1) Die Förderung in Kindertagespflege nach Maßgabe von § 24 umfasst die Vermittlung des Kindes zu einer geeigneten Kindertagespflegeperson, soweit diese nicht von der erziehungsberechtigten Person nachgewiesen wird, deren fachliche Beratung, Begleitung und weitere Qualifizierung sowie die Gewährung einer laufenden Geldleistung an die Kindertagespflegeperson.
+(2) Die laufende Geldleistung nach Absatz 1 umfasst 1.die Erstattung angemessener Kosten, die der Kindertagespflegeperson für den Sachaufw
+
+## § 24 (SGB_VIII_Sec_24)
+
+(1) Ein Kind, das das erste Lebensjahr noch nicht vollendet hat, ist in einer Einrichtung oder in Kindertagespflege zu fördern, wenn1.diese Leistung für seine Entwicklung zu einer selbstbestimmten, eigenverantwortlichen und gemeinschaftsfähigen Persönlichkeit geboten ist oder2.die Erziehungsberechtigtena)einer Erwerbstätigkeit nachgehen, eine Erwerbstätigkeit aufnehmen oder Arbeit suchend sind,b)sich in einer beruflichen Bildungsmaßnahme, in der Schulausbildung oder Hochschulausbildung befinden 
+
+## § 24a (SGB_VIII_Sec_24a)
+
+Die Bundesregierung hat dem Deutschen Bundestag jährlich einen Bericht über den Ausbaustand der ganztägigen Bildungs- und Betreuungsangebote für Grundschulkinder vorzulegen.
+
+## § 25 (SGB_VIII_Sec_25)
+
+Mütter, Väter und andere Erziehungsberechtigte, die die Förderung von Kindern selbst organisieren wollen, sollen beraten und unterstützt werden.
+
+## § 26 (SGB_VIII_Sec_26)
+
+Das Nähere über Inhalt und Umfang der in diesem Abschnitt geregelten Aufgaben und Leistungen regelt das Landesrecht. Am 31. Dezember 1990 geltende landesrechtliche Regelungen, die das Kindergartenwesen dem Bildungsbereich zuweisen, bleiben unberührt.
+
+## § 27 (SGB_VIII_Sec_27)
+
+(1) Ein Personensorgeberechtigter hat bei der Erziehung eines Kindes oder eines Jugendlichen Anspruch auf Hilfe (Hilfe zur Erziehung), wenn eine dem Wohl des Kindes oder des Jugendlichen entsprechende Erziehung nicht gewährleistet ist und die Hilfe für seine Entwicklung geeignet und notwendig ist.
+(2) Hilfe zur Erziehung wird insbesondere nach Maßgabe der §§ 28 bis 35 gewährt. Art und Umfang der Hilfe richten sich nach dem erzieherischen Bedarf im Einzelfall; dabei soll das engere soziale Umfeld
+
+## § 28 (SGB_VIII_Sec_28)
+
+Erziehungsberatungsstellen und andere Beratungsdienste und -einrichtungen sollen Kinder, Jugendliche, Eltern und andere Erziehungsberechtigte bei der Klärung und Bewältigung individueller und familienbezogener Probleme und der zugrunde liegenden Faktoren, bei der Lösung von Erziehungsfragen sowie bei Trennung und Scheidung unterstützen. Dabei sollen Fachkräfte verschiedener Fachrichtungen zusammenwirken, die mit unterschiedlichen methodischen Ansätzen vertraut sind.
+
+## § 29 (SGB_VIII_Sec_29)
+
+Die Teilnahme an sozialer Gruppenarbeit soll älteren Kindern und Jugendlichen bei der Überwindung von Entwicklungsschwierigkeiten und Verhaltensproblemen helfen. Soziale Gruppenarbeit soll auf der Grundlage eines gruppenpädagogischen Konzepts die Entwicklung älterer Kinder und Jugendlicher durch soziales Lernen in der Gruppe fördern.
+
+## § 30 (SGB_VIII_Sec_30)
+
+Der Erziehungsbeistand und der Betreuungshelfer sollen das Kind oder den Jugendlichen bei der Bewältigung von Entwicklungsproblemen möglichst unter Einbeziehung des sozialen Umfelds unterstützen und unter Erhaltung des Lebensbezugs zur Familie seine Verselbständigung fördern.
+
+## § 31 (SGB_VIII_Sec_31)
+
+Sozialpädagogische Familienhilfe soll durch intensive Betreuung und Begleitung Familien in ihren Erziehungsaufgaben, bei der Bewältigung von Alltagsproblemen, der Lösung von Konflikten und Krisen sowie im Kontakt mit Ämtern und Institutionen unterstützen und Hilfe zur Selbsthilfe geben. Sie ist in der Regel auf längere Dauer angelegt und erfordert die Mitarbeit der Familie.
+
+## § 32 (SGB_VIII_Sec_32)
+
+Hilfe zur Erziehung in einer Tagesgruppe soll die Entwicklung des Kindes oder des Jugendlichen durch soziales Lernen in der Gruppe, Begleitung der schulischen Förderung und Elternarbeit unterstützen und dadurch den Verbleib des Kindes oder des Jugendlichen in seiner Familie sichern. Die Hilfe kann auch in geeigneten Formen der Familienpflege geleistet werden.
+
+## § 33 (SGB_VIII_Sec_33)
+
+Hilfe zur Erziehung in Vollzeitpflege soll entsprechend dem Alter und Entwicklungsstand des Kindes oder des Jugendlichen und seinen persönlichen Bindungen sowie den Möglichkeiten der Verbesserung der Erziehungsbedingungen in der Herkunftsfamilie Kindern und Jugendlichen in einer anderen Familie eine zeitlich befristete Erziehungshilfe oder eine auf Dauer angelegte Lebensform bieten. Für besonders entwicklungsbeeinträchtigte Kinder und Jugendliche sind geeignete Formen der Familienpflege zu schaf
+
+## § 34 (SGB_VIII_Sec_34)
+
+Hilfe zur Erziehung in einer Einrichtung über Tag und Nacht (Heimerziehung) oder in einer sonstigen betreuten Wohnform soll Kinder und Jugendliche durch eine Verbindung von Alltagserleben mit pädagogischen und therapeutischen Angeboten in ihrer Entwicklung fördern. Sie soll entsprechend dem Alter und Entwicklungsstand des Kindes oder des Jugendlichen sowie den Möglichkeiten der Verbesserung der Erziehungsbedingungen in der Herkunftsfamilie 1.eine Rückkehr in die Familie zu erreichen versuchen od
+
+## § 35 (SGB_VIII_Sec_35)
+
+Intensive sozialpädagogische Einzelbetreuung soll Jugendlichen gewährt werden, die einer intensiven Unterstützung zur sozialen Integration und zu einer eigenverantwortlichen Lebensführung bedürfen. Die Hilfe ist in der Regel auf längere Zeit angelegt und soll den individuellen Bedürfnissen des Jugendlichen Rechnung tragen.
+
+## § 35a (SGB_VIII_Sec_35a)
+
+(1) Kinder oder Jugendliche haben Anspruch auf Eingliederungshilfe, wenn 1.ihre seelische Gesundheit mit hoher Wahrscheinlichkeit länger als sechs Monate von dem für ihr Lebensalter typischen Zustand abweicht, und2.daher ihre Teilhabe am Leben in der Gesellschaft beeinträchtigt ist oder eine solche Beeinträchtigung zu erwarten ist.Von einer seelischen Behinderung bedroht im Sinne dieser Vorschrift sind Kinder oder Jugendliche, bei denen eine Beeinträchtigung ihrer Teilhabe am Leben in der Gesell
+
+## § 36 (SGB_VIII_Sec_36)
+
+(1) Der Personensorgeberechtigte und das Kind oder der Jugendliche sind vor der Entscheidung über die Inanspruchnahme einer Hilfe und vor einer notwendigen Änderung von Art und Umfang der Hilfe zu beraten und auf die möglichen Folgen für die Entwicklung des Kindes oder des Jugendlichen hinzuweisen. Es ist sicherzustellen, dass Beratung und Aufklärung nach Satz 1 in einer für den Personensorgeberechtigten und das Kind oder den Jugendlichen verständlichen, nachvollziehbaren und wahrnehmbaren Form 
+
+## § 36a (SGB_VIII_Sec_36a)
+
+(1) Der Träger der öffentlichen Jugendhilfe trägt die Kosten der Hilfe grundsätzlich nur dann, wenn sie auf der Grundlage seiner Entscheidung nach Maßgabe des Hilfeplans unter Beachtung des Wunsch- und Wahlrechts erbracht wird; dies gilt auch in den Fällen, in denen Eltern durch das Familiengericht oder Jugendliche und junge Volljährige durch den Jugendrichter zur Inanspruchnahme von Hilfen verpflichtet werden. Die Vorschriften über die Heranziehung zu den Kosten der Hilfe bleiben unberührt.
+(2)
+
+## § 36b (SGB_VIII_Sec_36b)
+
+(1) Zur Sicherstellung von Kontinuität und Bedarfsgerechtigkeit der Leistungsgewährung sind von den zuständigen öffentlichen Stellen, insbesondere von Sozialleistungsträgern oder Rehabilitationsträgern rechtzeitig im Rahmen des Hilfeplans Vereinbarungen zur Durchführung des Zuständigkeitsübergangs zu treffen. Im Rahmen der Beratungen zum Zuständigkeitsübergang prüfen der Träger der öffentlichen Jugendhilfe und die andere öffentliche Stelle, insbesondere der andere Sozialleistungsträger oder Reha
+
+## § 37 (SGB_VIII_Sec_37)
+
+(1) Werden Hilfen nach den §§ 32 bis 34 und 35a Absatz 2 Nummer 3 und 4 gewährt, haben die Eltern einen Anspruch auf Beratung und Unterstützung sowie Förderung der Beziehung zu ihrem Kind. Durch Beratung und Unterstützung sollen die Entwicklungs-, Teilhabe- oder Erziehungsbedingungen in der Herkunftsfamilie innerhalb eines im Hinblick auf die Entwicklung des Kindes oder Jugendlichen vertretbaren Zeitraums so weit verbessert werden, dass sie das Kind oder den Jugendlichen wieder selbst erziehen k
+
+## § 37a (SGB_VIII_Sec_37a)
+
+Die Pflegeperson hat vor der Aufnahme des Kindes oder des Jugendlichen und während der Dauer des Pflegeverhältnisses Anspruch auf Beratung und Unterstützung. Dies gilt auch in den Fällen, in denen für das Kind oder den Jugendlichen weder Hilfe zur Erziehung noch Eingliederungshilfe gewährt wird, und in den Fällen, in denen die Pflegeperson nicht der Erlaubnis zur Vollzeitpflege nach § 44 bedarf. Lebt das Kind oder der Jugendliche bei einer Pflegeperson außerhalb des Bereichs des zuständigen Träg
+
+## § 37b (SGB_VIII_Sec_37b)
+
+(1) Das Jugendamt stellt sicher, dass während der Dauer des Pflegeverhältnisses ein nach Maßgabe fachlicher Handlungsleitlinien gemäß § 79a Satz 2 entwickeltes Konzept zur Sicherung der Rechte des Kindes oder des Jugendlichen und zum Schutz vor Gewalt angewandt wird. Hierzu sollen die Pflegeperson sowie das Kind oder der Jugendliche vor der Aufnahme und während der Dauer des Pflegeverhältnisses beraten und an der auf das konkrete Pflegeverhältnis bezogenen Ausgestaltung des Konzepts beteiligt we
+
+## § 37c (SGB_VIII_Sec_37c)
+
+(1) Bei der Aufstellung und Überprüfung des Hilfeplans nach § 36 Absatz 2 Satz 2 ist bei Hilfen außerhalb der eigenen Familie prozesshaft auch die Perspektive der Hilfe zu klären. Der Stand der Perspektivklärung nach Satz 1 ist im Hilfeplan zu dokumentieren.
+(2) Maßgeblich bei der Perspektivklärung nach Absatz 1 ist, ob durch Leistungen nach diesem Abschnitt die Entwicklungs-, Teilhabe- oder Erziehungsbedingungen in der Herkunftsfamilie innerhalb eines im Hinblick auf die Entwicklung des Kindes 
+
+## § 38 (SGB_VIII_Sec_38)
+
+(1) Hilfen nach diesem Abschnitt sind in der Regel im Inland zu erbringen. Sie dürfen nur dann im Ausland erbracht werden, wenn dies nach Maßgabe der Hilfeplanung zur Erreichung des Hilfezieles im Einzelfall erforderlich ist und die aufenthaltsrechtlichen Vorschriften des aufnehmenden Staates sowie 1.im Anwendungsbereich der Verordnung (EU) 2019/1111 des Rates vom 25. Juni 2019 über die Zuständigkeit, die Anerkennung und Vollstreckung von Entscheidungen in Ehesachen und in Verfahren betreffend d
+
+## § 39 (SGB_VIII_Sec_39)
+
+(1) Wird Hilfe nach den §§ 32 bis 35 oder nach § 35a Absatz 2 Nummer 2 bis 4 gewährt, so ist auch der notwendige Unterhalt des Kindes oder Jugendlichen außerhalb des Elternhauses sicherzustellen. Er umfasst die Kosten für den Sachaufwand sowie für die Pflege und Erziehung des Kindes oder Jugendlichen.
+(2) Der gesamte regelmäßig wiederkehrende Bedarf soll durch laufende Leistungen gedeckt werden. Sie umfassen außer im Fall des § 32 und des § 35a Absatz 2 Nummer 2 auch einen angemessenen Barbetrag
+
+## § 40 (SGB_VIII_Sec_40)
+
+Wird Hilfe nach den §§ 33 bis 35 oder nach § 35a Absatz 2 Nummer 3 oder 4 gewährt, so ist auch Krankenhilfe zu leisten; für den Umfang der Hilfe gelten die §§ 47 bis 52 des Zwölften Buches entsprechend. Krankenhilfe muss den im Einzelfall notwendigen Bedarf in voller Höhe befriedigen. Zuzahlungen und Eigenbeteiligungen sind zu übernehmen. Das Jugendamt kann in geeigneten Fällen die Beiträge für eine freiwillige Krankenversicherung übernehmen, soweit sie angemessen sind.
+
+## § 41 (SGB_VIII_Sec_41)
+
+(1) Junge Volljährige erhalten geeignete und notwendige Hilfe nach diesem Abschnitt, wenn und solange ihre Persönlichkeitsentwicklung eine selbstbestimmte, eigenverantwortliche und selbständige Lebensführung nicht gewährleistet. Die Hilfe wird in der Regel nur bis zur Vollendung des 21. Lebensjahres gewährt; in begründeten Einzelfällen soll sie für einen begrenzten Zeitraum darüber hinaus fortgesetzt werden. Eine Beendigung der Hilfe schließt die erneute Gewährung oder Fortsetzung einer Hilfe na
+
+## § 41a (SGB_VIII_Sec_41a)
+
+(1) Junge Volljährige werden innerhalb eines angemessenen Zeitraums nach Beendigung der Hilfe bei der Verselbständigung im notwendigen Umfang und in einer für sie verständlichen, nachvollziehbaren und wahrnehmbaren Form beraten und unterstützt.
+(2) Der angemessene Zeitraum sowie der notwendige Umfang der Beratung und Unterstützung nach Beendigung der Hilfe sollen in dem Hilfeplan nach § 36 Absatz 2 Satz 2, der die Beendigung der Hilfe nach § 41 feststellt, dokumentiert und regelmäßig überprüft w
+
+## § 42 (SGB_VIII_Sec_42)
+
+(1) Das Jugendamt ist berechtigt und verpflichtet, ein Kind oder einen Jugendlichen in seine Obhut zu nehmen, wenn 1.das Kind oder der Jugendliche um Obhut bittet oder2.eine dringende Gefahr für das Wohl des Kindes oder des Jugendlichen die Inobhutnahme erfordert und a)die Personensorgeberechtigten nicht widersprechen oderb)eine familiengerichtliche Entscheidung nicht rechtzeitig eingeholt werden kann oder3.ein ausländisches Kind oder ein ausländischer Jugendlicher unbegleitet nach Deutschland k
+
+## § 42a (SGB_VIII_Sec_42a)
+
+(1) Das Jugendamt ist berechtigt und verpflichtet, ein ausländisches Kind oder einen ausländischen Jugendlichen vorläufig in Obhut zu nehmen, sobald dessen unbegleitete Einreise nach Deutschland festgestellt wird. Ein ausländisches Kind oder ein ausländischer Jugendlicher ist grundsätzlich dann als unbegleitet zu betrachten, wenn die Einreise nicht in Begleitung eines Personensorgeberechtigten oder Erziehungsberechtigten erfolgt; dies gilt auch, wenn das Kind oder der Jugendliche verheiratet ist
+
+## § 42b (SGB_VIII_Sec_42b)
+
+(1) Das Bundesverwaltungsamt benennt innerhalb von zwei Werktagen nach Anmeldung eines unbegleiteten ausländischen Kindes oder Jugendlichen zur Verteilung durch die zuständige Landesstelle das zu dessen Aufnahme verpflichtete Land. Maßgebend dafür ist die Aufnahmequote nach § 42c.
+(2) Im Rahmen der Aufnahmequote nach § 42c soll vorrangig dasjenige Land benannt werden, in dessen Bereich das Jugendamt liegt, das das Kind oder den Jugendlichen nach § 42a vorläufig in Obhut genommen hat. Hat dieses 
+
+## § 42c (SGB_VIII_Sec_42c)
+
+(1) Die Länder können durch Vereinbarung einen Schlüssel als Grundlage für die Benennung des zur Aufnahme verpflichteten Landes nach § 42b Absatz 1 festlegen. Bis zum Zustandekommen dieser Vereinbarung oder bei deren Wegfall richtet sich die Aufnahmequote für das jeweilige Kalenderjahr nach dem von dem Büro der Gemeinsamen Wissenschaftskonferenz im Bundesanzeiger veröffentlichten Schlüssel, der für das vorangegangene Kalenderjahr entsprechend den Steuereinnahmen und der Bevölkerungszahl der Länd
+
+## § 42d (SGB_VIII_Sec_42d)
+
+(1) Kann ein Land die Anzahl von unbegleiteten ausländischen Kindern oder Jugendlichen, die seiner Aufnahmequote nach § 42c entspricht, nicht aufnehmen, so kann es dies gegenüber dem Bundesverwaltungsamt anzeigen.
+(2) In diesem Fall reduziert sich für das Land die Aufnahmequote 1.bis zum 1. Dezember 2015 um zwei Drittel sowie2.bis zum 1. Januar 2016 um ein Drittel.
+(3) Bis zum 31. Dezember 2016 kann die Ausschlussfrist nach § 42b Absatz 4 Nummer 4 um einen Monat verlängert werden, wenn die zustä
+
+## § 42e (SGB_VIII_Sec_42e)
+
+Die Bundesregierung hat dem Deutschen Bundestag jährlich einen Bericht über die Situation unbegleiteter ausländischer Minderjähriger in Deutschland vorzulegen.
+
+## § 42f (SGB_VIII_Sec_42f)
+
+(1) Das Jugendamt hat im Rahmen der vorläufigen Inobhutnahme der ausländischen Person gemäß § 42a deren Minderjährigkeit durch Einsichtnahme in deren Ausweispapiere festzustellen oder hilfsweise mittels einer qualifizierten Inaugenscheinnahme einzuschätzen und festzustellen. § 8 Absatz 1 und § 42 Absatz 2 Satz 2 sind entsprechend anzuwenden.
+(2) Auf Antrag des Betroffenen oder seines Vertreters oder von Amts wegen hat das Jugendamt in Zweifelsfällen eine ärztliche Untersuchung zur Altersbestimmu
+
+## § 43 (SGB_VIII_Sec_43)
+
+(1) Eine Person, die ein Kind oder mehrere Kinder außerhalb des Haushalts des Erziehungsberechtigten während eines Teils des Tages und mehr als 15 Stunden wöchentlich gegen Entgelt länger als drei Monate betreuen will, bedarf der Erlaubnis.
+(2) Die Erlaubnis ist zu erteilen, wenn die Person für die Kindertagespflege geeignet ist. Geeignet im Sinne des Satzes 1 sind Personen, die 1.sich durch ihre Persönlichkeit, Sachkompetenz und Kooperationsbereitschaft mit Erziehungsberechtigten und anderen Ki
+
+## § 44 (SGB_VIII_Sec_44)
+
+(1) Wer ein Kind oder einen Jugendlichen über Tag und Nacht in seinem Haushalt aufnehmen will (Pflegeperson), bedarf der Erlaubnis. Einer Erlaubnis bedarf nicht, wer ein Kind oder einen Jugendlichen 1.im Rahmen von Hilfe zur Erziehung oder von Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche auf Grund einer Vermittlung durch das Jugendamt,2.als Vormund oder Pfleger im Rahmen seines Wirkungskreises,3.als Verwandter oder Verschwägerter bis zum dritten Grad,4.bis zur Dauer von ach
+
+## § 45 (SGB_VIII_Sec_45)
+
+(1) Der Träger einer Einrichtung, nach § 45a bedarf für den Betrieb der Einrichtung der Erlaubnis. Einer Erlaubnis bedarf nicht, wer 1.eine Jugendfreizeiteinrichtung, eine Jugendbildungseinrichtung, eine Jugendherberge oder ein Schullandheim betreibt,2.ein Schülerheim betreibt, das landesgesetzlich der Schulaufsicht untersteht,3.eine Einrichtung betreibt, die außerhalb der Jugendhilfe liegende Aufgaben für Kinder oder Jugendliche wahrnimmt, wenn für sie eine entsprechende gesetzliche Aufsicht be
+
+## § 45a (SGB_VIII_Sec_45a)
+
+Eine Einrichtung ist eine auf gewisse Dauer und unter der Verantwortung eines Trägers angelegte förmliche Verbindung ortsgebundener räumlicher, personeller und sachlicher Mittel mit dem Zweck der ganztägigen oder über einen Teil des Tages erfolgenden Betreuung oder Unterkunftsgewährung sowie Beaufsichtigung, Erziehung, Bildung, Ausbildung von Kindern und Jugendlichen außerhalb ihrer Familie. Familienähnliche Betreuungsformen der Unterbringung, bei denen der Bestand der Verbindung nicht unabhängi
+
+## § 46 (SGB_VIII_Sec_46)
+
+(1) Die zuständige Behörde soll nach den Erfordernissen des Einzelfalls überprüfen, ob die Voraussetzungen für die Erteilung der Erlaubnis weiter bestehen. Häufigkeit, Art und Umfang der Prüfung müssen nach fachlicher Einschätzung im Einzelfall zur Gewährleistung des Schutzes des Wohls der Kinder und Jugendlichen in der Einrichtung geeignet, erforderlich und angemessen sein. Sie soll das Jugendamt und einen zentralen Träger der freien Jugendhilfe, wenn diesem der Träger der Einrichtung angehört,
+
+## § 47 (SGB_VIII_Sec_47)
+
+(1) Der Träger einer erlaubnispflichtigen Einrichtung hat der zuständigen Behörde unverzüglich 1.die Betriebsaufnahme unter Angabe von Name und Anschrift des Trägers, Art und Standort der Einrichtung, der Zahl der verfügbaren Plätze sowie der Namen und der beruflichen Ausbildung des Leiters und der Betreuungskräfte,2.Ereignisse oder Entwicklungen, die geeignet sind, das Wohl der Kinder und Jugendlichen zu beeinträchtigen, sowie3.die bevorstehende Schließung der Einrichtunganzuzeigen. Änderungen 
+
+## § 48 (SGB_VIII_Sec_48)
+
+Die zuständige Behörde kann dem Träger einer erlaubnispflichtigen Einrichtung die weitere Beschäftigung des Leiters, eines Beschäftigten oder sonstigen Mitarbeiters ganz oder für bestimmte Funktionen oder Tätigkeiten untersagen, wenn Tatsachen die Annahme rechtfertigen, dass er die für seine Tätigkeit erforderliche Eignung nicht besitzt.
+
+## § 48a (SGB_VIII_Sec_48a)
+
+(1) Für den Betrieb einer sonstigen Wohnform, in der Kinder oder Jugendliche betreut werden oder Unterkunft erhalten, gelten die §§ 45 bis 48 entsprechend.
+(2) Ist die sonstige Wohnform organisatorisch mit einer Einrichtung verbunden, so gilt sie als Teil der Einrichtung.
+
+## § 49 (SGB_VIII_Sec_49)
+
+Das Nähere über die in diesem Abschnitt geregelten Aufgaben regelt das Landesrecht.
+
+## § 50 (SGB_VIII_Sec_50)
+
+(1) Das Jugendamt unterstützt das Familiengericht bei allen Maßnahmen, die die Sorge für die Person von Kindern und Jugendlichen betreffen. Es hat in folgenden Verfahren nach dem Gesetz über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit mitzuwirken: 1.Kindschaftssachen (§ 162 des Gesetzes über das Verfahren in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit),2.Abstammungssachen (§ 176 des Gesetzes über das Verfahren in Fami
+
+## § 51 (SGB_VIII_Sec_51)
+
+(1) Das Jugendamt hat im Verfahren zur Ersetzung der Einwilligung eines Elternteils in die Annahme nach § 1748 Absatz 2 Satz 1 des Bürgerlichen Gesetzbuchs den Elternteil über die Möglichkeit der Ersetzung der Einwilligung zu belehren. Es hat ihn darauf hinzuweisen, dass das Familiengericht die Einwilligung erst nach Ablauf von drei Monaten nach der Belehrung ersetzen darf. Der Belehrung bedarf es nicht, wenn der Elternteil seinen Aufenthaltsort ohne Hinterlassung seiner neuen Anschrift gewechse
+
+## § 52 (SGB_VIII_Sec_52)
+
+(1) Das Jugendamt hat nach Maßgabe der §§ 38 und 50 Absatz 3 Satz 2 des Jugendgerichtsgesetzes im Verfahren nach dem Jugendgerichtsgesetz mitzuwirken. Dabei soll das Jugendamt auch mit anderen öffentlichen Einrichtungen und sonstigen Stellen, wenn sich deren Tätigkeit auf die Lebenssituation des Jugendlichen oder jungen Volljährigen auswirkt, zusammenarbeiten, soweit dies zur Erfüllung seiner ihm dabei obliegenden Aufgaben erforderlich ist. Die behördenübergreifende Zusammenarbeit kann im Rahmen
+
+## § 52a (SGB_VIII_Sec_52a)
+
+(1) Das Jugendamt hat unverzüglich nach der Geburt eines Kindes, dessen Eltern nicht miteinander verheiratet sind, der Mutter Beratung und Unterstützung insbesondere bei der Vaterschaftsfeststellung und der Geltendmachung von Unterhaltsansprüchen des Kindes anzubieten. Hierbei hat es hinzuweisen auf 1.die Bedeutung der Vaterschaftsfeststellung,2.die Möglichkeiten, wie die Vaterschaft festgestellt werden kann, insbesondere bei welchen Stellen die Vaterschaft anerkannt werden kann,3.die Möglichkei
+
+## § 53 (SGB_VIII_Sec_53)
+
+(1) Das Jugendamt hat dem Familiengericht Personen vorzuschlagen, die sich im Einzelfall zur Bestellung als Vormund eignen.
+(2) Das Jugendamt hat seinen Vorschlag zu begründen. Es hat dem Familiengericht darzulegen, 1.welche Maßnahmen es zur Ermittlung des für den Mündel am besten geeigneten Vormunds unternommen hat und2.wenn es einen Vormund gemäß § 1774 Absatz 1 Nummer 2 bis 4 des Bürgerlichen Gesetzbuchs vorschlägt, dass eine Person, die geeignet und bereit ist, die Vormundschaft ehrenamtlich
+
+## § 53a (SGB_VIII_Sec_53a)
+
+(1) Vormünder haben Anspruch auf regelmäßige und dem jeweiligen erzieherischen Bedarf des Mündels entsprechende Beratung und Unterstützung durch das Jugendamt.
+(2) Das Jugendamt hat darauf zu achten, dass die Vormünder für die Person der Mündel, insbesondere ihre Erziehung und Pflege, Sorge tragen. Es hat beratend darauf hinzuwirken, dass festgestellte Mängel im Einvernehmen mit dem Vormund behoben werden.
+(3) Ist ein Vormundschaftsverein als vorläufiger Vormund oder ein Vereinsvormund als Vormu
+
+## § 54 (SGB_VIII_Sec_54)
+
+(1) Ein rechtsfähiger Verein kann von dem überörtlichen Träger der Jugendhilfe als Vormundschaftsverein anerkannt werden, wenn er gewährleistet, dass 1.er eine ausreichende Zahl von als Pfleger oder Vormund geeigneten Mitarbeitern hat und diese beaufsichtigen, weiterbilden und gegen Schäden, die diese anderen im Rahmen ihrer Tätigkeit zufügen können, angemessen versichern wird,2.die als Vereinspfleger oder Vereinsvormund bestellten Mitarbeiter höchstens 50 und bei gleichzeitiger Wahrnehmung ande
+
+## § 55 (SGB_VIII_Sec_55)
+
+(1) Das Jugendamt wird Beistand, Pfleger oder Vormund in den durch das Bürgerliche Gesetzbuch vorgesehenen Fällen (Beistandschaft, Amtspflegschaft, vorläufige Amtspflegschaft, Amtsvormundschaft, vorläufige Amtsvormundschaft).
+(2) Das Jugendamt überträgt die Ausübung der Aufgaben des Beistands, des Pflegers oder des Vormunds einzelnen seiner Bediensteten. Bei der Übertragung sind die Grundsätze für die Auswahl durch das Familiengericht zu beachten. Vor der Übertragung der Aufgaben des Pflegers od
+
+## § 56 (SGB_VIII_Sec_56)
+
+(1) Auf die Führung der Beistandschaft, der Pflegschaft und der Vormundschaft durch das Jugendamt sind die Bestimmungen des Bürgerlichen Gesetzbuchs anzuwenden, soweit dieses Gesetz nicht etwas anderes bestimmt.
+(2) Gegenüber dem Jugendamt als Pfleger oder Vormund werden § 1835 Absatz 5 und § 1844 jeweils in Verbindung mit § 1798 Absatz 2 des Bürgerlichen Gesetzbuchs nicht angewandt. In den Fällen des § 1848 in Verbindung mit § 1799 Absatz 1 und des § 1795 Absatz 2 Nummer 1 und 2 des Bürgerliche
+
+## § 57 (SGB_VIII_Sec_57)
+
+(1) Das Jugendamt hat dem Familiengericht unverzüglich den Eintritt einer Vormundschaft sowie den Wegfall der Voraussetzungen der Vormundschaft mitzuteilen.
+(2) Das Jugendamt hat dem Familiengericht vor seiner Bestellung zum Vormund mitzuteilen, welchem seiner Bediensteten es die Aufgaben der Amtsvormundschaft übertragen wird. Wird das Jugendamt zum vorläufigen Vormund bestellt, so hat es dem Familiengericht alsbald, spätestens binnen zwei Wochen nach seiner Bestellung mitzuteilen, welchem Bedie
+
+## § 58 (SGB_VIII_Sec_58)
+
+(1) Zum Zwecke der Erteilung der schriftlichen Auskunft nach Absatz 2 wird für Kinder nicht miteinander verheirateter Eltern bei dem nach § 87c Absatz 6 Satz 2 zuständigen Jugendamt ein Sorgeregister geführt. In das Sorgeregister erfolgt jeweils eine Eintragung, wenn 1.Sorgeerklärungen nach § 1626a Absatz 1 Nummer 1 des Bürgerlichen Gesetzbuchs abgegeben werden,2.aufgrund einer rechtskräftigen gerichtlichen Entscheidung die elterliche Sorge den Eltern ganz oder zum Teil gemeinsam übertragen word
+
+## § 59 (SGB_VIII_Sec_59)
+
+(1) Die Urkundsperson beim Jugendamt ist befugt, 1.die Erklärung, durch die die Vaterschaft anerkannt wird, die Zustimmungserklärung der Mutter sowie die etwa erforderliche Zustimmungserklärung des Mannes, der dem Kind bislang als Vater zugeordnet war, des Kindes, des Jugendlichen oder eines gesetzlichen Vertreters zu einer solchen Erklärung (Erklärungen über die Anerkennung der Vaterschaft) zu beurkunden,2.die Erklärung, durch die die Mutterschaft anerkannt wird, sowie die etwa erforderliche Zu
+
+## § 60 (SGB_VIII_Sec_60)
+
+Aus Urkunden, die eine Verpflichtung nach § 59 Absatz 1 Satz 1 Nummer 3 oder 4 zum Gegenstand haben und die von einem Beamten oder Angestellten des Jugendamts innerhalb der Grenzen seiner Amtsbefugnisse in der vorgeschriebenen Form aufgenommen worden sind, findet die Zwangsvollstreckung statt, wenn die Erklärung die Zahlung einer bestimmten Geldsumme betrifft und der Schuldner sich in der Urkunde der sofortigen Zwangsvollstreckung unterworfen hat. Die Zustellung kann auch dadurch vollzogen werde
+
+## § 61 (SGB_VIII_Sec_61)
+
+(1) Für den Schutz von Sozialdaten bei ihrer Verarbeitung in der Jugendhilfe gelten § 35 des Ersten Buches, §§ 67 bis 85a des Zehnten Buches sowie die nachfolgenden Vorschriften. Sie gelten für alle Stellen des Trägers der öffentlichen Jugendhilfe, soweit sie Aufgaben nach diesem Buch wahrnehmen. Für die Wahrnehmung von Aufgaben nach diesem Buch durch kreisangehörige Gemeinden und Gemeindeverbände, die nicht örtliche Träger sind, gelten die Sätze 1 und 2 entsprechend.
+(2) Für den Schutz von Sozi
+
+## § 62 (SGB_VIII_Sec_62)
+
+(1) Sozialdaten dürfen nur erhoben werden, soweit ihre Kenntnis zur Erfüllung der jeweiligen Aufgabe erforderlich ist.
+(2) Sozialdaten sind bei der betroffenen Person zu erheben. Sie ist über die Rechtsgrundlage der Erhebung sowie die Zweckbestimmungen der Verarbeitung aufzuklären, soweit diese nicht offenkundig sind.
+(3) Ohne Mitwirkung der betroffenen Person dürfen Sozialdaten nur erhoben werden, wenn 1.eine gesetzliche Bestimmung dies vorschreibt oder erlaubt oder2.ihre Erhebung bei der betro
+
+## § 63 (SGB_VIII_Sec_63)
+
+(1) Sozialdaten dürfen gespeichert werden, soweit dies für die Erfüllung der jeweiligen Aufgabe erforderlich ist.
+(2) Daten, die zur Erfüllung unterschiedlicher Aufgaben der öffentlichen Jugendhilfe erhoben worden sind, dürfen nur zusammengeführt werden, wenn und solange dies wegen eines unmittelbaren Sachzusammenhangs erforderlich ist. Daten, die zu Leistungszwecken im Sinne des § 2 Absatz 2 und Daten, die für andere Aufgaben im Sinne des § 2 Absatz 3 erhoben worden sind, dürfen nur zusammengef
+
+## § 64 (SGB_VIII_Sec_64)
+
+(1) Sozialdaten dürfen zu dem Zweck übermittelt oder genutzt werden, zu dem sie erhoben worden sind.
+(2) Eine Übermittlung für die Erfüllung von Aufgaben nach § 69 des Zehnten Buches ist abweichend von Absatz 1 nur zulässig, soweit dadurch der Erfolg einer zu gewährenden Leistung nicht in Frage gestellt wird.
+(2a) Vor einer Übermittlung an eine Fachkraft, die nicht dem Verantwortlichen angehört, sind die Sozialdaten zu anonymisieren oder zu pseudonymisieren, soweit die Aufgabenerfüllung dies zul
+
+## § 65 (SGB_VIII_Sec_65)
+
+(1) Sozialdaten, die dem Mitarbeiter eines Trägers der öffentlichen Jugendhilfe zum Zwecke persönlicher und erzieherischer Hilfe anvertraut worden sind, dürfen von diesem nur weitergegeben oder übermittelt werden 1.mit der Einwilligung dessen, der die Daten anvertraut hat, oder2.dem Familiengericht zur Erfüllung der Aufgaben nach § 8a Absatz 2, wenn angesichts einer Gefährdung des Wohls eines Kindes oder eines Jugendlichen ohne diese Mitteilung eine für die Gewährung von Leistungen notwendige ge
+
+## § 66 (SGB_VIII_Sec_66)
+
+Zur Erfüllung der Aufgaben nach diesem Buch dürfen die öffentlichen Träger der Jugendhilfe über junge Menschen, die Hilfen oder Leistungen nach diesem Buch erhalten oder erhalten sollen oder in Obhut genommen wurden, mittels einer Auskunft aus dem Ausländerzentralregister die in § 18d Absatz 1 des Ausländerzentralregistergesetzes genannten Daten abrufen.
+
+## § 67 (SGB_VIII_Sec_67)
+
+(weggefallen)
+
+## § 68 (SGB_VIII_Sec_68)
+
+(1) Der Beamte oder Angestellte, dem die Ausübung der Beistandschaft, Amtspflegschaft oder Amtsvormundschaft übertragen ist, darf Sozialdaten nur verarbeiten, soweit dies zur Erfüllung seiner Aufgaben erforderlich ist. Die Nutzung dieser Sozialdaten zum Zwecke der Aufsicht, Kontrolle oder Rechnungsprüfung durch die dafür zuständigen Stellen sowie die Übermittlung an diese ist im Hinblick auf den Einzelfall zulässig. Die Informationspflichten nach Artikel 13 und 14 der Verordnung (EU) 2016/679 de
+
+## § 69 (SGB_VIII_Sec_69)
+
+(1) Die Träger der öffentlichen Jugendhilfe werden durch Landesrecht bestimmt.
+(2) (weggefallen)
+(3) Für die Wahrnehmung der Aufgaben nach diesem Buch errichtet jeder örtliche Träger ein Jugendamt, jeder überörtliche Träger ein Landesjugendamt.
+(4) Mehrere örtliche Träger und mehrere überörtliche Träger können, auch wenn sie verschiedenen Ländern angehören, zur Durchführung einzelner Aufgaben gemeinsame Einrichtungen und Dienste errichten.
+
+## § 70 (SGB_VIII_Sec_70)
+
+(1) Die Aufgaben des Jugendamts werden durch den Jugendhilfeausschuss und durch die Verwaltung des Jugendamts wahrgenommen.
+(2) Die Geschäfte der laufenden Verwaltung im Bereich der öffentlichen Jugendhilfe werden vom Leiter der Verwaltung der Gebietskörperschaft oder in seinem Auftrag vom Leiter der Verwaltung des Jugendamts im Rahmen der Satzung und der Beschlüsse der Vertretungskörperschaft und des Jugendhilfeausschusses geführt.
+(3) Die Aufgaben des Landesjugendamts werden durch den Landesju
+
+## § 71 (SGB_VIII_Sec_71)
+
+(1) Dem Jugendhilfeausschuss gehören als stimmberechtigte Mitglieder an 1.mit drei Fünfteln des Anteils der Stimmen Mitglieder der Vertretungskörperschaft des Trägers der öffentlichen Jugendhilfe oder von ihr gewählte Frauen und Männer, die in der Jugendhilfe erfahren sind,2.mit zwei Fünfteln des Anteils der Stimmen Frauen und Männer, die auf Vorschlag der im Bereich des öffentlichen Trägers wirkenden und anerkannten Träger der freien Jugendhilfe von der Vertretungskörperschaft gewählt werden; V
+
+## § 72 (SGB_VIII_Sec_72)
+
+(1) Die Träger der öffentlichen Jugendhilfe sollen bei den Jugendämtern und Landesjugendämtern hauptberuflich nur Personen beschäftigen, die sich für die jeweilige Aufgabe nach ihrer Persönlichkeit eignen und eine dieser Aufgabe entsprechende Ausbildung erhalten haben (Fachkräfte) oder auf Grund besonderer Erfahrungen in der sozialen Arbeit in der Lage sind, die Aufgabe zu erfüllen. Soweit die jeweilige Aufgabe dies erfordert, sind mit ihrer Wahrnehmung nur Fachkräfte oder Fachkräfte mit entspre
+
+## § 72a (SGB_VIII_Sec_72a)
+
+(1) Die Träger der öffentlichen Jugendhilfe dürfen für die Wahrnehmung der Aufgaben in der Kinder- und Jugendhilfe keine Person beschäftigen oder vermitteln, die rechtskräftig wegen einer Straftat nach den §§ 171, 174 bis 174c, 176 bis 180a, 181a, 182 bis 184g, 184i, 184j, 184k, 184l, 201a Absatz 3, den §§ 225, 232 bis 233a, 234, 235 oder 236 des Strafgesetzbuchs verurteilt worden ist. Zu diesem Zweck sollen sie sich bei der Einstellung oder Vermittlung und in regelmäßigen Abständen von den betr
+
+## § 73 (SGB_VIII_Sec_73)
+
+In der Jugendhilfe ehrenamtlich tätige Personen sollen bei ihrer Tätigkeit angeleitet, beraten und unterstützt werden.
+
+## § 74 (SGB_VIII_Sec_74)
+
+(1) Die Träger der öffentlichen Jugendhilfe sollen die freiwillige Tätigkeit auf dem Gebiet der Jugendhilfe anregen; sie sollen sie fördern, wenn der jeweilige Träger 1.die fachlichen Voraussetzungen für die geplante Maßnahme erfüllt und die Beachtung der Grundsätze und Maßstäbe der Qualitätsentwicklung und Qualitätssicherung nach § 79a Absatz 1 gewährleistet und grundsätzlich zur Mitwirkung an Maßnahmen nach § 79a Absatz 2 bereit ist,2.die Gewähr für eine zweckentsprechende und wirtschaftliche 
+
+## § 74a (SGB_VIII_Sec_74a)
+
+Die Finanzierung von Tageseinrichtungen regelt das Landesrecht. Dabei können alle Träger von Einrichtungen, die die rechtlichen und fachlichen Voraussetzungen für den Betrieb der Einrichtung erfüllen, gefördert werden. Die Erhebung von Teilnahmebeiträgen nach § 90 bleibt unberührt.
+
+## § 75 (SGB_VIII_Sec_75)
+
+(1) Als Träger der freien Jugendhilfe können juristische Personen und Personenvereinigungen anerkannt werden, wenn sie 1.auf dem Gebiet der Jugendhilfe im Sinne des § 1 tätig sind,2.gemeinnützige Ziele verfolgen,3.auf Grund der fachlichen und personellen Voraussetzungen erwarten lassen, dass sie einen nicht unwesentlichen Beitrag zur Erfüllung der Aufgaben der Jugendhilfe zu leisten imstande sind, und4.die Gewähr für eine den Zielen des Grundgesetzes förderliche Arbeit bieten.
+(2) Einen Anspruch
+
+## § 76 (SGB_VIII_Sec_76)
+
+(1) Die Träger der öffentlichen Jugendhilfe können anerkannte Träger der freien Jugendhilfe an der Durchführung ihrer Aufgaben nach den §§ 42, 42a, 43, 50 bis 52a und 53a beteiligen oder ihnen diese Aufgaben zur Ausführung übertragen.
+(2) Die Träger der öffentlichen Jugendhilfe bleiben für die Erfüllung der Aufgaben verantwortlich.
+
+## § 77 (SGB_VIII_Sec_77)
+
+(1) Werden Einrichtungen und Dienste der Träger der freien Jugendhilfe in Anspruch genommen, so sind Vereinbarungen über die Höhe der Kosten der Inanspruchnahme sowie über Inhalt, Umfang und Qualität der Leistung, über Grundsätze und Maßstäbe für die Bewertung der Qualität der Leistung, über geeignete Maßnahmen zu ihrer Gewährleistung und über die Mitwirkung an Maßnahmen nach § 79a Absatz 2 zwischen der öffentlichen und der freien Jugendhilfe anzustreben. Zu den Grundsätzen und Maßstäben für die
+
+## § 78 (SGB_VIII_Sec_78)
+
+Die Träger der öffentlichen Jugendhilfe sollen die Bildung von Arbeitsgemeinschaften anstreben, in denen neben ihnen die anerkannten Träger der freien Jugendhilfe sowie die Träger geförderter Maßnahmen vertreten sind. In den Arbeitsgemeinschaften soll darauf hingewirkt werden, dass die geplanten Maßnahmen aufeinander abgestimmt werden, sich gegenseitig ergänzen und in den Lebens- und Wohnbereichen von jungen Menschen und Familien ihren Bedürfnissen, Wünschen und Interessen entsprechend zusammenw
+
+## § 78a (SGB_VIII_Sec_78a)
+
+(1) Die Regelungen der §§ 78b bis 78g gelten für die Erbringung von 1.Leistungen für Betreuung und Unterkunft in einer sozialpädagogisch begleiteten Wohnform (§ 13 Absatz 3),2.Leistungen in gemeinsamen Wohnformen für Mütter/Väter und Kinder (§ 19),3.Leistungen zur Unterstützung bei notwendiger Unterbringung des Kindes oder Jugendlichen zur Erfüllung der Schulpflicht (§ 21 Satz 2),4.Hilfe zur Erziehung a)in einer Tagesgruppe (§ 32),b)in einem Heim oder einer sonstigen betreuten Wohnform (§ 34) so
+
+## § 78b (SGB_VIII_Sec_78b)
+
+(1) Wird die Leistung ganz oder teilweise in einer Einrichtung erbracht, so ist der Träger der öffentlichen Jugendhilfe zur Übernahme des Entgelts gegenüber dem Leistungsberechtigten verpflichtet, wenn mit dem Träger der Einrichtung oder seinem Verband Vereinbarungen über 1.Inhalt, Umfang und Qualität der Leistungsangebote (Leistungsvereinbarung),2.differenzierte Entgelte für die Leistungsangebote und die betriebsnotwendigen Investitionen (Entgeltvereinbarung) und3.Grundsätze und Maßstäbe für di
+
+## § 78c (SGB_VIII_Sec_78c)
+
+(1) Die Leistungsvereinbarung muss die wesentlichen Leistungsmerkmale, insbesondere 1.Art, Ziel und Qualität des Leistungsangebots,2.den in der Einrichtung zu betreuenden Personenkreis,3.die erforderliche sächliche und personelle Ausstattung,4.die Qualifikation des Personals sowie5.die betriebsnotwendigen Anlagen der Einrichtungfestlegen. In die Vereinbarung ist aufzunehmen, unter welchen Voraussetzungen der Träger der Einrichtung sich zur Erbringung von Leistungen verpflichtet. Der Träger muss 
+
+## § 78d (SGB_VIII_Sec_78d)
+
+(1) Die Vereinbarungen nach § 78b Absatz 1 sind für einen zukünftigen Zeitraum (Vereinbarungszeitraum) abzuschließen. Nachträgliche Ausgleiche sind nicht zulässig.
+(2) Die Vereinbarungen treten zu dem darin bestimmten Zeitpunkt in Kraft. Wird ein Zeitpunkt nicht bestimmt, so werden die Vereinbarungen mit dem Tage ihres Abschlusses wirksam. Eine Vereinbarung, die vor diesen Zeitpunkt zurückwirkt, ist nicht zulässig; dies gilt nicht für Vereinbarungen vor der Schiedsstelle für die Zeit ab Eingang 
+
+## § 78e (SGB_VIII_Sec_78e)
+
+(1) Soweit Landesrecht nicht etwas anderes bestimmt, ist für den Abschluss von Vereinbarungen nach § 78b Absatz 1 der örtliche Träger der Jugendhilfe zuständig, in dessen Bereich die Einrichtung gelegen ist. Die von diesem Träger abgeschlossenen Vereinbarungen sind für alle örtlichen Träger bindend.
+(2) Werden in der Einrichtung Leistungen erbracht, für deren Gewährung überwiegend ein anderer örtlicher Träger zuständig ist, so hat der nach Absatz 1 zuständige Träger diesen Träger zu hören.
+(3) D
+
+## § 78f (SGB_VIII_Sec_78f)
+
+Die kommunalen Spitzenverbände auf Landesebene schließen mit den Verbänden der Träger der freien Jugendhilfe und den Vereinigungen sonstiger Leistungserbringer auf Landesebene Rahmenverträge über den Inhalt der Vereinbarungen nach § 78b Absatz 1. Die für die Wahrnehmung der Aufgaben nach § 85 Absatz 2 Nummer 5 und 6 zuständigen Behörden sind zu beteiligen.
+
+## § 78g (SGB_VIII_Sec_78g)
+
+(1) In den Ländern sind Schiedsstellen für Streit- und Konfliktfälle einzurichten. Sie sind mit einem unparteiischen Vorsitzenden und mit einer gleichen Zahl von Vertretern der Träger der öffentlichen Jugendhilfe sowie von Vertretern der Träger der Einrichtungen zu besetzen. Der Zeitaufwand der Mitglieder ist zu entschädigen, bare Auslagen sind zu erstatten. Für die Inanspruchnahme der Schiedsstellen können Gebühren erhoben werden.
+(2) Kommt eine Vereinbarung nach § 78b Absatz 1 innerhalb von se
+
+## § 79 (SGB_VIII_Sec_79)
+
+(1) Die Träger der öffentlichen Jugendhilfe haben für die Erfüllung der Aufgaben nach diesem Buch die Gesamtverantwortung einschließlich der Planungsverantwortung.
+(2) Die Träger der öffentlichen Jugendhilfe sollen gewährleisten, dass zur Erfüllung der Aufgaben nach diesem Buch 1.die erforderlichen und geeigneten Einrichtungen, Dienste und Veranstaltungen den verschiedenen Grundrichtungen der Erziehung entsprechend rechtzeitig und ausreichend zur Verfügung stehen; hierzu zählen insbesondere auch
+
+## § 79a (SGB_VIII_Sec_79a)
+
+(1) Um die Aufgaben der Kinder- und Jugendhilfe nach § 2 zu erfüllen, haben die Träger der öffentlichen Jugendhilfe Grundsätze und Maßstäbe für die Bewertung der Qualität sowie geeignete Maßnahmen zu ihrer Gewährleistung für 1.die Gewährung und Erbringung von Leistungen,2.die Erfüllung anderer Aufgaben,3.den Prozess der Gefährdungseinschätzung nach § 8a,4.die Zusammenarbeit mit anderen Institutionenweiterzuentwickeln, anzuwenden und regelmäßig zu überprüfen. Dazu zählen auch Qualitätsmerkmale fü
+
+## § 80 (SGB_VIII_Sec_80)
+
+(1) Die Träger der öffentlichen Jugendhilfe haben im Rahmen ihrer Planungsverantwortung 1.den Bestand an Einrichtungen und Diensten festzustellen,2.den Bedarf unter Berücksichtigung der Wünsche, Bedürfnisse und Interessen der jungen Menschen und der Erziehungsberechtigten für einen mittelfristigen Zeitraum zu ermitteln und3.die zur Befriedigung des Bedarfs notwendigen Vorhaben rechtzeitig und ausreichend zu planen; dabei ist Vorsorge zu treffen, dass auch ein unvorhergesehener Bedarf befriedigt 
+
+## § 81 (SGB_VIII_Sec_81)
+
+Die Träger der öffentlichen Jugendhilfe haben mit anderen Stellen und öffentlichen Einrichtungen, deren Tätigkeit sich auf die Lebenssituation junger Menschen und ihrer Familien auswirkt, insbesondere mit 1.den Trägern von Sozialleistungen nach dem Zweiten, Dritten, Vierten, Fünften, Sechsten, Zwölften und Vierzehnten Buch,2.Rehabilitationsträger nach § 6 Absatz 1 Nummer 7 des Neunten Buches,3.den Familien- und Jugendgerichten, den Staatsanwaltschaften sowie den Justizvollzugsbehörden,4.Schulen 
+
+## § 82 (SGB_VIII_Sec_82)
+
+(1) Die oberste Landesjugendbehörde hat die Tätigkeit der Träger der öffentlichen und der freien Jugendhilfe und die Weiterentwicklung der Jugendhilfe anzuregen und zu fördern.
+(2) Die Länder haben auf einen gleichmäßigen Ausbau der Einrichtungen und Angebote hinzuwirken und die Jugendämter und Landesjugendämter bei der Wahrnehmung ihrer Aufgaben zu unterstützen.
+
+## § 83 (SGB_VIII_Sec_83)
+
+(1) Die fachlich zuständige oberste Bundesbehörde soll die Tätigkeit der Jugendhilfe anregen und fördern, soweit sie von überregionaler Bedeutung ist und ihrer Art nach nicht durch ein Land allein wirksam gefördert werden kann. Hierzu gehören auch die überregionalen Tätigkeiten der Jugendorganisationen der politischen Parteien auf dem Gebiet der Jugendarbeit.
+(2) Die Bundesregierung wird in grundsätzlichen Fragen der Jugendhilfe von einem Sachverständigengremium (Bundesjugendkuratorium) beraten.
+
+## § 84 (SGB_VIII_Sec_84)
+
+(1) Die Bundesregierung legt dem Deutschen Bundestag und dem Bundesrat in jeder Legislaturperiode einen Bericht über die Lage junger Menschen und die Bestrebungen und Leistungen der Jugendhilfe vor. Neben der Bestandsaufnahme und Analyse sollen die Berichte Vorschläge zur Weiterentwicklung der Jugendhilfe enthalten; jeder dritte Bericht soll einen Überblick über die Gesamtsituation der Jugendhilfe vermitteln.
+(2) Die Bundesregierung beauftragt mit der Ausarbeitung der Berichte jeweils eine Kommi
+
+## § 85 (SGB_VIII_Sec_85)
+
+(1) Für die Gewährung von Leistungen und die Erfüllung anderer Aufgaben nach diesem Buch ist der örtliche Träger sachlich zuständig, soweit nicht der überörtliche Träger sachlich zuständig ist.
+(2) Der überörtliche Träger ist sachlich zuständig für 1.die Beratung der örtlichen Träger und die Entwicklung von Empfehlungen zur Erfüllung der Aufgaben nach diesem Buch,2.die Förderung der Zusammenarbeit zwischen den örtlichen Trägern und den anerkannten Trägern der freien Jugendhilfe, insbesondere bei
+
+## § 86 (SGB_VIII_Sec_86)
+
+(1) Für die Gewährung von Leistungen nach diesem Buch ist der örtliche Träger zuständig, in dessen Bereich die Eltern ihren gewöhnlichen Aufenthalt haben. An die Stelle der Eltern tritt die Mutter, wenn und solange die Vaterschaft nicht anerkannt oder gerichtlich festgestellt ist. Lebt nur ein Elternteil, so ist dessen gewöhnlicher Aufenthalt maßgebend.
+(2) Haben die Elternteile verschiedene gewöhnliche Aufenthalte, so ist der örtliche Träger zuständig, in dessen Bereich der personensorgeberecht
+
+## § 86a (SGB_VIII_Sec_86a)
+
+(1) Für Leistungen an junge Volljährige ist der örtliche Träger zuständig, in dessen Bereich der junge Volljährige vor Beginn der Leistung seinen gewöhnlichen Aufenthalt hat.
+(2) Hält sich der junge Volljährige in einer Einrichtung oder sonstigen Wohnform auf, die der Erziehung, Pflege, Betreuung, Behandlung oder dem Strafvollzug dient, so richtet sich die örtliche Zuständigkeit nach dem gewöhnlichen Aufenthalt vor der Aufnahme in eine Einrichtung oder sonstige Wohnform.
+(3) Hat der junge Volljä
+
+## § 86b (SGB_VIII_Sec_86b)
+
+(1) Für Leistungen in gemeinsamen Wohnformen für Mütter oder Väter und Kinder ist der örtliche Träger zuständig, in dessen Bereich der nach § 19 Leistungsberechtigte vor Beginn der Leistung seinen gewöhnlichen Aufenthalt hat. § 86a Absatz 2 gilt entsprechend.
+(2) Hat der Leistungsberechtigte keinen gewöhnlichen Aufenthalt, so richtet sich die Zuständigkeit nach seinem tatsächlichen Aufenthalt zu dem in Absatz 1 genannten Zeitpunkt.
+(3) Geht der Leistung Hilfe nach den §§ 27 bis 35a oder eine Lei
+
+## § 86c (SGB_VIII_Sec_86c)
+
+(1) Wechselt die örtliche Zuständigkeit für eine Leistung, so bleibt der bisher zuständige örtliche Träger so lange zur Gewährung der Leistung verpflichtet, bis der nunmehr zuständige örtliche Träger die Leistung fortsetzt. Dieser hat dafür Sorge zu tragen, dass der Hilfeprozess und die im Rahmen der Hilfeplanung vereinbarten Hilfeziele durch den Zuständigkeitswechsel nicht gefährdet werden.
+(2) Der örtliche Träger, der von den Umständen Kenntnis erhält, die den Wechsel der Zuständigkeit begründ
+
+## § 86d (SGB_VIII_Sec_86d)
+
+Steht die örtliche Zuständigkeit nicht fest oder wird der zuständige örtliche Träger nicht tätig, so ist der örtliche Träger vorläufig zum Tätigwerden verpflichtet, in dessen Bereich sich das Kind oder der Jugendliche, der junge Volljährige oder bei Leistungen nach § 19 der Leistungsberechtigte vor Beginn der Leistung tatsächlich aufhält.
+
+## § 87 (SGB_VIII_Sec_87)
+
+Für die Inobhutnahme eines Kindes oder eines Jugendlichen (§ 42) ist der örtliche Träger zuständig, in dessen Bereich sich das Kind oder der Jugendliche vor Beginn der Maßnahme tatsächlich aufhält. Die örtliche Zuständigkeit für die Inobhutnahme eines unbegleiteten ausländischen Kindes oder Jugendlichen richtet sich nach § 88a Absatz 2.
+
+## § 87a (SGB_VIII_Sec_87a)
+
+(1) Für die Erteilung der Pflegeerlaubnis nach § 43 sowie für deren Rücknahme und Widerruf ist der örtliche Träger zuständig, in dessen Bereich die Kindertagespflegeperson ihre Tätigkeit ausübt. Ist die Kindertagespflegeperson im Zuständigkeitsbereich mehrerer örtlicher Träger tätig, ist der örtliche Träger zuständig, in dessen Bereich die Kindertagespflegeperson ihren gewöhnlichen Aufenthalt hat. Für die Erteilung der Pflegeerlaubnis nach § 44 sowie für deren Rücknahme und Widerruf ist der örtl
+
+## § 87b (SGB_VIII_Sec_87b)
+
+(1) Für die Zuständigkeit des Jugendamts zur Mitwirkung in gerichtlichen Verfahren (§§ 50 bis 52) gilt § 86 Absatz 1 bis 4 entsprechend. Für die Mitwirkung im Verfahren nach dem Jugendgerichtsgesetz gegen einen jungen Menschen, der zu Beginn des Verfahrens das 18. Lebensjahr vollendet hat, gilt § 86a Absatz 1 und 3 entsprechend.
+(2) Die nach Absatz 1 begründete Zuständigkeit bleibt bis zum Abschluss des Verfahrens bestehen. Hat ein Jugendlicher oder ein junger Volljähriger in einem Verfahren nac
+
+## § 87c (SGB_VIII_Sec_87c)
+
+(1) Für die Vormundschaft nach § 1786 des Bürgerlichen Gesetzbuchs ist das Jugendamt zuständig, in dessen Bereich die Mutter ihren gewöhnlichen Aufenthalt hat. Wurde die Vaterschaft nach § 1592 Nummer 1 oder 2 des Bürgerlichen Gesetzbuchs durch Anfechtung beseitigt, so ist der gewöhnliche Aufenthalt der Mutter zu dem Zeitpunkt maßgeblich, zu dem die Entscheidung rechtskräftig wird. Ist ein gewöhnlicher Aufenthalt der Mutter nicht festzustellen, so richtet sich die örtliche Zuständigkeit nach ihr
+
+## § 87d (SGB_VIII_Sec_87d)
+
+(1) Für die Wahrnehmung der Aufgaben nach den §§ 53 und 53a ist der örtliche Träger zuständig, in dessen Bereich der Pfleger oder Vormund seinen gewöhnlichen Aufenthalt hat.
+(2) Für die Anerkennung als Vormundschaftsverein (§ 54) ist der überörtliche Träger zuständig, in dessen Bereich der Verein seinen Sitz hat.
+
+## § 87e (SGB_VIII_Sec_87e)
+
+Für Beurkundungen und Beglaubigungen nach § 59 ist die Urkundsperson bei jedem Jugendamt zuständig.
+
+## § 88 (SGB_VIII_Sec_88)
+
+(1) Für die Gewährung von Leistungen der Jugendhilfe im Ausland ist der überörtliche Träger zuständig, in dessen Bereich der junge Mensch geboren ist. Liegt der Geburtsort im Ausland oder ist er nicht zu ermitteln, so ist das Land Berlin zuständig.
+(2) Wurden bereits vor der Ausreise Leistungen der Jugendhilfe gewährt, so bleibt der örtliche Träger zuständig, der bisher tätig geworden ist; eine Unterbrechung der Hilfeleistung von bis zu drei Monaten bleibt dabei außer Betracht.
+
+## § 88a (SGB_VIII_Sec_88a)
+
+(1) Für die vorläufige Inobhutnahme eines unbegleiteten ausländischen Kindes oder Jugendlichen (§ 42a) ist der örtliche Träger zuständig, in dessen Bereich sich das Kind oder der Jugendliche vor Beginn der Maßnahme tatsächlich aufhält, soweit Landesrecht nichts anderes regelt.
+(2) Die örtliche Zuständigkeit für die Inobhutnahme eines unbegleiteten ausländischen Kindes oder Jugendlichen (§ 42) richtet sich nach der Zuweisungsentscheidung gemäß § 42b Absatz 3 Satz 1 der nach Landesrecht für die Ve
+
+## § 89 (SGB_VIII_Sec_89)
+
+Ist für die örtliche Zuständigkeit nach den §§ 86, 86a oder 86b der tatsächliche Aufenthalt maßgeblich, so sind die Kosten, die ein örtlicher Träger aufgewendet hat, von dem überörtlichen Träger zu erstatten, zu dessen Bereich der örtliche Träger gehört.
+
+## § 89a (SGB_VIII_Sec_89a)
+
+(1) Kosten, die ein örtlicher Träger auf Grund einer Zuständigkeit nach § 86 Absatz 6 aufgewendet hat, sind von dem örtlichen Träger zu erstatten, der zuvor zuständig war oder gewesen wäre. Die Kostenerstattungspflicht bleibt bestehen, wenn die Pflegeperson ihren gewöhnlichen Aufenthalt ändert oder wenn die Leistung über die Volljährigkeit hinaus nach § 41 fortgesetzt wird.
+(2) Hat oder hätte der nach Absatz 1 kostenerstattungspflichtig werdende örtliche Träger während der Gewährung einer Leistu
+
+## § 89b (SGB_VIII_Sec_89b)
+
+(1) Kosten, die ein örtlicher Träger im Rahmen der Inobhutnahme von Kindern und Jugendlichen (§ 42) aufgewendet hat, sind von dem örtlichen Träger zu erstatten, dessen Zuständigkeit durch den gewöhnlichen Aufenthalt nach § 86 begründet wird.
+(2) Ist ein kostenerstattungspflichtiger örtlicher Träger nicht vorhanden, so sind die Kosten von dem überörtlichen Träger zu erstatten, zu dessen Bereich der örtliche Träger gehört.
+(3) Eine nach Absatz 1 oder 2 begründete Pflicht zur Kostenerstattung bleib
+
+## § 89c (SGB_VIII_Sec_89c)
+
+(1) Kosten, die ein örtlicher Träger im Rahmen seiner Verpflichtung nach § 86c aufgewendet hat, sind von dem örtlichen Träger zu erstatten, der nach dem Wechsel der örtlichen Zuständigkeit zuständig geworden ist. Kosten, die ein örtlicher Träger im Rahmen seiner Verpflichtung nach § 86d aufgewendet hat, sind von dem örtlichen Träger zu erstatten, dessen Zuständigkeit durch den gewöhnlichen Aufenthalt nach §§ 86, 86a und 86b begründet wird.
+(2) Hat der örtliche Träger die Kosten deshalb aufgewend
+
+## § 89d (SGB_VIII_Sec_89d)
+
+(1) Kosten, die ein örtlicher Träger aufwendet, sind vom Land zu erstatten, wenn 1.innerhalb eines Monats nach der Einreise eines jungen Menschen oder eines Leistungsberechtigten nach § 19 Jugendhilfe gewährt wird und2.sich die örtliche Zuständigkeit nach dem tatsächlichen Aufenthalt dieser Person oder nach der Zuweisungsentscheidung der zuständigen Landesbehörde richtet.Als Tag der Einreise gilt der Tag des Grenzübertritts, sofern dieser amtlich festgestellt wurde, oder der Tag, an dem der Aufe
+
+## § 89e (SGB_VIII_Sec_89e)
+
+(1) Richtet sich die Zuständigkeit nach dem gewöhnlichen Aufenthalt der Eltern, eines Elternteils, des Kindes oder des Jugendlichen und ist dieser in einer Einrichtung, einer anderen Familie oder sonstigen Wohnform begründet worden, die der Erziehung, Pflege, Betreuung, Behandlung oder dem Strafvollzug dient, so ist der örtliche Träger zur Erstattung der Kosten verpflichtet, in dessen Bereich die Person vor der Aufnahme in eine Einrichtung, eine andere Familie oder sonstige Wohnform den gewöhnli
+
+## § 89f (SGB_VIII_Sec_89f)
+
+(1) Die aufgewendeten Kosten sind zu erstatten, soweit die Erfüllung der Aufgaben den Vorschriften dieses Buches entspricht. Dabei gelten die Grundsätze, die im Bereich des tätig gewordenen örtlichen Trägers zur Zeit des Tätigwerdens angewandt werden.
+(2) Kosten unter 1 000 Euro werden nur bei vorläufigen Maßnahmen zum Schutz von Kindern und Jugendlichen (§ 89b), bei fortdauernder oder vorläufiger Leistungsverpflichtung (§ 89c) und bei Gewährung von Jugendhilfe nach der Einreise (§ 89d) erstatte
+
+## § 89g (SGB_VIII_Sec_89g)
+
+Durch Landesrecht können die Aufgaben des Landes und des überörtlichen Trägers nach diesem Abschnitt auf andere Körperschaften des öffentlichen Rechts übertragen werden.
+
+## § 89h (SGB_VIII_Sec_89h)
+
+(1) Für die Erstattung von Kosten für Maßnahmen der Jugendhilfe nach der Einreise gemäß § 89d, die vor dem 1. Juli 1998 begonnen haben, gilt die nachfolgende Übergangsvorschrift.
+(2) Kosten, für deren Erstattung das Bundesverwaltungsamt vor dem 1. Juli 1998 einen erstattungspflichtigen überörtlichen Träger bestimmt hat, sind nach den bis zu diesem Zeitpunkt geltenden Vorschriften zu erstatten. Erfolgt die Bestimmung nach dem 30. Juni 1998, so sind § 86 Absatz 7, § 89b Absatz 3, die §§ 89d und 89
+
+## § 90 (SGB_VIII_Sec_90)
+
+(1) Für die Inanspruchnahme von Angeboten 1.der Jugendarbeit nach § 11,2.der allgemeinen Förderung der Erziehung in der Familie nach § 16 Absatz 1, Absatz 2 Nummer 1 und 3 und3.der Förderung von Kindern in Tageseinrichtungen und Kindertagespflege nach den §§ 22 bis 24können Kostenbeiträge festgesetzt werden.
+(2) In den Fällen des Absatzes 1 Nummer 1 und 2 kann der Kostenbeitrag auf Antrag ganz oder teilweise erlassen oder ein Teilnahmebeitrag auf Antrag ganz oder teilweise vom Träger der öffentl
+
+## § 91 (SGB_VIII_Sec_91)
+
+(1) Zu folgenden vollstationären Leistungen und vorläufigen Maßnahmen werden Kostenbeiträge erhoben: 1.der Unterkunft junger Menschen in einer sozialpädagogisch begleiteten Wohnform (§ 13 Absatz 3),2.der Betreuung von Müttern oder Vätern und Kindern in gemeinsamen Wohnformen (§ 19),3.der Betreuung und Versorgung von Kindern in Notsituationen (§ 20),4.der Unterstützung bei notwendiger Unterbringung junger Menschen zur Erfüllung der Schulpflicht und zum Abschluss der Schulausbildung (§ 21),5.der H
+
+## § 92 (SGB_VIII_Sec_92)
+
+(1) Zu den Kosten der in § 91 Absatz 1 genannten Leistungen und vorläufigen Maßnahmen sind Elternteile aus ihrem Einkommen nach Maßgabe der §§ 93 und 94 heranzuziehen; leben sie mit dem jungen Menschen zusammen, so werden sie auch zu den Kosten der in § 91 Absatz 2 genannten Leistungen herangezogen.
+(1a) Unabhängig von ihrem Einkommen sind nach Maßgabe von § 93 Absatz 1 Satz 3 und § 94 Absatz 3 heranzuziehen: 1.Kinder und Jugendliche zu den Kosten der in § 91 Absatz 1 Nummer 1 bis 7 genannten Le
+
+## § 93 (SGB_VIII_Sec_93)
+
+(1) Zum Einkommen gehören alle Einkünfte in Geld oder Geldeswert mit Ausnahme der Leistungen nach diesem Buch, der Leistungen nach dem Vierzehnten Buch und der Leistungen nach Gesetzen, die eine entsprechende Anwendung des Vierzehnten Buches vorsehen, der Leistungen nach dem Soldatenentschädigungsgesetz, der Renten oder Beihilfen nach dem Bundesentschädigungsgesetz für Schaden an Leben sowie an Körper oder Gesundheit bis zur Höhe der vergleichbaren Leistungen nach dem Vierzehnten Buch. Eine Ents
+
+## § 94 (SGB_VIII_Sec_94)
+
+(1) Die Kostenbeitragspflichtigen sind aus ihrem Einkommen in angemessenem Umfang zu den Kosten heranzuziehen. Die Kostenbeiträge dürfen die tatsächlichen Aufwendungen nicht überschreiten.
+(2) Für die Bestimmung des Umfangs sind bei jedem Elternteil die Höhe des nach § 93 ermittelten Einkommens und die Anzahl der Personen, die mindestens im gleichen Range wie der untergebrachte junge Mensch oder Leistungsberechtigte nach § 19 unterhaltsberechtigt sind, angemessen zu berücksichtigen.
+(3) Werden L
+
+## § 95 (SGB_VIII_Sec_95)
+
+(1) Hat eine in § 92 Absatz 1a genannte Person oder ein Ehegatte oder Lebenspartner des jungen Menschen oder Leistungsberechtigten nach § 19 für die Zeit, für die Jugendhilfe gewährt wird, einen Anspruch gegen einen anderen, so kann der Träger der öffentlichen Jugendhilfe durch schriftliche Anzeige an den anderen bewirken, dass dieser Anspruch bis zur Höhe seiner Aufwendungen auf ihn übergeht. Dies gilt unter der Maßgabe, dass der andere weder Leistungsträger im Sinne des § 12 des Ersten Buches 
+
+## § 96 (SGB_VIII_Sec_96)
+
+(weggefallen)
+
+## § 97 (SGB_VIII_Sec_97)
+
+Der erstattungsberechtigte Träger der öffentlichen Jugendhilfe kann die Feststellung einer Sozialleistung betreiben sowie Rechtsmittel einlegen. Der Ablauf der Fristen, die ohne sein Verschulden verstrichen sind, wirkt nicht gegen ihn. Dies gilt nicht für die Verfahrensfristen, soweit der Träger der öffentlichen Jugendhilfe das Verfahren selbst betreibt.
+
+## § 97a (SGB_VIII_Sec_97a)
+
+(1) Soweit dies für die Berechnung oder den Erlass eines Kostenbeitrags oder die Übernahme eines Teilnahmebeitrags nach § 90 oder die Ermittlung eines Kostenbeitrags nach den §§ 92 bis 94 erforderlich ist, sind Eltern, Ehegatten und Lebenspartner junger Menschen sowie Leistungsberechtigter nach § 19 verpflichtet, dem örtlichen Träger über ihre Einkommensverhältnisse Auskunft zu geben. Junge Volljährige und volljährige Leistungsberechtigte nach § 19 sind verpflichtet, dem örtlichen Träger über ih
+
+## § 97b (SGB_VIII_Sec_97b)
+
+(weggefallen)
+
+## § 97c (SGB_VIII_Sec_97c)
+
+Landesrecht kann abweichend von § 64 des Zehnten Buches die Erhebung von Gebühren und Auslagen regeln.
+
+## § 98 (SGB_VIII_Sec_98)
+
+(1) Zur Beurteilung der Auswirkungen der Bestimmungen dieses Buches und zu seiner Fortentwicklung sind laufende Erhebungen über 1.Kinder und tätige Personen in Tageseinrichtungen,1a.Kinder in den Klassenstufen eins bis vier,2.Kinder und tätige Personen in öffentlich geförderter Kindertagespflege,3.Personen, die mit öffentlichen Mitteln geförderte Kindertagespflege gemeinsam oder auf Grund einer Erlaubnis nach § 43 Absatz 3 Satz 3 in Pflegestellen durchführen, und die von diesen betreuten Kinder,
+
+## § 99 (SGB_VIII_Sec_99)
+
+(1) Erhebungsmerkmale bei den Erhebungen über Hilfe zur Erziehung nach den §§ 27 bis 35, Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche nach § 35a und Hilfe für junge Volljährige nach § 41 sind 1.im Hinblick auf die Hilfe a)Art des Trägers des Hilfe durchführenden Dienstes oder der Hilfe durchführenden Einrichtung sowie bei Trägern der freien Jugendhilfe deren Verbandszugehörigkeit,b)Art der Hilfe,c)Ort der Durchführung der Hilfe,d)Monat und Jahr des Beginns und Endes sowie F
+
+## § 100 (SGB_VIII_Sec_100)
+
+Hilfsmerkmale sind 1.Name und Anschrift des Auskunftspflichtigen,2.für die Erhebungen nach § 99 die Kenn-Nummer der hilfeleistenden Stelle oder der auskunftsgebenden Einrichtung; soweit eine Hilfe nach § 28 gebietsübergreifend erbracht wird, die Kenn-Nummer des Wohnsitzes des Hilfeempfängers,3.für die Erhebungen nach § 99 Absatz 1, 2, 3 und 6 die Kenn-Nummer der betreffenden Person,4.Name und Kontaktdaten der für eventuelle Rückfragen zur Verfügung stehenden Person.
+
+## § 101 (SGB_VIII_Sec_101)
+
+(1) Die Erhebungen nach § 99 Absatz 1 bis 5, 6a bis 7c und 10 sind jährlich durchzuführen, die Erhebungen nach § 99 Absatz 3 Nummer 3 erstmalig für das Jahr 2022; die Erhebungen nach § 99 Absatz 1, soweit sie die Eingliederungshilfe für Kinder und Jugendliche mit seelischer Behinderung betreffen, sind 2007 beginnend jährlich durchzuführen. Die Erhebung nach § 99 Absatz 6 erfolgt laufend. Die übrigen Erhebungen nach § 99 sind alle zwei Jahre durchzuführen, die Erhebungen nach § 99 Absatz 8 erstma
+
+## § 102 (SGB_VIII_Sec_102)
+
+(1) Für die Erhebungen besteht Auskunftspflicht. Die Angaben zu § 100 Nummer 4 sind freiwillig.
+(2) Auskunftspflichtig sind 1.die örtlichen Träger der Jugendhilfe für die Erhebungen nach § 99 Absatz 1 bis 10, nach Absatz 8 nur, soweit eigene Angebote gemacht wurden,2.die überörtlichen Träger der Jugendhilfe für die Erhebungen nach § 99 Absatz 3 und 7 und 8 bis 10, nach Absatz 8 nur, soweit eigene Angebote gemacht wurden,3.die obersten Landesjugendbehörden für die Erhebungen nach § 99 Absatz 7 un
+
+## § 103 (SGB_VIII_Sec_103)
+
+(1) An die fachlich zuständigen obersten Bundes- oder Landesbehörden dürfen für die Verwendung gegenüber den gesetzgebenden Körperschaften und für Zwecke der Planung, jedoch nicht für die Regelung von Einzelfällen, vom Statistischen Bundesamt und den statistischen Ämtern der Länder Tabellen mit statistischen Ergebnissen übermittelt werden, auch soweit Tabellenfelder nur einen einzigen Fall ausweisen. Tabellen, deren Tabellenfelder nur einen einzigen Fall ausweisen, dürfen nur dann übermittelt we
+
+## § 104 (SGB_VIII_Sec_104)
+
+(1) Ordnungswidrig handelt, wer 1.ohne Erlaubnis nach § 43 Absatz 1 oder § 44 Absatz 1 Satz 1 ein Kind oder einen Jugendlichen betreut oder ihm Unterkunft gewährt,2.entgegen § 45 Absatz 1 Satz 1, auch in Verbindung mit § 48a Absatz 1, ohne Erlaubnis eine Einrichtung oder eine sonstige Wohnform betreibt oder3.entgegen § 47 eine Anzeige nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig erstattet oder eine Meldung nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig macht ode
+
+## § 105 (SGB_VIII_Sec_105)
+
+Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer 1.eine in § 104 Absatz 1 Nummer 1 oder 2 bezeichnete Handlung begeht und dadurch leichtfertig ein Kind oder einen Jugendlichen in seiner körperlichen, geistigen oder sittlichen Entwicklung schwer gefährdet oder2.eine in § 104 Absatz 1 Nummer 1 oder 2 bezeichnete vorsätzliche Handlung beharrlich wiederholt.
+
+## § 106 (SGB_VIII_Sec_106)
+
+Durch § 42 Absatz 5 und § 42a Absatz 1 Satz 2 wird das Grundrecht auf Freiheit der Person (Artikel 2 Absatz 2 Satz 3 des Grundgesetzes) eingeschränkt.
+
+## § 107 (SGB_VIII_Sec_107)
+
+(weggefallen)
+
+## § 108 (SGB_VIII_Sec_108)
+
+(1) Das Bundesministerium für Familie, Senioren, Frauen und Jugend begleitet und untersucht 1.bis zum Inkrafttreten von § 10b am 1. Januar 2024 sowie2.bis zum Inkrafttreten von § 10 Absatz 4 Satz 1 und 2 am 1. Januar 2028die Umsetzung der für die Ausführung dieser Regelungen jeweils notwendigen Maßnahmen in den Ländern. Bei der Untersuchung nach Satz 1 Nummer 1 werden insbesondere auch die Erfahrungen der örtlichen Träger der öffentlichen Jugendhilfe einbezogen, die bereits vor dem 1. Januar 202
+
+```catala
+scope SGB_VIIIGovernanceCheck:
+  label base_rule
+  definition permitted under condition dignity_inviolable and not discrimination_detected consequence equals true
+
+  exception base_rule
+  definition permitted under condition state_or_system_is_party and not reasonable_accommodation_provided consequence equals false
+```

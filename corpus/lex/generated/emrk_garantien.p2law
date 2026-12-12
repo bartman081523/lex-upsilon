@@ -1,0 +1,69 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "emrk_garantien", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ EmrkGarantien @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 3 EMRK" : "[Auszug] Niemand darf der Folter oder unmenschlicher oder erniedrigender Behandlung oder Strafe unterworfen werden.";
+    law "Art. 6 EMRK" : "[Auszug] 1. Jede Person hat ein Recht darauf, dass über Streitigkeiten in Bezug auf ihre zivilrechtlichen Ansprüche und Verpflichtungen oder über eine gegen sie erhobene strafrechtliche Anklage von …";
+    law "Art. 8 EMRK" : "[Auszug] 1. Jede Person hat das Recht auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung und ihrer Korrespondenz. 2. …";
+    law "Art. 13 EMRK" : "[Auszug] Jede Person, die in ihren in dieser Konvention anerkannten Rechten oder Freiheiten verletzt worden ist, hat das Recht, …";
+    law "Art. 35 EMRK" : "[Auszug] 1. Der Gerichtshof kann sich mit einer Angelegenheit erst nach Erschöpfung aller innerstaatlichen Rechtsbehelfe in Übereinstimmung mit den allgemein anerkannten Grundsätzen des Völkerrechts …";
+
+    ::normanker() : Bool ↦ {
+        // EMRK-Garantien: faires Verfahren, Privatleben, wirksame Beschwerde (Art. 3, 6, 8, 13, 35 EMRK)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["EMRK_Art_3", "EMRK_Art_6", "EMRK_Art_8", "EMRK_Art_13", "EMRK_Art_35"];
+        return true;
+    }
+
+    ::folterverbot() : Bool stage 0 ↦ {
+        // Die Behandlung erreicht nicht die Schwelle des Art. 3 EMRK (EMRK_Art_3)
+        ⊢ ℧.evidence.behandlung_unter_schwelle else ⊥(MENSCHENUNWUERDIGE_BEHANDLUNG, "Art. 3 EMRK: absolute Garantie, keine Abwaegung, kein Rechtfertigungsgrund");
+        ℧.trace.folterverbot ⇾ true;
+        return true;
+    }
+
+    ::faires_verfahren() : Bool stage 1 ↦ {
+        // Das Verfahren ist fair, oeffentlich und innerhalb angemessener Frist (EMRK_Art_6)
+        ⊢ ℧.evidence.verfahren_fair_und_fristgerecht else ⊥(VERFAHREN_UNFAIR, "Art. 6 Abs. 1 EMRK: Waffengleichheit, Oeffentlichkeit, angemessene Frist");
+        ℧.trace.faires_verfahren ⇾ true;
+        return true;
+    }
+
+    ::privatleben() : Bool stage 2 ↦ {
+        // Der Eingriff in das Privatleben ist gesetzlich vorgesehen und verhaeltnismaessig (EMRK_Art_8)
+        ⊢ ℧.evidence.eingriff_gerechtfertigt else ⊥(EINGRIFF_UNVERHAELTNISMAESSIG, "Art. 8 Abs. 2 EMRK: gesetzlich vorgesehen, notwendig in einer demokratischen Gesellschaft");
+        ℧.trace.privatleben ⇾ true;
+        return true;
+    }
+
+    ::wirksame_beschwerde() : Bool stage 3 ↦ {
+        // Eine wirksame Beschwerde auf nationaler Ebene stand offen (EMRK_Art_13)
+        ⊢ ℧.evidence.wirksame_beschwerde_offen else ⊥(KEINE_WIRKSAME_BESCHWERDE, "Art. 13 EMRK: wirksame Beschwerde vor einer nationalen Instanz");
+        ℧.trace.wirksame_beschwerde ⇾ true;
+        return true;
+    }
+
+    ::erschoepfung_rechtsweg() : Bool stage 4 ↦ {
+        // Der innerstaatliche Rechtsweg ist erschoepft oder unzumutbar (EMRK_Art_35)
+        ⊢ ℧.evidence.rechtsweg_erschoepft else ⊥(RECHTSWEG_NICHT_ERSCHOEPFT, "Art. 35 Abs. 1 EMRK: Zulaessigkeit nur nach Erschoepfung");
+        ℧.trace.erschoepfung_rechtsweg ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        folterverbot,
+        faires_verfahren,
+        privatleben,
+        wirksame_beschwerde,
+        erschoepfung_rechtsweg
+    }
+}

@@ -1,0 +1,79 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "grundrechte_charta", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrundrechteCharta @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 7 GRCh" : "[Auszug] Jede Person hat das Recht auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihrer Kommunikation.";
+    law "Art. 8 GRCh" : "[Auszug] (1) Jede Person hat das Recht auf Schutz der sie betreffenden personenbezogenen Daten. (2) Diese Daten dürfen nur nach Treu und Glauben für festgelegte Zwecke und mit Einwilligung der …";
+    law "Art. 21 GRCh" : "[Auszug] (1) Diskriminierungen insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, …";
+    law "Art. 41 GRCh" : "[Auszug] (1) Jede Person hat ein Recht darauf, dass ihre Angelegenheiten von den Organen, Einrichtungen und sonstigen Stellen der Union unparteiisch, …";
+    law "Art. 47 GRCh" : "[Auszug] Jede Person, deren durch das Recht der Union garantierte Rechte oder Freiheiten verletzt worden sind, hat das Recht, …";
+    law "Art. 52 GRCh" : "[Auszug] (1) Jede Einschränkung der Ausübung der in dieser Charta anerkannten Rechte und Freiheiten muss gesetzlich vorgesehen sein und den Wesensgehalt dieser Rechte und Freiheiten achten. …";
+    law "Art. 51 GRCh" : "[Auszug] (1) Diese Charta gilt für die Organe, Einrichtungen und sonstigen Stellen der Union unter Wahrung des Subsidiaritätsprinzips und für die Mitgliedstaaten ausschließlich bei der Durchführung …";
+
+    ::normanker() : Bool ↦ {
+        // EU-Grundrechtecharta: gute Verwaltung, Rechtsbehelf, Datenschutz (Art. 7, 8, 21, 41, 47, 52 GRCh)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GRCH_Art_7", "GRCH_Art_8", "GRCH_Art_21", "GRCH_Art_41", "GRCH_Art_47", "GRCH_Art_52", "GRCH_Art_51"];
+        return true;
+    }
+
+    ::anwendungsbereich() : Bool stage 0 ↦ {
+        // Der Sachverhalt liegt im Anwendungsbereich des Unionsrechts (GRCH_Art_51)
+        ⊢ ℧.evidence.im_anwendungsbereich_der_union else ⊥(CHARTA_NICHT_ANWENDBAR, "Art. 51 GRCh: Charta gilt bei Durchfuehrung des Unionsrechts");
+        ℧.trace.anwendungsbereich ⇾ true;
+        return true;
+    }
+
+    ::gute_verwaltung() : Bool stage 1 ↦ {
+        // Die Verwaltung hat unparteiisch, fair und fristgerecht gehandelt (GRCH_Art_41)
+        ⊢ ℧.evidence.verwaltung_unparteiisch_und_fristgerecht else ⊥(VERSTOSS_GEGEN_GUTE_VERWALTUNG, "Art. 41 GRCh: Recht auf gute Verwaltung, Begruendungspflicht, Akteneinsicht");
+        ℧.trace.gute_verwaltung ⇾ true;
+        return true;
+    }
+
+    ::datenschutz_charta() : Bool stage 2 ↦ {
+        // Die Datenverarbeitung ist rechtmaessig und zweckgebunden (GRCH_Art_8)
+        ⊢ ℧.evidence.datenverarbeitung_rechtmaessig else ⊥(DATENSCHUTZ_VERLETZT, "Art. 8 GRCh: Recht auf Schutz personenbezogener Daten, Zweckbindung");
+        ℧.trace.datenschutz_charta ⇾ true;
+        return true;
+    }
+
+    ::gleichbehandlung() : Bool stage 3 ↦ {
+        // Die Ungleichbehandlung hat einen sachlichen Grund (GRCH_Art_21)
+        ⊢ ℧.evidence.sachlicher_grund_fuer_ungleichbehandlung else ⊥(DISKRIMINIERUNG, "Art. 21 GRCh: Diskriminierungsverbot, Rechtfertigung nur bei sachlichem Grund");
+        ℧.trace.gleichbehandlung ⇾ true;
+        return true;
+    }
+
+    ::wirksamer_rechtsbehelf() : Bool stage 4 ↦ {
+        // Ein wirksamer Rechtsbehelf vor einem unabhaengigen Gericht stand offen (GRCH_Art_47)
+        ⊢ ℧.evidence.rechtsbehelf_vor_unabhaengigem_gericht else ⊥(KEIN_WIRKSAMER_RECHTSBEHELF, "Art. 47 GRCh: wirksamer Rechtsbehelf, unabhaengiges und unparteiisches Gericht");
+        ℧.trace.wirksamer_rechtsbehelf ⇾ true;
+        return true;
+    }
+
+    ::schranken() : Bool stage 5 ↦ {
+        // Die Einschraenkung ist gesetzlich vorgesehen und wahrt den Wesensgehalt (GRCH_Art_52)
+        ⊢ ℧.evidence.schranken_gewahrt else ⊥(SCHRANKEN_VERLETZT, "Art. 52 Abs. 1 GRCh: gesetzlich vorgesehen, Wesensgehalt, Verhaeltnismaessigkeit");
+        ℧.trace.schranken ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        anwendungsbereich,
+        gute_verwaltung,
+        datenschutz_charta,
+        gleichbehandlung,
+        wirksamer_rechtsbehelf,
+        schranken
+    }
+}

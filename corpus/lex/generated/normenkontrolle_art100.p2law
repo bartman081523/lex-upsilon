@@ -1,0 +1,68 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "normenkontrolle_art100", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ NormenkontrolleArt100 @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 100 GG" : "[Auszug] (1) Hält ein Gericht ein Gesetz, auf dessen Gültigkeit es bei der Entscheidung ankommt, für verfassungswidrig, so ist das Verfahren auszusetzen und, …";
+    law "Art. 93 GG" : "[Auszug] (1) Das Bundesverfassungsgericht ist ein allen übrigen Verfassungsorganen gegenüber selbständiger und unabhängiger Gerichtshof des Bundes. …";
+    law "§ 31 BVerfGG" : "[Auszug] (1) Die Entscheidungen des Bundesverfassungsgerichts binden die Verfassungsorgane des Bundes und der Länder sowie alle Gerichte und Behörden. (2) In den Fällen des § 13 Nr. …";
+    law "Art. 20 GG" : "[Auszug] (1) Die Bundesrepublik Deutschland ist ein demokratischer und sozialer Bundesstaat. (2) Alle Staatsgewalt geht vom Volke aus. …";
+
+    ::normanker() : Bool ↦ {
+        // Konkrete Normenkontrolle (Art. 100 Abs. 1 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_100", "GG_Art_93", "BVERFGG_Sec_31", "GG_Art_20"];
+        return true;
+    }
+
+    ::formelles_gesetz() : Bool stage 0 ↦ {
+        // Die vorgelegte Norm ist ein formelles Gesetz (GG_Art_100)
+        ⊢ ℧.evidence.norm_ist_formelles_gesetz else ⊥(KEINE_FORMGESETZLICHE_NORM, "Art. 100 Abs. 1 GG: nur formelle Gesetze sind vorlagefaehig");
+        ℧.trace.formelles_gesetz ⇾ true;
+        return true;
+    }
+
+    ::entscheidungserheblichkeit() : Bool stage 1 ↦ {
+        // Die Gueltigkeit ist fuer die Entscheidung erheblich (GG_Art_100)
+        ⊢ ℧.evidence.gueltigkeit_entscheidungserheblich else ⊥(NICHT_ENTSCHEIDUNGSERHEBLICH, "Art. 100 Abs. 1 GG: Entscheidungserheblichkeit nicht dargelegt");
+        ℧.trace.entscheidungserheblichkeit ⇾ true;
+        return true;
+    }
+
+    ::ueberzeugung() : Bool stage 2 ↦ {
+        // Das Gericht ist von der Verfassungswidrigkeit ueberzeugt (GG_Art_100)
+        ⊢ ℧.evidence.ueberzeugung_von_verfassungswidrigkeit else ⊥(UEBERZEUGUNG_FEHLT, "Art. 100 Abs. 1 GG: blosse Zweifel genuegen nicht");
+        ℧.trace.ueberzeugung ⇾ true;
+        return true;
+    }
+
+    ::vorlagegegenstand() : Bool stage 3 ↦ {
+        // Vorgelegt wird die Norm, nicht die Rechtsanwendung (GG_Art_100)
+        ⊢ ℧.evidence.vorlage_betrifft_norm_nicht_anwendung else ⊥(BLOSSER_RECHTSANWENDUNGSFEHLER, "Art. 100 Abs. 1 GG: Abgrenzung zur Revision verfehlt");
+        ℧.trace.vorlagegegenstand ⇾ true;
+        return true;
+    }
+
+    ::bindungswirkung() : Bool stage 4 ↦ {
+        // Die Entscheidungswirkung ist bestimmt (BVERFGG_Sec_31)
+        ⊢ ℧.evidence.bindungswirkung_bestimmt else ⊥(BINDUNGSWIRKUNG_UNKLAR, "§ 31 BVerfGG: Umfang der Bindungswirkung nicht bestimmt");
+        ℧.trace.bindungswirkung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        formelles_gesetz,
+        entscheidungserheblichkeit,
+        ueberzeugung,
+        vorlagegegenstand,
+        bindungswirkung
+    }
+}

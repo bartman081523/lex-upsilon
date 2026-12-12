@@ -1,0 +1,353 @@
+{
+  "instrument_id": "OP_ICESCR",
+  "abbreviation": "IPwskR-OP",
+  "title_de": "Fakultativprotokoll zum Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte",
+  "title_en": "Optional Protocol to the ICESCR",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/op-icescr.json",
+    "retrieved_utc": "2026-12-11T06:06:27+00:00",
+    "raw_file": "raw/un_expanded/op-icescr.json",
+    "raw_sha256": "825d2c7246c25dcad4972a1ac5508fa6e8243ed356c065b1783eb615badd3d9e",
+    "raw_bytes": 37445,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 22,
+  "articles": [
+    {
+      "id": "OP_ICESCR_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Competence of the Committee to receive andconsider communications",
+        "1. A State Party to the Covenant that becomes a Party to the presentProtocol recognizes the competence of the Committee to receive and considercommunications as provided for by the provisions of the present Protocol.",
+        "2. No communication shall be received by the Committee if it concerns aState Party to the Covenant which is not a Party to the present Protocol."
+      ],
+      "text": "Competence of the Committee to receive andconsider communications\n1. A State Party to the Covenant that becomes a Party to the presentProtocol recognizes the competence of the Committee to receive and considercommunications as provided for by the provisions of the present Protocol.\n2. No communication shall be received by the Committee if it concerns aState Party to the Covenant which is not a Party to the present Protocol.",
+      "text_en": "Competence of the Committee to receive andconsider communications\n1. A State Party to the Covenant that becomes a Party to the presentProtocol recognizes the competence of the Committee to receive and considercommunications as provided for by the provisions of the present Protocol.\n2. No communication shall be received by the Committee if it concerns aState Party to the Covenant which is not a Party to the present Protocol."
+    },
+    {
+      "id": "OP_ICESCR_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "CommunicationsCommunications may be submitted by or on behalf of individuals orgroups of individuals, under the jurisdiction of a State Party, claiming to bevictims of a violation of any of the economic, social and cultural rights setforth in the Covenant by that State Party. Where a communication is submittedon behalf of individuals or groups of individuals, this shall be with theirconsent unless the author can justify acting on their behalf without suchconsent."
+      ],
+      "text": "CommunicationsCommunications may be submitted by or on behalf of individuals orgroups of individuals, under the jurisdiction of a State Party, claiming to bevictims of a violation of any of the economic, social and cultural rights setforth in the Covenant by that State Party. Where a communication is submittedon behalf of individuals or groups of individuals, this shall be with theirconsent unless the author can justify acting on their behalf without suchconsent.",
+      "text_en": "CommunicationsCommunications may be submitted by or on behalf of individuals orgroups of individuals, under the jurisdiction of a State Party, claiming to bevictims of a violation of any of the economic, social and cultural rights setforth in the Covenant by that State Party. Where a communication is submittedon behalf of individuals or groups of individuals, this shall be with theirconsent unless the author can justify acting on their behalf without suchconsent."
+    },
+    {
+      "id": "OP_ICESCR_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Admissibility",
+        "1. The Committee shall not consider a communication unless it hasascertained that all available domestic remedies have been exhausted. Thisshall not be the rule where the application of such remedies is unreasonablyprolonged.",
+        "2. The Committee shall declare a communication inadmissible when:(a) It is not submitted within one year after the exhaustion ofdomestic remedies, except in cases where the author can demonstrate that ithad not been possible to submit the communication within that time limit;(b) The facts that are the subject of the communication occurred priorto the entry into force of the present Protocol for the State Party concernedunless those facts continued after that date;(c) The same matter has already been examined by the Committee orhas been or is being examined under another procedure of internationalinvestigation or settlement;(d) It is incompatible with the provisions of the Covenant;(e) It is manifestly ill-founded, not sufficiently substantiated orexclusively based on reports disseminated by mass media;(f) It is an abuse of the right to submit a communication; or when(g) It is anonymous or not in writing."
+      ],
+      "text": "Admissibility\n1. The Committee shall not consider a communication unless it hasascertained that all available domestic remedies have been exhausted. Thisshall not be the rule where the application of such remedies is unreasonablyprolonged.\n2. The Committee shall declare a communication inadmissible when:(a) It is not submitted within one year after the exhaustion ofdomestic remedies, except in cases where the author can demonstrate that ithad not been possible to submit the communication within that time limit;(b) The facts that are the subject of the communication occurred priorto the entry into force of the present Protocol for the State Party concernedunless those facts continued after that date;(c) The same matter has already been examined by the Committee orhas been or is being examined under another procedure of internationalinvestigation or settlement;(d) It is incompatible with the provisions of the Covenant;(e) It is manifestly ill-founded, not sufficiently substantiated orexclusively based on reports disseminated by mass media;(f) It is an abuse of the right to submit a communication; or when(g) It is anonymous or not in writing.",
+      "text_en": "Admissibility\n1. The Committee shall not consider a communication unless it hasascertained that all available domestic remedies have been exhausted. Thisshall not be the rule where the application of such remedies is unreasonablyprolonged.\n2. The Committee shall declare a communication inadmissible when:(a) It is not submitted within one year after the exhaustion ofdomestic remedies, except in cases where the author can demonstrate that ithad not been possible to submit the communication within that time limit;(b) The facts that are the subject of the communication occurred priorto the entry into force of the present Protocol for the State Party concernedunless those facts continued after that date;(c) The same matter has already been examined by the Committee orhas been or is being examined under another procedure of internationalinvestigation or settlement;(d) It is incompatible with the provisions of the Covenant;(e) It is manifestly ill-founded, not sufficiently substantiated orexclusively based on reports disseminated by mass media;(f) It is an abuse of the right to submit a communication; or when(g) It is anonymous or not in writing."
+    },
+    {
+      "id": "OP_ICESCR_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Communications not revealing a clear disadvantageThe Committee may, if necessary, decline to consider a communicationwhere it does not reveal that the author has suffered a clear disadvantage,unless the Committee considers that the communication raises a serious issueof general importance."
+      ],
+      "text": "Communications not revealing a clear disadvantageThe Committee may, if necessary, decline to consider a communicationwhere it does not reveal that the author has suffered a clear disadvantage,unless the Committee considers that the communication raises a serious issueof general importance.",
+      "text_en": "Communications not revealing a clear disadvantageThe Committee may, if necessary, decline to consider a communicationwhere it does not reveal that the author has suffered a clear disadvantage,unless the Committee considers that the communication raises a serious issueof general importance."
+    },
+    {
+      "id": "OP_ICESCR_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Interim measures",
+        "1. At any time after the receipt of a communication and before adetermination on the merits has been reached, the Committee may transmit tothe State Party concerned for its urgent consideration a request that the StateParty take such interim measures as may be necessary in exceptionalcircumstances to avoid possible irreparable damage to the victim or victims ofthe alleged violations.",
+        "2. Where the Committee exercises its discretion under paragraph 1 of thepresent article, this does not imply a determination on admissibility or on themerits of the communication."
+      ],
+      "text": "Interim measures\n1. At any time after the receipt of a communication and before adetermination on the merits has been reached, the Committee may transmit tothe State Party concerned for its urgent consideration a request that the StateParty take such interim measures as may be necessary in exceptionalcircumstances to avoid possible irreparable damage to the victim or victims ofthe alleged violations.\n2. Where the Committee exercises its discretion under paragraph 1 of thepresent article, this does not imply a determination on admissibility or on themerits of the communication.",
+      "text_en": "Interim measures\n1. At any time after the receipt of a communication and before adetermination on the merits has been reached, the Committee may transmit tothe State Party concerned for its urgent consideration a request that the StateParty take such interim measures as may be necessary in exceptionalcircumstances to avoid possible irreparable damage to the victim or victims ofthe alleged violations.\n2. Where the Committee exercises its discretion under paragraph 1 of thepresent article, this does not imply a determination on admissibility or on themerits of the communication."
+    },
+    {
+      "id": "OP_ICESCR_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Transmission of thé communication",
+        "1. Unless the Committee considers a communication inadmissible withoutreference to the State Party concerned, the Committee shall bring anycommunication submitted to it under the present Protocol confidentially to theattention of the State Party concerned.",
+        "2. Within six months, the receiving State Party shall submit to theCommittee written explanations or statements clarifying the matter and theremedy, if any, that may have been provided by that State Party.3 -"
+      ],
+      "text": "Transmission of thé communication\n1. Unless the Committee considers a communication inadmissible withoutreference to the State Party concerned, the Committee shall bring anycommunication submitted to it under the present Protocol confidentially to theattention of the State Party concerned.\n2. Within six months, the receiving State Party shall submit to theCommittee written explanations or statements clarifying the matter and theremedy, if any, that may have been provided by that State Party.3 -",
+      "text_en": "Transmission of thé communication\n1. Unless the Committee considers a communication inadmissible withoutreference to the State Party concerned, the Committee shall bring anycommunication submitted to it under the present Protocol confidentially to theattention of the State Party concerned.\n2. Within six months, the receiving State Party shall submit to theCommittee written explanations or statements clarifying the matter and theremedy, if any, that may have been provided by that State Party.3 -"
+    },
+    {
+      "id": "OP_ICESCR_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Friendly settlement",
+        "1. The Committee shall make available its good offices to the partiesconcerned with a view to reaching a friendly settlement of the matter on thebasis of the respect for the obligations set forth in the Covenant.",
+        "2. An agreement on a friendly settlement closes consideration of thecommunication under the present Protocol."
+      ],
+      "text": "Friendly settlement\n1. The Committee shall make available its good offices to the partiesconcerned with a view to reaching a friendly settlement of the matter on thebasis of the respect for the obligations set forth in the Covenant.\n2. An agreement on a friendly settlement closes consideration of thecommunication under the present Protocol.",
+      "text_en": "Friendly settlement\n1. The Committee shall make available its good offices to the partiesconcerned with a view to reaching a friendly settlement of the matter on thebasis of the respect for the obligations set forth in the Covenant.\n2. An agreement on a friendly settlement closes consideration of thecommunication under the present Protocol."
+    },
+    {
+      "id": "OP_ICESCR_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Examination of communications",
+        "1. The Committee shall examine communications received under article 2of the present Protocol in the light of all documentation submitted to it,provided that this documentation is transmitted to the parties concerned.",
+        "2. The Committee shall hold closed meetings when examiningcommunications under the present Protocol. .",
+        "3. When examining a communication under the present Protocol, theCommittee may consult, as appropriate, relevant documentation emanatingfrom other United Nations bodies, specialized agencies, funds, programmesand mechanisms, and other international organizations, including fromregional human rights systems, and any observations or comments by the StateParty concerned.",
+        "4. When examining communications under the present Protocol, theCommittee shall consider the reasonableness of the steps taken by the StateParty in accordance with part II of the Covenant. In doing so, the Committeeshall bear in mind that the State Party may adopt a range of possible policymeasures for the implementation of the rights set forth in the Covenant."
+      ],
+      "text": "Examination of communications\n1. The Committee shall examine communications received under article 2of the present Protocol in the light of all documentation submitted to it,provided that this documentation is transmitted to the parties concerned.\n2. The Committee shall hold closed meetings when examiningcommunications under the present Protocol. .\n3. When examining a communication under the present Protocol, theCommittee may consult, as appropriate, relevant documentation emanatingfrom other United Nations bodies, specialized agencies, funds, programmesand mechanisms, and other international organizations, including fromregional human rights systems, and any observations or comments by the StateParty concerned.\n4. When examining communications under the present Protocol, theCommittee shall consider the reasonableness of the steps taken by the StateParty in accordance with part II of the Covenant. In doing so, the Committeeshall bear in mind that the State Party may adopt a range of possible policymeasures for the implementation of the rights set forth in the Covenant.",
+      "text_en": "Examination of communications\n1. The Committee shall examine communications received under article 2of the present Protocol in the light of all documentation submitted to it,provided that this documentation is transmitted to the parties concerned.\n2. The Committee shall hold closed meetings when examiningcommunications under the present Protocol. .\n3. When examining a communication under the present Protocol, theCommittee may consult, as appropriate, relevant documentation emanatingfrom other United Nations bodies, specialized agencies, funds, programmesand mechanisms, and other international organizations, including fromregional human rights systems, and any observations or comments by the StateParty concerned.\n4. When examining communications under the present Protocol, theCommittee shall consider the reasonableness of the steps taken by the StateParty in accordance with part II of the Covenant. In doing so, the Committeeshall bear in mind that the State Party may adopt a range of possible policymeasures for the implementation of the rights set forth in the Covenant."
+    },
+    {
+      "id": "OP_ICESCR_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Follow-up to the views of the Committee",
+        "1. After examining a communication, the Committee shall transmit itsviews on the communication, together with its recommendations, if any, to theparties concerned.",
+        "2. The State Party shall give due consideration to the views of theCommittee, together with its recommendations, if any, and shall submit to theCommittee, within six months, a written response, including information on_4 _any action taken in the light of the views and recommendations of theCommittee.",
+        "3. The Committee may invite the State Party to submit further informationabout any measures the State Party has taken in response to its views orrecommendations, if any, including as deemed appropriate by the Committee,in the State Party's subsequent reports under articles 16 and 17 of theCovenant."
+      ],
+      "text": "Follow-up to the views of the Committee\n1. After examining a communication, the Committee shall transmit itsviews on the communication, together with its recommendations, if any, to theparties concerned.\n2. The State Party shall give due consideration to the views of theCommittee, together with its recommendations, if any, and shall submit to theCommittee, within six months, a written response, including information on_4 _any action taken in the light of the views and recommendations of theCommittee.\n3. The Committee may invite the State Party to submit further informationabout any measures the State Party has taken in response to its views orrecommendations, if any, including as deemed appropriate by the Committee,in the State Party's subsequent reports under articles 16 and 17 of theCovenant.",
+      "text_en": "Follow-up to the views of the Committee\n1. After examining a communication, the Committee shall transmit itsviews on the communication, together with its recommendations, if any, to theparties concerned.\n2. The State Party shall give due consideration to the views of theCommittee, together with its recommendations, if any, and shall submit to theCommittee, within six months, a written response, including information on_4 _any action taken in the light of the views and recommendations of theCommittee.\n3. The Committee may invite the State Party to submit further informationabout any measures the State Party has taken in response to its views orrecommendations, if any, including as deemed appropriate by the Committee,in the State Party's subsequent reports under articles 16 and 17 of theCovenant."
+    },
+    {
+      "id": "OP_ICESCR_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Inter-State communications",
+        "1. A State Party to the present Protocol may at any time declare under thepresent article that it recognizes the competence of the Committee to receiveand consider communications to the effect mat a State Party claims thatanother State Party is not fulfilling its obligations under the Covenant.Communications under the present article may be received and consideredonly if submitted by a State Party that has made a declaration recognizing inregard to itself the competence of the Committee. No communication shall bereceived by the Committee if it concerns a State Party which has not madesuch a declaration. Communications received under the present article shall bedealt with in accordance with the following procedure:(a) If a State Party to the present Protocol considers that another StateParty is not fulfilling its obligations under the Covenant, it may, by writtencommunication, bring the matter to the attention of that State Party. The StateParty may also inform the Committee of the matter. Within three months afterthe receipt of the communication the receiving State shall afford the State thatsent the communication an explanation, or any other statement in writingclarifying the matter, which should include, to the extent possible andpertinent, reference to domestic procedures and remedies taken, pending oravailable in the matter;(b) If the matter is not settled to the satisfaction of both States Partiesconcerned within six months after the receipt by the receiving State of theinitial communication, either State shall have the right to refer the matter to theCommittee, by notice given to the Committee and to the other State;(c) The Committee shall deal with a matter referred to it only after ithas ascertained that all available domestic remedies have been invoked andexhausted in the matter. This shall not be the rule where the application of theremedies is unreasonably prolonged;5 -(d) Subject to the provisions of subparagraph (c) of the presentparagraph the Committee shall make available its good offices to the StatesParties concerned with a view to a friendly solution of the matter on the basisof the respect for the obligations set forth in the Covenant;(e) The Committee shall hold closed meetings when examiningcommunications under the present article;(f) In any matter referred to it in accordance with subparagraph (b) ofthe present paragraph, the Committee may call upon the States Partiesconcerned, referred to in subparagraph (b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b) ofthe present paragraph, shall have the right to be represented when the matter isbeing considered by the Committee and to make submissions orally and/or inwriting;(h) The Committee shall, with all due expediency after the date ofreceipt of notice under subparagraph (b) of the present paragraph, submit areport, as follows:(i) If a solution within the terms of subparagraph (d) of the presentparagraph is reached, the Committee shall confine its report to a briefstatement of the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (d) is not reached,the Committee shall, in its report, set forth the relevant facts concerningthe issue between the States Parties concerned. The written submissionsand record of the oral submissions made by the States Parties concernedshall be attached to the report. The Committee may also communicateonly to the States Parties concerned any views that it may considerrelevant to the issue between them.In every matter, the report shall be communicated to the States Partiesconcerned.",
+        "2. A declaration under paragraph 1 of the present article shall be depositedby the States Parties with the Secretary-General of the United Nations, whoshall transmit copies thereof to the other States Parties. A declaration may bewithdrawn at any time by notification to the Secretary-General. Such awithdrawal shall not prejudice the consideration of any matter that is thesubject of a communication already transmitted under the present article; nofurther communication by any State Party shall be received under the presentarticle after the notification of withdrawal of the declaration has been receivedby the Secretary-General, unless the State Party concerned has made a newdeclaration."
+      ],
+      "text": "Inter-State communications\n1. A State Party to the present Protocol may at any time declare under thepresent article that it recognizes the competence of the Committee to receiveand consider communications to the effect mat a State Party claims thatanother State Party is not fulfilling its obligations under the Covenant.Communications under the present article may be received and consideredonly if submitted by a State Party that has made a declaration recognizing inregard to itself the competence of the Committee. No communication shall bereceived by the Committee if it concerns a State Party which has not madesuch a declaration. Communications received under the present article shall bedealt with in accordance with the following procedure:(a) If a State Party to the present Protocol considers that another StateParty is not fulfilling its obligations under the Covenant, it may, by writtencommunication, bring the matter to the attention of that State Party. The StateParty may also inform the Committee of the matter. Within three months afterthe receipt of the communication the receiving State shall afford the State thatsent the communication an explanation, or any other statement in writingclarifying the matter, which should include, to the extent possible andpertinent, reference to domestic procedures and remedies taken, pending oravailable in the matter;(b) If the matter is not settled to the satisfaction of both States Partiesconcerned within six months after the receipt by the receiving State of theinitial communication, either State shall have the right to refer the matter to theCommittee, by notice given to the Committee and to the other State;(c) The Committee shall deal with a matter referred to it only after ithas ascertained that all available domestic remedies have been invoked andexhausted in the matter. This shall not be the rule where the application of theremedies is unreasonably prolonged;5 -(d) Subject to the provisions of subparagraph (c) of the presentparagraph the Committee shall make available its good offices to the StatesParties concerned with a view to a friendly solution of the matter on the basisof the respect for the obligations set forth in the Covenant;(e) The Committee shall hold closed meetings when examiningcommunications under the present article;(f) In any matter referred to it in accordance with subparagraph (b) ofthe present paragraph, the Committee may call upon the States Partiesconcerned, referred to in subparagraph (b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b) ofthe present paragraph, shall have the right to be represented when the matter isbeing considered by the Committee and to make submissions orally and/or inwriting;(h) The Committee shall, with all due expediency after the date ofreceipt of notice under subparagraph (b) of the present paragraph, submit areport, as follows:(i) If a solution within the terms of subparagraph (d) of the presentparagraph is reached, the Committee shall confine its report to a briefstatement of the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (d) is not reached,the Committee shall, in its report, set forth the relevant facts concerningthe issue between the States Parties concerned. The written submissionsand record of the oral submissions made by the States Parties concernedshall be attached to the report. The Committee may also communicateonly to the States Parties concerned any views that it may considerrelevant to the issue between them.In every matter, the report shall be communicated to the States Partiesconcerned.\n2. A declaration under paragraph 1 of the present article shall be depositedby the States Parties with the Secretary-General of the United Nations, whoshall transmit copies thereof to the other States Parties. A declaration may bewithdrawn at any time by notification to the Secretary-General. Such awithdrawal shall not prejudice the consideration of any matter that is thesubject of a communication already transmitted under the present article; nofurther communication by any State Party shall be received under the presentarticle after the notification of withdrawal of the declaration has been receivedby the Secretary-General, unless the State Party concerned has made a newdeclaration.",
+      "text_en": "Inter-State communications\n1. A State Party to the present Protocol may at any time declare under thepresent article that it recognizes the competence of the Committee to receiveand consider communications to the effect mat a State Party claims thatanother State Party is not fulfilling its obligations under the Covenant.Communications under the present article may be received and consideredonly if submitted by a State Party that has made a declaration recognizing inregard to itself the competence of the Committee. No communication shall bereceived by the Committee if it concerns a State Party which has not madesuch a declaration. Communications received under the present article shall bedealt with in accordance with the following procedure:(a) If a State Party to the present Protocol considers that another StateParty is not fulfilling its obligations under the Covenant, it may, by writtencommunication, bring the matter to the attention of that State Party. The StateParty may also inform the Committee of the matter. Within three months afterthe receipt of the communication the receiving State shall afford the State thatsent the communication an explanation, or any other statement in writingclarifying the matter, which should include, to the extent possible andpertinent, reference to domestic procedures and remedies taken, pending oravailable in the matter;(b) If the matter is not settled to the satisfaction of both States Partiesconcerned within six months after the receipt by the receiving State of theinitial communication, either State shall have the right to refer the matter to theCommittee, by notice given to the Committee and to the other State;(c) The Committee shall deal with a matter referred to it only after ithas ascertained that all available domestic remedies have been invoked andexhausted in the matter. This shall not be the rule where the application of theremedies is unreasonably prolonged;5 -(d) Subject to the provisions of subparagraph (c) of the presentparagraph the Committee shall make available its good offices to the StatesParties concerned with a view to a friendly solution of the matter on the basisof the respect for the obligations set forth in the Covenant;(e) The Committee shall hold closed meetings when examiningcommunications under the present article;(f) In any matter referred to it in accordance with subparagraph (b) ofthe present paragraph, the Committee may call upon the States Partiesconcerned, referred to in subparagraph (b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b) ofthe present paragraph, shall have the right to be represented when the matter isbeing considered by the Committee and to make submissions orally and/or inwriting;(h) The Committee shall, with all due expediency after the date ofreceipt of notice under subparagraph (b) of the present paragraph, submit areport, as follows:(i) If a solution within the terms of subparagraph (d) of the presentparagraph is reached, the Committee shall confine its report to a briefstatement of the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (d) is not reached,the Committee shall, in its report, set forth the relevant facts concerningthe issue between the States Parties concerned. The written submissionsand record of the oral submissions made by the States Parties concernedshall be attached to the report. The Committee may also communicateonly to the States Parties concerned any views that it may considerrelevant to the issue between them.In every matter, the report shall be communicated to the States Partiesconcerned.\n2. A declaration under paragraph 1 of the present article shall be depositedby the States Parties with the Secretary-General of the United Nations, whoshall transmit copies thereof to the other States Parties. A declaration may bewithdrawn at any time by notification to the Secretary-General. Such awithdrawal shall not prejudice the consideration of any matter that is thesubject of a communication already transmitted under the present article; nofurther communication by any State Party shall be received under the presentarticle after the notification of withdrawal of the declaration has been receivedby the Secretary-General, unless the State Party concerned has made a newdeclaration."
+    },
+    {
+      "id": "OP_ICESCR_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Inquiry procedure",
+        "1. A State Party to the present Protocol may at any time declare that itrecognizes the competence of the Committee provided for under the presentarticle.",
+        "2. If the Committee receives reliable information indicating grave orsystematic violations by a State Party of any of the economic, social andcultural rights set forth in the Covenant, the Committee shall invite that StateParty to cooperate in the examination of the information and to this end tosubmit observations with regard to the information concerned.",
+        "3. Taking into account any observations that may have been submitted bythe State Party concerned as well as any other reliable information available toit, the Committee may designate one or more of its members to conduct aninquiry and to report urgently to the Committee. Where warranted and with theconsent of the State Party, the inquiry may include a visit to its territory.",
+        "4. Such an inquiry shall be conducted confidentially and the cooperation ofthe State Party shall be sought at all stages of the proceedings.",
+        "5. After examining the findings of such an inquiry, the Committee shalltransmit these findings to the State Party concerned together with anycomments and recommendations.",
+        "6. The State Party concerned shall, within six months of receiving thefindings, comments and recommendations transmitted by the Committee,submit its observations to the Committee.",
+        "7. After such proceedings have been completed with regard to an inquirymade in accordance with paragraph 2 of the present article, the Committeemay, after consultations with the State Party concerned, decide to include asummary account of the results of the proceedings in its annual report providedfor in article 15 of the present Protocol.",
+        "8. Any State Party having made a declaration in accordance with paragraph1 of the present article may, at any time, withdraw this declaration bynotification to the Secretary-General.7 -"
+      ],
+      "text": "Inquiry procedure\n1. A State Party to the present Protocol may at any time declare that itrecognizes the competence of the Committee provided for under the presentarticle.\n2. If the Committee receives reliable information indicating grave orsystematic violations by a State Party of any of the economic, social andcultural rights set forth in the Covenant, the Committee shall invite that StateParty to cooperate in the examination of the information and to this end tosubmit observations with regard to the information concerned.\n3. Taking into account any observations that may have been submitted bythe State Party concerned as well as any other reliable information available toit, the Committee may designate one or more of its members to conduct aninquiry and to report urgently to the Committee. Where warranted and with theconsent of the State Party, the inquiry may include a visit to its territory.\n4. Such an inquiry shall be conducted confidentially and the cooperation ofthe State Party shall be sought at all stages of the proceedings.\n5. After examining the findings of such an inquiry, the Committee shalltransmit these findings to the State Party concerned together with anycomments and recommendations.\n6. The State Party concerned shall, within six months of receiving thefindings, comments and recommendations transmitted by the Committee,submit its observations to the Committee.\n7. After such proceedings have been completed with regard to an inquirymade in accordance with paragraph 2 of the present article, the Committeemay, after consultations with the State Party concerned, decide to include asummary account of the results of the proceedings in its annual report providedfor in article 15 of the present Protocol.\n8. Any State Party having made a declaration in accordance with paragraph1 of the present article may, at any time, withdraw this declaration bynotification to the Secretary-General.7 -",
+      "text_en": "Inquiry procedure\n1. A State Party to the present Protocol may at any time declare that itrecognizes the competence of the Committee provided for under the presentarticle.\n2. If the Committee receives reliable information indicating grave orsystematic violations by a State Party of any of the economic, social andcultural rights set forth in the Covenant, the Committee shall invite that StateParty to cooperate in the examination of the information and to this end tosubmit observations with regard to the information concerned.\n3. Taking into account any observations that may have been submitted bythe State Party concerned as well as any other reliable information available toit, the Committee may designate one or more of its members to conduct aninquiry and to report urgently to the Committee. Where warranted and with theconsent of the State Party, the inquiry may include a visit to its territory.\n4. Such an inquiry shall be conducted confidentially and the cooperation ofthe State Party shall be sought at all stages of the proceedings.\n5. After examining the findings of such an inquiry, the Committee shalltransmit these findings to the State Party concerned together with anycomments and recommendations.\n6. The State Party concerned shall, within six months of receiving thefindings, comments and recommendations transmitted by the Committee,submit its observations to the Committee.\n7. After such proceedings have been completed with regard to an inquirymade in accordance with paragraph 2 of the present article, the Committeemay, after consultations with the State Party concerned, decide to include asummary account of the results of the proceedings in its annual report providedfor in article 15 of the present Protocol.\n8. Any State Party having made a declaration in accordance with paragraph1 of the present article may, at any time, withdraw this declaration bynotification to the Secretary-General.7 -"
+    },
+    {
+      "id": "OP_ICESCR_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Follow-up to the inquiry procedure",
+        "1. The Committee may invite the State Party concerned to include in itsreport under articles 16 and 17 of the Covenant details of any measures takenin response to an inquiry conducted under article 11 of the present Protocol.",
+        "2. The Committee may, if necessary, after the end of the period of sixmonths referred to in article 11, paragraph 6, invite the State Party concernedto inform it of the measures taken in response to such an inquiry."
+      ],
+      "text": "Follow-up to the inquiry procedure\n1. The Committee may invite the State Party concerned to include in itsreport under articles 16 and 17 of the Covenant details of any measures takenin response to an inquiry conducted under article 11 of the present Protocol.\n2. The Committee may, if necessary, after the end of the period of sixmonths referred to in article 11, paragraph 6, invite the State Party concernedto inform it of the measures taken in response to such an inquiry.",
+      "text_en": "Follow-up to the inquiry procedure\n1. The Committee may invite the State Party concerned to include in itsreport under articles 16 and 17 of the Covenant details of any measures takenin response to an inquiry conducted under article 11 of the present Protocol.\n2. The Committee may, if necessary, after the end of the period of sixmonths referred to in article 11, paragraph 6, invite the State Party concernedto inform it of the measures taken in response to such an inquiry."
+    },
+    {
+      "id": "OP_ICESCR_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Protection measuresA State Party shall take all appropriate measures to ensure thatindividuals under its jurisdiction are not subjected to any form of ill-treatmentor intimidation as a consequence of communicating with the Committeepursuant to the present Protocol."
+      ],
+      "text": "Protection measuresA State Party shall take all appropriate measures to ensure thatindividuals under its jurisdiction are not subjected to any form of ill-treatmentor intimidation as a consequence of communicating with the Committeepursuant to the present Protocol.",
+      "text_en": "Protection measuresA State Party shall take all appropriate measures to ensure thatindividuals under its jurisdiction are not subjected to any form of ill-treatmentor intimidation as a consequence of communicating with the Committeepursuant to the present Protocol."
+    },
+    {
+      "id": "OP_ICESCR_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "International assistance and cooperation",
+        "1. The Committee shall transmit, as it may consider appropriate, and withthe consent of the State Party concerned, to United Nations specializedagencies, funds and programmes and other competent bodies, its views orrecommendations concerning communications and inquiries that indicate aneed for technical advice or assistance, along with the State Party'sobservations and suggestions, if any, on these views or recommendations.",
+        "2. The Committee may also bring to the attention of such bodies, with theconsent of the State Party concerned, any matter arising out of communicationsconsidered under the present Protocol which may assist them in deciding, eachwithin its field of competence, on the advisability of international measureslikely to contribute to assisting States Parties in achieving progress inimplementation of the rights recognized in the Covenant.",
+        "3. A trust fund shall be established in accordance with the relevantprocedures of the General Assembly, to be administered in accordance with thefinancial regulations and rules of the United Nations, with a view to providingexpert and technical assistance to States Parties, with the consent of the StateParty concerned, for the enhanced implementation of the rights contained inthe Covenant, thus contributing to building national capacities in the area ofeconomic, social and cultural rights in the context of the present Protocol.",
+        "4. The provisions of the present article are without prejudice to theobligations of each State Party to fulfil its obligations under the Covenant."
+      ],
+      "text": "International assistance and cooperation\n1. The Committee shall transmit, as it may consider appropriate, and withthe consent of the State Party concerned, to United Nations specializedagencies, funds and programmes and other competent bodies, its views orrecommendations concerning communications and inquiries that indicate aneed for technical advice or assistance, along with the State Party'sobservations and suggestions, if any, on these views or recommendations.\n2. The Committee may also bring to the attention of such bodies, with theconsent of the State Party concerned, any matter arising out of communicationsconsidered under the present Protocol which may assist them in deciding, eachwithin its field of competence, on the advisability of international measureslikely to contribute to assisting States Parties in achieving progress inimplementation of the rights recognized in the Covenant.\n3. A trust fund shall be established in accordance with the relevantprocedures of the General Assembly, to be administered in accordance with thefinancial regulations and rules of the United Nations, with a view to providingexpert and technical assistance to States Parties, with the consent of the StateParty concerned, for the enhanced implementation of the rights contained inthe Covenant, thus contributing to building national capacities in the area ofeconomic, social and cultural rights in the context of the present Protocol.\n4. The provisions of the present article are without prejudice to theobligations of each State Party to fulfil its obligations under the Covenant.",
+      "text_en": "International assistance and cooperation\n1. The Committee shall transmit, as it may consider appropriate, and withthe consent of the State Party concerned, to United Nations specializedagencies, funds and programmes and other competent bodies, its views orrecommendations concerning communications and inquiries that indicate aneed for technical advice or assistance, along with the State Party'sobservations and suggestions, if any, on these views or recommendations.\n2. The Committee may also bring to the attention of such bodies, with theconsent of the State Party concerned, any matter arising out of communicationsconsidered under the present Protocol which may assist them in deciding, eachwithin its field of competence, on the advisability of international measureslikely to contribute to assisting States Parties in achieving progress inimplementation of the rights recognized in the Covenant.\n3. A trust fund shall be established in accordance with the relevantprocedures of the General Assembly, to be administered in accordance with thefinancial regulations and rules of the United Nations, with a view to providingexpert and technical assistance to States Parties, with the consent of the StateParty concerned, for the enhanced implementation of the rights contained inthe Covenant, thus contributing to building national capacities in the area ofeconomic, social and cultural rights in the context of the present Protocol.\n4. The provisions of the present article are without prejudice to theobligations of each State Party to fulfil its obligations under the Covenant."
+    },
+    {
+      "id": "OP_ICESCR_Art_15",
+      "label": "Artikel 15",
+      "article_number": "15",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Annual reportThe Committee shall include in its annual report a summary of itsactivities under the present Protocol."
+      ],
+      "text": "Annual reportThe Committee shall include in its annual report a summary of itsactivities under the present Protocol.",
+      "text_en": "Annual reportThe Committee shall include in its annual report a summary of itsactivities under the present Protocol."
+    },
+    {
+      "id": "OP_ICESCR_Art_16",
+      "label": "Artikel 16",
+      "article_number": "16",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Dissemination and informationEach State Party undertakes to make widely known and to disseminatethe Covenant and the present Protocol and to facilitate access to informationabout the views and recommendations of the Committee, in particular, onmatters involving that State Party, and to do so in accessible formats forpersons with disabilities."
+      ],
+      "text": "Dissemination and informationEach State Party undertakes to make widely known and to disseminatethe Covenant and the present Protocol and to facilitate access to informationabout the views and recommendations of the Committee, in particular, onmatters involving that State Party, and to do so in accessible formats forpersons with disabilities.",
+      "text_en": "Dissemination and informationEach State Party undertakes to make widely known and to disseminatethe Covenant and the present Protocol and to facilitate access to informationabout the views and recommendations of the Committee, in particular, onmatters involving that State Party, and to do so in accessible formats forpersons with disabilities."
+    },
+    {
+      "id": "OP_ICESCR_Art_17",
+      "label": "Artikel 17",
+      "article_number": "17",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Signature, ratification and accession",
+        "1. The present Protocol is open for signature by any State that has signed,ratified or acceded to the Covenant.",
+        "2. The present Protocol is subject to ratification by any State that hasratified or acceded to the Covenant. Instruments of ratification shall bedeposited with the Secretary-General of the United Nations.",
+        "3. The present Protocol shall be open to accession by any State that hasratified or acceded to the Covenant.",
+        "4. Accession shall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations."
+      ],
+      "text": "Signature, ratification and accession\n1. The present Protocol is open for signature by any State that has signed,ratified or acceded to the Covenant.\n2. The present Protocol is subject to ratification by any State that hasratified or acceded to the Covenant. Instruments of ratification shall bedeposited with the Secretary-General of the United Nations.\n3. The present Protocol shall be open to accession by any State that hasratified or acceded to the Covenant.\n4. Accession shall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations.",
+      "text_en": "Signature, ratification and accession\n1. The present Protocol is open for signature by any State that has signed,ratified or acceded to the Covenant.\n2. The present Protocol is subject to ratification by any State that hasratified or acceded to the Covenant. Instruments of ratification shall bedeposited with the Secretary-General of the United Nations.\n3. The present Protocol shall be open to accession by any State that hasratified or acceded to the Covenant.\n4. Accession shall be effected by the deposit of an instrument of accessionwith the Secretary-General of the United Nations."
+    },
+    {
+      "id": "OP_ICESCR_Art_18",
+      "label": "Artikel 18",
+      "article_number": "18",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Entry into force",
+        "1. The present Protocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nations of the tenthinstrument of ratification or accession.",
+        "2. For each State ratifying or acceding to the present Protocol, after thedeposit of the tenth instrument of ratification or accession, the Protocol shallenter into force three months after the date of the deposit of its instrument ofratification or accession."
+      ],
+      "text": "Entry into force\n1. The present Protocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nations of the tenthinstrument of ratification or accession.\n2. For each State ratifying or acceding to the present Protocol, after thedeposit of the tenth instrument of ratification or accession, the Protocol shallenter into force three months after the date of the deposit of its instrument ofratification or accession.",
+      "text_en": "Entry into force\n1. The present Protocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nations of the tenthinstrument of ratification or accession.\n2. For each State ratifying or acceding to the present Protocol, after thedeposit of the tenth instrument of ratification or accession, the Protocol shallenter into force three months after the date of the deposit of its instrument ofratification or accession."
+    },
+    {
+      "id": "OP_ICESCR_Art_19",
+      "label": "Artikel 19",
+      "article_number": "19",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Amendments",
+        "1. Any State Party may propose an amendment to the present Protocol andsubmit it to the Secretary-General of the United Nations. The Secretary-General shall communicate any proposed amendments to States Parties, with arequest to be notified whether they favour a meeting of States Parties for thepurpose of considering and deciding upon the proposals. In the event that,within four months from the date of such communication, at least one third ofthe States Parties favour such a meeting, the Secretary-General shall convenethe meeting under the auspices of the United Nations. Any amendment adoptedby a majority of two thirds of the States Parties present and voting shall besubmitted by the Secretary-General to the General Assembly for approval andthereafter to all States Parties for acceptance.",
+        "2. An amendment adopted and approved in accordance with paragraph 1 ofthe present article shall enter into force on the thirtieth day after the number ofinstruments of acceptance deposited reaches two thirds of the number of StatesParties at the date of adoption of the amendment. Thereafter, the amendmentshall enter into force for any State Party on the thirtieth day following thedeposit of its own instrument of acceptance. An amendment shall be bindingonly on those States Parties which have accepted it."
+      ],
+      "text": "Amendments\n1. Any State Party may propose an amendment to the present Protocol andsubmit it to the Secretary-General of the United Nations. The Secretary-General shall communicate any proposed amendments to States Parties, with arequest to be notified whether they favour a meeting of States Parties for thepurpose of considering and deciding upon the proposals. In the event that,within four months from the date of such communication, at least one third ofthe States Parties favour such a meeting, the Secretary-General shall convenethe meeting under the auspices of the United Nations. Any amendment adoptedby a majority of two thirds of the States Parties present and voting shall besubmitted by the Secretary-General to the General Assembly for approval andthereafter to all States Parties for acceptance.\n2. An amendment adopted and approved in accordance with paragraph 1 ofthe present article shall enter into force on the thirtieth day after the number ofinstruments of acceptance deposited reaches two thirds of the number of StatesParties at the date of adoption of the amendment. Thereafter, the amendmentshall enter into force for any State Party on the thirtieth day following thedeposit of its own instrument of acceptance. An amendment shall be bindingonly on those States Parties which have accepted it.",
+      "text_en": "Amendments\n1. Any State Party may propose an amendment to the present Protocol andsubmit it to the Secretary-General of the United Nations. The Secretary-General shall communicate any proposed amendments to States Parties, with arequest to be notified whether they favour a meeting of States Parties for thepurpose of considering and deciding upon the proposals. In the event that,within four months from the date of such communication, at least one third ofthe States Parties favour such a meeting, the Secretary-General shall convenethe meeting under the auspices of the United Nations. Any amendment adoptedby a majority of two thirds of the States Parties present and voting shall besubmitted by the Secretary-General to the General Assembly for approval andthereafter to all States Parties for acceptance.\n2. An amendment adopted and approved in accordance with paragraph 1 ofthe present article shall enter into force on the thirtieth day after the number ofinstruments of acceptance deposited reaches two thirds of the number of StatesParties at the date of adoption of the amendment. Thereafter, the amendmentshall enter into force for any State Party on the thirtieth day following thedeposit of its own instrument of acceptance. An amendment shall be bindingonly on those States Parties which have accepted it."
+    },
+    {
+      "id": "OP_ICESCR_Art_20",
+      "label": "Artikel 20",
+      "article_number": "20",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Denunciation",
+        "1. Any State Party may denounce the present Protocol at any time bywritten notification addressed to the Secretary-General of the United Nations.Denunciation shall take effect six months after the date of receipt of thenotification by the Secretary-General.",
+        "2. Denunciation shall be without prejudice to the continued application ofthe provisions of the present Protocol to any communication submitted underarticles 2 and 10 or to any procedure initiated under article 11 before theeffective date of denunciation.",
+        "- 1 0 -"
+      ],
+      "text": "Denunciation\n1. Any State Party may denounce the present Protocol at any time bywritten notification addressed to the Secretary-General of the United Nations.Denunciation shall take effect six months after the date of receipt of thenotification by the Secretary-General.\n2. Denunciation shall be without prejudice to the continued application ofthe provisions of the present Protocol to any communication submitted underarticles 2 and 10 or to any procedure initiated under article 11 before theeffective date of denunciation.\n- 1 0 -",
+      "text_en": "Denunciation\n1. Any State Party may denounce the present Protocol at any time bywritten notification addressed to the Secretary-General of the United Nations.Denunciation shall take effect six months after the date of receipt of thenotification by the Secretary-General.\n2. Denunciation shall be without prejudice to the continued application ofthe provisions of the present Protocol to any communication submitted underarticles 2 and 10 or to any procedure initiated under article 11 before theeffective date of denunciation.\n- 1 0 -"
+    },
+    {
+      "id": "OP_ICESCR_Art_21",
+      "label": "Artikel 21",
+      "article_number": "21",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Notification by the Secretary-GeneralThe Secretary-General of the United Nations shall notify all Statesreferred to in article 26, paragraph 1, of the Covenant of the followingparticulars:(a) Signatures, ratifications and accessions under the presentProtocol;(b) The date of entry into force of the present Protocol and of anyamendment under article 19;(c) Any denunciation under article 20."
+      ],
+      "text": "Notification by the Secretary-GeneralThe Secretary-General of the United Nations shall notify all Statesreferred to in article 26, paragraph 1, of the Covenant of the followingparticulars:(a) Signatures, ratifications and accessions under the presentProtocol;(b) The date of entry into force of the present Protocol and of anyamendment under article 19;(c) Any denunciation under article 20.",
+      "text_en": "Notification by the Secretary-GeneralThe Secretary-General of the United Nations shall notify all Statesreferred to in article 26, paragraph 1, of the Covenant of the followingparticulars:(a) Signatures, ratifications and accessions under the presentProtocol;(b) The date of entry into force of the present Protocol and of anyamendment under article 19;(c) Any denunciation under article 20."
+    },
+    {
+      "id": "OP_ICESCR_Art_22",
+      "label": "Artikel 22",
+      "article_number": "22",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Official languages",
+        "1. The present Protocol, of which the Arabic, Chinese, English, French,Russian and Spanish texts are equally authentic, shall be deposited in thearchives of the United Nations.",
+        "2. The Secretary-General of the United Nations shall transmit certifiedcopies of the present Protocol to all States referred to in article 26 of theCovenant.",
+        "- 1 1"
+      ],
+      "text": "Official languages\n1. The present Protocol, of which the Arabic, Chinese, English, French,Russian and Spanish texts are equally authentic, shall be deposited in thearchives of the United Nations.\n2. The Secretary-General of the United Nations shall transmit certifiedcopies of the present Protocol to all States referred to in article 26 of theCovenant.\n- 1 1",
+      "text_en": "Official languages\n1. The present Protocol, of which the Arabic, Chinese, English, French,Russian and Spanish texts are equally authentic, shall be deposited in thearchives of the United Nations.\n2. The Secretary-General of the United Nations shall transmit certifiedcopies of the present Protocol to all States referred to in article 26 of theCovenant.\n- 1 1"
+    }
+  ]
+}

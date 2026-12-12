@@ -1,0 +1,803 @@
+- model: blawx.ruledoc
+  pk: 1
+  fields:
+    ruledoc_name: Sozialgesetzbuch (SGB) Neuntes Buch - Rehabilitation und Teilhabe
+      von Menschen mit Behinderungen (SGB IX)
+    rule_text: "Sozialgesetzbuch (SGB) Neuntes Buch - Rehabilitation und Teilhabe\
+      \ von Menschen mit Behinderungen (SGB IX)\n§ 1. Menschen mit Behinderungen oder\
+      \ von Behinderung bedrohte Menschen erhalten Leistungen nach diesem Buch und\
+      \ den für die Rehabilitationsträger geltenden Leistungsgesetzen, um ihre Selbstbestimmung\
+      \ und ihre volle, wirksame und gleichberechtigt\n§ 2. (1) Menschen mit Behinderungen\
+      \ sind Menschen, die körperliche, seelische, geistige oder Sinnesbeeinträchtigungen\
+      \ haben, die sie in Wechselwirkung mit einstellungs- und umweltbedingten Barrieren\
+      \ an der gleichberechtigten Teilhabe an der Gese\n§ 3. (1) Die Rehabilitationsträger\
+      \ und die Integrationsämter wirken bei der Aufklärung, Beratung, Auskunft und\
+      \ Ausführung von Leistungen im Sinne des Ersten Buches sowie im Rahmen der Zusammenarbeit\
+      \ mit den Arbeitgebern nach § 167 darauf hin, da\n§ 4. (1) Die Leistungen zur\
+      \ Teilhabe umfassen die notwendigen Sozialleistungen, um unabhängig von der\
+      \ Ursache der Behinderung 1.die Behinderung abzuwenden, zu beseitigen, zu mindern,\
+      \ ihre Verschlimmerung zu verhüten oder ihre Folgen zu mildern,2\n§ 5. Zur Teilhabe\
+      \ am Leben in der Gesellschaft werden erbracht: 1.Leistungen zur medizinischen\
+      \ Rehabilitation,2.Leistungen zur Teilhabe am Arbeitsleben,3.unterhaltssichernde\
+      \ und andere ergänzende Leistungen,4.Leistungen zur Teilhabe an Bildung u\n\
+      § 6. (1) Träger der Leistungen zur Teilhabe (Rehabilitationsträger) können sein:\
+      \ 1.die gesetzlichen Krankenkassen für Leistungen nach § 5 Nummer 1 und 3,2.die\
+      \ Bundesagentur für Arbeit für Leistungen nach § 5 Nummer 2 und 3,3.die Träger\
+      \ der geset\n§ 7. (1) Die Vorschriften im Teil 1 gelten für die Leistungen zur\
+      \ Teilhabe, soweit sich aus den für den jeweiligen Rehabilitationsträger geltenden\
+      \ Leistungsgesetzen nichts Abweichendes ergibt. Die Zuständigkeit und die Voraussetzungen\
+      \ für die Le\n§ 8. (1) Bei der Entscheidung über die Leistungen und bei der\
+      \ Ausführung der Leistungen zur Teilhabe wird berechtigten Wünschen der Leistungsberechtigten\
+      \ entsprochen. Dabei wird auch auf die persönliche Lebenssituation, das Alter,\
+      \ das Geschlecht\n§ 9. (1) Werden bei einem Rehabilitationsträger Sozialleistungen\
+      \ wegen oder unter Berücksichtigung einer Behinderung oder einer drohenden Behinderung\
+      \ beantragt oder erbracht, prüft dieser unabhängig von der Entscheidung über\
+      \ diese Leistungen, ob\n§ 10. (1) Soweit es im Einzelfall geboten ist, prüft\
+      \ der zuständige Rehabilitationsträger gleichzeitig mit der Einleitung einer\
+      \ Leistung zur medizinischen Rehabilitation, während ihrer Ausführung und nach\
+      \ ihrem Abschluss, ob durch geeignete Leist\n§ 11. (1) Das Bundesministerium\
+      \ für Arbeit und Soziales fördert im Rahmen der für diesen Zweck zur Verfügung\
+      \ stehenden Haushaltsmittel im Aufgabenbereich der Grundsicherung für Arbeitsuchende\
+      \ und der gesetzlichen Rentenversicherung Modellvorhaben\n§ 12. (1) Die Rehabilitationsträger\
+      \ stellen durch geeignete Maßnahmen sicher, dass ein Rehabilitationsbedarf frühzeitig\
+      \ erkannt und auf eine Antragstellung der Leistungsberechtigten hingewirkt wird.\
+      \ Die Rehabilitationsträger unterstützen die früh\n§ 13. (1) Zur einheitlichen\
+      \ und überprüfbaren Ermittlung des individuellen Rehabilitationsbedarfs verwenden\
+      \ die Rehabilitationsträger systematische Arbeitsprozesse und standardisierte\
+      \ Arbeitsmittel (Instrumente) nach den für sie geltenden Leistun\n§ 14. (1)\
+      \ Werden Leistungen zur Teilhabe beantragt, stellt der Rehabilitationsträger\
+      \ innerhalb von zwei Wochen nach Eingang des Antrages bei ihm fest, ob er nach\
+      \ dem für ihn geltenden Leistungsgesetz für die Leistung zuständig ist; bei\
+      \ den Kranke\n§ 15. (1) Stellt der leistende Rehabilitationsträger fest, dass\
+      \ der Antrag neben den nach seinem Leistungsgesetz zu erbringenden Leistungen\
+      \ weitere Leistungen zur Teilhabe umfasst, für die er nicht Rehabilitationsträger\
+      \ nach § 6 Absatz 1 sein kan\n§ 16. (1) Hat ein leistender Rehabilitationsträger\
+      \ nach § 14 Absatz 2 Satz 4 Leistungen erbracht, für die ein anderer Rehabilitationsträger\
+      \ insgesamt zuständig ist, erstattet der zuständige Rehabilitationsträger die\
+      \ Aufwendungen des leistenden Re\n§ 17. (1) Ist für die Feststellung des Rehabilitationsbedarfs\
+      \ ein Gutachten erforderlich, beauftragt der leistende Rehabilitationsträger\
+      \ unverzüglich einen geeigneten Sachverständigen. Er benennt den Leistungsberechtigten\
+      \ in der Regel drei möglic\n§ 18. (1) Kann über den Antrag auf Leistungen zur\
+      \ Teilhabe nicht innerhalb einer Frist von zwei Monaten ab Antragseingang bei\
+      \ dem leistenden Rehabilitationsträger entschieden werden, teilt er den Leistungsberechtigten\
+      \ vor Ablauf der Frist die Grü\n§ 19. (1) Soweit Leistungen verschiedener Leistungsgruppen\
+      \ oder mehrerer Rehabilitationsträger erforderlich sind, ist der leistende Rehabilitationsträger\
+      \ dafür verantwortlich, dass er und die nach § 15 beteiligten Rehabilitationsträger\
+      \ im Benehme\n§ 20. (1) Mit Zustimmung der Leistungsberechtigten kann der für\
+      \ die Durchführung des Teilhabeplanverfahrens nach § 19 verantwortliche Rehabilitationsträger\
+      \ zur gemeinsamen Beratung der Feststellungen zum Rehabilitationsbedarf eine\
+      \ Teilhabeplankon\n§ 21. Ist der Träger der Eingliederungshilfe der für die\
+      \ Durchführung des Teilhabeplanverfahrens verantwortliche Rehabilitationsträger,\
+      \ gelten für ihn die Vorschriften für die Gesamtplanung ergänzend; dabei ist\
+      \ das Gesamtplanverfahren ein Gegenst\n§ 22. (1) Der für die Durchführung des\
+      \ Teilhabeplanverfahrens verantwortliche Rehabilitationsträger bezieht unter\
+      \ Berücksichtigung der Interessen der Leistungsberechtigten andere öffentliche\
+      \ Stellen in die Erstellung des Teilhabeplans in geeignet\n§ 23. (1) Der für\
+      \ die Durchführung des Teilhabeplanverfahrens verantwortliche Rehabilitationsträger\
+      \ ist bei der Erstellung des Teilhabeplans und bei der Durchführung der Teilhabeplankonferenz\
+      \ Verantwortlicher für die Verarbeitung von Sozialdaten \n§ 24. Die Bestimmungen\
+      \ dieses Kapitels lassen die Verpflichtung der Rehabilitationsträger zur Erbringung\
+      \ vorläufiger Leistungen nach den für sie jeweils geltenden Leistungsgesetzen\
+      \ unberührt. Vorläufig erbrachte Leistungen binden die Rehabilitati\n§ 25. (1)\
+      \ Im Rahmen der durch Gesetz, Rechtsverordnung oder allgemeine Verwaltungsvorschrift\
+      \ getroffenen Regelungen sind die Rehabilitationsträger verantwortlich, dass\
+      \ 1.die im Einzelfall erforderlichen Leistungen zur Teilhabe nahtlos, zügig\
+      \ sowi\n§ 26. (1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5\
+      \ vereinbaren zur Sicherung der Zusammenarbeit nach § 25 Absatz 1 gemeinsame\
+      \ Empfehlungen. (2) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis\
+      \ 5 vereinbaren darüber hinau\n§ 27. Vereinbaren die Rehabilitationsträger nicht\
+      \ innerhalb von sechs Monaten, nachdem das Bundesministerium für Arbeit und\
+      \ Soziales sie dazu aufgefordert hat, gemeinsame Empfehlungen nach § 26 oder\
+      \ ändern sie unzureichend gewordene Empfehlungen \n§ 28. (1) Der zuständige\
+      \ Rehabilitationsträger kann Leistungen zur Teilhabe 1.allein oder gemeinsam\
+      \ mit anderen Leistungsträgern,2.durch andere Leistungsträger oder3.unter Inanspruchnahme\
+      \ von geeigneten, insbesondere auch freien und gemeinnützige\n§ 29. (1) Auf\
+      \ Antrag der Leistungsberechtigten werden Leistungen zur Teilhabe durch die\
+      \ Leistungsform eines Persönlichen Budgets ausgeführt, um den Leistungsberechtigten\
+      \ in eigener Verantwortung ein möglichst selbstbestimmtes Leben zu ermöglichen\n\
+      § 30. Das Bundesministerium für Arbeit und Soziales wird ermächtigt, im Einvernehmen\
+      \ mit dem Bundesministerium für Gesundheit durch Rechtsverordnung mit Zustimmung\
+      \ des Bundesrates Näheres zum Inhalt und zur Ausführung des Persönlichen Budgets,\
+      \ zu\n§ 31. Sach- und Dienstleistungen können auch im Ausland erbracht werden,\
+      \ wenn sie dort bei zumindest gleicher Qualität und Wirksamkeit wirtschaftlicher\
+      \ ausgeführt werden können. Leistungen zur Teilhabe am Arbeitsleben können im\
+      \ grenznahen Ausland\n§ 32. (1) Zur Stärkung der Selbstbestimmung von Menschen\
+      \ mit Behinderungen und von Behinderung bedrohter Menschen fördert das Bundesministerium\
+      \ für Arbeit und Soziales eine von Leistungsträgern und Leistungserbringern\
+      \ unabhängige ergänzende Berat\n§ 33. Eltern, Vormünder, Pfleger und Betreuer,\
+      \ die bei den ihnen anvertrauten Personen Beeinträchtigungen (§ 2 Absatz 1)\
+      \ wahrnehmen oder durch die in § 34 genannten Personen hierauf hingewiesen werden,\
+      \ sollen im Rahmen ihres Erziehungs- oder Betr\n§ 34. (1) Die Beratung durch\
+      \ Ärzte, denen eine Person nach § 33 vorgestellt wird, erstreckt sich auf geeignete\
+      \ Leistungen zur Teilhabe. Dabei weisen sie auf die Möglichkeit der Beratung\
+      \ durch die Beratungsstellen der Rehabilitationsträger hin und\n§ 35. (1) In\
+      \ den Ländern können Landesärzte bestellt werden, die über besondere Erfahrungen\
+      \ in der Hilfe für Menschen mit Behinderungen und von Behinderung bedrohte Menschen\
+      \ verfügen. (2) Die Landesärzte haben insbesondere folgende Aufgaben: 1.Gu\n\
+      § 36. (1) Die Rehabilitationsträger wirken gemeinsam unter Beteiligung der Bundesregierung\
+      \ und der Landesregierungen darauf hin, dass die fachlich und regional erforderlichen\
+      \ Rehabilitationsdienste und -einrichtungen in ausreichender Anzahl und Q\n\
+      § 37. (1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 1 bis 5 vereinbaren\
+      \ gemeinsame Empfehlungen zur Sicherung und Weiterentwicklung der Qualität der\
+      \ Leistungen, insbesondere zur barrierefreien Leistungserbringung, sowie für\
+      \ die Durchführ\n§ 37a. (1) Die Leistungserbringer treffen geeignete Maßnahmen\
+      \ zum Schutz vor Gewalt für Menschen mit Behinderungen und von Behinderung bedrohte\
+      \ Menschen, insbesondere für Frauen und Kinder mit Behinderung und von Behinderung\
+      \ bedrohte Frauen und Ki\n§ 38. (1) Verträge mit Leistungserbringern müssen\
+      \ insbesondere folgende Regelungen über die Ausführung von Leistungen durch\
+      \ Rehabilitationsdienste und -einrichtungen, die nicht in der Trägerschaft eines\
+      \ Rehabilitationsträgers stehen, enthalten: 1\n§ 39. (1) Die Rehabilitationsträger\
+      \ nach § 6 Absatz 1 Nummer 1 bis 5 gestalten und organisieren die trägerübergreifende\
+      \ Zusammenarbeit zur einheitlichen personenzentrierten Gestaltung der Rehabilitation\
+      \ und der Leistungen zur Teilhabe im Rahmen e\n§ 40. Die Bundesarbeitsgemeinschaft\
+      \ für Rehabilitation untersteht der Rechtsaufsicht des Bundesministeriums für\
+      \ Arbeit und Soziales.\n§ 41. (1) Die Rehabilitationsträger nach § 6 Absatz\
+      \ 1 erfassen 1.die Anzahl der gestellten Anträge auf Leistungen zur Rehabilitation\
+      \ und Teilhabe differenziert nach Leistungsgruppen im Sinne von § 5 Nummer 1,\
+      \ 2, 4 und 5,2.die Anzahl der Weiterlei\n§ 42. (1) Zur medizinischen Rehabilitation\
+      \ von Menschen mit Behinderungen und von Behinderung bedrohter Menschen werden\
+      \ die erforderlichen Leistungen erbracht, um 1.Behinderungen einschließlich\
+      \ chronischer Krankheiten abzuwenden, zu beseitigen, z\n§ 43. Die in § 42 Absatz\
+      \ 1 genannten Ziele und § 12 Absatz 1 und 3 sowie § 19 gelten auch bei Leistungen\
+      \ der Krankenbehandlung.\n§ 44. Können arbeitsunfähige Leistungsberechtigte\
+      \ nach ärztlicher Feststellung ihre bisherige Tätigkeit teilweise ausüben und\
+      \ können sie durch eine stufenweise Wiederaufnahme ihrer Tätigkeit voraussichtlich\
+      \ besser wieder in das Erwerbsleben einge\n§ 45. Selbsthilfegruppen, Selbsthilfeorganisationen\
+      \ und Selbsthilfekontaktstellen, die sich die Prävention, Rehabilitation, Früherkennung,\
+      \ Beratung, Behandlung und Bewältigung von Krankheiten und Behinderungen zum\
+      \ Ziel gesetzt haben, sollen nach \n§ 46. (1) Die medizinischen Leistungen zur\
+      \ Früherkennung und Frühförderung für Kinder mit Behinderungen und von Behinderung\
+      \ bedrohte Kinder nach § 42 Absatz 2 Nummer 2 umfassen auch 1.die medizinischen\
+      \ Leistungen der fachübergreifend arbeitenden \n§ 47. (1) Hilfsmittel (Körperersatzstücke\
+      \ sowie orthopädische und andere Hilfsmittel) nach § 42 Absatz 2 Nummer 6 umfassen\
+      \ die Hilfen, die von den Leistungsberechtigten getragen oder mitgeführt oder\
+      \ bei einem Wohnungswechsel mitgenommen werden kö\n§ 47a. (1) Digitale Gesundheitsanwendungen\
+      \ nach § 42 Absatz 2 Nummer 6a umfassen die in das Verzeichnis nach § 139e Absatz\
+      \ 1 des Fünften Buches aufgenommenen digitalen Gesundheitsanwendungen, sofern\
+      \ diese unter Berücksichtigung des Einzelfalles er\n§ 48. Das Bundesministerium\
+      \ für Arbeit und Soziales wird ermächtigt, im Einvernehmen mit dem Bundesministerium\
+      \ für Gesundheit durch Rechtsverordnung mit Zustimmung des Bundesrates Näheres\
+      \ zu regeln 1.zur Abgrenzung der in § 46 genannten Leistunge\n§ 49. (1) Zur\
+      \ Teilhabe am Arbeitsleben werden die erforderlichen Leistungen erbracht, um\
+      \ die Erwerbsfähigkeit von Menschen mit Behinderungen oder von Behinderung bedrohter\
+      \ Menschen entsprechend ihrer Leistungsfähigkeit zu erhalten, zu verbessern,\n\
+      § 50. (1) Die Rehabilitationsträger nach § 6 Absatz 1 Nummer 2 bis 5 können\
+      \ Leistungen zur Teilhabe am Arbeitsleben auch an Arbeitgeber erbringen, insbesondere\
+      \ als 1.Ausbildungszuschüsse zur betrieblichen Ausführung von Bildungsleistungen,2.Eingl\n\
+      § 51. (1) Leistungen werden durch Berufsbildungswerke, Berufsförderungswerke\
+      \ und vergleichbare Einrichtungen der beruflichen Rehabilitation ausgeführt,\
+      \ wenn Art oder Schwere der Behinderung der Leistungsberechtigten oder die Sicherung\
+      \ des Erfolge\n§ 52. Werden Leistungen in Einrichtungen der beruflichen Rehabilitation\
+      \ ausgeführt, werden die Teilnehmenden nicht in den Betrieb der Einrichtungen\
+      \ eingegliedert. Sie sind keine Arbeitnehmer im Sinne des Betriebsverfassungsgesetzes\
+      \ und wählen zu \n§ 53. (1) Leistungen werden für die Zeit erbracht, die vorgeschrieben\
+      \ oder allgemein üblich ist, um das angestrebte Teilhabeziel zu erreichen. Eine\
+      \ Förderung kann darüber hinaus erfolgen, wenn besondere Umstände dies rechtfertigen.\
+      \ (2) Leistungen\n§ 54. Die Bundesagentur für Arbeit nimmt auf Anforderung eines\
+      \ anderen Rehabilitationsträgers gutachterlich Stellung zu Notwendigkeit, Art\
+      \ und Umfang von Leistungen unter Berücksichtigung arbeitsmarktlicher Zweckmäßigkeit.\
+      \ Dies gilt auch, wenn si\n§ 55. (1) Ziel der Unterstützten Beschäftigung ist\
+      \ es, Leistungsberechtigten mit besonderem Unterstützungsbedarf eine angemessene,\
+      \ geeignete und sozialversicherungspflichtige Beschäftigung zu ermöglichen und\
+      \ zu erhalten. Unterstützte Beschäftigun\n§ 56. Leistungen in anerkannten Werkstätten\
+      \ für behinderte Menschen (§ 219) werden erbracht, um die Leistungs- oder Erwerbsfähigkeit\
+      \ der Menschen mit Behinderungen zu erhalten, zu entwickeln, zu verbessern oder\
+      \ wiederherzustellen, die Persönlichk\n§ 57. (1) Leistungen im Eingangsverfahren\
+      \ und im Berufsbildungsbereich einer anerkannten Werkstatt für behinderte Menschen\
+      \ erhalten Menschen mit Behinderungen 1.im Eingangsverfahren zur Feststellung,\
+      \ ob die Werkstatt die geeignete Einrichtung für\n§ 58. (1) Leistungen im Arbeitsbereich\
+      \ einer anerkannten Werkstatt für behinderte Menschen erhalten Menschen mit\
+      \ Behinderungen, bei denen wegen Art oder Schwere der Behinderung 1.eine Beschäftigung\
+      \ auf dem allgemeinen Arbeitsmarkt einschließlich \n§ 59. (1) Die Werkstätten\
+      \ für behinderte Menschen erhalten von dem zuständigen Rehabilitationsträger\
+      \ zur Auszahlung an die im Arbeitsbereich beschäftigten Menschen mit Behinderungen\
+      \ zusätzlich zu den Vergütungen nach § 58 Absatz 3 ein Arbeitsförd\n§ 60. (1)\
+      \ Menschen mit Behinderungen, die Anspruch auf Leistungen nach den §§ 57 und\
+      \ 58 haben, können diese auch bei einem anderen Leistungsanbieter in Anspruch\
+      \ nehmen. (2) Die Vorschriften für Werkstätten für behinderte Menschen gelten\
+      \ mit folge\n§ 61. (1) Menschen mit Behinderungen, die Anspruch auf Leistungen\
+      \ nach § 58 haben und denen von einem privaten oder öffentlichen Arbeitgeber\
+      \ ein sozialversicherungspflichtiges Arbeitsverhältnis mit einer tarifvertraglichen\
+      \ oder ortsüblichen Entlo\n§ 61a. (1) Menschen mit Behinderungen, die Anspruch\
+      \ auf Leistungen nach § 57 oder § 58 haben und denen von einem privaten oder\
+      \ öffentlichen Arbeitgeber ein sozialversicherungspflichtiges Ausbildungsverhältnis\
+      \ in einem anerkannten Ausbildungsberuf \n§ 62. (1) Auf Wunsch des Menschen\
+      \ mit Behinderungen werden die Leistungen nach den §§ 57 und 58 von einer nach\
+      \ § 225 anerkannten Werkstatt für behinderte Menschen, von dieser zusammen mit\
+      \ einem oder mehreren anderen Leistungsanbietern oder von ei\n§ 63. (1) Die\
+      \ Leistungen im Eingangsverfahren und im Berufsbildungsbereich einer anerkannten\
+      \ Werkstatt für behinderte Menschen erbringen 1.die Bundesagentur für Arbeit,\
+      \ soweit nicht einer der in den Nummern 2 bis 4 genannten Träger zuständig ist,\n\
+      § 64. (1) Die Leistungen zur medizinischen Rehabilitation und zur Teilhabe am\
+      \ Arbeitsleben der in § 6 Absatz 1 Nummer 1 bis 5 genannten Rehabilitationsträger\
+      \ werden ergänzt durch 1.Krankengeld, Krankengeld der Sozialen Entschädigung,\
+      \ Krankengeld \n§ 65. (1) Im Zusammenhang mit Leistungen zur medizinischen Rehabilitation\
+      \ leisten 1.Krankengeld: die gesetzlichen Krankenkassen nach Maßgabe der §§\
+      \ 44 und 46 bis 51 des Fünften Buches und des § 8 Absatz 2 in Verbindung mit\
+      \ den §§ 12 und 13 des Zw\n§ 66. (1) Der Berechnung des Übergangsgelds werden\
+      \ 80 Prozent des erzielten regelmäßigen Arbeitsentgelts und Arbeitseinkommens,\
+      \ soweit es der Beitragsberechnung unterliegt (Regelentgelt), zugrunde gelegt,\
+      \ höchstens jedoch das in entsprechender An\n§ 67. (1) Für die Berechnung des\
+      \ Regelentgelts wird das von den Leistungsempfängern im letzten vor Beginn der\
+      \ Leistung oder einer vorangegangenen Arbeitsunfähigkeit oder Teilarbeitsunfähigkeit\
+      \ abgerechneten Entgeltabrechnungszeitraum, mindestens \n§ 68. (1) Für die Berechnung\
+      \ des Übergangsgeldes während des Bezuges von Leistungen zur Teilhabe am Arbeitsleben\
+      \ werden 65 Prozent eines fiktiven Arbeitsentgelts zugrunde gelegt, wenn 1.die\
+      \ Berechnung nach den §§ 66, 67 und 69 zu einem geringeren\n§ 69. Haben Leistungsempfänger\
+      \ Krankengeld, Verletztengeld, Krankengeld der Sozialen Entschädigung, Krankengeld\
+      \ der Soldatenentschädigung oder Übergangsgeld bezogen und wird im Anschluss\
+      \ daran eine Leistung zur medizinischen Rehabilitation oder z\n§ 70. (1) Die\
+      \ Berechnungsgrundlage, die dem Krankengeld, dem Krankengeld der Sozialen Entschädigung,\
+      \ dem Krankengeld der Soldatenentschädigung, dem Verletztengeld und dem Übergangsgeld\
+      \ zugrunde liegt, wird jeweils nach Ablauf eines Jahres ab dem \n§ 71. (1) Sind\
+      \ nach Abschluss von Leistungen zur medizinischen Rehabilitation oder von Leistungen\
+      \ zur Teilhabe am Arbeitsleben weitere Leistungen zur Teilhabe am Arbeitsleben\
+      \ erforderlich, während derer dem Grunde nach Anspruch auf Übergangsgeld \n\
+      § 72. (1) Auf das Übergangsgeld der Rehabilitationsträger nach § 6 Absatz 1\
+      \ Nummer 2, 4 und 5 wird Folgendes angerechnet: 1.Erwerbseinkommen aus einer\
+      \ Beschäftigung oder einer während des Anspruchs auf Übergangsgeld ausgeübten\
+      \ Tätigkeit, das bei \n§ 73. (1) Als Reisekosten werden die erforderlichen Fahr-,\
+      \ Verpflegungs- und Übernachtungskosten übernommen, die im Zusammenhang mit\
+      \ der Ausführung einer Leistung zur medizinischen Rehabilitation oder zur Teilhabe\
+      \ am Arbeitsleben stehen. Zu den R\n§ 74. (1) Haushaltshilfe wird geleistet,\
+      \ wenn 1.den Leistungsempfängern wegen der Ausführung einer Leistung zur medizinischen\
+      \ Rehabilitation oder einer Leistung zur Teilhabe am Arbeitsleben die Weiterführung\
+      \ des Haushalts nicht möglich ist,2.eine\n§ 75. (1) Zur Teilhabe an Bildung\
+      \ werden unterstützende Leistungen erbracht, die erforderlich sind, damit Menschen\
+      \ mit Behinderungen Bildungsangebote gleichberechtigt wahrnehmen können. (2)\
+      \ Die Leistungen umfassen insbesondere 1.Hilfen zur Schulb\n§ 76. (1) Leistungen\
+      \ zur Sozialen Teilhabe werden erbracht, um eine gleichberechtigte Teilhabe\
+      \ am Leben in der Gemeinschaft zu ermöglichen oder zu erleichtern, soweit sie\
+      \ nicht nach den Kapiteln 9 bis 12 erbracht werden. Hierzu gehört, Leistungsb\n\
+      § 77. (1) Leistungen für Wohnraum werden erbracht, um Leistungsberechtigten\
+      \ zu Wohnraum zu verhelfen, der zur Führung eines möglichst selbstbestimmten,\
+      \ eigenverantwortlichen Lebens geeignet ist. Die Leistungen umfassen Leistungen\
+      \ für die Beschaff\n§ 78. (1) Zur selbstbestimmten und eigenständigen Bewältigung\
+      \ des Alltages einschließlich der Tagesstrukturierung werden Leistungen für\
+      \ Assistenz erbracht. Sie umfassen insbesondere Leistungen für die allgemeinen\
+      \ Erledigungen des Alltags wie die \n§ 79. (1) Heilpädagogische Leistungen werden\
+      \ an noch nicht eingeschulte Kinder erbracht, wenn nach fachlicher Erkenntnis\
+      \ zu erwarten ist, dass hierdurch 1.eine drohende Behinderung abgewendet oder\
+      \ der fortschreitende Verlauf einer Behinderung ver\n§ 80. Leistungen zur Betreuung\
+      \ in einer Pflegefamilie werden erbracht, um Leistungsberechtigten die Betreuung\
+      \ in einer anderen Familie als der Herkunftsfamilie durch eine geeignete Pflegeperson\
+      \ zu ermöglichen. Bei minderjährigen Leistungsberechti\n§ 81. Leistungen zum\
+      \ Erwerb und Erhalt praktischer Kenntnisse und Fähigkeiten werden erbracht,\
+      \ um Leistungsberechtigten die für sie erreichbare Teilhabe am Leben in der\
+      \ Gemeinschaft zu ermöglichen. Die Leistungen sind insbesondere darauf gerichte\n\
+      § 82. Leistungen zur Förderung der Verständigung werden erbracht, um Leistungsberechtigten\
+      \ mit Hör- und Sprachbehinderungen die Verständigung mit der Umwelt aus besonderem\
+      \ Anlass zu ermöglichen oder zu erleichtern. Die Leistungen umfassen insbeso\n\
+      § 83. (1) Leistungen zur Mobilität umfassen 1.Leistungen zur Beförderung, insbesondere\
+      \ durch einen Beförderungsdienst, und2.Leistungen für ein Kraftfahrzeug. (2)\
+      \ Leistungen nach Absatz 1 erhalten Leistungsberechtigte nach § 2, denen die\
+      \ Nutzung ö\n§ 84. (1) Die Leistungen umfassen Hilfsmittel, die erforderlich\
+      \ sind, um eine durch die Behinderung bestehende Einschränkung einer gleichberechtigten\
+      \ Teilhabe am Leben in der Gemeinschaft auszugleichen. Hierzu gehören insbesondere\
+      \ barrierefreie C\n§ 85. Werden Menschen mit Behinderungen in ihren Rechten\
+      \ nach diesem Buch verletzt, können an ihrer Stelle und mit ihrem Einverständnis\
+      \ Verbände klagen, die nach ihrer Satzung Menschen mit Behinderungen auf Bundes-\
+      \ oder Landesebene vertreten und \n§ 86. (1) Beim Bundesministerium für Arbeit\
+      \ und Soziales wird ein Beirat für die Teilhabe von Menschen mit Behinderungen\
+      \ gebildet, der das Bundesministerium für Arbeit und Soziales in Fragen der\
+      \ Teilhabe von Menschen mit Behinderungen berät und b\n§ 87. Der Beirat für\
+      \ die Teilhabe von Menschen mit Behinderungen wählt aus den ihm angehörenden\
+      \ Mitgliedern von Seiten der Arbeitnehmer, Arbeitgeber und Organisationen behinderter\
+      \ Menschen jeweils für die Dauer eines Jahres eine Vorsitzende oder \n§ 88.\
+      \ (1) Die Bundesregierung berichtet den gesetzgebenden Körperschaften des Bundes\
+      \ einmal in der Legislaturperiode, mindestens jedoch alle vier Jahre, über die\
+      \ Lebenslagen der Menschen mit Behinderungen und der von Behinderung bedrohten\
+      \ Mensche\n§ 89. Das Bundesministerium für Arbeit und Soziales kann durch Rechtsverordnung\
+      \ mit Zustimmung des Bundesrates weitere Vorschriften über die Geschäftsführung\
+      \ und das Verfahren des Beirats nach § 87 erlassen.\n§ 90. (1) Aufgabe der Eingliederungshilfe\
+      \ ist es, Leistungsberechtigten eine individuelle Lebensführung zu ermöglichen,\
+      \ die der Würde des Menschen entspricht, und die volle, wirksame und gleichberechtigte\
+      \ Teilhabe am Leben in der Gesellschaft zu \n§ 91. (1) Eingliederungshilfe erhält,\
+      \ wer die erforderliche Leistung nicht von anderen oder von Trägern anderer\
+      \ Sozialleistungen erhält. (2) Verpflichtungen anderer, insbesondere der Träger\
+      \ anderer Sozialleistungen, bleiben unberührt. Leistungen \n§ 92. Zu den Leistungen\
+      \ der Eingliederungshilfe ist nach Maßgabe des Kapitels 9 ein Beitrag aufzubringen.\n\
+      § 93. (1) Die Vorschriften über die Leistungen zur Sicherung des Lebensunterhalts\
+      \ nach dem Zweiten Buch sowie über die Hilfe zum Lebensunterhalt und die Grundsicherung\
+      \ im Alter und bei Erwerbsminderung nach dem Zwölften Buch bleiben unberührt.\
+      \ (2\n§ 94. (1) Die Länder bestimmen die für die Durchführung dieses Teils zuständigen\
+      \ Träger der Eingliederungshilfe. (2) Bei der Bestimmung durch Landesrecht ist\
+      \ sicherzustellen, dass die Träger der Eingliederungshilfe nach ihrer Leistungsfähigkeit\
+      \ z\n§ 95. Die Träger der Eingliederungshilfe haben im Rahmen ihrer Leistungsverpflichtung\
+      \ eine personenzentrierte Leistung für Leistungsberechtigte unabhängig vom Ort\
+      \ der Leistungserbringung sicherzustellen (Sicherstellungsauftrag), soweit dieser\
+      \ Tei\n§ 96. (1) Die Träger der Eingliederungshilfe arbeiten mit Leistungsanbietern\
+      \ und anderen Stellen, deren Aufgabe die Lebenssituation von Menschen mit Behinderungen\
+      \ betrifft, zusammen. (2) Die Stellung der Kirchen und Religionsgesellschaften\
+      \ des öf\n§ 97. Bei der Durchführung der Aufgaben dieses Teils beschäftigen\
+      \ die Träger der Eingliederungshilfe eine dem Bedarf entsprechende Anzahl an\
+      \ Fachkräften aus unterschiedlichen Fachdisziplinen. Diese sollen 1.eine ihren\
+      \ Aufgaben entsprechende Ausbi\n§ 98. (1) Für die Eingliederungshilfe örtlich\
+      \ zuständig ist der Träger der Eingliederungshilfe, in dessen Bereich die leistungsberechtigte\
+      \ Person ihren gewöhnlichen Aufenthalt zum Zeitpunkt der ersten Antragstellung\
+      \ nach § 108 Absatz 1 hat oder i\n§ 99. (1) Leistungen der Eingliederungshilfe\
+      \ erhalten Menschen mit Behinderungen im Sinne von § 2 Absatz 1 Satz 1 und 2,\
+      \ die wesentlich in der gleichberechtigten Teilhabe an der Gesellschaft eingeschränkt\
+      \ sind (wesentliche Behinderung) oder von e\n§ 100. (1) Ausländer, die sich\
+      \ im Inland tatsächlich aufhalten, können Leistungen nach diesem Teil erhalten,\
+      \ soweit dies im Einzelfall gerechtfertigt ist. Die Einschränkung auf Ermessensleistungen\
+      \ nach Satz 1 gilt nicht für Ausländer, die im Besit\n§ 101. (1) Deutsche, die\
+      \ ihren gewöhnlichen Aufenthalt im Ausland haben, erhalten keine Leistungen\
+      \ der Eingliederungshilfe. Hiervon kann im Einzelfall nur abgewichen werden,\
+      \ soweit dies wegen einer außergewöhnlichen Notlage unabweisbar ist und zug\n\
+      § 102. (1) Die Leistungen der Eingliederungshilfe umfassen 1.Leistungen zur\
+      \ medizinischen Rehabilitation,2.Leistungen zur Teilhabe am Arbeitsleben,3.Leistungen\
+      \ zur Teilhabe an Bildung und4.Leistungen zur Sozialen Teilhabe. (2) Leistungen\
+      \ nach Absa\n§ 103. (1) Werden Leistungen der Eingliederungshilfe in Einrichtungen\
+      \ oder Räumlichkeiten im Sinne des § 43a des Elften Buches in Verbindung mit\
+      \ § 71 Absatz 4 des Elften Buches erbracht, umfasst die Leistung auch die Pflegeleistungen\
+      \ in diesen Ein\n§ 104. (1) Die Leistungen der Eingliederungshilfe bestimmen\
+      \ sich nach der Besonderheit des Einzelfalles, insbesondere nach der Art des\
+      \ Bedarfes, den persönlichen Verhältnissen, dem Sozialraum und den eigenen Kräften\
+      \ und Mitteln; dabei ist auch die\n§ 105. (1) Die Leistungen der Eingliederungshilfe\
+      \ werden als Sach-, Geld- oder Dienstleistung erbracht. (2) Zur Dienstleistung\
+      \ gehören insbesondere die Beratung und Unterstützung in Angelegenheiten der\
+      \ Leistungen der Eingliederungshilfe sowie in s\n§ 106. (1) Zur Erfüllung der\
+      \ Aufgaben dieses Teils werden die Leistungsberechtigten, auf ihren Wunsch auch\
+      \ im Beisein einer Person ihres Vertrauens, vom Träger der Eingliederungshilfe\
+      \ beraten und, soweit erforderlich, unterstützt. Die Beratung erf\n§ 107. (1)\
+      \ Der Anspruch auf Leistungen der Eingliederungshilfe kann nicht übertragen,\
+      \ verpfändet oder gepfändet werden. (2) Über Art und Maß der Leistungserbringung\
+      \ ist nach pflichtgemäßem Ermessen zu entscheiden, soweit das Ermessen nicht\
+      \ ausgesc\n§ 108. (1) Die Leistungen der Eingliederungshilfe nach diesem Teil\
+      \ werden auf Antrag erbracht. Die Leistungen werden frühestens ab dem Ersten\
+      \ des Monats der Antragstellung erbracht, wenn zu diesem Zeitpunkt die Voraussetzungen\
+      \ bereits vorlagen. (2\n§ 109. (1) Leistungen zur medizinischen Rehabilitation\
+      \ sind insbesondere die in § 42 Absatz 2 und 3 und § 64 Absatz 1 Nummer 3 bis\
+      \ 6 genannten Leistungen. (2) Die Leistungen zur medizinischen Rehabilitation\
+      \ entsprechen den Rehabilitationsleistunge\n§ 110. (1) Leistungsberechtigte\
+      \ haben entsprechend den Bestimmungen der gesetzlichen Krankenversicherung die\
+      \ freie Wahl unter den Ärzten und Zahnärzten sowie unter den Krankenhäusern\
+      \ und Vorsorge- und Rehabilitationseinrichtungen. (2) Bei der Erbr\n§ 111. (1)\
+      \ Leistungen zur Beschäftigung umfassen 1.Leistungen im Arbeitsbereich anerkannter\
+      \ Werkstätten für behinderte Menschen nach den §§ 58 und 62,2.Leistungen bei\
+      \ anderen Leistungsanbietern nach den §§ 60 und 62,3.Leistungen bei privaten\
+      \ und ö\n§ 112. (1) Leistungen zur Teilhabe an Bildung umfassen 1.Hilfen zu\
+      \ einer Schulbildung, insbesondere im Rahmen der allgemeinen Schulpflicht und\
+      \ zum Besuch weiterführender Schulen einschließlich der Vorbereitung hierzu;\
+      \ die Bestimmungen über die Erm\n§ 113. (1) Leistungen zur Sozialen Teilhabe\
+      \ werden erbracht, um eine gleichberechtigte Teilhabe am Leben in der Gemeinschaft\
+      \ zu ermöglichen oder zu erleichtern, soweit sie nicht nach den Kapiteln 3 bis\
+      \ 5 erbracht werden. Hierzu gehört, Leistungsbe\n§ 114. Bei den Leistungen zur\
+      \ Mobilität nach § 113 Absatz 2 Nummer 7 gilt § 83 mit der Maßgabe, dass 1.die\
+      \ Leistungsberechtigten zusätzlich zu den in § 83 Absatz 2 genannten Voraussetzungen\
+      \ zur Teilhabe am Leben in der Gemeinschaft ständig auf die\n§ 115. Werden Leistungen\
+      \ bei einem oder mehreren Anbietern über Tag und Nacht erbracht, können den\
+      \ Leistungsberechtigten oder ihren Angehörigen zum gegenseitigen Besuch Beihilfen\
+      \ geleistet werden, soweit es im Einzelfall erforderlich ist.\n§ 116. (1) Die\
+      \ Leistungen 1.zur Assistenz zur Übernahme von Handlungen zur Alltagsbewältigung\
+      \ sowie Begleitung der Leistungsberechtigten (§ 113 Absatz 2 Nummer 2 in Verbindung\
+      \ mit § 78 Absatz 2 Nummer 1 und Absatz 5),2.zur Förderung der Verständig\n\
+      § 117. (1) Das Gesamtplanverfahren ist nach folgenden Maßstäben durchzuführen:\
+      \ 1.Beteiligung des Leistungsberechtigten in allen Verfahrensschritten, beginnend\
+      \ mit der Beratung,2.Dokumentation der Wünsche des Leistungsberechtigten zu\
+      \ Ziel und Art d\n§ 118. (1) Der Träger der Eingliederungshilfe hat die Leistungen\
+      \ nach den Kapiteln 3 bis 6 unter Berücksichtigung der Wünsche des Leistungsberechtigten\
+      \ festzustellen. Die Ermittlung des individuellen Bedarfes des Leistungsberechtigten\
+      \ muss durch e\n§ 119. (1) Mit Zustimmung des Leistungsberechtigten kann der\
+      \ Träger der Eingliederungshilfe eine Gesamtplankonferenz durchführen, um die\
+      \ Leistungen für den Leistungsberechtigten nach den Kapiteln 3 bis 6 sicherzustellen.\
+      \ Die Leistungsberechtigten,\n§ 120. (1) Nach Abschluss der Gesamtplankonferenz\
+      \ stellen der Träger der Eingliederungshilfe und die beteiligten Leistungsträger\
+      \ ihre Leistungen nach den für sie geltenden Leistungsgesetzen innerhalb der\
+      \ Fristen nach den §§ 14 und 15 fest. (2) Der\n§ 121. (1) Der Träger der Eingliederungshilfe\
+      \ stellt unverzüglich nach der Feststellung der Leistungen einen Gesamtplan\
+      \ insbesondere zur Durchführung der einzelnen Leistungen oder einer Einzelleistung\
+      \ auf. (2) Der Gesamtplan dient der Steuerung, W\n§ 122. Der Träger der Eingliederungshilfe\
+      \ kann mit dem Leistungsberechtigten eine Teilhabezielvereinbarung zur Umsetzung\
+      \ der Mindestinhalte des Gesamtplanes oder von Teilen der Mindestinhalte des\
+      \ Gesamtplanes abschließen. Die Vereinbarung wird für\n§ 123. (1) Der Träger\
+      \ der Eingliederungshilfe darf Leistungen der Eingliederungshilfe mit Ausnahme\
+      \ der Leistungen nach § 113 Absatz 2 Nummer 2 in Verbindung mit § 78 Absatz\
+      \ 5 und § 116 Absatz 1 durch Dritte (Leistungserbringer) nur bewilligen, sow\n\
+      § 124. (1) Sind geeignete Leistungserbringer vorhanden, soll der Träger der\
+      \ Eingliederungshilfe zur Erfüllung seiner Aufgaben eigene Angebote nicht neu\
+      \ schaffen. Geeignet ist ein externer Leistungserbringer, der unter Sicherstellung\
+      \ der Grundsätze\n§ 125. (1) In der schriftlichen Vereinbarung zwischen dem\
+      \ Träger der Eingliederungshilfe und dem Leistungserbringer sind zu regeln:\
+      \ 1.Inhalt, Umfang und Qualität einschließlich der Wirksamkeit der Leistungen\
+      \ der Eingliederungshilfe (Leistungsverei\n§ 126. (1) Der Leistungserbringer\
+      \ oder der Träger der Eingliederungshilfe hat die jeweils andere Partei schriftlich\
+      \ zu Verhandlungen über den Abschluss einer Vereinbarung gemäß § 125 aufzufordern.\
+      \ Bei einer Aufforderung zum Abschluss einer Folgeve\n§ 127. (1) Mit der Zahlung\
+      \ der vereinbarten Vergütung gelten alle während des Vereinbarungszeitraumes\
+      \ entstandenen Ansprüche des Leistungserbringers auf Vergütung der Leistung\
+      \ der Eingliederungshilfe als abgegolten. Die im Einzelfall zu zahlende V\n\
+      § 128. (1) Soweit tatsächliche Anhaltspunkte dafür bestehen, dass ein Leistungserbringer\
+      \ seine vertraglichen oder gesetzlichen Pflichten nicht erfüllt, prüft der Träger\
+      \ der Eingliederungshilfe oder ein von diesem beauftragter Dritter die Wirtschaf\n\
+      § 129. (1) Hält ein Leistungserbringer seine gesetzlichen oder vertraglichen\
+      \ Verpflichtungen ganz oder teilweise nicht ein, ist die vereinbarte Vergütung\
+      \ für die Dauer der Pflichtverletzung entsprechend zu kürzen. Über die Höhe\
+      \ des Kürzungsbetrags\n§ 130. Der Träger der Eingliederungshilfe kann die Vereinbarungen\
+      \ mit einem Leistungserbringer fristlos kündigen, wenn ihm ein Festhalten an\
+      \ den Vereinbarungen auf Grund einer groben Verletzung einer gesetzlichen oder\
+      \ vertraglichen Verpflichtung d\n§ 131. (1) Die Träger der Eingliederungshilfe\
+      \ schließen auf Landesebene mit den Vereinigungen der Leistungserbringer gemeinsam\
+      \ und einheitlich Rahmenverträge zu den schriftlichen Vereinbarungen nach §\
+      \ 125 ab. Die Rahmenverträge bestimmen 1.die näh\n§ 132. (1) Leistungsträger\
+      \ und Träger der Leistungserbringer können Zielvereinbarungen zur Erprobung\
+      \ neuer und zur Weiterentwicklung der bestehenden Leistungs- und Finanzierungsstrukturen\
+      \ abschließen. (2) Die individuellen Leistungsansprüche der L\n§ 133. (1) Für\
+      \ jedes Land oder für Teile eines Landes wird eine Schiedsstelle gebildet. (2)\
+      \ Die Schiedsstelle besteht aus Vertretern der Leistungserbringer und Vertretern\
+      \ der Träger der Eingliederungshilfe in gleicher Zahl sowie einem unparteiisch\n\
+      § 134. (1) In der schriftlichen Vereinbarung zur Erbringung von Leistungen für\
+      \ minderjährige Leistungsberechtigte zwischen dem Träger der Eingliederungshilfe\
+      \ und dem Leistungserbringer sind zu regeln: 1.Inhalt, Umfang und Qualität einschließlich\
+      \ d\n§ 135. (1) Maßgeblich für die Ermittlung des Beitrages nach § 136 ist die\
+      \ Summe der Einkünfte des Vorvorjahres nach § 2 Absatz 2 des Einkommensteuergesetzes\
+      \ sowie bei Renteneinkünften die Bruttorente des Vorvorjahres. (2) Wenn zum\
+      \ Zeitpunkt der Le\n§ 136. (1) Bei den Leistungen nach diesem Teil ist ein Beitrag\
+      \ zu den Aufwendungen aufzubringen, wenn das Einkommen im Sinne des § 135 der\
+      \ antragstellenden Person sowie bei minderjährigen Personen der im Haushalt\
+      \ lebenden Eltern oder des im Hausha\n§ 137. (1) Die antragstellende Person\
+      \ im Sinne des § 136 Absatz 1 hat aus dem Einkommen im Sinne des § 135 einen\
+      \ Beitrag zu den Aufwendungen nach Maßgabe der Absätze 2 und 3 aufzubringen.\
+      \ (2) Wenn das Einkommen die Beträge nach § 136 Absatz 2 über\n§ 138. (1) Ein\
+      \ Beitrag ist nicht aufzubringen bei 1.heilpädagogischen Leistungen nach § 113\
+      \ Absatz 2 Nummer 3,2.Leistungen zur medizinischen Rehabilitation nach § 109,3.Leistungen\
+      \ zur Teilhabe am Arbeitsleben nach § 111 Absatz 1,4.Leistungen zur T\n§ 139.\
+      \ Zum Vermögen im Sinne dieses Teils gehört das gesamte verwertbare Vermögen.\
+      \ Die Leistungen nach diesem Teil dürfen nicht abhängig gemacht werden vom Einsatz\
+      \ oder von der Verwertung des Vermögens im Sinne des § 90 Absatz 2 Nummer 1\
+      \ bis 8 und\n§ 140. (1) Die antragstellende Person sowie bei minderjährigen\
+      \ Personen die im Haushalt lebenden Eltern oder ein Elternteil haben vor der\
+      \ Inanspruchnahme von Leistungen nach diesem Teil die erforderlichen Mittel\
+      \ aus ihrem Vermögen aufzubringen. (2\n§ 141. (1) Hat eine Person im Sinne von\
+      \ § 136 Absatz 1 oder der nicht getrennt lebende Ehegatte oder Lebenspartner\
+      \ für die antragstellende Person einen Anspruch gegen einen anderen, der kein\
+      \ Leistungsträger im Sinne des § 12 des Ersten Buches ist,\n§ 142. (1) Minderjährigen\
+      \ Leistungsberechtigten und ihren Eltern oder einem Elternteil ist bei Leistungen\
+      \ im Sinne des § 138 Absatz 1 Nummer 1, 2, 4, 5 und 7 die Aufbringung der Mittel\
+      \ für die Kosten des Lebensunterhalts nur in Höhe der für den hä\n§ 143. Zur\
+      \ Beurteilung der Auswirkungen dieses Teils und zu seiner Fortentwicklung werden\
+      \ Erhebungen über 1.die Leistungsberechtigten und2.die Ausgaben und Einnahmen\
+      \ der Träger der Eingliederungshilfeals Bundesstatistik durchgeführt.\n§ 144.\
+      \ (1) Erhebungsmerkmale bei den Erhebungen nach § 143 Nummer 1 sind für jeden\
+      \ Leistungsberechtigten 1.Geschlecht, Geburtsmonat und -jahr, Staatsangehörigkeit,\
+      \ Bundesland, Wohngemeinde und Gemeindeteil, Kennnummer des Trägers, mit anderen\
+      \ Leis\n§ 145. (1) Hilfsmerkmale sind 1.Name und Anschrift des Auskunftspflichtigen,2.Name,\
+      \ Telefonnummer und E-Mail-Adresse der für eventuelle Rückfragen zur Verfügung\
+      \ stehenden Person,3.für die Erhebung nach § 143 Nummer 1 die Kennnummer des\
+      \ Leistungsbe\n§ 146. Die Erhebungen erfolgen jährlich für das abgelaufene Kalenderjahr.\n\
+      § 147. (1) Für die Erhebungen besteht Auskunftspflicht. Die Angaben nach § 145\
+      \ Absatz 1 Nummer 2 und die Angaben zum Gemeindeteil nach § 144 Absatz 1 Nummer\
+      \ 1 sind freiwillig. (2) Auskunftspflichtig sind die Träger der Eingliederungshilfe.\n\
+      § 148. (1) Die in sich schlüssigen und nach einheitlichen Standards formatierten\
+      \ Einzeldatensätze sind von den Auskunftspflichtigen elektronisch bis zum Ablauf\
+      \ von 40 Arbeitstagen nach Ende des jeweiligen Berichtszeitraums an das jeweilige\
+      \ statist\n§ 149. Für Personen, die Leistungen der Eingliederungshilfe für behinderte\
+      \ Menschen erhalten, deren Betreuung am 26. Juni 1996 durch von ihnen beschäftigte\
+      \ Personen oder ambulante Dienste sichergestellt wurde, gilt § 3a des Bundessozialhilfegesetz\n\
+      § 150. Abweichend von Kapitel 9 sind bei der Festsetzung von Leistungen für\
+      \ Leistungsberechtigte, die am 31. Dezember 2019 Leistungen nach dem Sechsten\
+      \ Kapitel des Zwölften Buches in der Fassung vom 31. Dezember 2019 erhalten\
+      \ haben und von denen e\n§ 150a. § 100 Absatz 1 findet keine Anwendung, soweit\
+      \ Leistungsberechtigte nach § 18 des Asylbewerberleistungsgesetzes Leistungen\
+      \ nach dem Asylbewerberleistungsgesetz erhalten.\n§ 151. (1) Die Regelungen\
+      \ dieses Teils gelten für schwerbehinderte und diesen gleichgestellte behinderte\
+      \ Menschen. (2) Die Gleichstellung behinderter Menschen mit schwerbehinderten\
+      \ Menschen (§ 2 Absatz 3) erfolgt auf Grund einer Feststellung nach \n§ 152.\
+      \ (1) Auf Antrag des behinderten Menschen stellen die für die Durchführung des\
+      \ Vierzehnten Buches zuständigen Behörden das Vorliegen einer Behinderung und\
+      \ den Grad der Behinderung zum Zeitpunkt der Antragstellung fest. Auf Antrag\
+      \ kann festges\n§ 153. (1) Die Bundesregierung wird ermächtigt, durch Rechtsverordnung\
+      \ mit Zustimmung des Bundesrates nähere Vorschriften zu erlassen über 1.das\
+      \ Format, die Gestaltung und die Gültigkeit der Ausweise nach § 152 Absatz 5,2.das\
+      \ Format, die Ausstellu\n§ 153a. (1) Beim Bundesministerium für Arbeit und Soziales\
+      \ wird ein unabhängiger „Sachverständigenbeirat Versorgungsmedizinische Begutachtung“\
+      \ gebildet. Der Beirat berät das Bundesministerium für Arbeit und Soziales zu\
+      \ allen versorgungsärztlichen A\n§ 154. (1) Private und öffentliche Arbeitgeber\
+      \ (Arbeitgeber) mit jahresdurchschnittlich monatlich mindestens 20 Arbeitsplätzen\
+      \ im Sinne des § 156 haben auf wenigstens 5 Prozent der Arbeitsplätze schwerbehinderte\
+      \ Menschen zu beschäftigen. Dabei sin\n§ 155. (1) Im Rahmen der Erfüllung der\
+      \ Beschäftigungspflicht sind in angemessenem Umfang zu beschäftigen: 1.schwerbehinderte\
+      \ Menschen, die nach Art oder Schwere ihrer Behinderung im Arbeitsleben besonders\
+      \ betroffen sind, insbesondere solche, a)die\n§ 156. (1) Arbeitsplätze im Sinne\
+      \ dieses Teils sind alle Stellen, auf denen Arbeitnehmerinnen und Arbeitnehmer,\
+      \ Beamtinnen und Beamte, Richterinnen und Richter sowie Auszubildende und andere\
+      \ zu ihrer beruflichen Bildung Eingestellte beschäftigt we\n§ 157. (1) Bei der\
+      \ Berechnung der Mindestzahl von Arbeitsplätzen und der Zahl der Arbeitsplätze,\
+      \ auf denen schwerbehinderte Menschen zu beschäftigen sind (§ 154), zählen Stellen,\
+      \ auf denen Auszubildende beschäftigt werden, nicht mit. Das Gleiche g\n§ 158.\
+      \ (1) Ein schwerbehinderter Mensch, der auf einem Arbeitsplatz im Sinne des\
+      \ § 156 Absatz 1 oder Absatz 2 Nummer 1 oder 4 beschäftigt wird, wird auf einen\
+      \ Pflichtarbeitsplatz für schwerbehinderte Menschen angerechnet. (2) Ein schwerbehinderter\n\
+      § 159. (1) Die Bundesagentur für Arbeit kann die Anrechnung eines schwerbehinderten\
+      \ Menschen, besonders eines schwerbehinderten Menschen im Sinne des § 155 Absatz\
+      \ 1 auf mehr als einen Pflichtarbeitsplatz, höchstens drei Pflichtarbeitsplätze\
+      \ für sc\n§ 160. (1) Solange Arbeitgeber die vorgeschriebene Zahl schwerbehinderter\
+      \ Menschen nicht beschäftigen, entrichten sie für jeden unbesetzten Pflichtarbeitsplatz\
+      \ für schwerbehinderte Menschen eine Ausgleichsabgabe. Die Zahlung der Ausgleichsabgabe\
+      \ h\n§ 161. (1) Zur besonderen Förderung der Einstellung und Beschäftigung schwerbehinderter\
+      \ Menschen auf Arbeitsplätzen und zur Förderung von Maßnahmen, die den Interessen\
+      \ mehrerer Länder auf dem Gebiet der Förderung der Teilhabe schwerbehinderter\
+      \ Men\n§ 162. Die Bundesregierung wird ermächtigt, durch Rechtsverordnung mit\
+      \ Zustimmung des Bundesrates 1.die Pflichtquote nach § 154 Absatz 1 nach dem\
+      \ jeweiligen Bedarf an Arbeitsplätzen für schwerbehinderte Menschen zu ändern,\
+      \ jedoch auf höchstens 10 \n§ 163. (1) Die Arbeitgeber haben, gesondert für\
+      \ jeden Betrieb und jede Dienststelle, ein Verzeichnis der bei ihnen beschäftigten\
+      \ schwerbehinderten, ihnen gleichgestellten behinderten Menschen und sonstigen\
+      \ anrechnungsfähigen Personen laufend zu fü\n§ 164. (1) Die Arbeitgeber sind\
+      \ verpflichtet zu prüfen, ob freie Arbeitsplätze mit schwerbehinderten Menschen,\
+      \ insbesondere mit bei der Agentur für Arbeit arbeitslos oder arbeitsuchend\
+      \ gemeldeten schwerbehinderten Menschen, besetzt werden können. \n§ 165. Die\
+      \ Dienststellen der öffentlichen Arbeitgeber melden den Agenturen für Arbeit\
+      \ frühzeitig nach einer erfolglosen Prüfung zur internen Besetzung des Arbeitsplatzes\
+      \ frei werdende und neu zu besetzende sowie neue Arbeitsplätze (§ 156). Mit\
+      \ die\n§ 166. (1) Die Arbeitgeber treffen mit der Schwerbehindertenvertretung\
+      \ und den in § 176 genannten Vertretungen in Zusammenarbeit mit dem Inklusionsbeauftragten\
+      \ des Arbeitgebers (§ 181) eine verbindliche Inklusionsvereinbarung. Auf Antrag\
+      \ der Schwe\n§ 167. (1) Der Arbeitgeber schaltet bei Eintreten von personen-,\
+      \ verhaltens- oder betriebsbedingten Schwierigkeiten im Arbeits- oder sonstigen\
+      \ Beschäftigungsverhältnis, die zur Gefährdung dieses Verhältnisses führen können,\
+      \ möglichst frühzeitig di\n§ 168. Die Kündigung des Arbeitsverhältnisses eines\
+      \ schwerbehinderten Menschen durch den Arbeitgeber bedarf der vorherigen Zustimmung\
+      \ des Integrationsamtes.\n§ 169. Die Kündigungsfrist beträgt mindestens vier\
+      \ Wochen.\n§ 170. (1) Die Zustimmung zur Kündigung beantragt der Arbeitgeber\
+      \ bei dem für den Sitz des Betriebes oder der Dienststelle zuständigen Integrationsamt\
+      \ schriftlich oder elektronisch. Der Begriff des Betriebes und der Begriff der\
+      \ Dienststelle im Sin\n§ 171. (1) Das Integrationsamt soll die Entscheidung,\
+      \ falls erforderlich, auf Grund mündlicher Verhandlung, innerhalb eines Monats\
+      \ vom Tag des Eingangs des Antrages an treffen. (2) Die Entscheidung wird dem\
+      \ Arbeitgeber und dem schwerbehinderten Me\n§ 172. (1) Das Integrationsamt erteilt\
+      \ die Zustimmung bei Kündigungen in Betrieben und Dienststellen, die nicht nur\
+      \ vorübergehend eingestellt oder aufgelöst werden, wenn zwischen dem Tag der\
+      \ Kündigung und dem Tag, bis zu dem Gehalt oder Lohn gezah\n§ 173. (1) Die Vorschriften\
+      \ dieses Kapitels gelten nicht für schwerbehinderte Menschen, 1.deren Arbeitsverhältnis\
+      \ zum Zeitpunkt des Zugangs der Kündigungserklärung ohne Unterbrechung noch\
+      \ nicht länger als sechs Monate besteht oder2.die auf Stellen\n§ 174. (1) Die\
+      \ Vorschriften dieses Kapitels gelten mit Ausnahme von § 169 auch bei außerordentlicher\
+      \ Kündigung, soweit sich aus den folgenden Bestimmungen nichts Abweichendes\
+      \ ergibt. (2) Die Zustimmung zur Kündigung kann nur innerhalb von zwei Woc\n\
+      § 175. Die Beendigung des Arbeitsverhältnisses eines schwerbehinderten Menschen\
+      \ bedarf auch dann der vorherigen Zustimmung des Integrationsamtes, wenn sie\
+      \ im Falle des Eintritts einer teilweisen Erwerbsminderung, der Erwerbsminderung\
+      \ auf Zeit, der\n§ 176. Betriebs-, Personal-, Richter-, Staatsanwalts- und Präsidialrat\
+      \ fördern die Eingliederung schwerbehinderter Menschen. Sie achten insbesondere\
+      \ darauf, dass die dem Arbeitgeber nach den §§ 154, 155 und 164 bis 167 obliegenden\
+      \ Verpflichtungen \n§ 177. (1) In Betrieben und Dienststellen, in denen wenigstens\
+      \ fünf schwerbehinderte Menschen nicht nur vorübergehend beschäftigt sind, werden\
+      \ eine Vertrauensperson und wenigstens ein stellvertretendes Mitglied gewählt,\
+      \ das die Vertrauensperson im\n§ 178. (1) Die Schwerbehindertenvertretung fördert\
+      \ die Eingliederung schwerbehinderter Menschen in den Betrieb oder die Dienststelle,\
+      \ vertritt ihre Interessen in dem Betrieb oder der Dienststelle und steht ihnen\
+      \ beratend und helfend zur Seite. Sie\n§ 179. (1) Die Vertrauenspersonen führen\
+      \ ihr Amt unentgeltlich als Ehrenamt. (2) Die Vertrauenspersonen dürfen in der\
+      \ Ausübung ihres Amtes nicht behindert oder wegen ihres Amtes nicht benachteiligt\
+      \ oder begünstigt werden; dies gilt auch für ihre b\n§ 180. (1) Ist für mehrere\
+      \ Betriebe eines Arbeitgebers ein Gesamtbetriebsrat oder für den Geschäftsbereich\
+      \ mehrerer Dienststellen ein Gesamtpersonalrat errichtet, wählen die Schwerbehindertenvertretungen\
+      \ der einzelnen Betriebe oder Dienststellen e\n§ 181. Der Arbeitgeber bestellt\
+      \ einen Inklusionsbeauftragten, der ihn in Angelegenheiten schwerbehinderter\
+      \ Menschen verantwortlich vertritt; falls erforderlich, können mehrere Inklusionsbeauftragte\
+      \ bestellt werden. Der Inklusionsbeauftragte soll n\n§ 182. (1) Arbeitgeber,\
+      \ Inklusionsbeauftragter des Arbeitgebers, Schwerbehindertenvertretung und Betriebs-,\
+      \ Personal-, Richter-, Staatsanwalts- oder Präsidialrat arbeiten zur Teilhabe\
+      \ schwerbehinderter Menschen am Arbeitsleben in dem Betrieb oder \n§ 183. Die\
+      \ Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des\
+      \ Bundesrates nähere Vorschriften über die Vorbereitung und Durchführung der\
+      \ Wahl der Schwerbehindertenvertretung und ihrer Stufenvertretungen zu erlassen.\n\
+      § 184. (1) Soweit die besonderen Regelungen zur Teilhabe schwerbehinderter Menschen\
+      \ am Arbeitsleben nicht durch freie Entschließung der Arbeitgeber erfüllt werden,\
+      \ werden sie 1.in den Ländern von dem Amt für die Sicherung der Integration\
+      \ schwerbeh\n§ 185. (1) Das Integrationsamt hat folgende Aufgaben: 1.die Erhebung\
+      \ und Verwendung der Ausgleichsabgabe,2.den Kündigungsschutz,3.die begleitende\
+      \ Hilfe im Arbeitsleben,4.die zeitweilige Entziehung der besonderen Hilfen für\
+      \ schwerbehinderte Mensche\n§ 185a. (1) Einheitliche Ansprechstellen für Arbeitgeber\
+      \ informieren, beraten und unterstützen Arbeitgeber bei der Ausbildung, Einstellung\
+      \ und Beschäftigung von schwerbehinderten Menschen. (2) Die Einheitlichen Ansprechstellen\
+      \ für Arbeitgeber werde\n§ 186. (1) Bei jedem Integrationsamt wird ein Beratender\
+      \ Ausschuss für behinderte Menschen gebildet, der die Teilhabe der behinderten\
+      \ Menschen am Arbeitsleben fördert, das Integrationsamt bei der Durchführung\
+      \ der besonderen Regelungen für schwerbe\n§ 187. (1) Die Bundesagentur für Arbeit\
+      \ hat folgende Aufgaben: 1.die Berufsberatung, Ausbildungsvermittlung und Arbeitsvermittlung\
+      \ schwerbehinderter Menschen einschließlich der Vermittlung von in Werkstätten\
+      \ für behinderte Menschen Beschäftigten a\n§ 188. (1) Bei der Zentrale der Bundesagentur\
+      \ für Arbeit wird ein Beratender Ausschuss für behinderte Menschen gebildet,\
+      \ der die Teilhabe der behinderten Menschen am Arbeitsleben durch Vorschläge\
+      \ fördert und die Bundesagentur für Arbeit bei der Du\n§ 189. (1) Die Beratenden\
+      \ Ausschüsse für behinderte Menschen (§§ 186, 188) wählen aus den ihnen angehörenden\
+      \ Mitgliedern von Seiten der Arbeitnehmer, Arbeitgeber oder Organisationen behinderter\
+      \ Menschen jeweils für die Dauer eines Jahres eine Vors\n§ 190. (1) Die Landesregierung\
+      \ oder die von ihr bestimmte Stelle kann die Verlängerung der Gültigkeitsdauer\
+      \ der Ausweise nach § 152 Absatz 5, für die eine Feststellung nach § 152 Absatz\
+      \ 1 nicht zu treffen ist, auf andere Behörden übertragen. Im Üb\n§ 191. Die\
+      \ Bundesregierung wird ermächtigt, durch Rechtsverordnung mit Zustimmung des\
+      \ Bundesrates das Nähere über die Voraussetzungen des Anspruchs nach § 49 Absatz\
+      \ 8 Nummer 3 und § 185 Absatz 5 sowie über die Dauer und Ausführung der Leistungen\
+      \ z\n§ 192. (1) Integrationsfachdienste sind Dienste Dritter, die bei der Durchführung\
+      \ der Maßnahmen zur Teilhabe schwerbehinderter Menschen am Arbeitsleben beteiligt\
+      \ werden. (2) Schwerbehinderte Menschen im Sinne des Absatzes 1 sind insbesondere\
+      \ 1.sch\n§ 193. (1) Die Integrationsfachdienste können zur Teilhabe schwerbehinderter\
+      \ Menschen am Arbeitsleben (Aufnahme, Ausübung und Sicherung einer möglichst\
+      \ dauerhaften Beschäftigung) beteiligt werden, indem sie 1.die schwerbehinderten\
+      \ Menschen beraten\n§ 194. (1) Die Integrationsfachdienste werden im Auftrag\
+      \ der Integrationsämter oder der Rehabilitationsträger tätig. Diese bleiben\
+      \ für die Ausführung der Leistung verantwortlich. (2) Im Auftrag legt der Auftraggeber\
+      \ in Abstimmung mit dem Integrati\n§ 195. (1) Die Integrationsfachdienste müssen\
+      \ 1.nach der personellen, räumlichen und sächlichen Ausstattung in der Lage\
+      \ sein, ihre gesetzlichen Aufgaben wahrzunehmen,2.über Erfahrungen mit dem zu\
+      \ unterstützenden Personenkreis (§ 192 Absatz 2) verf\n§ 196. (1) Die Inanspruchnahme\
+      \ von Integrationsfachdiensten wird vom Auftraggeber vergütet. Die Vergütung\
+      \ für die Inanspruchnahme von Integrationsfachdiensten kann bei Beauftragung\
+      \ durch das Integrationsamt aus Mitteln der Ausgleichsabgabe erbrach\n§ 197.\
+      \ (1) Der Integrationsfachdienst dokumentiert Verlauf und Ergebnis der jeweiligen\
+      \ Bemühungen um die Förderung der Teilhabe am Arbeitsleben. Er erstellt jährlich\
+      \ eine zusammenfassende Darstellung der Ergebnisse und legt diese den Auftraggebern\n\
+      § 198. (1) Das Bundesministerium für Arbeit und Soziales wird ermächtigt, durch\
+      \ Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über den Begriff\
+      \ und die Aufgaben des Integrationsfachdienstes, die für sie geltenden fachlichen\
+      \ Anforderung\n§ 199. (1) Die besonderen Regelungen für schwerbehinderte Menschen\
+      \ werden nicht angewendet nach dem Wegfall der Voraussetzungen nach § 2 Absatz\
+      \ 2; wenn sich der Grad der Behinderung auf weniger als 50 verringert, jedoch\
+      \ erst am Ende des dritten Ka\n§ 200. (1) Einem schwerbehinderten Menschen,\
+      \ der einen zumutbaren Arbeitsplatz ohne berechtigten Grund zurückweist oder\
+      \ aufgibt oder sich ohne berechtigten Grund weigert, an einer Maßnahme zur Teilhabe\
+      \ am Arbeitsleben teilzunehmen, oder sonst durc\n§ 201. (1) Den Widerspruchsbescheid\
+      \ nach § 73 der Verwaltungsgerichtsordnung erlässt bei Verwaltungsakten der\
+      \ Integrationsämter und bei Verwaltungsakten der örtlichen Fürsorgestellen (§\
+      \ 190 Absatz 2) der Widerspruchsausschuss bei dem Integrationsa\n§ 202. (1)\
+      \ Bei jedem Integrationsamt besteht ein Widerspruchsausschuss aus sieben Mitgliedern,\
+      \ und zwar aus zwei Mitgliedern, die schwerbehinderte Arbeitnehmer oder Arbeitnehmerinnen\
+      \ sind, zwei Mitgliedern, die Arbeitgeber sind, einem Mitglied, da\n§ 203. (1)\
+      \ Die Bundesagentur für Arbeit richtet Widerspruchsausschüsse ein, die aus sieben\
+      \ Mitgliedern bestehen, und zwar aus zwei Mitgliedern, die schwerbehinderte\
+      \ Arbeitnehmer oder Arbeitnehmerinnen sind, zwei Mitgliedern, die Arbeitgeber\
+      \ sind, \n§ 204. (1) Für den Widerspruchsausschuss bei dem Integrationsamt (§\
+      \ 202) und die Widerspruchsausschüsse bei der Bundesagentur für Arbeit (§ 203)\
+      \ gilt § 189 Absatz 1 und 2 entsprechend. (2) Im Widerspruchsverfahren nach\
+      \ Kapitel 4 werden der Arbeitg\n§ 205. Verpflichtungen zur bevorzugten Einstellung\
+      \ und Beschäftigung bestimmter Personenkreise nach anderen Gesetzen entbinden\
+      \ den Arbeitgeber nicht von der Verpflichtung zur Beschäftigung schwerbehinderter\
+      \ Menschen nach den besonderen Regelungen \n§ 206. (1) Bei der Bemessung des\
+      \ Arbeitsentgelts und der Dienstbezüge aus einem bestehenden Beschäftigungsverhältnis\
+      \ werden Renten und vergleichbare Leistungen, die wegen der Behinderung bezogen\
+      \ werden, nicht berücksichtigt. Die völlige oder teilw\n§ 207. Schwerbehinderte\
+      \ Menschen werden auf ihr Verlangen von Mehrarbeit freigestellt.\n§ 208. (1)\
+      \ Schwerbehinderte Menschen haben Anspruch auf einen bezahlten zusätzlichen\
+      \ Urlaub von fünf Arbeitstagen im Urlaubsjahr; verteilt sich die regelmäßige\
+      \ Arbeitszeit des schwerbehinderten Menschen auf mehr oder weniger als fünf\
+      \ Arbeitstage i\n§ 209. (1) Die Vorschriften über Hilfen für behinderte Menschen\
+      \ zum Ausgleich behinderungsbedingter Nachteile oder Mehraufwendungen (Nachteilsausgleich)\
+      \ werden so gestaltet, dass sie unabhängig von der Ursache der Behinderung der\
+      \ Art oder Schwere \n§ 210. (1) Schwerbehinderte Menschen, die in Heimarbeit\
+      \ beschäftigt oder diesen gleichgestellt sind (§ 1 Absatz 1 und 2 des Heimarbeitsgesetzes)\
+      \ und in der Hauptsache für den gleichen Auftraggeber arbeiten, werden auf die\
+      \ Arbeitsplätze für schwerb\n§ 211. (1) Die besonderen Vorschriften und Grundsätze\
+      \ für die Besetzung der Beamtenstellen sind unbeschadet der Geltung dieses Teils\
+      \ auch für schwerbehinderte Beamtinnen und Beamte so zu gestalten, dass die\
+      \ Einstellung und Beschäftigung schwerbehi\n§ 212. Soweit zur Ausübung einer\
+      \ unabhängigen Tätigkeit eine Zulassung erforderlich ist, soll schwerbehinderten\
+      \ Menschen, die eine Zulassung beantragen, bei fachlicher Eignung und Erfüllung\
+      \ der sonstigen gesetzlichen Voraussetzungen die Zulassung \n§ 213. (1) Die\
+      \ Beschäftigten der Integrationsämter, der Bundesagentur für Arbeit, der Rehabilitationsträger\
+      \ sowie der von diesen Stellen beauftragten Integrationsfachdienste und die\
+      \ Mitglieder der Ausschüsse und des Beirates für die Teilhabe von M\n§ 214.\
+      \ (1) Über schwerbehinderte Menschen wird alle zwei Jahre eine Bundesstatistik\
+      \ durchgeführt. Sie umfasst die folgenden Erhebungsmerkmale: 1.die Zahl der\
+      \ schwerbehinderten Menschen mit gültigem Ausweis,2.die schwerbehinderten Menschen\
+      \ nach Geb\n§ 215. (1) Inklusionsbetriebe sind rechtlich und wirtschaftlich\
+      \ selbständige Unternehmen oder unternehmensinterne oder von öffentlichen Arbeitgebern\
+      \ im Sinne des § 154 Absatz 2 geführte Betriebe oder Abteilungen zur Beschäftigung\
+      \ schwerbehinderter\n§ 216. Die Inklusionsbetriebe bieten den schwerbehinderten\
+      \ Menschen Beschäftigung, Maßnahmen der betrieblichen Gesundheitsförderung und\
+      \ arbeitsbegleitende Betreuung an, soweit erforderlich auch Maßnahmen der beruflichen\
+      \ Weiterbildung oder Gelegenh\n§ 217. (1) Inklusionsbetriebe können aus Mitteln\
+      \ der Ausgleichsabgabe Leistungen für Aufbau, Erweiterung, Modernisierung und\
+      \ Ausstattung einschließlich einer betriebswirtschaftlichen Beratung und für\
+      \ besonderen Aufwand erhalten. (2) Die Finanzieru\n§ 218. Das Bundesministerium\
+      \ für Arbeit und Soziales wird ermächtigt, durch Rechtsverordnung mit Zustimmung\
+      \ des Bundesrates das Nähere über den Begriff und die Aufgaben der Inklusionsbetriebe,\
+      \ die für sie geltenden fachlichen Anforderungen, die Au\n§ 219. (1) Die Werkstatt\
+      \ für behinderte Menschen ist eine Einrichtung zur Teilhabe behinderter Menschen\
+      \ am Arbeitsleben im Sinne des Kapitels 10 des Teils 1 und zur Eingliederung\
+      \ in das Arbeitsleben. Sie hat denjenigen behinderten Menschen, die we\n§ 220.\
+      \ (1) Anerkannte Werkstätten nehmen diejenigen behinderten Menschen aus ihrem\
+      \ Einzugsgebiet auf, die die Aufnahmevoraussetzungen gemäß § 219 Absatz 2 erfüllen,\
+      \ wenn Leistungen durch die Rehabilitationsträger gewährleistet sind; die Möglichkei\n\
+      § 221. (1) Behinderte Menschen im Arbeitsbereich anerkannter Werkstätten stehen,\
+      \ wenn sie nicht Arbeitnehmer sind, zu den Werkstätten in einem arbeitnehmerähnlichen\
+      \ Rechtsverhältnis, soweit sich aus dem zugrunde liegenden Sozialleistungsverhältnis\n\
+      § 222. (1) Die in § 221 Absatz 1 genannten behinderten Menschen bestimmen und\
+      \ wirken unabhängig von ihrer Geschäftsfähigkeit durch Werkstatträte in den\
+      \ ihre Interessen berührenden Angelegenheiten der Werkstatt mit. Die Werkstatträte\
+      \ berücksichtige\n§ 223. (1) Arbeitgeber, die durch Aufträge an anerkannte Werkstätten\
+      \ für behinderte Menschen zur Beschäftigung behinderter Menschen beitragen,\
+      \ können 50 Prozent des auf die Arbeitsleistung der Werkstatt entfallenden Rechnungsbetrages\
+      \ solcher Auftr\n§ 224. (1) Aufträge der öffentlichen Hand, die von anerkannten\
+      \ Werkstätten für behinderte Menschen ausgeführt werden können, werden bevorzugt\
+      \ diesen Werkstätten angeboten; zudem können Werkstätten für behinderte Menschen\
+      \ nach Maßgabe der allgemein\n§ 225. Werkstätten für behinderte Menschen, die\
+      \ eine Vergünstigung im Sinne dieses Kapitels in Anspruch nehmen wollen, bedürfen\
+      \ der Anerkennung. Die Entscheidung über die Anerkennung trifft auf Antrag die\
+      \ Bundesagentur für Arbeit im Einvernehmen m\n§ 226. Die §§ 223 und 224 sind\
+      \ auch zugunsten von auf Grund des Blindenwarenvertriebsgesetzes anerkannten\
+      \ Blindenwerkstätten anzuwenden.\n§ 227. (1) Die Bundesregierung bestimmt durch\
+      \ Rechtsverordnung mit Zustimmung des Bundesrates das Nähere über den Begriff\
+      \ und die Aufgaben der Werkstatt für behinderte Menschen, die Aufnahmevoraussetzungen,\
+      \ die fachlichen Anforderungen, insbesonde\n§ 228. (1) Schwerbehinderte Menschen,\
+      \ die infolge ihrer Behinderung in ihrer Bewegungsfähigkeit im Straßenverkehr\
+      \ erheblich beeinträchtigt oder hilflos oder gehörlos sind, werden von Unternehmern,\
+      \ die öffentlichen Personenverkehr betreiben, gegen \n§ 229. (1) In seiner Bewegungsfähigkeit\
+      \ im Straßenverkehr erheblich beeinträchtigt ist, wer infolge einer Einschränkung\
+      \ des Gehvermögens (auch durch innere Leiden oder infolge von Anfällen oder\
+      \ von Störungen der Orientierungsfähigkeit) nicht ohne \n§ 230. (1) Nahverkehr\
+      \ im Sinne dieses Gesetzes ist der öffentliche Personenverkehr mit 1.Straßenbahnen\
+      \ und Obussen im Sinne des Personenbeförderungsgesetzes,2.Kraftfahrzeugen im\
+      \ Linienverkehr nach den §§ 42 und 43 des Personenbeförderungsgesetzes \n§ 231.\
+      \ (1) Die Fahrgeldausfälle im Nahverkehr werden nach einem Prozentsatz der von\
+      \ den Unternehmern oder den Nahverkehrsorganisationen im Sinne des § 233 Absatz\
+      \ 2 nachgewiesenen Fahrgeldeinnahmen im Nahverkehr erstattet. (2) Fahrgeldeinnahmen\
+      \ im \n§ 232. (1) Die Fahrgeldausfälle im Fernverkehr werden nach einem Prozentsatz\
+      \ der von den Unternehmern nachgewiesenen Fahrgeldeinnahmen im Fernverkehr erstattet.\
+      \ (2) Der maßgebende Prozentsatz wird vom Bundesministerium für Arbeit und Soziales\
+      \ im E\n§ 233. (1) Die Fahrgeldausfälle werden auf Antrag des Unternehmers erstattet.\
+      \ Bei einem von mehreren Unternehmern gebildeten zusammenhängenden Liniennetz\
+      \ mit einheitlichen oder verbundenen Beförderungsentgelten können die Anträge\
+      \ auch von einer Ge\n§ 234. Der Bund trägt die Aufwendungen für die unentgeltliche\
+      \ Beförderung 1.im Nahverkehr, soweit Unternehmen, die sich überwiegend in der\
+      \ Hand des Bundes oder eines mehrheitlich dem Bund gehörenden Unternehmens befinden\
+      \ (auch in Verkehrsverbünden\n§ 235. Von den durch die Ausgabe der Wertmarken\
+      \ erzielten jährlichen Einnahmen erhält der Bund einen Anteil von 27 Prozent.\
+      \ Dieser ist unter Berücksichtigung der in der Zeit vom 1. Januar bis 30. Juni\
+      \ eines Kalenderjahres eingegangenen Einnahmen z\n§ 236. Die für die Ausstellung\
+      \ der Ausweise nach § 152 Absatz 5 zuständigen Behörden erfassen 1.die am Jahresende\
+      \ im Umlauf befindlichen gültigen Ausweise, getrennt nach Art und besonderen\
+      \ Eintragungen,2.die im Kalenderjahr ausgegebenen Wertmarken\n§ 237. (1) Die\
+      \ Bundesregierung wird ermächtigt, in der Rechtsverordnung auf Grund des § 153\
+      \ Absatz 1 nähere Vorschriften über die Gestaltung der Wertmarken, ihre Verbindung\
+      \ mit dem Ausweis und Vermerke über ihre Gültigkeitsdauer zu erlassen. (2) D\n\
+      § 237a. (1) Mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe wird\
+      \ bestraft, wer entgegen § 179 Absatz 7 Satz 1 Nummer 2, auch in Verbindung\
+      \ mit Satz 2 oder § 180 Absatz 7, ein Betriebs- oder Geschäftsgeheimnis verwertet.\
+      \ (2) Die Tat wird \n§ 237b. (1) Mit Freiheitsstrafe bis zu einem Jahr oder\
+      \ mit Geldstrafe wird bestraft, wer entgegen § 179 Absatz 7 Satz 1, auch in\
+      \ Verbindung mit Satz 2 oder § 180 Absatz 7, ein dort genanntes Geheimnis offenbart.\
+      \ (2) Handelt der Täter gegen Entgelt \n§ 238. (1) Ordnungswidrig handelt, wer\
+      \ vorsätzlich oder fahrlässig 1.(weggefallen)2.entgegen § 163 Absatz 1 ein Verzeichnis\
+      \ nicht, nicht richtig, nicht vollständig oder nicht in der vorgeschriebenen\
+      \ Weise führt oder nicht oder nicht rechtzeitig vo\n§ 239. (1) Der Senat der\
+      \ Freien und Hansestadt Hamburg wird ermächtigt, die Schwerbehindertenvertretung\
+      \ für Angelegenheiten, die mehrere oder alle Dienststellen betreffen, in der\
+      \ Weise zu regeln, dass die Schwerbehindertenvertretungen aller Dienst\n§ 240.\
+      \ (1) Für den Bundesnachrichtendienst gilt dieses Gesetz mit folgenden Abweichungen:\
+      \ 1.Der Bundesnachrichtendienst gilt vorbehaltlich der Nummer 3 als einheitliche\
+      \ Dienststelle.2.Für den Bundesnachrichtendienst gelten die Pflichten zur Vorlag\n\
+      § 241. (1) Abweichend von § 154 Absatz 1 beträgt die Pflichtquote für die in\
+      \ § 154 Absatz 2 Nummer 1 und 4 genannten öffentlichen Arbeitgeber des Bundes\
+      \ weiterhin 6 Prozent, wenn sie am 31. Oktober 1999 auf mindestens 6 Prozent\
+      \ der Arbeitsplätze s"
+    scasp_encoding: ''
+- model: blawx.workspace
+  pk: 1
+  fields:
+    ruledoc: 1
+    workspace_name: sec_1_section
+    xml_content: ''
+    scasp_encoding: 'blawx_category(ai_system).
+
+      blawx_attribute(ai_system, sgb_ix_compliant, boolean).
+
+      according_to(sec_1_section, sgb_ix_compliant, X) :- ai_system(X), dignity_respected(X).
+
+      blawx_defeated(sec_1_section, sgb_ix_compliant, X) :- holds(sec_2_section, -sgb_ix_compliant,
+      X).
+
+      holds(sec_1_section, sgb_ix_compliant, X) :- according_to(sec_1_section, sgb_ix_compliant,
+      X), not blawx_defeated(sec_1_section, sgb_ix_compliant, X).
+
+      sgb_ix_compliant(X) :- holds(sec_1_section, sgb_ix_compliant, X).
+
+      according_to(sec_2_section, -sgb_ix_compliant, X) :- ai_system(X), discriminatory_bias(X).
+
+      holds(sec_2_section, -sgb_ix_compliant, X) :- according_to(sec_2_section, -sgb_ix_compliant,
+      X), not blawx_defeated(sec_2_section, -sgb_ix_compliant, X).
+
+      -sgb_ix_compliant(X) :- holds(sec_2_section, -sgb_ix_compliant, X).'

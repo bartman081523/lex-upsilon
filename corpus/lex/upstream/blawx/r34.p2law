@@ -1,0 +1,461 @@
+℧ Upstream_blawx_r34 @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "blawx",
+            module: "Rule 34",
+            source_path: "dsl_raw/blawx/r34.yaml",
+            source_sha256: "94f05cd16393dad2c379063ac88f6644b537f4f65c193e6d5784dd1b35f00d6b",
+            norm_anchor: "Code-as-Law Upstream Benchmark (blawx: r34.yaml) anchored in GG Art. 1, 20",
+            declarations_count: 136,
+            rules_count: 155,
+            articles_count: 41,
+            declarations: [
+                { name: "legal_practitioner", kind: "category", field_count: 0 },
+                { name: "business", kind: "category", field_count: 0 },
+                { name: "executive_appointment", kind: "category", field_count: 0 },
+                { name: "associated_with", kind: "attribute", field_count: 0 },
+                { name: "described_in_s1", kind: "attribute", field_count: 0 },
+                { name: "must_not_accept", kind: "attribute", field_count: 0 },
+                { name: "legal_practitioner", kind: "blawx_category", field_count: 0 },
+                { name: "business", kind: "blawx_category", field_count: 0 },
+                { name: "executive_appointment", kind: "blawx_category", field_count: 0 },
+                { name: "executive_appointment,associated_with,business", kind: "blawx_attribute", field_count: 0 },
+                { name: "business,described_in_s1,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "legal_practitioner,must_not_accept,executive_appointment", kind: "blawx_attribute", field_count: 0 },
+                { name: "detracts", kind: "attribute", field_count: 0 },
+                { name: "incompatible", kind: "attribute", field_count: 0 },
+                { name: "derogates", kind: "attribute", field_count: 0 },
+                { name: "business,detracts,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "business,incompatible,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "business,derogates,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "occupation", kind: "category", field_count: 0 },
+                { name: "materially_interferes_occupation_of", kind: "attribute", field_count: 0 },
+                { name: "primary_occupation", kind: "attribute", field_count: 0 },
+                { name: "business,materially_interferes_occupation_of,legal_practitioner", kind: "blawx_attribute", field_count: 0 },
+                { name: "materially_interferes_availability_of", kind: "attribute", field_count: 0 },
+                { name: "business,materially_interferes_availability_of,legal_practitioner", kind: "blawx_attribute", field_count: 0 },
+                { name: "first_schedule", kind: "attribute", field_count: 0 },
+                { name: "business,first_schedule,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "prohibited", kind: "attribute", field_count: 0 },
+                { name: "business,prohibited,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "unfair", kind: "attribute", field_count: 0 },
+                { name: "business,unfair,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "materially_interferes_representation_by", kind: "attribute", field_count: 0 },
+                { name: "business,materially_interferes_representation_by,legal_practitioner", kind: "blawx_attribute", field_count: 0 },
+                { name: "person", kind: "category", field_count: 0 },
+                { name: "legal_work", kind: "category", field_count: 0 },
+                { name: "payment", kind: "category", field_count: 0 },
+                { name: "payment_reason", kind: "category", field_count: 0 },
+                { name: "payment_type", kind: "category", field_count: 0 },
+                { name: "compensation_type", kind: "category", field_count: 0 },
+                { name: "authorized", kind: "attribute", field_count: 0 },
+                { name: "performed_by", kind: "attribute", field_count: 0 },
+                { name: "involves_payment", kind: "attribute", field_count: 0 },
+                { name: "payment_type", kind: "attribute", field_count: 0 },
+                { name: "recipient", kind: "attribute", field_count: 0 },
+                { name: "compensation_type", kind: "attribute", field_count: 0 },
+                { name: "payment_reason", kind: "attribute", field_count: 0 },
+                { name: "person", kind: "blawx_category", field_count: 0 },
+                { name: "person,authorized,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "legal_work", kind: "blawx_category", field_count: 0 },
+                { name: "legal_work,performed_by,person", kind: "blawx_attribute", field_count: 0 },
+                { name: "business,involves_payment,payment", kind: "blawx_attribute", field_count: 0 },
+                { name: "payment", kind: "blawx_category", field_count: 0 },
+                { name: "payment,payment_type,payment_type", kind: "blawx_attribute", field_count: 0 },
+                { name: "payment,recipient,person", kind: "blawx_attribute", field_count: 0 },
+                { name: "payment,compensation_type,compensation_type", kind: "blawx_attribute", field_count: 0 },
+                { name: "payment,payment_reason,payment_reason", kind: "blawx_attribute", field_count: 0 },
+                { name: "payment_reason", kind: "blawx_category", field_count: 0 },
+                { name: "payment_type", kind: "blawx_category", field_count: 0 },
+                { name: "compensation_type", kind: "blawx_category", field_count: 0 },
+                { name: "service", kind: "category", field_count: 0 },
+                { name: "business_entity", kind: "category", field_count: 0 },
+                { name: "law_related", kind: "attribute", field_count: 0 },
+                { name: "provides", kind: "attribute", field_count: 0 },
+                { name: "appointment_in", kind: "attribute", field_count: 0 },
+                { name: "service", kind: "blawx_category", field_count: 0 },
+                { name: "service,law_related,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "business_entity", kind: "blawx_category", field_count: 0 },
+                { name: "business_entity,provides,service", kind: "blawx_attribute", field_count: 0 },
+                { name: "business_entity,appointment_in,executive_appointment", kind: "blawx_attribute", field_count: 0 },
+                { name: "may_accept", kind: "attribute", field_count: 0 },
+                { name: "accepts_as_representative", kind: "attribute", field_count: 0 },
+                { name: "shares_owners", kind: "attribute", field_count: 0 },
+                { name: "prohibited_involvement", kind: "attribute", field_count: 0 },
+                { name: "legal_practitioner,may_accept,executive_appointment", kind: "blawx_attribute", field_count: 0 },
+                { name: "legal_practitioner,accepts_as_representative,executive_appointment", kind: "blawx_attribute", field_count: 0 },
+                { name: "law_practice,shares_owners,law_practice", kind: "blawx_attribute", field_count: 0 },
+                { name: "law_practice,prohibited_involvement,law_practice", kind: "blawx_attribute", field_count: 0 },
+                { name: "globe", kind: "category", field_count: 0 },
+                { name: "locum_solicitor", kind: "attribute", field_count: 0 },
+                { name: "legal", kind: "attribute", field_count: 0 },
+                { name: "second_schedule_satisfied", kind: "attribute", field_count: 0 },
+                { name: "legal_practitioner,locum_solicitor,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "service,legal,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "globe", kind: "blawx_category", field_count: 0 },
+                { name: "globe,second_schedule_satisfied,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "law_practice", kind: "category", field_count: 0 },
+                { name: "jurisdiction", kind: "category", field_count: 0 },
+                { name: "practice_jurisdiction", kind: "attribute", field_count: 0 },
+                { name: "practitioners", kind: "attribute", field_count: 0 },
+                { name: "lp_executive_appointments", kind: "attribute", field_count: 0 },
+                { name: "law_practice", kind: "blawx_category", field_count: 0 },
+                { name: "law_practice,practice_jurisdiction,jurisdiction", kind: "blawx_attribute", field_count: 0 },
+                { name: "law_practice,practitioners,legal_practitioner", kind: "blawx_attribute", field_count: 0 },
+                { name: "law_practice,lp_executive_appointments,executive_appointment", kind: "blawx_attribute", field_count: 0 },
+                { name: "jurisdiction", kind: "blawx_category", field_count: 0 },
+                { name: "position", kind: "category", field_count: 0 },
+                { name: "entitles_holder_to_executive_authority", kind: "attribute", field_count: 0 },
+                { name: "is_executive_directorship", kind: "attribute", field_count: 0 },
+                { name: "is_independent_directorship", kind: "attribute", field_count: 0 },
+                { name: "associated_with_a_business", kind: "attribute", field_count: 0 },
+                { name: "in_a_business_entity", kind: "attribute", field_count: 0 },
+                { name: "in_a_law_practice", kind: "attribute", field_count: 0 },
+                { name: "position", kind: "blawx_category", field_count: 0 },
+                { name: "position,entitles_holder_to_executive_authority,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "position,is_executive_directorship,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "position,is_independent_directorship,boolean", kind: "blawx_attribute", field_count: 0 },
+                { name: "position,associated_with_a_business,business", kind: "blawx_attribute", field_count: 0 },
+                { name: "position,in_a_business_entity,business_entity", kind: "blawx_attribute", field_count: 0 },
+                { name: "position,in_a_law_practice,business_entity", kind: "blawx_attribute", field_count: 0 },
+                { name: "trade", kind: "category", field_count: 0 },
+                { name: "calling", kind: "category", field_count: 0 },
+                { name: "trade", kind: "blawx_category", field_count: 0 },
+                { name: "calling", kind: "blawx_category", field_count: 0 },
+                { name: "company", kind: "category", field_count: 0 },
+                { name: "corporation", kind: "category", field_count: 0 },
+                { name: "partnership", kind: "category", field_count: 0 },
+                { name: "llp", kind: "category", field_count: 0 },
+                { name: "sole_proprietorship", kind: "category", field_count: 0 },
+                { name: "business_trust", kind: "category", field_count: 0 },
+                { name: "entity", kind: "category", field_count: 0 },
+                { name: "joint_law_venture", kind: "category", field_count: 0 },
+                { name: "formal_law_alliance", kind: "category", field_count: 0 },
+                { name: "third_schedule_instutition", kind: "category", field_count: 0 },
+                { name: "singapore_law_practice", kind: "category", field_count: 0 },
+                { name: "carries_on", kind: "attribute", field_count: 0 },
+                { name: "company", kind: "blawx_category", field_count: 0 },
+                { name: "corporation", kind: "blawx_category", field_count: 0 },
+                { name: "partnership", kind: "blawx_category", field_count: 0 },
+                { name: "llp", kind: "blawx_category", field_count: 0 },
+                { name: "sole_proprietorship", kind: "blawx_category", field_count: 0 },
+                { name: "business_trust", kind: "blawx_category", field_count: 0 },
+                { name: "entity", kind: "blawx_category", field_count: 0 },
+                { name: "joint_law_venture", kind: "blawx_category", field_count: 0 },
+                { name: "formal_law_alliance", kind: "blawx_category", field_count: 0 },
+                { name: "third_schedule_instutition", kind: "blawx_category", field_count: 0 },
+                { name: "singapore_law_practice", kind: "blawx_category", field_count: 0 },
+                { name: "entity,carries_on,business", kind: "blawx_attribute", field_count: 0 }
+            ],
+            rules: [
+                { id: "root_section_1", kind: "defeasible_clause", target: "legal_practitioner(jason)", condition: "true", body: "legal_practitioner(jason)", defeasible: false, exception_of: "" },
+                { id: "root_section_2", kind: "defeasible_clause", target: "law_practice(abc_llp)", condition: "true", body: "law_practice(abc_llp)", defeasible: false, exception_of: "" },
+                { id: "root_section_3", kind: "defeasible_clause", target: "practice_jurisdiction(abc_llp,singapore)", condition: "true", body: "practice_jurisdiction(abc_llp,singapore)", defeasible: false, exception_of: "" },
+                { id: "root_section_4", kind: "defeasible_clause", target: "practitioners(abc_llp,jason)", condition: "true", body: "practitioners(abc_llp,jason)", defeasible: false, exception_of: "" },
+                { id: "root_section_5", kind: "defeasible_clause", target: "corporation(megaCorp)", condition: "true", body: "corporation(megaCorp)", defeasible: false, exception_of: "" },
+                { id: "root_section_6", kind: "defeasible_clause", target: "position(ceo_megaCorp)", condition: "true", body: "position(ceo_megaCorp)", defeasible: false, exception_of: "" },
+                { id: "root_section_7", kind: "defeasible_clause", target: "entitles_holder_to_executive_authority(ceo_megaCorp)", condition: "true", body: "entitles_holder_to_executive_authority(ceo_megaCorp)", defeasible: false, exception_of: "" },
+                { id: "root_section_8", kind: "defeasible_clause", target: "in_a_business_entity(ceo_megaCorp,megaCorp)", condition: "true", body: "in_a_business_entity(ceo_megaCorp,megaCorp)", defeasible: false, exception_of: "" },
+                { id: "root_section_9", kind: "defeasible_clause", target: "business(widget_sales)", condition: "true", body: "business(widget_sales)", defeasible: false, exception_of: "" },
+                { id: "root_section_10", kind: "defeasible_clause", target: "carries_on(megaCorp,widget_sales)", condition: "true", body: "carries_on(megaCorp,widget_sales)", defeasible: false, exception_of: "" },
+                { id: "root_section_11", kind: "defeasible_clause", target: "#abducible associated_with_a_business(A,B)", condition: "true", body: "#abducible associated_with_a_business(A,B)", defeasible: false, exception_of: "" },
+                { id: "root_section_12", kind: "defeasible_clause", target: "#abducible associated_with(A,B)", condition: "true", body: "#abducible associated_with(A,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1_section_13", kind: "according_to", target: "according_to(sec_34__subsec_1_section,must_not_accept,LP,EA)", condition: "executive_appointment(EA), business(B), legal_practitioner(LP), associated_with(EA,B), according_to(_,described_in_s1,B)", body: "according_to(sec_34__subsec_1_section,must_not_accept,LP,EA)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1_section_14", kind: "holds", target: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", condition: "according_to(sec_34__subsec_1_section,must_not_accept,LP,EA)", body: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1_section_15", kind: "defeasible_clause", target: "must_not_accept(LP,EA)", condition: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", body: "must_not_accept(LP,EA)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_16", kind: "according_to", target: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "business(B), detracts(B)", body: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_17", kind: "holds", target: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_18", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_19", kind: "according_to", target: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "business(B), incompatible(B)", body: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_20", kind: "holds", target: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_21", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_22", kind: "according_to", target: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "business(B), derogates(B)", body: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_23", kind: "holds", target: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_a_section_24", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_a_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_25", kind: "according_to", target: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "holds(sec_34__subsec_1__para_b__subpara_i_section,described_in_s1,A)", body: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_26", kind: "holds", target: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_27", kind: "defeasible_clause", target: "described_in_s1(A)", condition: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "described_in_s1(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_28", kind: "according_to", target: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "holds(sec_34__subsec_1__para_b__subpara_ii_section,described_in_s1,A)", body: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_29", kind: "holds", target: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_30", kind: "defeasible_clause", target: "described_in_s1(A)", condition: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "described_in_s1(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_31", kind: "according_to", target: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "holds(sec_34__subsec_1__para_b__subpara_iii_section,described_in_s1,A)", body: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_32", kind: "holds", target: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", condition: "according_to(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_b_section_33", kind: "defeasible_clause", target: "described_in_s1(A)", condition: "holds(sec_34__subsec_1__para_b_section,described_in_s1,A)", body: "described_in_s1(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_e_section_34", kind: "according_to", target: "according_to(sec_34__subsec_1__para_e_section,described_in_s1,B)", condition: "business(B), first_schedule(B)", body: "according_to(sec_34__subsec_1__para_e_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_e_section_35", kind: "holds", target: "holds(sec_34__subsec_1__para_e_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_e_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_e_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_e_section_36", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_e_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_f_section_37", kind: "according_to", target: "according_to(sec_34__subsec_1__para_f_section,described_in_s1,B)", condition: "business(B), prohibited(B)", body: "according_to(sec_34__subsec_1__para_f_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_f_section_38", kind: "holds", target: "holds(sec_34__subsec_1__para_f_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_f_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_f_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_f_section_39", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_f_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_c_section_40", kind: "according_to", target: "according_to(sec_34__subsec_1__para_c_section,described_in_s1,B)", condition: "business(B), unfair(B)", body: "according_to(sec_34__subsec_1__para_c_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_c_section_41", kind: "holds", target: "holds(sec_34__subsec_1__para_c_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_c_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_c_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_c_section_42", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_c_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_43", kind: "defeasible_clause", target: "payment_type(sharing)", condition: "true", body: "payment_type(sharing)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_44", kind: "defeasible_clause", target: "payment_type(paying)", condition: "true", body: "payment_type(paying)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_45", kind: "defeasible_clause", target: "compensation_type(fees)", condition: "true", body: "compensation_type(fees)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_46", kind: "defeasible_clause", target: "compensation_type(commission)", condition: "true", body: "compensation_type(commission)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_47", kind: "defeasible_clause", target: "person(A)", condition: "legal_practitioner(A)", body: "person(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_48", kind: "defeasible_clause", target: "payment_reason(A)", condition: "legal_work(A)", body: "payment_reason(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_49", kind: "according_to", target: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", condition: "business(B), payment(P), involves_payment(B,P), recipient(P,R), authorized(R), payment_reason(P,W), legal_work(W), performed_by(W,LP), legal_practitioner(LP), payment_type(P,sharing), compensation_type(P,fees)", body: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_50", kind: "holds", target: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_51", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_52", kind: "according_to", target: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", condition: "business(B), payment(P), involves_payment(B,P), recipient(P,R), authorized(R), payment_reason(P,W), legal_work(W), performed_by(W,LP), legal_practitioner(LP), payment_type(P,paying), compensation_type(P,commission)", body: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_53", kind: "holds", target: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", condition: "according_to(sec_34__subsec_1__para_d_section,described_in_s1,B)", body: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_1__para_d_section_54", kind: "defeasible_clause", target: "described_in_s1(B)", condition: "holds(sec_34__subsec_1__para_d_section,described_in_s1,B)", body: "described_in_s1(B)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_3_section_55", kind: "according_to", target: "according_to(sec_34__subsec_3_section,may_accept,LP,EA)", condition: "legal_practitioner(LP), executive_appointment(EA), business_entity(BE), service(S), appointment_in(BE,EA), provides(BE,S), law_related(S)", body: "according_to(sec_34__subsec_3_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_3_section_56", kind: "holds", target: "holds(sec_34__subsec_3_section,may_accept,LP,EA)", condition: "according_to(sec_34__subsec_3_section,may_accept,LP,EA), not blawx_defeated(sec_34__subsec_3_section,may_accept,LP,EA)", body: "holds(sec_34__subsec_3_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_3_section_57", kind: "defeasible_clause", target: "may_accept(LP,EA)", condition: "holds(sec_34__subsec_3_section,may_accept,LP,EA)", body: "may_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_3_section_58", kind: "defeater", target: "blawx_defeated(sec_34__subsec_3_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_3_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_3_section" },
+                { id: "sec_34__subsec_3_section_59", kind: "defeasible_clause", target: "appointment_in(BE,EA)", condition: "executive_appointment(EA), business_entity(BE), in_a_business_entity(EA,BE)", body: "appointment_in(BE,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_60", kind: "defeater", target: "blawx_defeated(sec_34__subsec_2_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_2_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_2_section" },
+                { id: "sec_34__subsec_2_section_61", kind: "according_to", target: "according_to(sec_34__subsec_2_section,may_accept,LP,EA)", condition: "legal_practitioner(LP), singapore_law_practice(MainPractice), executive_appointment(EA), singapore_law_practice(RelatedPractice), practitioners(MainPractice,LP), appointment_in(RelatedPractice,EA), shares_owners(RelatedPractice,MainPractice)", body: "according_to(sec_34__subsec_2_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_62", kind: "holds", target: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", condition: "according_to(sec_34__subsec_2_section,may_accept,LP,EA), not blawx_defeated(sec_34__subsec_2_section,may_accept,LP,EA)", body: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_63", kind: "defeasible_clause", target: "may_accept(LP,EA)", condition: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", body: "may_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_64", kind: "according_to", target: "according_to(sec_34__subsec_2_section,may_accept,LP,EA)", condition: "legal_practitioner(LP), singapore_law_practice(MainPractice), executive_appointment(EA), singapore_law_practice(RelatedPractice), practitioners(MainPractice,LP), appointment_in(RelatedPractice,EA), accepts_as_representative(LP,EA), not prohibited_involvement(MainPractice,RelatedPractice)", body: "according_to(sec_34__subsec_2_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_65", kind: "holds", target: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", condition: "according_to(sec_34__subsec_2_section,may_accept,LP,EA), not blawx_defeated(sec_34__subsec_2_section,may_accept,LP,EA)", body: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_2_section_66", kind: "defeasible_clause", target: "may_accept(LP,EA)", condition: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", body: "may_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_4_section_67", kind: "defeasible_clause", target: "globe(global)", condition: "true", body: "globe(global)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_4_section_68", kind: "according_to", target: "according_to(sec_34__subsec_4_section,may_accept,LP,EA)", condition: "legal_practitioner(LP), executive_appointment(EA), business_entity(BE), appointment_in(BE,EA), not service(S)provides(BE,S)law_related(S), not service(S)provides(BE,S)law_related(S), not locum_solicitor(LP), second_schedule_satisfied(global)", body: "according_to(sec_34__subsec_4_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_4_section_69", kind: "holds", target: "holds(sec_34__subsec_4_section,may_accept,LP,EA)", condition: "according_to(sec_34__subsec_4_section,may_accept,LP,EA), not blawx_defeated(sec_34__subsec_4_section,may_accept,LP,EA)", body: "holds(sec_34__subsec_4_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_4_section_70", kind: "defeasible_clause", target: "may_accept(LP,EA)", condition: "holds(sec_34__subsec_4_section,may_accept,LP,EA)", body: "may_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_4_section_71", kind: "defeater", target: "blawx_defeated(sec_34__subsec_4_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_4_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_4_section" },
+                { id: "sec_34__subsec_5_section_72", kind: "according_to", target: "according_to(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "legal_practitioner(LP), executive_appointment(EA), business_entity(BE), appointment_in(BE,EA), not service(S)provides(BE,S)law_related(S), not service(S)provides(BE,S)law_related(S), locum_solicitor(LP), second_schedule_satisfied(global)", body: "according_to(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_5_section_73", kind: "holds", target: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "according_to(sec_34__subsec_5_section,may_accept,LP,EA), not blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", body: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_5_section_74", kind: "defeasible_clause", target: "may_accept(LP,EA)", condition: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", body: "may_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_5_section_75", kind: "defeater", target: "blawx_defeated(sec_34__subsec_1__para_b_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_1__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_1__para_b_section" },
+                { id: "sec_34__subsec_5_section_76", kind: "defeater", target: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1__para_a_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_5_section" },
+                { id: "sec_34__subsec_5_section_77", kind: "defeater", target: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1__para_c_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_5_section" },
+                { id: "sec_34__subsec_5_section_78", kind: "defeater", target: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1__para_d_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_5_section" },
+                { id: "sec_34__subsec_5_section_79", kind: "defeater", target: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1__para_e_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_5_section" },
+                { id: "sec_34__subsec_5_section_80", kind: "defeater", target: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", condition: "holds(sec_34__subsec_1__para_f_section,must_not_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_5_section,may_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_5_section" },
+                { id: "sec_34__subsec_6__para_a_section_81", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_a_section" },
+                { id: "sec_34__subsec_6__para_a_section_82", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_3_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_a_section" },
+                { id: "sec_34__subsec_6__para_a_section_83", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_4_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_a_section" },
+                { id: "sec_34__subsec_6__para_a_section_84", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_a_section" },
+                { id: "sec_34__subsec_6__para_a_section_85", kind: "defeasible_clause", target: "jurisdiction(singapore)", condition: "true", body: "jurisdiction(singapore)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_a_section_86", kind: "according_to", target: "according_to(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "legal_practitioner(LP), executive_appointment(EA), law_practice(OwnPractice), practitioners(OwnPractice,LP), practice_jurisdiction(OwnPractice,singapore), law_practice(OtherPractice), practice_jurisdiction(OtherPractice,singapore), lp_executive_appointments(OtherPractice,EA)", body: "according_to(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_a_section_87", kind: "holds", target: "holds(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", condition: "according_to(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA), not blawx_defeated(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", body: "holds(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_a_section_88", kind: "defeasible_clause", target: "must_not_accept(LP,EA)", condition: "holds(sec_34__subsec_6__para_a_section,must_not_accept,LP,EA)", body: "must_not_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_b_section_89", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_2_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_b_section" },
+                { id: "sec_34__subsec_6__para_b_section_90", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_3_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_b_section" },
+                { id: "sec_34__subsec_6__para_b_section_91", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_4_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_b_section" },
+                { id: "sec_34__subsec_6__para_b_section_92", kind: "defeater", target: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "holds(sec_34__subsec_5_section,may_accept,LP,EA)", body: "blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "sec_34__subsec_6__para_b_section" },
+                { id: "sec_34__subsec_6__para_b_section_93", kind: "according_to", target: "according_to(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "legal_practitioner(LP), executive_appointment(EA), business_entity(BE), appointment_in(BE,EA)", body: "according_to(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_b_section_94", kind: "holds", target: "holds(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", condition: "according_to(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA), not blawx_defeated(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", body: "holds(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_6__para_b_section_95", kind: "defeasible_clause", target: "must_not_accept(LP,EA)", condition: "holds(sec_34__subsec_6__para_b_section,must_not_accept,LP,EA)", body: "must_not_accept(LP,EA)", defeasible: true, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_96", kind: "according_to", target: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "position(Position), entitles_holder_to_executive_authority(Position), not is_executive_directorship(Position), not is_independent_directorship(Position), business(Business), associated_with_a_business(Position,Business)", body: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_97", kind: "holds", target: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_98", kind: "defeasible_clause", target: "executive_appointment(Position)", condition: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "executive_appointment(Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_99", kind: "according_to", target: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "position(Position), entitles_holder_to_executive_authority(Position), not is_executive_directorship(Position), not is_independent_directorship(Position), business_entity(Business_Entity), in_a_business_entity(Position,Business_Entity)", body: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_100", kind: "holds", target: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_101", kind: "defeasible_clause", target: "executive_appointment(Position)", condition: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "executive_appointment(Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_102", kind: "according_to", target: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "position(Position), entitles_holder_to_executive_authority(Position), not is_executive_directorship(Position), not is_independent_directorship(Position), law_practice(Law_Practice), in_a_law_practice(Position,Law_Practice)", body: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_103", kind: "holds", target: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", condition: "according_to(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_c_section_104", kind: "defeasible_clause", target: "executive_appointment(Position)", condition: "holds(sec_34__subsec_9__para_c_section,executive_appointment,Position)", body: "executive_appointment(Position)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_105", kind: "according_to", target: "according_to(sec_34__subsec_9__para_a_section,business,Trade)", condition: "trade(Trade), Trade \\= practicing_as_a_lawyer", body: "according_to(sec_34__subsec_9__para_a_section,business,Trade)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_106", kind: "holds", target: "holds(sec_34__subsec_9__para_a_section,business,Trade)", condition: "according_to(sec_34__subsec_9__para_a_section,business,Trade)", body: "holds(sec_34__subsec_9__para_a_section,business,Trade)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_107", kind: "defeasible_clause", target: "business(Trade)", condition: "holds(sec_34__subsec_9__para_a_section,business,Trade)", body: "business(Trade)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_108", kind: "according_to", target: "according_to(sec_34__subsec_9__para_a_section,business,Calling)", condition: "calling(Calling), Calling \\= practicing_as_a_lawyer", body: "according_to(sec_34__subsec_9__para_a_section,business,Calling)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_109", kind: "holds", target: "holds(sec_34__subsec_9__para_a_section,business,Calling)", condition: "according_to(sec_34__subsec_9__para_a_section,business,Calling)", body: "holds(sec_34__subsec_9__para_a_section,business,Calling)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_110", kind: "defeasible_clause", target: "business(Calling)", condition: "holds(sec_34__subsec_9__para_a_section,business,Calling)", body: "business(Calling)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_111", kind: "according_to", target: "according_to(sec_34__subsec_9__para_a_section,business,Business)", condition: "business(Business), Business \\= practicing_as_a_lawyer", body: "according_to(sec_34__subsec_9__para_a_section,business,Business)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_112", kind: "holds", target: "holds(sec_34__subsec_9__para_a_section,business,Business)", condition: "according_to(sec_34__subsec_9__para_a_section,business,Business)", body: "holds(sec_34__subsec_9__para_a_section,business,Business)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_a_section_113", kind: "defeasible_clause", target: "business(Business)", condition: "holds(sec_34__subsec_9__para_a_section,business,Business)", body: "business(Business)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_114", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", condition: "law_practice(Entity), practice_jurisdiction(Entity,singapore)", body: "according_to(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_115", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", condition: "according_to(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", body: "holds(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_116", kind: "defeasible_clause", target: "singapore_law_practice(Entity)", condition: "holds(sec_34__subsec_9__para_b_section,singapore_law_practice,Entity)", body: "singapore_law_practice(Entity)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_117", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "company(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_118", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_119", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_120", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "corporation(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_121", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_122", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_123", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "partnership(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_124", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_125", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_126", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "llp(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_127", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_128", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_129", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "sole_proprietorship(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_130", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_131", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_132", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "business_trust(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_133", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_134", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_135", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "joint_law_venture(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_136", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_137", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_138", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "formal_law_alliance(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_139", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_140", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_141", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "legal_practitioner(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_142", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_143", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_144", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "legal_practitioner(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_145", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_146", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_147", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "singapore_law_practice(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_148", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_149", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_150", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,entity,A)", condition: "law_practice(A)", body: "according_to(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_151", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,entity,A)", condition: "according_to(sec_34__subsec_9__para_b_section,entity,A)", body: "holds(sec_34__subsec_9__para_b_section,entity,A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_152", kind: "defeasible_clause", target: "entity(A)", condition: "holds(sec_34__subsec_9__para_b_section,entity,A)", body: "entity(A)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_153", kind: "according_to", target: "according_to(sec_34__subsec_9__para_b_section,business_entity,Entity)", condition: "entity(Entity), business(Business), carries_on(Entity,Business), not joint_law_venture(Entity), not formal_law_alliance(Entity), not legal_practitioner(Entity), not legal_practitioner(Entity), not singapore_law_practice(Entity)", body: "according_to(sec_34__subsec_9__para_b_section,business_entity,Entity)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_154", kind: "holds", target: "holds(sec_34__subsec_9__para_b_section,business_entity,Entity)", condition: "according_to(sec_34__subsec_9__para_b_section,business_entity,Entity)", body: "holds(sec_34__subsec_9__para_b_section,business_entity,Entity)", defeasible: false, exception_of: "" },
+                { id: "sec_34__subsec_9__para_b_section_155", kind: "defeasible_clause", target: "business_entity(Entity)", condition: "holds(sec_34__subsec_9__para_b_section,business_entity,Entity)", body: "business_entity(Entity)", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

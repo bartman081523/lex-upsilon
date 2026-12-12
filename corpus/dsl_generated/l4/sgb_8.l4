@@ -1,0 +1,44 @@
+# L4 encoding generated from German Social Code Book VIII - Child and Youth Welfare (166 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_SGB_VIII : System -> Boolean
+
+decl norm_SGB_VIII_Sec_1 : LegalNorm
+decl norm_SGB_VIII_Sec_2 : LegalNorm
+decl norm_SGB_VIII_Sec_3 : LegalNorm
+decl norm_SGB_VIII_Sec_4 : LegalNorm
+decl norm_SGB_VIII_Sec_4a : LegalNorm
+decl norm_SGB_VIII_Sec_5 : LegalNorm
+decl norm_SGB_VIII_Sec_6 : LegalNorm
+decl norm_SGB_VIII_Sec_7 : LegalNorm
+decl norm_SGB_VIII_Sec_8 : LegalNorm
+decl norm_SGB_VIII_Sec_8a : LegalNorm
+decl norm_SGB_VIII_Sec_8b : LegalNorm
+decl norm_SGB_VIII_Sec_9 : LegalNorm
+decl norm_SGB_VIII_Sec_9a : LegalNorm
+decl norm_SGB_VIII_Sec_9b : LegalNorm
+decl norm_SGB_VIII_Sec_10 : LegalNorm
+decl norm_SGB_VIII_Sec_10a : LegalNorm
+decl norm_SGB_VIII_Sec_10b : LegalNorm
+decl norm_SGB_VIII_Sec_11 : LegalNorm
+decl norm_SGB_VIII_Sec_12 : LegalNorm
+decl norm_SGB_VIII_Sec_13 : LegalNorm
+decl norm_SGB_VIII_Sec_13a : LegalNorm
+decl norm_SGB_VIII_Sec_14 : LegalNorm
+decl norm_SGB_VIII_Sec_15 : LegalNorm
+decl norm_SGB_VIII_Sec_16 : LegalNorm
+decl norm_SGB_VIII_Sec_17 : LegalNorm
+decl norm_SGB_VIII_Sec_18 : LegalNorm
+decl norm_SGB_VIII_Sec_19 : LegalNorm
+decl norm_SGB_VIII_Sec_20 : LegalNorm
+decl norm_SGB_VIII_Sec_21 : LegalNorm
+decl norm_SGB_VIII_Sec_22 : LegalNorm
+
+rule <SGB_VIII_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_SGB_VIII s

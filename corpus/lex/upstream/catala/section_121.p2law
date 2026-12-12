@@ -1,0 +1,198 @@
+℧ Upstream_catala_section_121 @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "catala",
+            module: "section_121.catala_en",
+            source_path: "dsl_raw/catala/section_121.catala_en",
+            source_sha256: "e08b8b20a6118f410196865d02626c93484b2d117f37ed7d18f915495f4f51a3",
+            norm_anchor: "Code-as-Law Upstream Benchmark (catala: section_121.catala_en) anchored in GG Art. 1, 20",
+            declarations_count: 11,
+            rules_count: 42,
+            articles_count: 16,
+            declarations: [
+                { name: "Period", kind: "structure", field_count: 2 },
+                { name: "PeriodMerge", kind: "scope", field_count: 3 },
+                { name: "PreviousSaleWhereSection121aApplied", kind: "structure", field_count: 1 },
+                { name: "OtherSection121aSale", kind: "enumeration", field_count: 3 },
+                { name: "Section121SinglePerson", kind: "scope", field_count: 15 },
+                { name: "PersonalData", kind: "structure", field_count: 4 },
+                { name: "JointReturn", kind: "structure", field_count: 2 },
+                { name: "DeadSpouseInfo", kind: "structure", field_count: 3 },
+                { name: "ReturnType", kind: "enumeration", field_count: 3 },
+                { name: "Section121TwoPersons", kind: "scope", field_count: 16 },
+                { name: "Section121TwoPasses", kind: "scope", field_count: 8 }
+            ],
+            rules: [
+                { id: "PeriodMerge_periods1_1", kind: "definition", target: "periods1", condition: "true", body: "[]", defeasible: false, exception_of: "" },
+                { id: "PeriodMerge_periods2_2", kind: "definition", target: "periods2", condition: "true", body: "[]", defeasible: false, exception_of: "" },
+                { id: "PeriodMerge_output_periods_3", kind: "definition", target: "output_periods", condition: "true", body: "[]", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person2.date_of_sale_or_exchange_4", kind: "definition", target: "section121Person2.date_of_sale_or_exchange", condition: "true", body: "date_of_sale_or_exchange", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person1.date_of_sale_or_exchange_5", kind: "definition", target: "section121Person1.date_of_sale_or_exchange", condition: "true", body: "date_of_sale_or_exchange", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_person1_6", kind: "definition", target: "person1", condition: "true", body: "match return_type with pattern -- SingleReturn content data_person1 : data_person1 -- JointReturn content data_couple : data_couple.person1 -- SingleReturnSurvivingSpouse content data_single : data_single.return", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_person2_7", kind: "definition", target: "person2", condition: "true", body: "match return_type with pattern -- SingleReturn content data_person2 : data_person2 -- JointReturn content data_couple : data_couple.person2 -- SingleReturnSurvivingSpouse content data_single : data_single.return", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person1.property_ownage_8", kind: "definition", target: "section121Person1.property_ownage", condition: "true", body: "person1.property_ownage", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person1.property_usage_as_principal_residence_9", kind: "definition", target: "section121Person1.property_usage_as_principal_residence", condition: "true", body: "person1.property_usage_as_principal_residence", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person2.property_ownage_10", kind: "definition", target: "section121Person2.property_ownage", condition: "true", body: "person2.property_ownage", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person2.property_usage_as_principal_residence_11", kind: "definition", target: "section121Person2.property_usage_as_principal_residence", condition: "true", body: "person2.property_usage_as_principal_residence", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person1.gain_from_sale_or_exchange_of_property_12", kind: "definition", target: "section121Person1.gain_from_sale_or_exchange_of_property", condition: "true", body: "gain_from_sale_or_exchange_of_property", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person2.gain_from_sale_or_exchange_of_property_13", kind: "definition", target: "section121Person2.gain_from_sale_or_exchange_of_property", condition: "true", body: "gain_from_sale_or_exchange_of_property", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person1.other_section_121a_sale_14", kind: "definition", target: "section121Person1.other_section_121a_sale", condition: "true", body: "person1.other_section_121a_sale", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121Person2.other_section_121a_sale_15", kind: "definition", target: "section121Person2.other_section_121a_sale", condition: "true", body: "person2.other_section_121a_sale", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_gain_cap_person_1_16", kind: "definition", target: "gain_cap_person_1", condition: "true", body: "section121Person1.gain_cap", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_gain_cap_person_2_17", kind: "definition", target: "gain_cap_person_2", condition: "true", body: "section121Person2.gain_cap", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_first_pass.return_type_18", kind: "definition", target: "first_pass.return_type", condition: "true", body: "return_type", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_second_pass.return_type_19", kind: "definition", target: "second_pass.return_type", condition: "true", body: "return_type", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_first_pass.return_date_20", kind: "definition", target: "first_pass.return_date", condition: "true", body: "return_date", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_second_pass.return_date_21", kind: "definition", target: "second_pass.return_date", condition: "true", body: "return_date", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_first_pass.gain_from_sale_or_exchange_of_property_22", kind: "definition", target: "first_pass.gain_from_sale_or_exchange_of_property", condition: "true", body: "gain_from_sale_or_exchange_of_property", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_second_pass.gain_from_sale_or_exchange_of_property_23", kind: "definition", target: "second_pass.gain_from_sale_or_exchange_of_property", condition: "true", body: "gain_from_sale_or_exchange_of_property", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_first_pass.date_of_sale_or_exchange_24", kind: "definition", target: "first_pass.date_of_sale_or_exchange", condition: "true", body: "date_of_sale_or_exchange", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_second_pass.date_of_sale_or_exchange_25", kind: "definition", target: "second_pass.date_of_sale_or_exchange", condition: "true", body: "date_of_sale_or_exchange", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPasses_income_excluded_from_gross_income_26", kind: "definition", target: "income_excluded_from_gross_income", condition: "true", body: "second_pass.income_excluded_from_gross_income", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_aggregate_periods_from_last_five_years of periods_27", kind: "definition", target: "aggregate_periods_from_last_five_years of periods", condition: "true", body: "Duration.sum of ( map each period among periods to if date_of_sale_or_exchange <= period.begin + 5 year then period.end - period.begin else ( if date_of_sale_or_exchange >= period.end + 5 year then 0 day else ((period.end + 5 year) - date_of_sale_or_exchange) ) )", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_requirements_ownership_met_28", kind: "rule", target: "requirements_ownership_met", condition: "aggregate_periods_from_last_five_years of property_ownage >= 730 day", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_requirements_usage_met_29", kind: "rule", target: "requirements_usage_met", condition: "aggregate_periods_from_last_five_years of property_usage_as_principal_residence >= 730 day", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_requirements_met_30", kind: "rule", target: "requirements_met", condition: "requirements_ownership_met and requirements_usage_met", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_income_excluded_from_gross_income_uncapped_31", kind: "definition", target: "income_excluded_from_gross_income_uncapped", condition: "true", body: "if requirements_met then gain_from_sale_or_exchange_of_property else $0", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121a_requirements_met_32", kind: "definition", target: "section121a_requirements_met", condition: "true", body: "section121Person1.requirements_met or section121Person2.requirements_met", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_income_excluded_from_gross_income_uncapped_33", kind: "definition", target: "income_excluded_from_gross_income_uncapped", condition: "true", body: "Money.max of ( section121Person1.income_excluded_from_gross_income_uncapped, section121Person2.income_excluded_from_gross_income_uncapped )", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_gain_cap_34", kind: "definition", target: "gain_cap", condition: "true", body: "$250,000", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_income_excluded_from_gross_income_35", kind: "definition", target: "income_excluded_from_gross_income", condition: "true", body: "if income_excluded_from_gross_income_uncapped >= gain_cap then gain_cap else income_excluded_from_gross_income_uncapped", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_gain_cap_36", kind: "definition", target: "gain_cap", condition: "true", body: "section121Person1.gain_cap", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_income_excluded_from_gross_income_37", kind: "definition", target: "income_excluded_from_gross_income", condition: "true", body: "if income_excluded_from_gross_income_uncapped >= gain_cap then gain_cap else income_excluded_from_gross_income_uncapped", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section_121_b_2_A_condition_38", kind: "rule", target: "section_121_b_2_A_condition", condition: "(return_type with pattern JointReturn) and ( section121Person1.requirements_ownership_met or section121Person2.requirements_ownership_met ) and ( section121Person1.requirements_usage_met and section121Person2.requirements_usage_met ) and (not (section121Person1.section_121_b_3_applies)) and (not (section121Person2.section_121_b_3_applies))", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_section121a_requirements_met_39", kind: "rule", target: "section121a_requirements_met", condition: "section_121_b_2_A_condition", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121TwoPersons_gain_cap_40", kind: "definition", target: "gain_cap", condition: "section_121_b_2_A_condition", body: "$500,000", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_section_121_b_3_applies_41", kind: "rule", target: "section_121_b_3_applies", condition: "other_section_121a_sale with pattern MostRecentSaleWhereSection121aApplied content other_sale and date_of_sale_or_exchange <= other_sale.date_of_sale_or_exchange + 2 year", body: "true", defeasible: false, exception_of: "" },
+                { id: "Section121SinglePerson_income_excluded_from_gross_income_uncapped_42", kind: "definition", target: "income_excluded_from_gross_income_uncapped", condition: "section_121_b_3_applies", body: "$0", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" },
+                { id: "", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

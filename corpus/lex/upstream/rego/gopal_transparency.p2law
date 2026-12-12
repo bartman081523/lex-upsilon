@@ -1,0 +1,159 @@
+℧ Upstream_rego_gopal_transparency @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "rego",
+            module: "global.v1.transparency",
+            source_path: "dsl_raw/rego/gopal_transparency.rego",
+            source_sha256: "b8226fd1373378075e39f3c97d981a5a6ea6b31526fbda874e46d14f939ebf0b",
+            norm_anchor: "EU AI Act (Art. 9, 10, 12, 13, 14, 50) & GG Art. 1 Abs. 1, 3",
+            declarations_count: 23,
+            rules_count: 8,
+            articles_count: 0,
+            declarations: [
+                { name: "metadata", kind: "binding", field_count: 1 },
+                { name: "model_card_completeness", kind: "binding", field_count: 1 },
+                { name: "allow", kind: "default", field_count: 0 },
+                { name: "reported_model_card_completeness", kind: "default", field_count: 0 },
+                { name: "reported_model_card_completeness", kind: "binding", field_count: 1 },
+                { name: "compliance_report", kind: "binding", field_count: 1 },
+                { name: "_input_presence", kind: "binding", field_count: 1 },
+                { name: "_unsupplied_recs", kind: "default", field_count: 0 },
+                { name: "_unsupplied_recs", kind: "binding", field_count: 1 },
+                { name: "_unsupplied_names", kind: "binding", field_count: 1 },
+                { name: "recommendations", kind: "binding", field_count: 1 },
+                { name: "recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "_matched_recommendations", kind: "binding", field_count: 1 },
+                { name: "model_card_recs", kind: "binding", field_count: 1 },
+                { name: "model_card_completeness_recs", kind: "binding", field_count: 1 },
+                { name: "explainability_recs", kind: "binding", field_count: 1 },
+                { name: "limitations_recs", kind: "binding", field_count: 1 },
+                { name: "use_cases_recs", kind: "binding", field_count: 1 }
+            ],
+            rules: [
+                { id: "global.v1.transparency.allow_1", kind: "allow", target: "allow", condition: "declarations.resolve(input, [\"documentation\", \"model_card\", \"exists\"]) == true && model_card_completeness >= object.get(input, [\"params\", \"model_card_completeness_threshold\"], 0.8) && declarations.resolve(input, [\"documentation\", \"explainability\", \"provided\"]) == true && declarations.resolve(input, [\"documentation\", \"limitations\", \"documented\"]) == true && declarations.resolve(input, [\"documentation\", \"use_cases\", \"defined\"]) == true", body: "allow", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.non_compliant_2", kind: "rule", target: "non_compliant", condition: "declarations.resolve(input, [\"documentation\", \"model_card\", \"exists\"]) == false", body: "non_compliant", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.non_compliant_3", kind: "rule", target: "non_compliant", condition: "declarations.resolve(input, [\"documentation\", \"model_card\", \"exists\"]) == true && model_card_completeness < object.get(input, [\"params\", \"model_card_completeness_threshold\"], 0.8)", body: "non_compliant", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.non_compliant_4", kind: "rule", target: "non_compliant", condition: "declarations.resolve(input, [\"documentation\", \"explainability\", \"provided\"]) == false", body: "non_compliant", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.non_compliant_5", kind: "rule", target: "non_compliant", condition: "declarations.resolve(input, [\"documentation\", \"limitations\", \"documented\"]) == false", body: "non_compliant", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.non_compliant_6", kind: "rule", target: "non_compliant", condition: "declarations.resolve(input, [\"documentation\", \"use_cases\", \"defined\"]) == false", body: "non_compliant", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.count(_unsupplied_names) > 0_7", kind: "rule", target: "count(_unsupplied_names) > 0", condition: "true", body: "count(_unsupplied_names) > 0", defeasible: false, exception_of: "" },
+                { id: "global.v1.transparency.}_8", kind: "rule", target: "}", condition: "true", body: "}", defeasible: false, exception_of: "" }
+            ],
+            articles: []
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

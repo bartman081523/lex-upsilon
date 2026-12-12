@@ -1,0 +1,156 @@
+℧ Upstream_clean_rps @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "clean",
+            module: "Rock Paper Scissors Act",
+            source_path: "dsl_raw/clean/rps.clean",
+            source_sha256: "1e3f70ca39bbf906ef7c13305e7d332206cbc878e1ad1cd237ea1071fd167d14",
+            norm_anchor: "Code-as-Law Upstream Benchmark (clean: rps.clean) anchored in GG Art. 1, 20",
+            declarations_count: 0,
+            rules_count: 14,
+            articles_count: 14,
+            declarations: [],
+            rules: [
+                { id: "clean_1", kind: "article", target: "line_1", condition: "indent=0", body: "Players", defeasible: false, exception_of: "" },
+                { id: "clean_2", kind: "article", target: "1.", condition: "indent=0", body: "1. A game of rock paper scissors has two players.", defeasible: false, exception_of: "" },
+                { id: "clean_3", kind: "article", target: "2.", condition: "indent=0", body: "2. There are three signs:", defeasible: false, exception_of: "" },
+                { id: "clean_4", kind: "article", target: "(a)", condition: "indent=2", body: "(a) Rock,", defeasible: false, exception_of: "" },
+                { id: "clean_5", kind: "article", target: "(b)", condition: "indent=2", body: "(b) Paper, and", defeasible: false, exception_of: "" },
+                { id: "clean_6", kind: "article", target: "(c)", condition: "indent=2", body: "(c) Scissors.", defeasible: false, exception_of: "" },
+                { id: "clean_7", kind: "article", target: "line_7", condition: "indent=0", body: "Defeating Relationships", defeasible: false, exception_of: "" },
+                { id: "clean_8", kind: "article", target: "3.", condition: "indent=0", body: "3.", defeasible: false, exception_of: "" },
+                { id: "clean_9", kind: "article", target: "(1)", condition: "indent=2", body: "(1) Rock beats Scissors,", defeasible: false, exception_of: "" },
+                { id: "clean_10", kind: "article", target: "(2)", condition: "indent=2", body: "(2) Scissors beats Paper, and", defeasible: false, exception_of: "" },
+                { id: "clean_11", kind: "article", target: "(3)", condition: "indent=2", body: "(3) Paper beats Rock.", defeasible: false, exception_of: "" },
+                { id: "clean_12", kind: "article", target: "line_12", condition: "indent=0", body: "Winner", defeasible: false, exception_of: "" },
+                { id: "clean_13", kind: "article", target: "4.", condition: "indent=0", body: "4. The winner of a game is the player who throws", defeasible: false, exception_of: "" },
+                { id: "clean_14", kind: "article", target: "line_14", condition: "indent=0", body: "a sign that beats the sign of the other player.", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "line_1", title: "" },
+                { id: "", label: "1.", title: "" },
+                { id: "", label: "2.", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(c)", title: "" },
+                { id: "", label: "line_7", title: "" },
+                { id: "", label: "3.", title: "" },
+                { id: "", label: "(1)", title: "" },
+                { id: "", label: "(2)", title: "" },
+                { id: "", label: "(3)", title: "" },
+                { id: "", label: "line_12", title: "" },
+                { id: "", label: "4.", title: "" },
+                { id: "", label: "line_14", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

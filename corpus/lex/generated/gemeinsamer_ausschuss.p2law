@@ -1,0 +1,41 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gemeinsamer_ausschuss", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GemeinsamerAusschuss @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 53a GG" : "[Auszug] (1) Der Gemeinsame Ausschuß besteht zu zwei Dritteln aus Abgeordneten des Bundestages, zu einem Drittel aus Mitgliedern des Bundesrates. …";
+
+    ::normanker() : Bool ↦ {
+        // Gemeinsamer Ausschuss (Art. 53a GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_53a"];
+        return true;
+    }
+
+    ::zusammensetzung() : Bool stage 0 ↦ {
+        // Der Ausschuss ist zu zwei Dritteln aus Bundestag und einem Drittel aus Bundesrat gebildet (GG_Art_53a)
+        ⊢ ℧.evidence.zusammensetzung_verhaeltnismaessig else ⊥(ZUSAMMENSETZUNG_FALSCH, "Art. 53a Abs. 1 GG: zwei Drittel Bundestag, ein Drittel Bundesrat");
+        ℧.trace.zusammensetzung ⇾ true;
+        return true;
+    }
+
+    ::befugnisse_nur_im_verteidigungsfall() : Bool stage 1 ↦ {
+        // Die Notbefugnisse werden nur im Verteidigungsfall ausgeuebt (GG_Art_53a)
+        ⊢ ℧.evidence.notbefugnisse_nur_im_verteidigungsfall else ⊥(NOTBEFUGNISSE_AUSSERHALB_DES_VERTEIDIGUNGSFALLS, "Art. 53a Abs. 1 S. 2 GG: Notbefugnisse nur bei Feststellung des Verteidigungsfalls");
+        ℧.trace.befugnisse_nur_im_verteidigungsfall ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        zusammensetzung,
+        befugnisse_nur_im_verteidigungsfall
+    }
+}

@@ -1,0 +1,208 @@
+℧ Upstream_clean_r34 @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "clean",
+            module: "Legal Profession (Professional Conduct) Rules 2015",
+            source_path: "dsl_raw/clean/r34.clean",
+            source_sha256: "ce75c1f6511500d5828cec458525df9f61899823ba4fb3f1d4c60ba49ee4d1ab",
+            norm_anchor: "Code-as-Law Upstream Benchmark (clean: r34.clean) anchored in GG Art. 1, 20",
+            declarations_count: 0,
+            rules_count: 40,
+            articles_count: 40,
+            declarations: [],
+            rules: [
+                { id: "clean_1", kind: "article", target: "line_1", condition: "indent=0", body: "Executive appointments", defeasible: false, exception_of: "" },
+                { id: "clean_2", kind: "article", target: "34.", condition: "indent=0", body: "34.", defeasible: false, exception_of: "" },
+                { id: "clean_3", kind: "article", target: "(1)", condition: "indent=2", body: "(1) A legal practitioner must not accept any executive appointment associated with any of the following businesses:", defeasible: false, exception_of: "" },
+                { id: "clean_4", kind: "article", target: "(a)", condition: "indent=4", body: "(a) any business which detracts from, is incompatible with, or derogates from the dignity of, the legal profession;", defeasible: false, exception_of: "" },
+                { id: "clean_5", kind: "article", target: "(b)", condition: "indent=4", body: "(b) any business which materially interferes with -", defeasible: false, exception_of: "" },
+                { id: "clean_6", kind: "article", target: "(i)", condition: "indent=6", body: "(i) the legal practitioner's primary occupation of practising as a lawyer;", defeasible: false, exception_of: "" },
+                { id: "clean_7", kind: "article", target: "(ii)", condition: "indent=6", body: "(ii) the legal practitioner's availability to those who may seek the legal practitioner's services as a lawyer; or", defeasible: false, exception_of: "" },
+                { id: "clean_8", kind: "article", target: "(iii)", condition: "indent=6", body: "(iii) the representation of the legal practitioner's clients;", defeasible: false, exception_of: "" },
+                { id: "clean_9", kind: "article", target: "(c)", condition: "indent=4", body: "(c) any business which is likely to unfairly attract business in the practice of law;", defeasible: false, exception_of: "" },
+                { id: "clean_10", kind: "article", target: "(d)", condition: "indent=4", body: "(d) any business which involves the sharing of the legal practitioner's fees with, or the payment of a commission to, any unauthorised person for legal work performed by the legal practitioner;", defeasible: false, exception_of: "" },
+                { id: "clean_11", kind: "article", target: "(e)", condition: "indent=4", body: "(e) any business set out in the First Schedule;", defeasible: false, exception_of: "" },
+                { id: "clean_12", kind: "article", target: "(f)", condition: "indent=4", body: "(f) any business which is prohibited by -", defeasible: false, exception_of: "" },
+                { id: "clean_13", kind: "article", target: "(i)", condition: "indent=6", body: "(i) the Act;", defeasible: false, exception_of: "" },
+                { id: "clean_14", kind: "article", target: "(ii)", condition: "indent=6", body: "(ii) these Rules or any other subsidiary legislation made under the Act;", defeasible: false, exception_of: "" },
+                { id: "clean_15", kind: "article", target: "(iii)", condition: "indent=6", body: "(iii) any practice directions, guidance notes and rulings issued under section 71(6) of the Act; or", defeasible: false, exception_of: "" },
+                { id: "clean_16", kind: "article", target: "(iv)", condition: "indent=6", body: "(iv) any practice directions, guidance notes and rulings (relating to professional practice, etiquette, conduct and discipline) issued by the Council or the Society.", defeasible: false, exception_of: "" },
+                { id: "clean_17", kind: "article", target: "(2)", condition: "indent=2", body: "(2) Subject to paragraph (1), a legal practitioner in a Singapore law practice (called in this paragraph the main practice) may accept an executive appointment in another Singapore law practice (called in this paragraph the related practice), if the related practice is connected to the main practice in either of the following ways:", defeasible: false, exception_of: "" },
+                { id: "clean_18", kind: "article", target: "(a)", condition: "indent=4", body: "(a) every legal or beneficial owner of the related practice is the sole proprietor, or a partner or director, of the main practice;", defeasible: false, exception_of: "" },
+                { id: "clean_19", kind: "article", target: "(b)", condition: "indent=4", body: "(b) the legal practitioner accepts the executive appointment as a representative of the main practice in the related practice, and the involvement of the main practice in the related practice is not prohibited by any of the following:", defeasible: false, exception_of: "" },
+                { id: "clean_20", kind: "article", target: "(i)", condition: "indent=6", body: "(i) the Act;", defeasible: false, exception_of: "" },
+                { id: "clean_21", kind: "article", target: "(ii)", condition: "indent=6", body: "(ii) these Rules or any other subsidiary legislation made under the Act;", defeasible: false, exception_of: "" },
+                { id: "clean_22", kind: "article", target: "(iii)", condition: "indent=6", body: "(iii) any practice directions, guidance notes and rulings issued under section 71(6) of the Act;", defeasible: false, exception_of: "" },
+                { id: "clean_23", kind: "article", target: "(iv)", condition: "indent=6", body: "(iv) any practice directions, guidance notes and rulings (relating to professional practice, etiquette, conduct and discipline) issued by the Council or the Society.", defeasible: false, exception_of: "" },
+                { id: "clean_24", kind: "article", target: "(3)", condition: "indent=2", body: "(3) Subject to paragraph (1), a legal practitioner may accept an executive appointment in a business entity which provides law-related services.", defeasible: false, exception_of: "" },
+                { id: "clean_25", kind: "article", target: "(4)", condition: "indent=2", body: "(4) Subject to paragraph (1), a legal practitioner (not being a locum solicitor) may accept an executive appointment in a business entity which does not provide any legal services or law-related services, if all of the conditions set out in the Second Schedule are satisfied.", defeasible: false, exception_of: "" },
+                { id: "clean_26", kind: "article", target: "(5)", condition: "indent=2", body: "(5) Despite paragraph (1)(b), but subject to paragraph (1)(a) and (c) to (f), a locum solicitor may accept an executive appointment in a business entity which does not provide any legal services or law-related services, if all of the conditions set out in the Second Schedule are satisfied.", defeasible: false, exception_of: "" },
+                { id: "clean_27", kind: "article", target: "(6)", condition: "indent=2", body: "(6) Except as provided in paragraphs (2) to (5) -", defeasible: false, exception_of: "" },
+                { id: "clean_28", kind: "article", target: "(a)", condition: "indent=4", body: "(a) a legal practitioner in a Singapore law practice must not accept any executive appointment in another Singapore law practice; and", defeasible: false, exception_of: "" },
+                { id: "clean_29", kind: "article", target: "(b)", condition: "indent=4", body: "(b) a legal practitioner must not accept any executive appointment in a business entity.", defeasible: false, exception_of: "" },
+                { id: "clean_30", kind: "article", target: "(7)", condition: "indent=2", body: "(7) To avoid doubt, nothing in this rule prohibits a legal practitioner from accepting any appointment in any institution set out in the Third Schedule.", defeasible: false, exception_of: "" },
+                { id: "clean_31", kind: "article", target: "(8)", condition: "indent=2", body: "(8) To avoid doubt, this rule does not authorise the formation of, or regulate -", defeasible: false, exception_of: "" },
+                { id: "clean_32", kind: "article", target: "(a)", condition: "indent=4", body: "(a) any related practice referred to in paragraph (2); or", defeasible: false, exception_of: "" },
+                { id: "clean_33", kind: "article", target: "(b)", condition: "indent=4", body: "(b) any business entity referred to in paragraph (3), (4) or (5).", defeasible: false, exception_of: "" },
+                { id: "clean_34", kind: "article", target: "(9)", condition: "indent=2", body: "(9) In this rule and the First to Fourth Schedules -", defeasible: false, exception_of: "" },
+                { id: "clean_35", kind: "article", target: "(a)", condition: "indent=4", body: "(a) \"business\" includes any business, trade or calling in Singapore or elsewhere, whether or not for the purpose of profit, but excludes the practice of law;", defeasible: false, exception_of: "" },
+                { id: "clean_36", kind: "article", target: "(b)", condition: "indent=4", body: "(b) \"business entity\"  -", defeasible: false, exception_of: "" },
+                { id: "clean_37", kind: "article", target: "(i)", condition: "indent=6", body: "(i) includes any company, corporation, partnership, limited liability partnership, sole proprietorship, business trust or other entity that carries on any business; but", defeasible: false, exception_of: "" },
+                { id: "clean_38", kind: "article", target: "(ii)", condition: "indent=6", body: "(ii) excludes any Singapore law practice, any Joint Law Venture, any Formal Law Alliance, any foreign law practice and any institution set out in the Third Schedule;", defeasible: false, exception_of: "" },
+                { id: "clean_39", kind: "article", target: "(c)", condition: "indent=4", body: "(c) \"executive appointment\" means a position associated with a business, or in a business entity or Singapore law practice, which entitles the holder of the position to perform executive functions in relation to the business, business entity or Singapore law practice (as the case may be), but excludes any non-executive director or independent director associated with the business or in the business entity;", defeasible: false, exception_of: "" },
+                { id: "clean_40", kind: "article", target: "(d)", condition: "indent=4", body: "(d) \"law-related service\" means any service set out in the Fourth Schedule, being a service that may reasonably be performed in conjunction with, and that is in substance related to, the provision of any legal service.", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "", label: "line_1", title: "" },
+                { id: "", label: "34.", title: "" },
+                { id: "", label: "(1)", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(i)", title: "" },
+                { id: "", label: "(ii)", title: "" },
+                { id: "", label: "(iii)", title: "" },
+                { id: "", label: "(c)", title: "" },
+                { id: "", label: "(d)", title: "" },
+                { id: "", label: "(e)", title: "" },
+                { id: "", label: "(f)", title: "" },
+                { id: "", label: "(i)", title: "" },
+                { id: "", label: "(ii)", title: "" },
+                { id: "", label: "(iii)", title: "" },
+                { id: "", label: "(iv)", title: "" },
+                { id: "", label: "(2)", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(i)", title: "" },
+                { id: "", label: "(ii)", title: "" },
+                { id: "", label: "(iii)", title: "" },
+                { id: "", label: "(iv)", title: "" },
+                { id: "", label: "(3)", title: "" },
+                { id: "", label: "(4)", title: "" },
+                { id: "", label: "(5)", title: "" },
+                { id: "", label: "(6)", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(7)", title: "" },
+                { id: "", label: "(8)", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(9)", title: "" },
+                { id: "", label: "(a)", title: "" },
+                { id: "", label: "(b)", title: "" },
+                { id: "", label: "(i)", title: "" },
+                { id: "", label: "(ii)", title: "" },
+                { id: "", label: "(c)", title: "" },
+                { id: "", label: "(d)", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

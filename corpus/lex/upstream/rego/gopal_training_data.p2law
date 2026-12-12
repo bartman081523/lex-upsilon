@@ -1,0 +1,147 @@
+℧ Upstream_rego_gopal_training_data @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "rego",
+            module: "international.eu_ai_act.v1.data_governance.training_data",
+            source_path: "dsl_raw/rego/gopal_training_data.rego",
+            source_sha256: "a4524f1ee5e5bc9bb59f00c7b6767177a0152b5f74e5f806ec5401a269a39e60",
+            norm_anchor: "EU AI Act (Art. 9, 10, 12, 13, 14, 50) & GG Art. 1 Abs. 1, 3",
+            declarations_count: 10,
+            rules_count: 9,
+            articles_count: 0,
+            declarations: [
+                { name: "metadata", kind: "binding", field_count: 1 },
+                { name: "in_scope", kind: "default", field_count: 0 },
+                { name: "scope_determined", kind: "default", field_count: 0 },
+                { name: "practices", kind: "binding", field_count: 1 },
+                { name: "governance_practices_met", kind: "default", field_count: 0 },
+                { name: "special_category_processed", kind: "default", field_count: 0 },
+                { name: "special_category_lawful", kind: "default", field_count: 0 },
+                { name: "allow", kind: "default", field_count: 0 },
+                { name: "policy_metrics", kind: "binding", field_count: 1 },
+                { name: "report", kind: "binding", field_count: 1 }
+            ],
+            rules: [
+                { id: "international.eu_ai_act.v1.data_governance.training_data.in_scope_1", kind: "rule", target: "in_scope", condition: "declarations.resolve(input, [\"system\", \"high_risk\"]) == true", body: "in_scope", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.scope_determined_2", kind: "rule", target: "scope_determined", condition: "is_boolean(declarations.resolve(input, [\"system\", \"high_risk\"]))", body: "scope_determined", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.missing_practices contains label_3", kind: "rule", target: "missing_practices contains label", condition: "some label, field in practices && object.get(input, [\"governance\", field], false) != true", body: "missing_practices contains label", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.governance_practices_met_4", kind: "rule", target: "governance_practices_met", condition: "count(missing_practices) == 0", body: "governance_practices_met", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.special_category_processed_5", kind: "rule", target: "special_category_processed", condition: "declarations.resolve(input, [\"special_category\", \"processed_for_bias_correction\"]) == true", body: "special_category_processed", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.special_category_lawful_6", kind: "rule", target: "special_category_lawful", condition: "not special_category_processed", body: "special_category_lawful", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.special_category_lawful_7", kind: "rule", target: "special_category_lawful", condition: "special_category_processed && declarations.resolve(input, [\"special_category\", \"safeguards_in_place\"]) == true", body: "special_category_lawful", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.allow_8", kind: "allow", target: "allow", condition: "scope_determined && not in_scope", body: "allow", defeasible: false, exception_of: "" },
+                { id: "international.eu_ai_act.v1.data_governance.training_data.allow_9", kind: "allow", target: "allow", condition: "scope_determined && in_scope && governance_practices_met && special_category_lawful", body: "allow", defeasible: false, exception_of: "" }
+            ],
+            articles: []
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

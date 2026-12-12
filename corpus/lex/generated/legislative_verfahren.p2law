@@ -1,0 +1,89 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "legislative_verfahren", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ LegislativeVerfahren @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 76 GG" : "[Auszug] (1) Gesetzesvorlagen werden beim Bundestage durch die Bundesregierung, aus der Mitte des Bundestages oder durch den Bundesrat eingebracht. …";
+    law "Art. 77 GG" : "[Auszug] (1) Die Bundesgesetze werden vom Bundestage beschlossen. Sie sind nach ihrer Annahme durch den Präsidenten des Bundestages unverzüglich dem Bundesrate zuzuleiten. …";
+    law "Art. 78 GG" : "[Auszug] Ein vom Bundestage beschlossenes Gesetz kommt zustande, wenn der Bundesrat zustimmt, den Antrag gemäß Artikel 77 Abs. 2 nicht stellt, innerhalb der Frist des Artikels 77 Abs. …";
+    law "Art. 80 GG" : "[Auszug] (1) Durch Gesetz können die Bundesregierung, ein Bundesminister oder die Landesregierungen ermächtigt werden, Rechtsverordnungen zu erlassen. …";
+    law "Art. 82 GG" : "[Auszug] (1) Die nach den Vorschriften dieses Grundgesetzes zustande gekommenen Gesetze werden vom Bundespräsidenten nach Gegenzeichnung ausgefertigt und im Bundesgesetzblatt verkündet. …";
+    law "Art. 50 GG" : "[Auszug] Durch den Bundesrat wirken die Länder bei der Gesetzgebung und Verwaltung des Bundes und in Angelegenheiten der Europäischen Union mit.";
+    law "Art. 70 GG" : "[Auszug] (1) Die Länder haben das Recht der Gesetzgebung, soweit dieses Grundgesetz nicht dem Bunde Gesetzgebungsbefugnisse verleiht. …";
+
+    ::normanker() : Bool ↦ {
+        // Gesetzgebungsverfahren (Art. 76-82 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_76", "GG_Art_77", "GG_Art_78", "GG_Art_80", "GG_Art_82", "GG_Art_50", "GG_Art_70"];
+        return true;
+    }
+
+    ::gesetzesinitiative() : Bool stage 0 ↦ {
+        // Ein initiativberechtigtes Organ hat den Entwurf eingebracht (GG_Art_76)
+        ⊢ ℧.evidence.initiative_by_authorised_organ else ⊥(KEINE_INITIATIVBERECHTIGUNG, "Art. 76 Abs. 1 GG: Entwurf nicht von Bundesregierung, Bundesrat oder Mitte des Bundestages eingebracht");
+        ℧.trace.gesetzesinitiative ⇾ true;
+        return true;
+    }
+
+    ::bundesrat_beteiligung() : Bool stage 1 ↦ {
+        // Der Bundesrat hatte Gelegenheit zur Stellungnahme (GG_Art_76)
+        ⊢ ℧.evidence.bundesrat_consulted else ⊥(BUNDESRAT_NICHT_BETEILIGT, "Art. 76 Abs. 2 GG: Stellungnahme des Bundesrates nicht eingeholt");
+        ℧.trace.bundesrat_beteiligung ⇾ true;
+        return true;
+    }
+
+    ::verfahrensart() : Bool stage 2 ↦ {
+        // Zustimmungs- oder Einspruchsgesetz ist bestimmt (GG_Art_77)
+        ⊢ ℧.evidence.procedure_type_determined else ⊥(VERFAHRENSART_UNKLAR, "Art. 77 GG: Zustimmungs- und Einspruchsgesetz sind verschiedene Verfahren; die Zuordnung fehlt");
+        ℧.trace.verfahrensart ⇾ true;
+        return true;
+    }
+
+    ::zustandekommen() : Bool stage 3 ↦ {
+        // Das Gesetz ist nach Art. 77 GG zustande gekommen (GG_Art_78)
+        ⊢ ℧.evidence.passed_according_to_art_77 else ⊥(NICHT_ZUSTANDE_GEKOMMEN, "Art. 77/78 GG: Zustandekommen nicht belegt");
+        ℧.trace.zustandekommen ⇾ true;
+        return true;
+    }
+
+    ::ausfertigung() : Bool stage 4 ↦ {
+        // Ausfertigung und Verkuendung sind erfolgt (GG_Art_82)
+        ⊢ ℧.evidence.countersigned_and_promulgated else ⊥(VERKUENDUNG_FEHLT, "Art. 82 Abs. 1 GG: Ausfertigung oder Verkuendung im Bundesgesetzblatt fehlt");
+        ℧.trace.ausfertigung ⇾ true;
+        return true;
+    }
+
+    ::verordnungsermaechtigung() : Bool stage 5 ↦ {
+        // Eine etwaige Rechtsverordnung ist gedeckt (GG_Art_80)
+        ⊢ ℧.evidence.statutory_authorisation_determinate else ⊥(ERMAECHTIGUNG_UNBESTIMMT, "Art. 80 Abs. 1 S. 2 GG: Inhalt, Zweck und Ausmass der Ermächtigung nicht bestimmt");
+        ℧.trace.verordnungsermaechtigung ⇾ true;
+        return true;
+    }
+
+    ::priorities() : Bool stage 90 ↦ {
+        default_scope zustimmungsbeduerftig {
+            base "einspruchsgesetz" when true ↦ false;
+            exception "zustimmungsgesetz" base "einspruchsgesetz" when ℧.evidence.verwaltungsverfahren_der_laender_geregelt ↦ true;
+        }
+        ℧.trace.priority_zustimmungsbeduerftig ⇾ zustimmungsbeduerftig;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        gesetzesinitiative,
+        bundesrat_beteiligung,
+        verfahrensart,
+        zustandekommen,
+        ausfertigung,
+        verordnungsermaechtigung,
+        priorities
+    }
+}

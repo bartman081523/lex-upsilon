@@ -1,0 +1,30 @@
+{
+  "generated_utc": "2026-12-11T04:17:00+00:00",
+  "provider": "European Court of Human Rights — HUDOC",
+  "total_buckets": 2,
+  "total_cases": 22,
+  "normalized_caselaw_json": {
+    "echr_art8_datenschutz": {
+      "bucket": "EGMR_ART8_DATENSCHUTZ",
+      "abbreviation": "EGMR Art. 8",
+      "title_de": "EGMR — Art. 8 EMRK: Datenschutz, Überwachung, Sozialdaten",
+      "path": "echr_json/echr_art8_datenschutz.json",
+      "sha256": "c31d538f6e445f0a25a5fc7baa2cfe4f4ccae0adb4df1744ac154114a87b6cd6",
+      "total_cases": 11,
+      "with_full_text": 10,
+      "source": "https://hudoc.echr.coe.int (official HUDOC query + body API)",
+      "retrieved_utc": "2026-12-11T04:16:19+00:00"
+    },
+    "echr_art14_sozialrecht": {
+      "bucket": "EGMR_ART14_SOZIALRECHT",
+      "abbreviation": "EGMR Sozialrecht",
+      "title_de": "EGMR — Art. 6/8/14 EMRK & Art. 1 ZP 1: soziale Leistungen",
+      "path": "echr_json/echr_art14_sozialrecht.json",
+      "sha256": "e26244863879df18073c71f27ac4139acab972e22514c609d940af71cd0fef19",
+      "total_cases": 11,
+      "with_full_text": 7,
+      "source": "https://hudoc.echr.coe.int (official HUDOC query + body API)",
+      "retrieved_utc": "2026-12-11T04:17:00+00:00"
+    }
+  }
+}

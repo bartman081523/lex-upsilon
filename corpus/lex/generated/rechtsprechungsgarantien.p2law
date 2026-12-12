@@ -1,0 +1,95 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "rechtsprechungsgarantien", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ Rechtsprechungsgarantien @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 92 GG" : "[Auszug] Die rechtsprechende Gewalt ist den Richtern anvertraut; sie wird durch das Bundesverfassungsgericht, …";
+    law "Art. 97 GG" : "[Auszug] (1) Die Richter sind unabhängig und nur dem Gesetze unterworfen. (2) Die hauptamtlich und planmäßig endgültig angestellten Richter können wider ihren Willen nur kraft richterlicher …";
+    law "Art. 101 GG" : "[Auszug] (1) Ausnahmegerichte sind unzulässig. Niemand darf seinem gesetzlichen Richter entzogen werden. (2) Gerichte für besondere Sachgebiete können nur durch Gesetz errichtet werden.";
+    law "Art. 103 GG" : "[Auszug] (1) Vor Gericht hat jedermann Anspruch auf rechtliches Gehör. (2) Eine Tat kann nur bestraft werden, wenn die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde. …";
+    law "Art. 104 GG" : "[Auszug] (1) Die Freiheit der Person kann nur auf Grund eines förmlichen Gesetzes und nur unter Beachtung der darin vorgeschriebenen Formen beschränkt werden. …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+    law "Art. 94 GG" : "[Auszug] (1) Das Bundesverfassungsgericht entscheidet: 1.über die Auslegung dieses Grundgesetzes aus Anlass von Streitigkeiten über den Umfang der Rechte und Pflichten eines obersten Bundesorgans …";
+
+    ::normanker() : Bool ↦ {
+        // Justizielle Garantien (Art. 92, 97, 101, 103, 104 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_92", "GG_Art_97", "GG_Art_101", "GG_Art_103", "GG_Art_104", "GG_Art_19", "GG_Art_94"];
+        return true;
+    }
+
+    ::richterliche_unabhaengigkeit() : Bool stage 0 ↦ {
+        // Der entscheidende Richter ist sachlich und persoenlich unabhaengig (GG_Art_97)
+        ⊢ ℧.evidence.richter_unabhaengig else ⊥(UNABHAENGIGKEIT_BEEINTRAECHTIGT, "Art. 97 GG: Richter sind nur dem Gesetz unterworfen; keine Weisung im Einzelfall");
+        ℧.trace.richterliche_unabhaengigkeit ⇾ true;
+        return true;
+    }
+
+    ::gesetzlicher_richter() : Bool stage 1 ↦ {
+        // Der entscheidende Spruchkoerper ist gesetzlich bestimmt (GG_Art_101)
+        ⊢ ℧.evidence.spruchkoerper_gesetzlich_bestimmt else ⊥(ENTZUG_DES_GESETZLICHEN_RICHTERS, "Art. 101 Abs. 1 S. 2 GG: niemand darf seinem gesetzlichen Richter entzogen werden");
+        ℧.trace.gesetzlicher_richter ⇾ true;
+        return true;
+    }
+
+    ::rechtliches_gehoer() : Bool stage 2 ↦ {
+        // Die Beteiligten hatten Gelegenheit zur Aeusserung (GG_Art_103)
+        ⊢ ℧.evidence.gehoer_gewaehrt else ⊥(GEHOER_VERLETZT, "Art. 103 Abs. 1 GG: vor Gericht hat jeder Anspruch auf rechtliches Gehoer");
+        ℧.trace.rechtliches_gehoer ⇾ true;
+        return true;
+    }
+
+    ::gesetzlichkeitsprinzip() : Bool stage 3 ↦ {
+        // Die Sanktion stuetzt sich auf ein hinreichend bestimmtes Gesetz (GG_Art_103)
+        ⊢ ℧.evidence.strafgesetz_bestimmt else ⊥(KEINE_STRAFBARE_HANDLUNG, "Art. 103 Abs. 2 GG: keine Strafe ohne Gesetz (nullum crimen, nulla poena)");
+        ℧.trace.gesetzlichkeitsprinzip ⇾ true;
+        return true;
+    }
+
+    ::freiheitsentziehung() : Bool stage 4 ↦ {
+        // Bei Freiheitsentziehung ist die richterliche Anordnung beachtet (GG_Art_104)
+        ⊢ ℧.evidence.richterliche_anordnung else ⊥(FREIHEITSENTZIEHUNG_RECHTSWIDRIG, "Art. 104 Abs. 2 GG: ueber Zulaessigkeit entscheidet nur der Richter");
+        ℧.trace.freiheitsentziehung ⇾ true;
+        return true;
+    }
+
+    ::rechtsweggarantie() : Bool stage 5 ↦ {
+        // Gegen den Akt ist ein Rechtsweg eroeffnet (GG_Art_19)
+        ⊢ ℧.evidence.rechtsweg_eroeffnet else ⊥(KEIN_RECHTSWEG, "Art. 19 Abs. 4 GG: gegen jede Rechtsverletzung durch die oeffentliche Gewalt ist der Rechtsweg eroeffnet");
+        ℧.trace.rechtsweggarantie ⇾ true;
+        return true;
+    }
+
+    ::bverfg_zusammensetzung() : Bool stage 6 ↦ {
+        // Die Zusammensetzung des BVerfG ist gesetzlich bestimmt und gewahrt (GG_Art_94)
+        ⊢ ℧.evidence.zusammensetzung_gesetzlich_bestimmt else ⊥(ZUSAMMENSETZUNG_BVERFG_FEHLERHAFT, "Art. 94 Abs. 1 GG: je zur Haelfte von Bundestag und Bundesrat gewaehlt, nicht aus den Organen");
+        ℧.trace.bverfg_zusammensetzung ⇾ true;
+        return true;
+    }
+
+    ::verfassungsgerichtsbarkeit_zuordnung() : Bool stage 7 ↦ {
+        // Die rechtsprechende Gewalt ist den Richtern zugewiesen und nicht einer Behoerde (GG_Art_92)
+        ⊢ ℧.evidence.rechtsprechende_gewalt_bei_richtern else ⊥(RECHTSPRECHUNG_NICHT_BEI_RICHTERN, "Art. 92 GG: rechtsprechende Gewalt ist den Richtern anvertraut");
+        ℧.trace.verfassungsgerichtsbarkeit_zuordnung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        richterliche_unabhaengigkeit,
+        gesetzlicher_richter,
+        rechtliches_gehoer,
+        gesetzlichkeitsprinzip,
+        freiheitsentziehung,
+        rechtsweggarantie,
+        bverfg_zusammensetzung,
+        verfassungsgerichtsbarkeit_zuordnung
+    }
+}

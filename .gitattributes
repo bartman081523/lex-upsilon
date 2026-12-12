@@ -1,0 +1,35 @@
+# Line endings
+#
+# The repository contains files with both CRLF and LF. Normalising Python sources
+# to LF keeps diffs honest; JSON and corpus data are normalised too, but marked
+# binary-ish so git does not rewrite them during checkout -- a corpus file whose
+# bytes change on clone would break the SHA-256 lock, and a lock that depends on
+# your operating system is not a lock.
+* text=auto
+
+*.py     text eol=lf
+*.md     text eol=lf
+*.yml    text eol=lf
+*.yaml   text eol=lf
+*.txt    text eol=lf
+*.sh     text eol=lf
+
+# Corpus data: bytes are content. Never convert.
+*.json   -text
+*.p2law  -text
+*.rego   -text
+*.cedar  -text
+*.catala_en -text
+*.catala_fr -text
+*.l4     -text
+*.xml    -text
+*.xhtml  -text
+*.csv    -text
+*.zip    binary
+*.parquet binary
+*.pdf    binary
+*.docx   binary
+
+# Generated reports are not part of the source and are git-ignored anyway; this
+# is a reminder for anyone who forces one in.
+examples/*_report.json -text

@@ -1,0 +1,176 @@
+℧ Upstream_akn_eu_COM_2013_0619 @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_source_dsl() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Constitutional dignity floor violated");
+        ℧.trace.source_dsl ⇾ {
+            dsl: "akoma_ntoso",
+            module: "eu_COM_2013_0619.xml",
+            source_path: "dsl_raw/akn/eu_COM_2013_0619.xml",
+            source_sha256: "d0160a4e64d56aa1ee10c80e773df4cea56dbb79a62bbe5fdb7a6e43d9e9e528",
+            norm_anchor: "Code-as-Law Upstream Benchmark (akn: eu_COM_2013_0619.xml) anchored in GG Art. 1, 20",
+            declarations_count: 0,
+            rules_count: 24,
+            articles_count: 24,
+            declarations: [],
+            rules: [
+                { id: "art_1", kind: "article", target: "Article 1", condition: "true", body: "Article 1 Subject matter and scope 1. This Regulation establishes rules for restrictions to the free movement of new psychoactive substances in the internal market. For that purpose it sets up a mechanism for information exchange on, risk assessment and submission to market restriction measures of new psychoactive substances at Union level. 2. This Regulation shall not apply to scheduled substance", defeasible: false, exception_of: "" },
+                { id: "art_2", kind: "article", target: "Article 2", condition: "true", body: "Article 2 Definitions For the purpose of this Regulation, the following definitions apply: (a) ‘ new psychoactive substance ’ means a natural or synthetic substance that, when consumed by a human, has the capacity to produce central nervous system stimulation or depression, resulting in hallucinations, alterations in motor function, thinking, behaviour, perception, awareness or mood, which is inte", defeasible: false, exception_of: "" },
+                { id: "art_3", kind: "article", target: "Article 3", condition: "true", body: "Article 3 Free movement New psychoactive substances and mixtures shall move freely in the Union for commercial and industrial use, as well as for scientific research and development purposes.", defeasible: false, exception_of: "" },
+                { id: "art_4", kind: "article", target: "Article 4", condition: "true", body: "Article 4 Prevention of barriers to free movement Insofar as the Union has not adopted measures to subject a new psychoactive substance to market restriction under this Regulation, Member States may adopt technical regulations on such new psychoactive substance in accordance with Directive 98/34/EC . Member States shall immediately communicate to the Commission any such draft technical regulation ", defeasible: false, exception_of: "" },
+                { id: "art_5", kind: "article", target: "Article 5", condition: "true", body: "Article 5 Information exchange National Focal Points within the European Information Network on Drugs and Drug Addiction (‘Reitox’) and Europol National Units shall provide to the EMCDDA and Europol the available information on the consumption, possible risks, manufacture, extraction, importation, trade, distribution, trafficking, commercial and scientific use of substances that appear to be new p", defeasible: false, exception_of: "" },
+                { id: "art_6", kind: "article", target: "Article 6", condition: "true", body: "Article 6 Joint report 1. Where the EMCDDA and Europol, or the Commission, consider that the information shared on a new psychoactive substance notified by several Member States gives rise to concerns across the Union because of the health, social and safety risks that the new psychoactive substance may pose, the EMCDDA and Europol shall draw up a joint report on the new psychoactive substance . 2", defeasible: false, exception_of: "" },
+                { id: "art_7", kind: "article", target: "Article 7", condition: "true", body: "Article 7 Risk assessment procedure and report 1. Within four weeks from the receipt of the joint report referred to in Article 6 , the Commission may request the EMCDDA to assess the potential risks posed by the new psychoactive substance and to draw up a risk assessment report. The risk assessment shall be conducted by the Scientific Committee of the EMCDDA. 2. The risk assessment report shall i", defeasible: false, exception_of: "" },
+                { id: "art_8", kind: "article", target: "Article 8", condition: "true", body: "Article 8 Exclusion from risk assessment 1. No risk assessment shall be carried out where the new psychoactive substance is at an advanced stage of assessment within the United Nations system, namely once the World Health Organisation expert committee on drug dependence has published its critical review together with a written recommendation, except where there is significant information that is n", defeasible: false, exception_of: "" },
+                { id: "art_9", kind: "article", target: "Article 9", condition: "true", body: "Article 9 Immediate risks to public health and temporary consumer market restriction 1. Where it requests a risk assessment of a new psychoactive substance pursuant to Article 7(1) , the Commission shall, by means of a Decision, prohibit the making available on the market to consumers of the new psychoactive substance if, based on existing information, it poses immediate risks to public health, ev", defeasible: false, exception_of: "" },
+                { id: "art_10", kind: "article", target: "Article 10", condition: "true", body: "Article 10 Determination of the level of health, social and safety risks following the risk assessment 1. The Commission shall determine the level of the health, social and safety risks posed by the new psychoactive substance on which a risk assessment report was drafted. It shall do so on the basis of all available evidence, in particular the risk assessment report. 2. The Commission shall take t", defeasible: false, exception_of: "" },
+                { id: "art_11", kind: "article", target: "Article 11", condition: "true", body: "Article 11 Low risks The Commission shall not adopt restriction measures on a new psychoactive substance if, based on existing evidence, it poses, overall, low health, social and safety risks, in particular: (a) the harm to health caused by the consumption of the new psychoactive substance associated with its acute and chronic toxicity, abuse liability and dependence-producing potential, is limite", defeasible: false, exception_of: "" },
+                { id: "art_12", kind: "article", target: "Article 12", condition: "true", body: "Article 12 Moderate risks and permanent consumer market restriction 1. The Commission shall, by means of a Decision, without undue delay, prohibit the making available on the market to consumers of the new psychoactive substance if, based on existing evidence, it poses, overall, moderate health, social and safety risks, in particular: (a) the harm to health caused by the consumption of the new psy", defeasible: false, exception_of: "" },
+                { id: "art_13", kind: "article", target: "Article 13", condition: "true", body: "Article 13 Severe risks and permanent market restriction 1. The Commission shall, by means of a Decision, without undue delay, prohibit the production, manufacture, making available on the market including importation to the Union, transport, and exportation from the Union of the new psychoactive substance if, based on existing evidence, it poses, overall, severe health, social and safety risks, i", defeasible: false, exception_of: "" },
+                { id: "art_14", kind: "article", target: "Article 14", condition: "true", body: "Article 14 Authorised uses 1. The Decisions referred to in Article 9(1) and Article 12(1) shall not impede the free movement in the Union and the making available on the market to consumers of new psychoactive substances that are active substances in medicinal products or veterinary medicinal products that have obtained a marketing authorisation . 2. The Decisions referred to in Article 13(1) shal", defeasible: false, exception_of: "" },
+                { id: "art_15", kind: "article", target: "Article 15", condition: "true", body: "Article 15 Monitoring The EMCDDA and Europol, with the support of Reitox, shall monitor all new psychoactive substances on which a joint report has been drawn up.", defeasible: false, exception_of: "" },
+                { id: "art_16", kind: "article", target: "Article 16", condition: "true", body: "Article 16 Re-examination of level of risks Where new information and evidence is available on the risks posed by a new psychoactive substance the health, social and safety risks of which have already been determined in accordance with Article 10 , the Commission shall request the EMCDDA to update the risk assessment report drafted on the new psychoactive substance and shall re-examine the level o", defeasible: false, exception_of: "" },
+                { id: "art_17", kind: "article", target: "Article 17", condition: "true", body: "Article 17 Sanctions Member States shall lay down the rules on sanctions applicable to infringements of the Decisions referred to in Article 9(1) , Article 12(1) and Article 13(1) and shall take all necessary measures to ensure that they are implemented. The sanctions provided for shall be effective, proportionate and dissuasive. Member States shall notify those rules on sanctions and any subseque", defeasible: false, exception_of: "" },
+                { id: "art_18", kind: "article", target: "Article 18", condition: "true", body: "Article 18 Remedy Any person whose rights are affected by the implementation of a sanction taken by a Member State in accordance with Article 17 shall have the right to an effective remedy before a tribunal in that Member State.", defeasible: false, exception_of: "" },
+                { id: "art_19", kind: "article", target: "Article 19", condition: "true", body: "Article 19 Committee 1. The Commission shall be assisted by a committee. That committee shall be a committee within the meaning of Regulation (EU) No 182/2011 . 2. Where reference is made to this paragraph, Article 5 of Regulation (EU) No 182/2011 shall apply. 3. Where reference is made to this paragraph, Article 8 of Regulation (EU) No 182/2011 , in conjunction with Article 5 thereof , shall appl", defeasible: false, exception_of: "" },
+                { id: "art_20", kind: "article", target: "Article 20", condition: "true", body: "Article 20 Research and analysis The Commission and the Member States shall support the development, sharing and dissemination of information and knowledge on new psychoactive substances. They shall do so by facilitating cooperation between the EMCDDA, other Union agencies, and scientific and research centres.", defeasible: false, exception_of: "" },
+                { id: "art_21", kind: "article", target: "Article 21", condition: "true", body: "Article 21 Reporting The EMCDDA and Europol shall report annually on the implementation of this Regulation.", defeasible: false, exception_of: "" },
+                { id: "art_22", kind: "article", target: "Article 22", condition: "true", body: "Article 22 Evaluation By [five years after the entry into force of this Regulation] at the latest and every five years thereafter, the Commission shall assess the implementation, application and effectiveness of this Regulation and publish a report.", defeasible: false, exception_of: "" },
+                { id: "art_23", kind: "article", target: "Article 23", condition: "true", body: "Article 23 Replacement of Decision 2005/387/JHA Decision 2005/387/JHA is hereby repealed and replaced, without prejudice to the obligations of the Member States relating to the time limit for transposition of that Decision into national law. References to Decision 2005/387/JHA shall be construed as reference to this Regulation.", defeasible: false, exception_of: "" },
+                { id: "art_24", kind: "article", target: "Article 24", condition: "true", body: "Article 24 Entry into force This Regulation shall enter into force on the [twentieth] day following that of its publication in the Official Journal of the European Union. This Regulation shall be binding in its entirety and directly applicable in all Member States.", defeasible: false, exception_of: "" }
+            ],
+            articles: [
+                { id: "art_1", label: "", title: "" },
+                { id: "art_2", label: "", title: "" },
+                { id: "art_3", label: "", title: "" },
+                { id: "art_4", label: "", title: "" },
+                { id: "art_5", label: "", title: "" },
+                { id: "art_6", label: "", title: "" },
+                { id: "art_7", label: "", title: "" },
+                { id: "art_8", label: "", title: "" },
+                { id: "art_9", label: "", title: "" },
+                { id: "art_10", label: "", title: "" },
+                { id: "art_11", label: "", title: "" },
+                { id: "art_12", label: "", title: "" },
+                { id: "art_13", label: "", title: "" },
+                { id: "art_14", label: "", title: "" },
+                { id: "art_15", label: "", title: "" },
+                { id: "art_16", label: "", title: "" },
+                { id: "art_17", label: "", title: "" },
+                { id: "art_18", label: "", title: "" },
+                { id: "art_19", label: "", title: "" },
+                { id: "art_20", label: "", title: "" },
+                { id: "art_21", label: "", title: "" },
+                { id: "art_22", label: "", title: "" },
+                { id: "art_23", label: "", title: "" },
+                { id: "art_24", label: "", title: "" }
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated DSL conflict or fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Steelman counter-model required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot justify rights restriction");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_accommodate ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_accommodate;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "ENFORCE_DSL_RESTRICTION")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "OBLIGE_RIGHTS_SAFEGUARD");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_acc ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_res ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_res, "ENFORCE_DSL_RESTRICTION")
+            ⨁ weighted(score_acc, "OBLIGE_RIGHTS_SAFEGUARD");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_source_dsl,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

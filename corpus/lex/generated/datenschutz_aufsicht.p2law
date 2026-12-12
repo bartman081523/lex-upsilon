@@ -1,0 +1,87 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "datenschutz_aufsicht", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ DatenschutzAufsicht @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 6 DSGVO" : "[Auszug] (1) Die Verarbeitung ist nur rechtmäßig, wenn mindestens eine der nachstehenden Bedingungen erfüllt ist: Die betroffene Person hat ihre Einwilligung zu der Verarbeitung der sie betreffenden …";
+    law "Art. 22 DSGVO" : "[Auszug] (1) Die betroffene Person hat das Recht, nicht einer ausschließlich auf einer automatisierten Verarbeitung — einschließlich Profiling — beruhenden Entscheidung unterworfen zu werden, …";
+    law "Art. 35 DSGVO" : "[Auszug] (1) Hat eine Form der Verarbeitung, insbesondere bei Verwendung neuer Technologien, aufgrund der Art, des Umfangs, …";
+    law "Art. 57 DSGVO" : "[Auszug] (1) Unbeschadet anderer in dieser Verordnung dargelegter Aufgaben muss jede Aufsichtsbehörde in ihrem Hoheitsgebiet die Anwendung dieser Verordnung überwachen und durchsetzen; …";
+    law "Art. 58 DSGVO" : "[Auszug] (1) Jede Aufsichtsbehörde verfügt über sämtliche folgenden Untersuchungsbefugnisse, die es ihr gestatten, den Verantwortlichen, …";
+    law "Art. 77 DSGVO" : "[Auszug] (1) Jede betroffene Person hat unbeschadet eines anderweitigen verwaltungsrechtlichen oder gerichtlichen Rechtsbehelfs das Recht auf Beschwerde bei einer Aufsichtsbehörde, …";
+    law "Art. 83 DSGVO" : "[Auszug] (1) Jede Aufsichtsbehörde stellt sicher, dass die Verhängung von Geldbußen gemäß diesem Artikel für Verstöße gegen diese Verordnung gemäß den Absätzen 5 und 6 in jedem Einzelfall wirksam, …";
+
+    ::normanker() : Bool ↦ {
+        // Datenschutzaufsicht: Rechtsgrundlage, DSFA, Beschwerde, Bussgeld (DSGVO)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["DSGVO_Art_6", "DSGVO_Art_22", "DSGVO_Art_35", "DSGVO_Art_57", "DSGVO_Art_58", "DSGVO_Art_77", "DSGVO_Art_83"];
+        return true;
+    }
+
+    ::rechtsgrundlage() : Bool stage 0 ↦ {
+        // Die Verarbeitung stuetzt sich auf eine Rechtsgrundlage (DSGVO_Art_6)
+        ⊢ ℧.evidence.rechtsgrundlage_vorhanden else ⊥(KEINE_RECHTSGRUNDLAGE, "Art. 6 DSGVO: Verarbeitung nur auf eine der abschliessend genannten Grundlagen");
+        ℧.trace.rechtsgrundlage ⇾ true;
+        return true;
+    }
+
+    ::automatisierte_entscheidung() : Bool stage 1 ↦ {
+        // Bei automatisierter Entscheidung ist die Ausnahme oder Schutzvorkehrung belegt (DSGVO_Art_22)
+        ⊢ ℧.evidence.schutzvorkehrung_bei_automation else ⊥(AUTOMATISIERTE_ENTSCHEIDUNG_UNZULAESSIG, "Art. 22 DSGVO: Recht auf menschliche Interaktion und Widerspruch");
+        ℧.trace.automatisierte_entscheidung ⇾ true;
+        return true;
+    }
+
+    ::datenschutzfolgenabschaetzung() : Bool stage 2 ↦ {
+        // Bei hohem Risiko ist eine Folgenabschaetzung durchgefuehrt (DSGVO_Art_35)
+        ⊢ ℧.evidence.folgenabschaetzung_durchgefuehrt else ⊥(DSFA_FEHLT, "Art. 35 DSGVO: Abschaetzung vor risikoreicher Verarbeitung");
+        ℧.trace.datenschutzfolgenabschaetzung ⇾ true;
+        return true;
+    }
+
+    ::aufsichtsbehoerde() : Bool stage 3 ↦ {
+        // Die Aufsichtsbehoerde ist zustaendig und hat ihre Aufgaben abgegrenzt (DSGVO_Art_57)
+        ⊢ ℧.evidence.aufsichtsbehoerde_zustaendig else ⊥(AUFSICHT_UNZUSTAENDIG, "Art. 57 DSGVO: Aufgaben der Aufsichtsbehoerde, keine Aufgabenvermischung");
+        ℧.trace.aufsichtsbehoerde ⇾ true;
+        return true;
+    }
+
+    ::abhilfebefugnis() : Bool stage 4 ↦ {
+        // Die Anordnung ist von einer Abhilfebefugnis gedeckt (DSGVO_Art_58)
+        ⊢ ℧.evidence.abhilfebefugnis_gedeckt else ⊥(KEINE_ABHILFEBEFUGNIS, "Art. 58 DSGVO: Katalog der Abhilfebefugnisse, keine Erfindung von Befugnissen");
+        ℧.trace.abhilfebefugnis ⇾ true;
+        return true;
+    }
+
+    ::beschwerderecht() : Bool stage 5 ↦ {
+        // Die Beschwerde ist angenommen und der Weg zur Justiz gewahrt (DSGVO_Art_77)
+        ⊢ ℧.evidence.beschwerde_angenommen else ⊥(BESCHWERDE_VEREITELT, "Art. 77 DSGVO: Beschwerderecht bei jeder Aufsichtsbehoerde");
+        ℧.trace.beschwerderecht ⇾ true;
+        return true;
+    }
+
+    ::bussgeld_bemessung() : Bool stage 6 ↦ {
+        // Bei Bussgeld ist der Katalog und die Bemessung beachtet (DSGVO_Art_83)
+        ⊢ ℧.evidence.bussgeld_bemessen else ⊥(BUSSGELD_RECHTSWIDRIG, "Art. 83 DSGVO: Wirksamkeit, Verhaeltnismaessigkeit, Kriterienkatalog");
+        ℧.trace.bussgeld_bemessung ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        rechtsgrundlage,
+        automatisierte_entscheidung,
+        datenschutzfolgenabschaetzung,
+        aufsichtsbehoerde,
+        abhilfebefugnis,
+        beschwerderecht,
+        bussgeld_bemessung
+    }
+}

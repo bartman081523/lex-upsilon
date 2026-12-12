@@ -1,0 +1,124 @@
+℧ EuAiActGovernanceFramework @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_eu_ai_act_schema() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "EU AI Act Art. 1 / Art. 1 GG human dignity violated");
+        ℧.trace.eu_ai_act_anchor ⇾ {
+            schema_id: "https://github.com/eu-ai-act-policies/schemas/ai-system.schema.json",
+            schema_sha256: "748971489a0eba4fc139fb09be4c2b7af2410a9a178e5553cc7285b20b0708c5",
+            coverage_sha256: "f07c4efcb7fab397ff04cc2db31aba82faebf4841ffa3e6d42dfc1c2ec5926d4",
+            required_blocks: ["system", "data_governance", "logging", "oversight", "transparency", "risk_management"],
+            risk_tiers: ["minimal", "limited", "high", "unacceptable"],
+            annex_iii_domains: ["employment", "credit_scoring", "insurance", "biometrics", "education", "law_enforcement", "healthcare_critical", "critical_infrastructure", "migration_asylum", "administration_of_justice", "essential_public_services", "customer_support", "internal_tooling", "code_generation", "content_generation", "analytics", "other"],
+            agent_types: ["none", "assisted", "semi_autonomous", "autonomous"],
+            covered_articles: ["Article 5", "Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 16", "Article 23", "Article 24", "Article 26", "Article 43", "Article 47", "Article 48", "Article 49", "Article 6", "Article 53", "Article 51", "Article 52", "Article 55", "Article 27", "Article 50", "Article 72"],
+            rego_lex_modules: ["upstream/rego/euaiact_article10_data_governance.p2law", "upstream/rego/euaiact_article13_50_transparency.p2law", "upstream/rego/euaiact_article14_human_oversight.p2law", "upstream/rego/euaiact_article9_risk_management.p2law", "upstream/rego/euaiact_classification.p2law", "upstream/rego/gopal_accountability.p2law", "upstream/rego/gopal_eu_fairness.p2law", "upstream/rego/gopal_hitl_grading.p2law", "upstream/rego/gopal_record_keeping.p2law", "upstream/rego/gopal_training_data.p2law", "upstream/rego/gopal_transparency.p2law"]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigated AI-Act compliance fallacy >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Proportionality / human-oversight Steelman required");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E cannot deploy High-Risk AI");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_safeguard ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_safeguard;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "BLOCK_AUTONOMOUS_DEPLOYMENT")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "PERMIT_WITH_ART14_OVERSIGHT");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_safe ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_block ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_block, "BLOCK_AUTONOMOUS_DEPLOYMENT")
+            ⨁ weighted(score_safe, "PERMIT_WITH_ART14_OVERSIGHT");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_eu_ai_act_schema,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

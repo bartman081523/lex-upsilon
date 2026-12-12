@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-10T00:59:31.588494+00:00",
+  "raw_sources": {
+    "sgb_8_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/sgb_8/xml.zip",
+      "path": "raw/sgb_8_xml.zip",
+      "bytes": 75800,
+      "sha256": "791fe95618c907abbca8d09703d908408c3ed906ed6c1ba77d7fcaca12a76267"
+    },
+    "sgb_8_bundestag_md": {
+      "url": "https://raw.githubusercontent.com/bundestag/gesetze/master/s/sgb_8/index.md",
+      "path": "raw/sgb_8_bundestag.md",
+      "bytes": 253086,
+      "sha256": "f85d3fd7605cd31e1d0a4dd6d178626a5d6d3938c551d44b270daf50bfcf91a3"
+    },
+    "famfg_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/famfg/xml.zip",
+      "path": "raw/famfg_xml.zip",
+      "bytes": 121798,
+      "sha256": "307e330a18a5fb34c25271719ed13b37c69175a6c8ad61b89ace90a68b0f0781"
+    },
+    "famfg_bundestag_md": {
+      "url": "https://raw.githubusercontent.com/bundestag/gesetze/master/f/famfg/index.md",
+      "path": "raw/famfg_bundestag.md",
+      "bytes": 389965,
+      "sha256": "c25f1b5e5db35eb1b8f6a36c4d60ed8822cf6620f1ab2fc45515d94f45dfe1e4"
+    },
+    "bgb_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/bgb/xml.zip",
+      "path": "raw/bgb_xml.zip",
+      "bytes": 469152,
+      "sha256": "8db01227871bec86358f0b79f24629538150edbaf8b783dec30471b08e5fc52a"
+    },
+    "sgb_9_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/sgb_9_2018/xml.zip",
+      "path": "raw/sgb_9_xml.zip",
+      "bytes": 124318,
+      "sha256": "1c76a914306814cd26abf1943476b804d767eaa3d2f23b81e8e67dc105b98ff9"
+    },
+    "bgg_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/bgg/xml.zip",
+      "path": "raw/bgg_xml.zip",
+      "bytes": 15667,
+      "sha256": "aa723d7e2da07df2c64b65c5e44a1dd79a12a572adc77377e78b54a9ff0d4caa"
+    },
+    "eu_ai_act_schema_json": {
+      "url": "https://raw.githubusercontent.com/organicmom/eu-ai-act-rego/main/schemas/ai-system.schema.json",
+      "path": "raw/eu_ai_act_schema.json",
+      "bytes": 9630,
+      "sha256": "748971489a0eba4fc139fb09be4c2b7af2410a9a178e5553cc7285b20b0708c5"
+    },
+    "eu_ai_act_gopal_coverage": {
+      "url": "https://raw.githubusercontent.com/Principled-Evolution/gopal/main/docs/coverage/eu-ai-act.md",
+      "path": "raw/eu_ai_act_gopal_coverage.md",
+      "bytes": 10534,
+      "sha256": "f07c4efcb7fab397ff04cc2db31aba82faebf4841ffa3e6d42dfc1c2ec5926d4"
+    }
+  },
+  "normalized_json": {
+    "sgb_8": {
+      "path": "statutory_json/sgb_8.json",
+      "instrument_id": "SGB_VIII",
+      "abbreviation": "SGB VIII",
+      "total_articles": 166,
+      "sha256": "1f3994dea4e4a2cfa75bf343abfa596daa92f64d3f149a5f4bf81ca424701e73"
+    },
+    "famfg": {
+      "path": "statutory_json/famfg.json",
+      "instrument_id": "FAMFG",
+      "abbreviation": "FamFG",
+      "total_articles": 529,
+      "sha256": "c5ef1e0aa2dacda67712171081c3ca67d71379e3aac6b4b20501ed2004446561"
+    },
+    "bgb_fam": {
+      "path": "statutory_json/bgb_fam.json",
+      "instrument_id": "BGB_FAM",
+      "abbreviation": "BGB Buch 4",
+      "total_articles": 491,
+      "sha256": "9313086d133f6d46f5e4aa26689502d2067d6e4d13e487fda5d7ab15e7b57c98"
+    },
+    "sgb_9": {
+      "path": "statutory_json/sgb_9.json",
+      "instrument_id": "SGB_IX",
+      "abbreviation": "SGB IX",
+      "total_articles": 249,
+      "sha256": "05e6642b957ab4853c63da62fcf44719d827f61ba67a8d914305043cefae2599"
+    },
+    "bgg": {
+      "path": "statutory_json/bgg.json",
+      "instrument_id": "BGG",
+      "abbreviation": "BGG",
+      "total_articles": 31,
+      "sha256": "0ff5662c1d3d4bcf62b7927cb322318747c1c3971c9ebdd54c036062500c6ae6"
+    }
+  },
+  "total_sections_all_statutes": 1466
+}

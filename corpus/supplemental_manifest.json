@@ -1,0 +1,51 @@
+{
+  "generated_utc": "2026-12-11T05:59:55+00:00",
+  "provider": "Bundesministerium der Justiz — gesetze-im-internet.de",
+  "note": "Ergänzung des Korpus um zitierte, aber fehlende Bundesgesetze. Separates Manifest, damit die bestehenden Digests unverändert bleiben.",
+  "total_instruments": 3,
+  "total_articles": 844,
+  "normalized_json": {
+    "stpo": {
+      "instrument_id": "STPO",
+      "abbreviation": "StPO",
+      "title_de": "Strafprozessordnung",
+      "path": "supplemental_json/stpo.json",
+      "sha256": "1bc591d1bfab79a7a69e6180dbf22c53454e31c48704191a0af679d726ff8bef",
+      "total_articles": 680,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/stpo/xml.zip",
+        "raw_sha256": "0ed16a56ec9a06a4d8159c1f75e16668ce2f0536e5e164ee17acef9feb10cbea",
+        "raw_bytes": 203692,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "rvg": {
+      "instrument_id": "RVG",
+      "abbreviation": "RVG",
+      "title_de": "Gesetz über die Vergütung der Rechtsanwältinnen und Rechtsanwälte",
+      "path": "supplemental_json/rvg.json",
+      "sha256": "61c9de0d87618b4458650f6b4695f8b38725b6d64bbe93c622b0769eb27f50b9",
+      "total_articles": 79,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/rvg/xml.zip",
+        "raw_sha256": "51019d65e1d783759d31a3d67ff21ec35d922d309a82d575a08848c89de42dde",
+        "raw_bytes": 55552,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "gkg_2004": {
+      "instrument_id": "GKG",
+      "abbreviation": "GKG",
+      "title_de": "Gerichtskostengesetz",
+      "path": "supplemental_json/gkg_2004.json",
+      "sha256": "15877a2bf5c8c327885d8714feccb1ff9f0c24cdb4c12255313ae7dcd5121456",
+      "total_articles": 85,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/gkg_2004/xml.zip",
+        "raw_sha256": "95cb9080f49bb10fedc8ae489d516beee54f9c3dbb9d728401a15e5612192480",
+        "raw_bytes": 55022,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    }
+  }
+}

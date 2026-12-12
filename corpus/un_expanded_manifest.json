@@ -1,0 +1,152 @@
+{
+  "generated_utc": "2026-12-11T06:06:28+00:00",
+  "provider": "lawchat-oss/open-treaties (GitHub, open treaty texts)",
+  "total_instruments": 9,
+  "total_articles": 331,
+  "normalized_json": {
+    "cat": {
+      "instrument_id": "CAT",
+      "abbreviation": "CAT",
+      "title_de": "Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe",
+      "path": "un_expanded_json/cat.json",
+      "sha256": "fe9495ffbd12a90d8bfdef09bb389cf9893d74a3c60d29b8eed14a6e32f7d0ff",
+      "total_articles": 33,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/cat.json",
+        "retrieved_utc": "2026-12-11T06:06:26+00:00",
+        "raw_file": "raw/un_expanded/cat.json",
+        "raw_sha256": "e70cf6190709dbad4c532156269a55af433771fdeebce48f8bd3911c65fe793b",
+        "raw_bytes": 55063,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "cedaw": {
+      "instrument_id": "CEDAW",
+      "abbreviation": "CEDAW",
+      "title_de": "Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau",
+      "path": "un_expanded_json/cedaw.json",
+      "sha256": "c80bc09187ceeb7e4f532080b3cd8e891af4afc27305d32264f3b98ab075bbd8",
+      "total_articles": 30,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/cedaw.json",
+        "retrieved_utc": "2026-12-11T06:06:26+00:00",
+        "raw_file": "raw/un_expanded/cedaw.json",
+        "raw_sha256": "9ffd970c6a7b94f645ef02fed9e51f7d23538bb789fae0fbdffc0e7f6730f68b",
+        "raw_bytes": 50733,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "icerd": {
+      "instrument_id": "ICERD",
+      "abbreviation": "ICERD",
+      "title_de": "Internationales Übereinkommen zur Beseitigung jeder Form von Rassendiskriminierung",
+      "path": "un_expanded_json/icerd.json",
+      "sha256": "d655002dbd3d96788653689c6aacf6909ef5842121b6fa39a7ee0e7ee8c8fa44",
+      "total_articles": 25,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/icerd.json",
+        "retrieved_utc": "2026-12-11T06:06:26+00:00",
+        "raw_file": "raw/un_expanded/icerd.json",
+        "raw_sha256": "2ed9654281519ca219d0ea90d3583ca7dd44250f2f19198a155a4c4d5f42ad90",
+        "raw_bytes": 119396,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "iccpr-op1": {
+      "instrument_id": "ICCPR_OP1",
+      "abbreviation": "IPbpR-OP1",
+      "title_de": "Erstes Fakultativprotokoll zum Internationalen Pakt über bürgerliche und politische Rechte",
+      "path": "un_expanded_json/iccpr-op1.json",
+      "sha256": "41410a8a2317906e9983ae1d601048733ee1b676f3ecb7a6f49382c48b5e2146",
+      "total_articles": 14,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/iccpr-op1.json",
+        "retrieved_utc": "2026-12-11T06:06:27+00:00",
+        "raw_file": "raw/un_expanded/iccpr-op1.json",
+        "raw_sha256": "cb0ca1069b8bdb9a91b24c282a691ea3a3e12da569719a312532471b2825e954",
+        "raw_bytes": 14214,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "iccpr-op2": {
+      "instrument_id": "ICCPR_OP2",
+      "abbreviation": "IPbpR-OP2",
+      "title_de": "Zweites Fakultativprotokoll zum Internationalen Pakt über bürgerliche und politische Rechte (Abschaffung der Todesstrafe)",
+      "path": "un_expanded_json/iccpr-op2.json",
+      "sha256": "5e1d94a3e63819f156b76f5fb76820d666c68eebf59fbe6c3e235fb288147ef6",
+      "total_articles": 11,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/iccpr-op2.json",
+        "retrieved_utc": "2026-12-11T06:06:27+00:00",
+        "raw_file": "raw/un_expanded/iccpr-op2.json",
+        "raw_sha256": "5667d4262b850b9cb94979998fc66315ab2fe691c0898d67271a60cbf53d7bea",
+        "raw_bytes": 10649,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "op-icescr": {
+      "instrument_id": "OP_ICESCR",
+      "abbreviation": "IPwskR-OP",
+      "title_de": "Fakultativprotokoll zum Internationalen Pakt über wirtschaftliche, soziale und kulturelle Rechte",
+      "path": "un_expanded_json/op-icescr.json",
+      "sha256": "db85262bc9bd723908a2924f78fde89de7b2d5dc639bdc19aa032e2083f5cfe3",
+      "total_articles": 22,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/op-icescr.json",
+        "retrieved_utc": "2026-12-11T06:06:27+00:00",
+        "raw_file": "raw/un_expanded/op-icescr.json",
+        "raw_sha256": "825d2c7246c25dcad4972a1ac5508fa6e8243ed356c065b1783eb615badd3d9e",
+        "raw_bytes": 37445,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "refugee": {
+      "instrument_id": "REFUGEE_CONV",
+      "abbreviation": "GFK",
+      "title_de": "Abkommen über die Rechtsstellung der Flüchtlinge (Genfer Flüchtlingskonvention)",
+      "path": "un_expanded_json/refugee.json",
+      "sha256": "e8a323576228eca9ee68095008cd8b3cd8c1fe5bd00c6d032cc856d0aa60c762",
+      "total_articles": 46,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/refugee.json",
+        "retrieved_utc": "2026-12-11T06:06:28+00:00",
+        "raw_file": "raw/un_expanded/refugee.json",
+        "raw_sha256": "56b83b0263b44af6c7d45372783e81eb5acdc501455d2bdd6951e0d6957ec16d",
+        "raw_bytes": 63815,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "genocide": {
+      "instrument_id": "GENOCIDE_CONV",
+      "abbreviation": "Völkermord-Konv",
+      "title_de": "Konvention über die Verhütung und Bestrafung des Völkermordes",
+      "path": "un_expanded_json/genocide.json",
+      "sha256": "d2615f614b574a35454e423e213d22c244f4124dc236ae06b13379f30767987c",
+      "total_articles": 19,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/genocide.json",
+        "retrieved_utc": "2026-12-11T06:06:28+00:00",
+        "raw_file": "raw/un_expanded/genocide.json",
+        "raw_sha256": "4256672ac2582a5225bf72993a00f60d9ac687d461f79cf9ef51b8084f857ba6",
+        "raw_bytes": 13922,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    },
+    "rome-statute": {
+      "instrument_id": "ROME_STATUTE",
+      "abbreviation": "IStGH-Statut",
+      "title_de": "Römisches Statut des Internationalen Strafgerichtshofs",
+      "path": "un_expanded_json/rome-statute.json",
+      "sha256": "3dd16d3bc23b527f813ff128ec1dc062028a2655c5d3cffd84680fcb534d2389",
+      "total_articles": 131,
+      "source": {
+        "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/rome-statute.json",
+        "retrieved_utc": "2026-12-11T06:06:28+00:00",
+        "raw_file": "raw/un_expanded/rome-statute.json",
+        "raw_sha256": "71dad3d759545d8937b4394890d01d703104a413e3de95b6421b41f89232ac7a",
+        "raw_bytes": 342069,
+        "provider": "lawchat-oss/open-treaties"
+      }
+    }
+  }
+}

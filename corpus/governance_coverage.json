@@ -1,0 +1,1879 @@
+{
+  "schema": "norm_rule_schema.json",
+  "rule_modules": 52,
+  "gg_articles": 201,
+  "totals": {
+    "STUFE": 152,
+    "ANKER": 1,
+    "NUR_TEXT": 48
+  },
+  "covered_share": 0.7612,
+  "stage_share": 0.7562,
+  "excluded_articles": 48,
+  "unexplained_text_only": [],
+  "sections": [
+    {
+      "section": "I. Die Grundrechte",
+      "articles": 22,
+      "stage": 22,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_1",
+          "kind": "STUFE",
+          "where": [
+            "gr_menschenwuerde_freie_entfaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_2",
+          "kind": "STUFE",
+          "where": [
+            "gr_menschenwuerde_freie_entfaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_3",
+          "kind": "STUFE",
+          "where": [
+            "gr_gleichheit"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_4",
+          "kind": "STUFE",
+          "where": [
+            "gr_glaubens_gewissensfreiheit"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_5",
+          "kind": "STUFE",
+          "where": [
+            "gr_kommunikation_versammlung",
+            "gr_kunst_wissenschaft_umwelt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_6",
+          "kind": "STUFE",
+          "where": [
+            "gr_ehe_familie_schule"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_7",
+          "kind": "STUFE",
+          "where": [
+            "gr_ehe_familie_schule"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_8",
+          "kind": "STUFE",
+          "where": [
+            "gr_kommunikation_versammlung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_9",
+          "kind": "STUFE",
+          "where": [
+            "gr_vereinigung_freizuegigkeit"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_10",
+          "kind": "STUFE",
+          "where": [
+            "gr_fernmeldegeheimnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_11",
+          "kind": "STUFE",
+          "where": [
+            "gr_vereinigung_freizuegigkeit"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_12",
+          "kind": "STUFE",
+          "where": [
+            "gr_beruf_eigentum"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_12a",
+          "kind": "STUFE",
+          "where": [
+            "gr_wehrpflicht_verwirkung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_13",
+          "kind": "STUFE",
+          "where": [
+            "gr_wohnung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_14",
+          "kind": "STUFE",
+          "where": [
+            "gr_beruf_eigentum"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_15",
+          "kind": "STUFE",
+          "where": [
+            "gr_beruf_eigentum"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_16",
+          "kind": "STUFE",
+          "where": [
+            "gr_staatsangehoerigkeit_asyl"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_16a",
+          "kind": "STUFE",
+          "where": [
+            "gr_staatsangehoerigkeit_asyl"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_17",
+          "kind": "STUFE",
+          "where": [
+            "gr_petition"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_17a",
+          "kind": "STUFE",
+          "where": [
+            "gr_wehrpflicht_verwirkung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_18",
+          "kind": "STUFE",
+          "where": [
+            "gr_wehrpflicht_verwirkung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_19",
+          "kind": "STUFE",
+          "where": [
+            "gr_beruf_eigentum",
+            "gr_ehe_familie_schule",
+            "gr_fernmeldegeheimnis",
+            "gr_glaubens_gewissensfreiheit",
+            "gr_gleichheit",
+            "gr_kommunikation_versammlung",
+            "gr_kunst_wissenschaft_umwelt",
+            "gr_menschenwuerde_freie_entfaltung",
+            "gr_staatsangehoerigkeit_asyl",
+            "gr_vereinigung_freizuegigkeit",
+            "gr_wohnung",
+            "kontrolle_rechnungshof",
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "II. Der Bund und die Länder",
+      "articles": 19,
+      "stage": 18,
+      "anchor": 1,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_20",
+          "kind": "ANKER",
+          "where": [
+            "constitutional_un_bridge.p2law",
+            "gewaltenteilung_jugendamt.p2law",
+            "kontrolle_rechnungshof.p2law",
+            "normenkontrolle_art100.p2law",
+            "sozialrecht_datenschutz_grundrechte.p2law"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_20a",
+          "kind": "STUFE",
+          "where": [
+            "gr_kunst_wissenschaft_umwelt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_21",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_22",
+          "kind": "STUFE",
+          "where": [
+            "verfassungsorgane_rest"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_23",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_24",
+          "kind": "STUFE",
+          "where": [
+            "auswaertige_gewalt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_25",
+          "kind": "STUFE",
+          "where": [
+            "auswaertige_gewalt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_26",
+          "kind": "STUFE",
+          "where": [
+            "auswaertige_gewalt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_27",
+          "kind": "STUFE",
+          "where": [
+            "verfassungsorgane_rest"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_28",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation",
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_29",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_30",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_31",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_32",
+          "kind": "STUFE",
+          "where": [
+            "auswaertige_gewalt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_33",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_34",
+          "kind": "STUFE",
+          "where": [
+            "staatshaftung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_35",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_36",
+          "kind": "STUFE",
+          "where": [
+            "verfassungsorgane_rest"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_37",
+          "kind": "STUFE",
+          "where": [
+            "bund_laender_verhaeltnis"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "III. Der Bundestag",
+      "articles": 16,
+      "stage": 15,
+      "anchor": 0,
+      "text_only": 1,
+      "rows": [
+        {
+          "norm": "GG_Art_38",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_39",
+          "kind": "STUFE",
+          "where": [
+            "bundestag_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_40",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_41",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_42",
+          "kind": "STUFE",
+          "where": [
+            "bundestag_verfahren",
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_43",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_44",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_45",
+          "kind": "STUFE",
+          "where": [
+            "bundestag_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_45a",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_45b",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_45c",
+          "kind": "STUFE",
+          "where": [
+            "bundestag_verfahren",
+            "gr_petition",
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_45d",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_46",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_47",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_48",
+          "kind": "STUFE",
+          "where": [
+            "parlamentsrechte"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_49",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "aufgehoben",
+          "reason": "Durch Foeederalismusreform I aufgehoben. Im Korpus als (weggefallen) mit leerem Text gefuehrt — keine Norm, die etwas pruefen koennte."
+        }
+      ]
+    },
+    {
+      "section": "IV. Der Bundesrat",
+      "articles": 4,
+      "stage": 4,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_50",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_51",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_52",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_53",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "IV a. Gemeinsamer Ausschuß",
+      "articles": 1,
+      "stage": 1,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_53a",
+          "kind": "STUFE",
+          "where": [
+            "gemeinsamer_ausschuss"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "V. Der Bundespräsident",
+      "articles": 9,
+      "stage": 8,
+      "anchor": 0,
+      "text_only": 1,
+      "rows": [
+        {
+          "norm": "GG_Art_54",
+          "kind": "STUFE",
+          "where": [
+            "bundespraesident"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_55",
+          "kind": "STUFE",
+          "where": [
+            "bundespraesident"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_56",
+          "kind": "STUFE",
+          "where": [
+            "bundespraesident"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_57",
+          "kind": "STUFE",
+          "where": [
+            "verfassungsorgane_rest"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_58",
+          "kind": "STUFE",
+          "where": [
+            "bundespraesident"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_59",
+          "kind": "STUFE",
+          "where": [
+            "auswaertige_gewalt"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_59a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "aufgehoben",
+          "reason": "Durch Gesetz vom 6.3.1953 aufgehoben. Im Korpus als (weggefallen) gefuehrt."
+        },
+        {
+          "norm": "GG_Art_60",
+          "kind": "STUFE",
+          "where": [
+            "bundespraesident"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_61",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "VI. Die Bundesregierung",
+      "articles": 9,
+      "stage": 9,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_62",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_63",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_64",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_65",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_65a",
+          "kind": "STUFE",
+          "where": [
+            "regierung_stellvertretung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_66",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_67",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_68",
+          "kind": "STUFE",
+          "where": [
+            "bundesregierung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_69",
+          "kind": "STUFE",
+          "where": [
+            "regierung_stellvertretung"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "VII. Die Gesetzgebung des Bundes",
+      "articles": 13,
+      "stage": 13,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_70",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_71",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_72",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_73",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_74",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungskompetenz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_76",
+          "kind": "STUFE",
+          "where": [
+            "legislative_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_77",
+          "kind": "STUFE",
+          "where": [
+            "legislative_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_78",
+          "kind": "STUFE",
+          "where": [
+            "legislative_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_79",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungsabschluss"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_80",
+          "kind": "STUFE",
+          "where": [
+            "legislative_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_80a",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebung_rest"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_81",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungsabschluss"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_82",
+          "kind": "STUFE",
+          "where": [
+            "gesetzgebungsabschluss",
+            "legislative_verfahren"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "VIII. Die Ausführung der Bundesgesetze und die Bundesverwaltung",
+      "articles": 15,
+      "stage": 15,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_83",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_84",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_85",
+          "kind": "STUFE",
+          "where": [
+            "bundesrat_foederation"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_86",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87a",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87b",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87c",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87d",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87e",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_87f",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_88",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung",
+            "kontrolle_rechnungshof"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_89",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_90",
+          "kind": "STUFE",
+          "where": [
+            "bundesverwaltung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_91",
+          "kind": "STUFE",
+          "where": [
+            "verwaltung_verkehr_finanz"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "VIIIa. Gemeinschaftsaufgaben, Verwaltungszusammenarbeit",
+      "articles": 5,
+      "stage": 5,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_91a",
+          "kind": "STUFE",
+          "where": [
+            "gemeinschaftsaufgaben"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_91b",
+          "kind": "STUFE",
+          "where": [
+            "gemeinschaftsaufgaben"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_91c",
+          "kind": "STUFE",
+          "where": [
+            "gemeinschaftsaufgaben"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_91d",
+          "kind": "STUFE",
+          "where": [
+            "gemeinschaftsaufgaben"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_91e",
+          "kind": "STUFE",
+          "where": [
+            "gemeinschaftsaufgaben"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "IX. Die Rechtsprechung",
+      "articles": 13,
+      "stage": 13,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_92",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_93",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_94",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_95",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_96",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_97",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_98",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_99",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_100",
+          "kind": "STUFE",
+          "where": [
+            "normenkontrolle_art100"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_101",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_102",
+          "kind": "STUFE",
+          "where": [
+            "gerichtsverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_103",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_104",
+          "kind": "STUFE",
+          "where": [
+            "rechtsprechungsgarantien"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "X. Das Finanzwesen",
+      "articles": 18,
+      "stage": 18,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_104a",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_104b",
+          "kind": "STUFE",
+          "where": [
+            "finanzhilfen_stabilitaet"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_104c",
+          "kind": "STUFE",
+          "where": [
+            "finanzhilfen_stabilitaet"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_104d",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_105",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_106",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_106a",
+          "kind": "STUFE",
+          "where": [
+            "finanzhilfen_stabilitaet"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_106b",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_107",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_108",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_109",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_109a",
+          "kind": "STUFE",
+          "where": [
+            "finanzhilfen_stabilitaet"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_110",
+          "kind": "STUFE",
+          "where": [
+            "haushalt_finanzkontrolle"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_111",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_112",
+          "kind": "STUFE",
+          "where": [
+            "haushalt_finanzkontrolle"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_113",
+          "kind": "STUFE",
+          "where": [
+            "finanzverfassung"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_114",
+          "kind": "STUFE",
+          "where": [
+            "haushalt_finanzkontrolle",
+            "kontrolle_rechnungshof"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115",
+          "kind": "STUFE",
+          "where": [
+            "haushalt_finanzkontrolle"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "X a. Verteidigungsfall",
+      "articles": 11,
+      "stage": 11,
+      "anchor": 0,
+      "text_only": 0,
+      "rows": [
+        {
+          "norm": "GG_Art_115a",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115b",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115c",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115d",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115e",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115f",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115g",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115h",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115i",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115k",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        },
+        {
+          "norm": "GG_Art_115l",
+          "kind": "STUFE",
+          "where": [
+            "verteidigungsfall"
+          ],
+          "excluded": null,
+          "reason": null
+        }
+      ]
+    },
+    {
+      "section": "XI. Übergangs- und Schlußbestimmungen",
+      "articles": 46,
+      "stage": 0,
+      "anchor": 0,
+      "text_only": 46,
+      "rows": [
+        {
+          "norm": "GG_Art_116",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Begriffsbestimmung 'Deutscher' im Uebergangsrecht. Keine laufende Pruefungsvoraussetzung; die Staatsangehoerigkeit ist in Art. 16 GG und im StAG geregelt."
+        },
+        {
+          "norm": "GG_Art_117",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Uebergangsvorschrift zur Gleichberechtigung (Frist 31.3.1953). Historisch erledigt."
+        },
+        {
+          "norm": "GG_Art_118",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Neugliederung der Laender Baden, Wuerttemberg-Baden, Wuerttemberg-Hohenzollern. 1952 erledigt."
+        },
+        {
+          "norm": "GG_Art_118a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Neugliederung Berlin/Brandenburg. Volksentscheid 1996 gescheitert, Vorschrift gegenstandslos."
+        },
+        {
+          "norm": "GG_Art_119",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Regelung des Lastenausgleichs und der Kriegsfolgen. Durch Bundesgesetze ausgefuehrt (LAG)."
+        },
+        {
+          "norm": "GG_Art_120",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Kriegsfolgelasten und Lastenausgleich; durch einfaches Recht ausgefuehrt, keine laufende Voraussetzung."
+        },
+        {
+          "norm": "GG_Art_120a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Uebernahme der Kriegsfolgelasten durch den Bund. Historisch."
+        },
+        {
+          "norm": "GG_Art_121",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Begriffsbestimmung 'Mehrheit der Mitglieder' und 'Stimmenmehrheit'. Definitionsnorm ohne Pruefgehalt."
+        },
+        {
+          "norm": "GG_Art_122",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung bereits erlassener Gesetze. Historisch."
+        },
+        {
+          "norm": "GG_Art_123",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung des alten Rechts. Historisch."
+        },
+        {
+          "norm": "GG_Art_124",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung von Rechtsvorschriften ueber Sachgebiete der ausschliesslichen Gesetzgebung. Historisch."
+        },
+        {
+          "norm": "GG_Art_125",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung des Rechts auf Gebieten der konkurrierenden Gesetzgebung. Historisch."
+        },
+        {
+          "norm": "GG_Art_125a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung als Bundesrecht bei abweichender Gesetzgebungskompetenz. Historisch."
+        },
+        {
+          "norm": "GG_Art_125b",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung und Abloesung durch Landesrecht nach Foeederalismusreform. Historisch."
+        },
+        {
+          "norm": "GG_Art_125c",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung von Rechtsvorschriften bei abweichender Regelungsbefugnis. Historisch."
+        },
+        {
+          "norm": "GG_Art_126",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Streitigkeiten ueber die Fortgeltung als Bundesrecht. Einmaliger Zustaendigkeitsverweis."
+        },
+        {
+          "norm": "GG_Art_127",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Rechtsangleichung im Zusammenwirken von Bund und Laendern. Historisch."
+        },
+        {
+          "norm": "GG_Art_128",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Weisungsrechte gegenueber bestehenden Behoerden. Historisch."
+        },
+        {
+          "norm": "GG_Art_129",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Fortgeltung von Ermächtigungen zu Rechtsverordnungen. Historisch."
+        },
+        {
+          "norm": "GG_Art_130",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Ueberleitung bestehender Verwaltungseinrichtungen. Historisch."
+        },
+        {
+          "norm": "GG_Art_131",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Rechtsverhaeltnisse von Personen in Diensten des Reiches. Durch G131 ausgefuehrt."
+        },
+        {
+          "norm": "GG_Art_132",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Wartezeiten und Versorgungsansprueche. Historisch."
+        },
+        {
+          "norm": "GG_Art_133",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Rechtsnachfolge des Bundes in Verwaltung des Vereinigten Wirtschaftsgebietes. Historisch."
+        },
+        {
+          "norm": "GG_Art_134",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Uebernahme des Vermoegens des Reiches. Historisch."
+        },
+        {
+          "norm": "GG_Art_135",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Vermoegensuebergang bei Gebietsaenderungen. Historisch."
+        },
+        {
+          "norm": "GG_Art_135a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Auseinandersetzung ueber Vermoegenswerte bei unterschiedlicher Rechtsauffassung. Ausgelaufen."
+        },
+        {
+          "norm": "GG_Art_136",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Ansprueche aus dem Dienstverhaeltnis vor dem 8.5.1945. Historisch."
+        },
+        {
+          "norm": "GG_Art_137",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Wahlbarkeit von Beamten, Richtern und Soldaten. Historisch."
+        },
+        {
+          "norm": "GG_Art_138",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Sueddeutsche Notariate und Rechtsanwaltschaft. Historisch."
+        },
+        {
+          "norm": "GG_Art_139",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Befreiung von Nationalsozialismus und Militaerregierung. Erledigt."
+        },
+        {
+          "norm": "GG_Art_140",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "fortgeltend",
+          "reason": "Uebernahme der Artikel 136-139 und 141 der Weimarer Reichsverfassung (Religionsrecht). Gilt FORT, ist also kein Uebergangsrecht: der Artikel erklaert die WRV-Bestimmungen zum Bestandteil des Grundgesetzes. Ausgeschlossen, weil es Kirchenrecht ist, nicht Staatsorganisation — das ist eine Abgrenzungsentscheidung, keine Erledigung."
+        },
+        {
+          "norm": "GG_Art_141",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "'Bremer Klausel' zur Ausnahme vom Religionsunterricht. Laenderspezifische Sonderregel."
+        },
+        {
+          "norm": "GG_Art_142",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Grundrechte der Landesverfassungen. Kollisionsnorm ohne eigenen Pruefgehalt."
+        },
+        {
+          "norm": "GG_Art_142a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "aufgehoben",
+          "reason": "Durch Foeederalismusreform I aufgehoben (BGBl. I S. 2034). Im Korpus als (weggefallen) gefuehrt."
+        },
+        {
+          "norm": "GG_Art_143",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Rechtsangleichung in den neuen Laendern. Fristen abgelaufen."
+        },
+        {
+          "norm": "GG_Art_143a",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Bundeswasserstrassen in den neuen Laendern. Verwaltungsuebergang, erledigt."
+        },
+        {
+          "norm": "GG_Art_143b",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Bahnverkehrsverwaltung in den neuen Laendern. Erledigt."
+        },
+        {
+          "norm": "GG_Art_143c",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Kulturhoheit in den neuen Laendern. Erledigt."
+        },
+        {
+          "norm": "GG_Art_143d",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Laenderfusion Berlin-Brandenburg. Option 1999 nicht genutzt, gegenstandslos."
+        },
+        {
+          "norm": "GG_Art_143e",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Lebenspartnerschaften. Durch LPartG ausgefuehrt, Uebergangscharakter."
+        },
+        {
+          "norm": "GG_Art_143f",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Vermogensrechtliche Regelungen bei Sektoraler Neuordnung. Erledigt."
+        },
+        {
+          "norm": "GG_Art_143g",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Bundesfernstrassen in den neuen Laendern. Erledigt."
+        },
+        {
+          "norm": "GG_Art_143h",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Sonderregelung fuer die Bundesverwaltung in den neuen Laendern. Erledigt."
+        },
+        {
+          "norm": "GG_Art_144",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Ratifikation des Grundgesetzes. Historisch (1949)."
+        },
+        {
+          "norm": "GG_Art_145",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Erstmalige Wahl des Bundestages. Historisch (1949)."
+        },
+        {
+          "norm": "GG_Art_146",
+          "kind": "NUR_TEXT",
+          "where": [],
+          "excluded": "uebergangsrecht",
+          "reason": "Geltungsdauer des Grundgesetzes und Verfassungsgebung. Keine Pruefungsvoraussetzung, sondern eine Zukunftsermaechtigung."
+        }
+      ]
+    }
+  ]
+}

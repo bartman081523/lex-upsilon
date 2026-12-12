@@ -1,0 +1,44 @@
+# L4 encoding generated from Act on Proceedings in Family Matters and in Matters of Non-contentious Jurisdiction (529 articles)
+class Actor
+class System extends Actor
+class LegalNorm
+
+decl dignityProtected : Actor -> Boolean
+decl discriminationFree : System -> Boolean
+decl compliant_FAMFG : System -> Boolean
+
+decl norm_FAMFG_Sec_1 : LegalNorm
+decl norm_FAMFG_Sec_2 : LegalNorm
+decl norm_FAMFG_Sec_3 : LegalNorm
+decl norm_FAMFG_Sec_4 : LegalNorm
+decl norm_FAMFG_Sec_5 : LegalNorm
+decl norm_FAMFG_Sec_6 : LegalNorm
+decl norm_FAMFG_Sec_7 : LegalNorm
+decl norm_FAMFG_Sec_8 : LegalNorm
+decl norm_FAMFG_Sec_9 : LegalNorm
+decl norm_FAMFG_Sec_10 : LegalNorm
+decl norm_FAMFG_Sec_11 : LegalNorm
+decl norm_FAMFG_Sec_12 : LegalNorm
+decl norm_FAMFG_Sec_13 : LegalNorm
+decl norm_FAMFG_Sec_14 : LegalNorm
+decl norm_FAMFG_Sec_14a : LegalNorm
+decl norm_FAMFG_Sec_14b : LegalNorm
+decl norm_FAMFG_Sec_15 : LegalNorm
+decl norm_FAMFG_Sec_16 : LegalNorm
+decl norm_FAMFG_Sec_17 : LegalNorm
+decl norm_FAMFG_Sec_18 : LegalNorm
+decl norm_FAMFG_Sec_19 : LegalNorm
+decl norm_FAMFG_Sec_20 : LegalNorm
+decl norm_FAMFG_Sec_21 : LegalNorm
+decl norm_FAMFG_Sec_22 : LegalNorm
+decl norm_FAMFG_Sec_22a : LegalNorm
+decl norm_FAMFG_Sec_23 : LegalNorm
+decl norm_FAMFG_Sec_24 : LegalNorm
+decl norm_FAMFG_Sec_25 : LegalNorm
+decl norm_FAMFG_Sec_26 : LegalNorm
+decl norm_FAMFG_Sec_27 : LegalNorm
+
+rule <FAMFG_compliance>
+   for s: System
+   if dignityProtected s && discriminationFree s
+   then compliant_FAMFG s

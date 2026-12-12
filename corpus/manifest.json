@@ -1,0 +1,111 @@
+{
+  "generated_at_utc": "2026-12-11T06:15:19.255349+00:00",
+  "raw_sources": {
+    "gg_xml_zip": {
+      "url": "https://www.gesetze-im-internet.de/gg/xml.zip",
+      "path": "raw/gg_xml.zip",
+      "bytes": 55976,
+      "sha256": "b0dbbb71c7d04ed323f16c1926d1826e640103a531458dd52892864b7705fc37"
+    },
+    "gg_bundestag_md": {
+      "url": "https://raw.githubusercontent.com/bundestag/gesetze/master/g/gg/index.md",
+      "path": "raw/gg_bundestag.md",
+      "bytes": 179363,
+      "sha256": "829d444bcccf7b0dbb65622b5b4557c92ea18d62dabeff8491a67e16d474df5a"
+    },
+    "crpd": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/crpd.json",
+      "path": "raw/crpd.json",
+      "bytes": 117422,
+      "sha256": "b1059ea1bae944438fbe8e0ac6f2cfe4bc624fa4b2530573151fd260660e4c7e"
+    },
+    "crc": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/crc.json",
+      "path": "raw/crc.json",
+      "bytes": 85920,
+      "sha256": "954cb1b324747a36ecf0a11cadfbe939ae7be4d06856b21de168dc5a56e423d5"
+    },
+    "udhr": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/udhr.json",
+      "path": "raw/udhr.json",
+      "bytes": 22408,
+      "sha256": "3e193b336dc148dfc3e146ff4eb2e7f6f8d67ae1ac2789c3f3329c156c024460"
+    },
+    "udhr_deu_1996": {
+      "url": "https://raw.githubusercontent.com/wooorm/udhr/main/declaration/deu_1996.html",
+      "path": "raw/udhr_deu_1996.html",
+      "bytes": 16185,
+      "sha256": "f7f9ad1c5f21bf78e3bd85cc20e91bd3558e753de6e9bcc86aa6ef8c0b015bac"
+    },
+    "un-charter": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/un-charter.json",
+      "path": "raw/un-charter.json",
+      "bytes": 104632,
+      "sha256": "82ddb7d4eb855d6d3dcdfd91ee7017bec93656b56a4adc1ef85faa5eff1f67cd"
+    },
+    "iccpr": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/iccpr.json",
+      "path": "raw/iccpr.json",
+      "bytes": 76706,
+      "sha256": "0a5f738173611a90856d08d02721e2ac3f7d9b1e56bed3cc5a4592224840b7f6"
+    },
+    "icescr": {
+      "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/icescr.json",
+      "path": "raw/icescr.json",
+      "bytes": 41446,
+      "sha256": "156739d08f38398fdaccb005af631b26bbff27c572fe71ee5d625f88ac34d8ed"
+    }
+  },
+  "normalized_json": {
+    "gg": {
+      "path": "json/gg.json",
+      "instrument_id": "GG",
+      "abbreviation": "GG",
+      "total_articles": 201,
+      "sha256": "082e0d11b43c4b0fe26ff3a11e944b8063c4ab71cd6be8c0bab3dc951397a217"
+    },
+    "crpd": {
+      "path": "json/crpd.json",
+      "instrument_id": "CRPD",
+      "abbreviation": "UN-BRK",
+      "total_articles": 50,
+      "sha256": "af39b3cb039a17472811952781e43866b2608ce5e2ff47c6a247b2949834614a"
+    },
+    "crc": {
+      "path": "json/crc.json",
+      "instrument_id": "CRC",
+      "abbreviation": "UN-KRK",
+      "total_articles": 54,
+      "sha256": "fa0e745c0fc1e322787f865cf9bd9e8ec21d3dc2fece097ed8f79a4795ea0cf8"
+    },
+    "udhr": {
+      "path": "json/udhr.json",
+      "instrument_id": "UDHR",
+      "abbreviation": "AEMR",
+      "total_articles": 30,
+      "sha256": "e33f17fd8d56e6bc0cd5a8a7386e38ac2f540e3753fee0463b7f4ac9b2fb9e18"
+    },
+    "un-charter": {
+      "path": "json/un-charter.json",
+      "instrument_id": "UN_CHARTER",
+      "abbreviation": "UN-Charta",
+      "total_articles": 111,
+      "sha256": "db7482b6bfea956a4bbb6e9b5f5e4a94d366f25f9ca7536172569efac6a11e97"
+    },
+    "iccpr": {
+      "path": "json/iccpr.json",
+      "instrument_id": "ICCPR",
+      "abbreviation": "IPbpR",
+      "total_articles": 53,
+      "sha256": "c4903fbe621b1b9ddb7a4fa24618a11d42b40f99449b1cf4d42b7cf57cb394c8"
+    },
+    "icescr": {
+      "path": "json/icescr.json",
+      "instrument_id": "ICESCR",
+      "abbreviation": "IPwskR",
+      "total_articles": 31,
+      "sha256": "fabfd1361991e9d689be5240c29ece5bd8caac0a45af52e9979be916c1b55e7a"
+    }
+  },
+  "total_articles_all_instruments": 530
+}

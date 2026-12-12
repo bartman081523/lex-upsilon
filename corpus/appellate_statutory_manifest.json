@@ -1,0 +1,32 @@
+{
+  "generated_at_utc": "2026-12-11T06:13:23.087032+00:00",
+  "total_instruments": 5,
+  "total_articles": 1463,
+  "normalized_json": {
+    "emrk": {
+      "path": "appellate_statutory_json/emrk.json",
+      "sha256": "11f15fa3a90cc26bb7d70760ca283723307b9b77d4332d47dce1401b5bb493af",
+      "total_articles": 109
+    },
+    "sgb_1": {
+      "path": "appellate_statutory_json/sgb_1.json",
+      "sha256": "bb190bdbe409c68e8a2f077b95ebbb094712e19c86830e59c5dd74f1d3d1ce92",
+      "total_articles": 83
+    },
+    "zpo": {
+      "path": "appellate_statutory_json/zpo.json",
+      "sha256": "3d4a9909da496fc0034140c2988324644a6254777ec7a53503fd83c36e126a02",
+      "total_articles": 1082
+    },
+    "bverfgg": {
+      "path": "appellate_statutory_json/bverfgg.json",
+      "sha256": "3ccb5b70eb7f0bef58a41859b9dbd7dfa45a936498f30664b45f1dd92c6c44be",
+      "total_articles": 139
+    },
+    "crpd_de": {
+      "path": "appellate_statutory_json/crpd_de.json",
+      "sha256": "fd27cb5e653b260e4cd80d6b15f5eafc1a98c3e8add7996418bd4eb5c8602a6d",
+      "total_articles": 50
+    }
+  }
+}

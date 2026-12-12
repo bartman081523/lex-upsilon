@@ -1,0 +1,83 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_vereinigung_freizuegigkeit", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrVereinigungFreizuegigkeit @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 9 GG" : "[Auszug] (1) Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden. (2) Vereinigungen, deren Zwecke oder deren Tätigkeit den Strafgesetzen zuwiderlaufen oder die sich gegen die …";
+    law "Art. 11 GG" : "[Auszug] (1) Alle Deutschen genießen Freizügigkeit im ganzen Bundesgebiet. (2) Dieses Recht darf nur durch Gesetz oder auf Grund eines Gesetzes und nur für die Fälle eingeschränkt werden, …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Vereinigungs- und Freizuegigkeitsfreiheit (Art. 9, 11 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_9", "GG_Art_11", "GG_Art_19"];
+        return true;
+    }
+
+    ::vereinigung_schutzbereich() : Bool stage 0 ↦ {
+        // Die Bildung oder Betaetigung einer Vereinigung ist betroffen (GG_Art_9)
+        ⊢ ℧.evidence.vereinigung_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 9 Abs. 1 GG: Vereinigungen zu bilden ist frei");
+        ℧.trace.vereinigung_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::freizuegigkeit_schutzbereich() : Bool stage 1 ↦ {
+        // Der Aufenthalt oder die Niederlassung im Bundesgebiet ist betroffen (GG_Art_11)
+        ⊢ ℧.evidence.aufenthalt_oder_niederlassung_beruehrt else ⊥(SCHUTZBEREICH_NICHT_EROEFFNET, "Art. 11 Abs. 1 GG: Freizuegigkeit im gesamten Bundesgebiet");
+        ℧.trace.freizuegigkeit_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::qualifizierte_schranke() : Bool stage 2 ↦ {
+        // Die Schranke erfuellt die qualifizierten Voraussetzungen (GG_Art_11)
+        ⊢ ℧.evidence.qualifizierte_voraussetzungen_erfuellt else ⊥(QUALIFIZIERTE_SCHRANKE_FEHLT, "Art. 11 Abs. 2 GG: nur zur Abwehr von Gefahren fuer die freiheitliche demokratische Grundordnung");
+        ℧.trace.qualifizierte_schranke ⇾ true;
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Staatliches Handeln verkuerzt das Schutzgut final und unmittelbar (GG_Art_11)
+        ⊢ ℧.evidence.eingriff_final_und_unmittelbar else ⊥(KEIN_EINGRIFF, "Ohne Eingriff ist die Grundrechtspruefung nicht anwendbar");
+        ℧.trace.eingriff ⇾ true;
+        return true;
+    }
+
+    ::schranke() : Bool stage 2 ↦ {
+        // Die Schranke ist vorhanden (qualifizierter Vorbehalt (Art. 11 Abs. 2) / einfacher Vorbehalt (Art. 9 Abs. 2)) (GG_Art_11)
+        ⊢ ℧.evidence.schranke_vorhanden else ⊥(SCHRANKE_FEHLT, "Vorbehaltstyp qualifizierter Vorbehalt (Art. 11 Abs. 2) / einfacher Vorbehalt (Art. 9 Abs. 2): Eingriff ohne tragende Schranke");
+        ℧.trace.schranke ⇾ true;
+        return true;
+    }
+
+    ::schranken_schranke() : Bool stage 3 ↦ {
+        // Die Schranke ist verhaeltnismaessig: legitimer Zweck, geeignet, erforderlich, angemessen (GG_Art_11)
+        ⊢ ℧.evidence.schranke_verhaeltnismaessig else ⊥(UNVERHAELTNISMAESSIG, "Schranken-Schranke: eine der vier Stufen traegt nicht");
+        ℧.trace.schranken_schranke ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 4 ↦ {
+        // Der Wesensgehalt des Grundrechts ist unangetastet (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        vereinigung_schutzbereich,
+        freizuegigkeit_schutzbereich,
+        qualifizierte_schranke,
+        eingriff,
+        schranke,
+        schranken_schranke,
+        wesensgehalt
+    }
+}

@@ -1,0 +1,1506 @@
+{
+  "version": "1.0.0",
+  "note": "Generische deutsche und englische Formulierung je Fehlercode der Fehler-Algebra. Der modul-spezifische Text in ⊥(CODE, \"...\") bleibt maßgeblich und überschreibt diesen Eintrag; die Registry trägt nur den Fall, dass eine Stelle keinen eigenen Text hat, sowie die verbindliche Kurzdefinition. Gemessen: 3 Codes (GROUNDING_ANCHOR_INVALID, UNMITIGATED_FALLACY_GATE, INSUFFICIENT_EVIDENCE) tragen in den Modulen 5-12 verschiedene Texte — der Code allein ist also nicht eindeutig.",
+  "codes": {
+    "ABANDERUNGSSCHWELLE_NICHT_ERREICHT": {
+      "de": "die Schwelle für eine Abänderung ist nicht erreicht",
+      "en": "the threshold for amending a prior decision is not reached",
+      "kind": "verfahren"
+    },
+    "ABGEORDNETENSTELLUNG_VERSCHLECHTERT": {
+      "de": "Art. 115g GG: Wahlperiode und Stellung des Bundestages im Verteidigungsfall",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ABSTIMMUNG_FEHLERHAFT": {
+      "de": "Art. 47 GG: Abgeordnete des Bundestages, Teilnahme des Bundesrates",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AMTSEID_FEHLT": {
+      "de": "Art. 56 GG: Eid vor Bundestag und Bundesrat",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AMTSENTHEBUNG_OHNE_VERFAHREN": {
+      "de": "Art. 61 GG: Anklage vor dem BVerfG, nicht durch einfachen Beschluss",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AMTSHILFE_RECHTSWIDRIG": {
+      "de": "Art. 35 GG: Amtshilfe nur im Rahmen der Gesetze, Grenzen bei besonderen Gewaltverhaeltnissen",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ANGEMESSENHEIT_NICHT_BELEGT": {
+      "de": "die Angemessenheit ist nicht belegt; erforderliche Fachkunde fehlt",
+      "en": "proportionality in the narrow sense is not established; required expertise is missing",
+      "kind": "grundrecht"
+    },
+    "ANHOERUNG_UNTERLASSEN": {
+      "de": "§ 28 VwVfG: Anhoerung vor belastendem VA; Entbehrlichkeit nur aus gesetzlichem Grund",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ANWESENHEIT_NICHT_FESTGESTELLT": {
+      "de": "Art. 43 GG: Anwesenheit von Mitgliedern der Regierung, Zutritt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ASYLRECHT_NICHT_GEWAEHRT": {
+      "de": "Art. 16a Abs. 1 GG: politisch Verfolgte geniessen Asylrecht",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUFKLAERUNG_UNZUREICHEND": {
+      "de": "der Sachverhalt ist nicht ausreichend aufgeklärt",
+      "en": "the facts have not been established sufficiently",
+      "kind": "verfahren"
+    },
+    "AUFSICHT_NUR_FORMAL": {
+      "de": "Art. 14 AI Act: Aufsicht muss Eingreifen und Aussetzen ermoeglichen",
+      "en": "",
+      "kind": "ki",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUFSICHT_UNZUSTAENDIG": {
+      "de": "Art. 57 DSGVO: Aufgaben der Aufsichtsbehoerde, keine Aufgabenvermischung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUFTEILUNG_UNBESTIMMT": {
+      "de": "Art. 106b GG: Beteiligung der Gemeinden an der Einkommen- und Umsatzsteuer",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSBUERGERUNG_UNZULAESSIG": {
+      "de": "Art. 16 Abs. 1 GG: die Staatsangehoerigkeit darf nicht entzogen werden",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSFUEHRUNG_OHNE_KOMPETENZ": {
+      "de": "Art. 83 GG: Ausfuehrung der Bundesgesetze durch die Laender als Regel",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSGABENLAST_FALSCH_ZUGEORDNET": {
+      "de": "Art. 104a Abs. 1 GG: Bund und Laender tragen gesondert die Ausgaben fuer ihre Aufgaben",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSGABE_OHNE_HAUSHALTSGRUNDLAGE": {
+      "de": "Art. 110 Abs. 2 GG: Ausgaben nur aufgrund des Haushaltsplanes oder einer Bewilligung",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSLIEFERUNG_VERBOTEN": {
+      "de": "Art. 16 Abs. 2 GG: kein Deutscher darf an das Ausland ausgeliefert werden",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSSCHUESSE_NICHT_BETEILIGT": {
+      "de": "Art. 53 GG: Ausschuesse aus Mitgliedern der Laenderregierungen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSSCHUSSBEFUGNISSE_UEBERSCHRITTEN": {
+      "de": "Art. 115i GG: Befugnisse des gemeinsamen Ausschusses, Gesetzesbeschluss",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSSCHUSSBESETZUNG_FEHLERHAFT": {
+      "de": "Art. 45a GG: Ausschuss fuer Verteidigung, Besetzung nach Geschaeftsordnung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUSSCHUSS_FEHLERHAFT": {
+      "de": "Art. 45 GG: Ausschuesse zur Vorbereitung, Wehrausschuss in eigener Zustaendigkeit",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUTOBAHNWERWALTUNG_UNBESTIMMT": {
+      "de": "Art. 90 GG: Bundesautobahnen in Bundesverwaltung oder Auftragsverwaltung der Laender",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "AUTOMATISIERTE_ENTSCHEIDUNG_UNZULAESSIG": {
+      "de": "Art. 22 DSGVO: Recht auf menschliche Interaktion und Widerspruch",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BAHNVERWALTUNG_OHNE_GRUNDLAGE": {
+      "de": "Art. 87e GG: Eisenbahnverkehrsverwaltung, Privatisierung mit Bundesaufsicht",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BEFUGNISSE_UEBERSCHRITTEN": {
+      "de": "Art. 115d GG: Gesetzgebungsbefugnisse des Bundes im Verteidigungsfall, Befristung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BEGRUENDUNG_FEHLT": {
+      "de": "§ 39 Abs. 1 VwVfG: schriftliche oder elektronische Begruendung fehlt",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BEHOERDENAUFBAU_KOMPETENZWIDRIG": {
+      "de": "Art. 86 GG: Bundesregierung fuehrt, soweit nichts anderes bestimmt ist, eigene Verwaltung",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BEKANNTGABE_UNWIRKSAM": {
+      "de": "§ 41 VwVfG: Wirksamkeit tritt mit Bekanntgabe ein",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BERICHTSPFLICHT_VERLETZT": {
+      "de": "Art. 45c GG: Befugnis, Berichte zu Beratungen zu verlangen",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BERICHT_FEHLT": {
+      "de": "Art. 114 Abs. 2 GG: jaehrlicher Bericht nicht erstattet",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BERUFSBEAMTENTUM_VERLETZT": {
+      "de": "Art. 33 Abs. 5 GG: hergebrachte Grundsaetze des Berufsbeamtentums sind zu beruecksichtigen",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BESCHLUSS_UNGUELTIG": {
+      "de": "Art. 42 Abs. 2 GG: Mehrheit der abgegebenen Stimmen, Beschlussfaehigkeit",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BESCHWERDE_NICHT_BEARBEITET": {
+      "de": "Art. 74 AI Act: Marktueberwachung geht Hinweisen nach",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BESCHWERDE_VEREITELT": {
+      "de": "Art. 77 DSGVO: Beschwerderecht bei jeder Aufsichtsbehoerde",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BESTIMMTHEIT_FEHLT": {
+      "de": "§ 37 Abs. 1 VwVfG: Inhalt nicht hinreichend bestimmt",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Der Code traegt in mehreren Modulen verschiedene Texte; der Modultext bleibt maszgeblich. Hier steht der erste belegte Text."
+    },
+    "BILDUNGSPLANUNG_OHNE_GRUNDLAGE": {
+      "de": "Art. 91b GG: Zusammenwirken bei Bildungsplanung und Forschungsfoerderung auf Grund von Vereinbarungen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BINDUNGSWIRKUNG_UNKLAR": {
+      "de": "§ 31 BVerfGG: Umfang der Bindungswirkung nicht bestimmt",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BLOSSER_RECHTSANWENDUNGSFEHLER": {
+      "de": "Art. 100 Abs. 1 GG: Abgrenzung zur Revision verfehlt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BUNDESAUFSICHT_VERLETZT": {
+      "de": "Art. 84 GG: Ausfuehrung durch die Laender, Bundesaufsicht nur bei Gesetzesverstoss",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BUNDESRAT_NICHT_BETEILIGT": {
+      "de": "Art. 76 Abs. 2 GG: Stellungnahme des Bundesrates nicht eingeholt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BUNDESRAT_ZUSTIMMUNG_FEHLT": {
+      "de": "Art. 80a Abs. 1 S. 2 GG: Zustimmung des Bundesrates erforderlich",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BUNDESVERWALTUNG_OHNE_GRUNDLAGE": {
+      "de": "Art. 87 Abs. 1/3 GG: Errichtung durch Bundesgesetz, Ausnahmen abschliessend",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BUSSGELD_RECHTSWIDRIG": {
+      "de": "Art. 83 DSGVO: Wirksamkeit, Verhaeltnismaessigkeit, Kriterienkatalog",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "BVERFG_NICHT_ZUSTAENDIG": {
+      "de": "Art. 93 GG: Zustaendigkeitskatalog, abschliessend zu lesen",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "CHARTA_NICHT_ANWENDBAR": {
+      "de": "Art. 51 GRCh: Charta gilt bei Durchfuehrung des Unionsrechts",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DATENSCHUTZBEAUFTRAGTER_FEHLT": {
+      "de": "Art. 45b GG: Wahl durch den Bundestag, Unabhaengigkeit bei der Taetigkeit",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DATENSCHUTZ_VERLETZT": {
+      "de": "Art. 8 GRCh: Recht auf Schutz personenbezogener Daten, Zweckbindung",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DEFAULT_CONFLICT": {
+      "de": "mehrere gleichrangige Zweige ohne Vorrangregel; die Priorität wird nicht geraten",
+      "en": "several equally ranked branches without a priority rule; priority is not guessed",
+      "kind": "priority"
+    },
+    "DEFAULT_GAP": {
+      "de": "kein Zweig der Vorrangregel ist aktiv; die Fallgruppe ist nicht erfasst",
+      "en": "no branch of the priority rule is active; the case group is not covered",
+      "kind": "priority"
+    },
+    "DIFFERENZIERUNG_NACH_VERBOTENEM_MERKMAL": {
+      "de": "Art. 3 Abs. 3 GG: Geschlecht, Abstammung, Sprache, Heimat, Glaube, Behinderung",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DISKRIMINIERUNG": {
+      "de": "Art. 21 GRCh: Diskriminierungsverbot, Rechtfertigung nur bei sachlichem Grund",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DIVISION_BY_ZERO": {
+      "de": "Teilung durch null",
+      "en": "division by zero",
+      "kind": "general"
+    },
+    "DSFA_FEHLT": {
+      "de": "Art. 35 DSGVO: Abschaetzung vor risikoreicher Verarbeitung",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "DUPLICATE_MODULE": {
+      "de": "ein Modul ist doppelt deklariert",
+      "en": "a module is declared twice",
+      "kind": "stability"
+    },
+    "DURCHSUCHUNG_RECHTSWIDRIG": {
+      "de": "Art. 13 Abs. 2 GG: Durchsuchungen nur durch den Richter, bei Gefahr im Verzug durch andere Organe",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EILGESETZGEBUNG_UNZULAESSIG": {
+      "de": "Art. 115c GG: konkurrierende Gesetzgebung auch fuer Laendergebiete, befristete Geltung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EINFACHER_VORBEHALT_UNZULAESSIG": {
+      "de": "Art. 5 Abs. 3 GG ist vorbehaltlos; nur kollidierendes Verfassungsrecht rechtfertigt Eingriffe",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EINGRIFF_UNVERHAELTNISMAESSIG": {
+      "de": "Art. 8 Abs. 2 EMRK: gesetzlich vorgesehen, notwendig in einer demokratischen Gesellschaft",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ELTERNRECHT_VERLETZT": {
+      "de": "Art. 6 Abs. 2 S. 1 GG: Pflege und Erziehung sind das natuerliche Recht der Eltern",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ENTEIGNUNG_OHNE_ENTSCHAEDIGUNG": {
+      "de": "Art. 14 Abs. 3 S. 2 GG: Entschaedigung unter gerechter Abwaegung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ENTLASTUNG_OHNE_PRUEFUNG": {
+      "de": "Art. 114 Abs. 1 GG: Entlastung durch Bundestag und Bundesrat auf Grund des Berichts",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ENTZUG_DES_GESETZLICHEN_RICHTERS": {
+      "de": "Art. 101 Abs. 1 S. 2 GG: niemand darf seinem gesetzlichen Richter entzogen werden",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EPOCH_FREEZE_VIOLATION": {
+      "de": "Versuch, die eingefrorene Normschicht innerhalb einer Epoche zu verändern",
+      "en": "attempt to mutate the frozen norm stratum within an epoch",
+      "kind": "stability"
+    },
+    "ERFORDERLICHKEIT_NICHT_DARGELEGT": {
+      "de": "Art. 72 Abs. 2 GG: Bundesrecht nur zur Herstellung gleichwertiger Lebensverhaeltnisse oder Wahrung der Rechtseinheit",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERFORDERLICHKEIT_NICHT_GEPRUEFT": {
+      "de": "ein milderes Mittel wurde nicht erwogen",
+      "en": "a less intrusive means was not considered",
+      "kind": "grundrecht"
+    },
+    "ERMAECHTIGUNG_UNBESTIMMT": {
+      "de": "Art. 80 Abs. 1 S. 2 GG: Inhalt, Zweck und Ausmass der Ermächtigung nicht bestimmt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERMESSENSFEHLER": {
+      "de": "§ 40 VwVfG: Ermessensnichtgebrauch, -ueberschreitung oder -fehlgebrauch",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERNENNUNG_FORMFEHLERHAFT": {
+      "de": "Art. 64 Abs. 1 GG: Ernennung nur auf Vorschlag des Bundeskanzlers",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERSATZDIENST_RECHTSWIDRIG": {
+      "de": "Art. 12a Abs. 2 GG: Ersatzdienst nicht laenger als der Wehrdienst",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ERTRAGSHOHEIT_FALSCH": {
+      "de": "Art. 106 GG: Zuordnung der Steuerertraege auf Bund, Laender und Gemeinden",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EU_VORLAGE_NICHT_BEFASST": {
+      "de": "Art. 45 GG: Ausschuss fuer die Angelegenheiten der Europaeischen Union",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "EWIGKEITSGARANTIE_VERLETZT": {
+      "de": "Art. 79 Abs. 3 GG: Gliederung in Laender, Mitwirkung der Laender, Art. 1 und 20 unveraenderbar",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FAKTISCHE_ENTEIGNUNG": {
+      "de": "Art. 14 GG: zwischen Inhaltsbestimmung und Enteignung muss die gesetzliche Form stimmen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FALSCHER_RECHTSWEG": {
+      "de": "Art. 34 S. 3 GG: der ordentliche Rechtsweg ist nicht ausgeschlossen",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FESTSTELLUNG_NICHT_VERKUENDET": {
+      "de": "Art. 115a Abs. 3 GG: Verkuendung im Bundesgesetzblatt, Eintritt mit Verkuendung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FINANZAUSGLEICH_VERFEHLT": {
+      "de": "Art. 107 Abs. 2 GG: angemessener Ausgleich der unterschiedlichen Finanzkraft",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FINANZHILFE_UNBEFRISTET_ODER_ZWECKFREI": {
+      "de": "Art. 104b Abs. 2 GG: Finanzhilfen befristet, degressiv, mit Kontrolle",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FINANZPLANUNG_FEHLT": {
+      "de": "Art. 109 Abs. 3 GG: Haushaltswirtschaft von Bund und Laendern gemeinschaftlich abgestimmt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FINANZVERWALTUNG_UNZUSTAENDIG": {
+      "de": "Art. 108 GG: Bundesfinanzbehoerden, Landessfinanzbehoerden, Auftragsverwaltung",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FREIHEITSENTZIEHUNG_RECHTSWIDRIG": {
+      "de": "Art. 104 Abs. 2 GG: ueber Zulaessigkeit entscheidet nur der Richter",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FRIEDENSSCHLUSS_OHNE_GESETZ": {
+      "de": "Art. 115l GG: Aufhebung des Verteidigungsfalls, Friedensschluss durch Bundesgesetz",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FRIEDENSSCHLUSS_OHNE_ZUSTIMMUNG": {
+      "de": "Art. 115l Abs. 2 GG: Aufhebung des Verteidigungsfalls durch Bundesgesetz mit Zustimmung des Bundesrates",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "FRIST_NICHT_GEWAHRT": {
+      "de": "Art. 67 GG: Misstrauensvotum mit Nachfolgerwahl, Frist von 48 Stunden",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GEBIETSAENDERUNG_VERFAHRENSFEHLER": {
+      "de": "Art. 29 GG: Volksabstimmung, Bundesgesetz mit Zustimmung des Bundesrates",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GEEIGNETHEIT_FEHLT": {
+      "de": "die Maßnahme ist zur Zweckerreichung nicht geeignet",
+      "en": "the measure is not suitable for achieving the aim",
+      "kind": "grundrecht"
+    },
+    "GEGENZEICHNUNG_FEHLT": {
+      "de": "Art. 58 S. 1 GG: Anordnungen beduerfen der Gegenzeichnung des Bundeskanzlers",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GEHOER_VERLETZT": {
+      "de": "Art. 103 Abs. 1 GG: vor Gericht hat jeder Anspruch auf rechtliches Gehoer",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GERICHT_NICHT_VORGESEHEN": {
+      "de": "Art. 96 GG: Errichtung durch Bundesgesetz, nur mit Zustimmung des Bundesrates",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GESCHAEFTSORDNUNG_FEHLT": {
+      "de": "Art. 40 Abs. 1 GG: Geschaeftsordnung, Praesident und Stellvertreter",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GESETZESKRAFT_UNBEFRISTET": {
+      "de": "Art. 115k GG: Geltungsdauer von Gesetzen nach dem Verteidigungsfall, Aufhebung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GESETZGEBUNGSNOTSTAND_UNZULAESSIG": {
+      "de": "Art. 81 GG: Antrag, Ablehnung, Fristen, Befristung des Zustands",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GEWISSENSPRUEFUNG_UNTERLASSEN": {
+      "de": "Art. 12a Abs. 2 GG: Kriegsdienst mit der Waffe verweigern; Ersatzdienst",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "GROUNDING_ANCHOR_INVALID": {
+      "de": "der Verfassungsanker der Prüfung trägt nicht; die Ableitung ist nicht auf die Norm zurückführbar",
+      "en": "the constitutional anchor does not hold; the derivation cannot be grounded in the norm",
+      "kind": "grounding"
+    },
+    "GRUNDRECHTSBESCHRAENKUNG_UNZULAESSIG": {
+      "de": "Art. 115c Abs. 2 GG: Beschraenkungen nur durch Bundesgesetz, Aufhebung nach Friedensschluss",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "HAFTUNG_NICHT_UEBERGELEITET": {
+      "de": "Art. 34 S. 1 GG: Haftung trifft grundsaetzlich den Staat oder die Koerperschaft",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "HANDELSFLOTTE_UNGEREGELT": {
+      "de": "Art. 27 GG: alle deutschen Kauffahrteischiffe bilden eine einheitliche Handelsflotte",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "HAUPTSTADT_OHNE_GESETZ": {
+      "de": "Art. 22 Abs. 1 GG: Hauptstadt Berlin; Festlegung durch Bundesgesetz mit Laenderbeteiligung",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "HOHEITSRECHTE_OHNE_GRUNDLAGE": {
+      "de": "Art. 24 Abs. 1 GG: Uebertragung durch Gesetz, friedenssichernde Systeme",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "IMMUNITAET_ODER_WAHLPRUEFUNG_FEHLERHAFT": {
+      "de": "Art. 48 GG: Ansprueche der Abgeordneten, Immunitaet, Wahlpruefung",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "IMMUNITAET_OHNE_GENEHMIGUNG": {
+      "de": "Art. 46 Abs. 2 GG: Strafverfolgung nur mit Genehmigung des Bundestages",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "IMMUNITAET_VERLETZT": {
+      "de": "Art. 60 Abs. 4 GG: Strafverfolgung nur nach Genehmigung des Bundestages",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "INDEMNITAET_VERLETZT": {
+      "de": "Art. 46 Abs. 1 GG: keine Verfolgung wegen Abstimmung oder Aeusserung im Bundestag",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "INSUFFICIENT_EVIDENCE": {
+      "de": "Evidenzgrad zu niedrig, um die Entscheidung zu tragen",
+      "en": "evidence grade too low to carry the decision",
+      "kind": "evidence"
+    },
+    "INTEGRATIONSGRENZE_UEBERSCHRITTEN": {
+      "de": "Art. 23 Abs. 1 S. 3 GG: nur bei Wahrung der Grundsatzstrukturen, Subsidiaritaet",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "IT_ZUSAMMENARBEIT_NICHT_GEDECKT": {
+      "de": "Art. 91c GG: Zusammenarbeit bei informationstechnischen Systemen, Verbundsysteme",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KANZLERWAHL_UNGUELTIG": {
+      "de": "Art. 63 GG: Wahl ohne Mehrheit der Mitglieder des Bundestages",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KATASTROPHENHILFE_UNZUSTAENDIG": {
+      "de": "Art. 91e GG: Amtshilfe und Unterstellung von Kraeften auf Anforderung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_ABHILFEBEFUGNIS": {
+      "de": "Art. 58 DSGVO: Katalog der Abhilfebefugnisse, keine Erfindung von Befugnissen",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_AMTSPFLICHTVERLETZUNG": {
+      "de": "§ 839 BGB i.V.m. Art. 34 GG: Pflichtverletzung muss drittbezogen sein",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_BUNDESKOMPETENZ": {
+      "de": "Art. 70 Abs. 1 GG: Laender haben das Recht der Gesetzgebung, soweit das GG nichts anderes bestimmt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_FORMGESETZLICHE_NORM": {
+      "de": "Art. 100 Abs. 1 GG: nur formelle Gesetze sind vorlagefaehig",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_GEMEINSCHAFTSAUFGABE": {
+      "de": "Art. 91a Abs. 1 GG: Katalog (Hochschulen, regionale Wirtschaftsstruktur, Agrarstruktur, Kuestenschutz)",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_HAUSHALTSGRUNDLAGE": {
+      "de": "Art. 111 GG: bis zum Haushaltsgesetz sind die notwendigen Ausgaben zulaessig",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_INITIATIVBERECHTIGUNG": {
+      "de": "Art. 76 Abs. 1 GG: Entwurf nicht von Bundesregierung, Bundesrat oder Mitte des Bundestages eingebracht",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_PETITION": {
+      "de": "Art. 17 GG: das Recht, Bitten oder Beschwerden an die zustaendigen Stellen zu richten",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_RECHTSGRUNDLAGE": {
+      "de": "Art. 6 DSGVO: Verarbeitung nur auf eine der abschliessend genannten Grundlagen",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_STRAFBARE_HANDLUNG": {
+      "de": "Art. 103 Abs. 2 GG: keine Strafe ohne Gesetz (nullum crimen, nulla poena)",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_UNGLEICHBEHANDLUNG": {
+      "de": "Art. 3 Abs. 1 GG: ohne Ungleichbehandlung ist der Gleichheitssatz nicht beruehrt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEINE_WIRKSAME_BESCHWERDE": {
+      "de": "Art. 13 EMRK: wirksame Beschwerde vor einer nationalen Instanz",
+      "en": "",
+      "kind": "datenschutz",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEIN_EINGRIFF": {
+      "de": "kein Eingriff in den Schutzbereich festgestellt",
+      "en": "no interference with the scope of protection established",
+      "kind": "grundrecht"
+    },
+    "KEIN_HANDELN_IM_AMT": {
+      "de": "Art. 34 S. 1 GG: Verletzung einer Amtspflicht in Ausuebung eines oeffentlichen Amtes",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEIN_RECHTSSCHUTZ": {
+      "de": "Art. 19 Abs. 4 GG: Rechtsweg gegen Kontrollversagen verschlossen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEIN_RECHTSWEG": {
+      "de": "Art. 19 Abs. 4 GG: gegen jede Rechtsverletzung durch die oeffentliche Gewalt ist der Rechtsweg eroeffnet",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEIN_VERWALTUNGSAKT": {
+      "de": "§ 35 S. 1 VwVfG: Regelung auf dem Gebiet des oeffentlichen Rechts fehlt",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KEIN_WIRKSAMER_RECHTSBEHELF": {
+      "de": "Art. 47 GRCh: wirksamer Rechtsbehelf, unabhaengiges und unparteiisches Gericht",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KERNTEICHNISCHE_AUFSICHT_FEHLT": {
+      "de": "Art. 87c GG: Bundesgesetze ueber Kernenergie im Auftrag der Laender",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KOMMANDOGEWALT_FEHLGELEITET": {
+      "de": "Art. 115b GG: Uebergang der Befehls- und Kommandogewalt auf den Bundeskanzler",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KONTROLLE_NICHT_UNABHAENGIG": {
+      "de": "Art. 114 Abs. 1 GG: Unabhaengigkeit der Pruefungsinstanz fehlt",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KONTROLLGREMIUM_FEHLT": {
+      "de": "Art. 45d GG: parlamentarisches Kontrollgremium, Zusammensetzung und Rechte",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KOSTENANTEIL_UNBESTIMMT": {
+      "de": "Art. 91a Abs. 2 GG: Kostenaufteilung im Bundesgesetz angelegt",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KREDITGRENZE_UEBERSCHRITTEN": {
+      "de": "Art. 115 Abs. 1 GG: Einnahmen aus Krediten begrenzt, Ausnahme nur bei Stoerung des gesamtwirtschaftlichen Gleichgewichts",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "KRIEGSWAFFEN_OHNE_GENEHMIGUNG": {
+      "de": "Art. 26 Abs. 2 GG: Herstellung, Befoerderung und Handel beduerfen der Genehmigung",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "LAENDERBETEILIGUNG_FEHLT": {
+      "de": "Art. 32 GG: Anhoerung der Laender bei Vertraegen mit landesspezifischer Wirkung",
+      "en": "",
+      "kind": "foederation",
+      "note": "Der Code traegt in mehreren Modulen verschiedene Texte; der Modultext bleibt maszgeblich. Hier steht der erste belegte Text."
+    },
+    "LANDESKOMPETENZ_VERLETZT": {
+      "de": "Art. 105 Abs. 2a GG: oertliche Verbrauch- und Aufwandsteuern liegen bei den Laendern",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "LANDESKREDIT_UEBER_GRENZE": {
+      "de": "Art. 104c GG: Kreditaufnahme der Laender nur begrenzt und nur bei Notlage",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "LANDESVERFASSUNGSSTREIT_FEHLGELEITET": {
+      "de": "Art. 99 GG: Streitigkeiten koennen dem BVerfG oder einem anderen obersten Gericht zugewiesen werden",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "LEGITIMER_ZWEK_FEHLT": {
+      "de": "kein legitimer Zweck für den Eingriff dargetan",
+      "en": "no legitimate aim for the interference shown",
+      "kind": "grundrecht"
+    },
+    "LEISTUNGSVERGLEICH_UNVERGLEICHBAR": {
+      "de": "Art. 91d GG: Leistungsvergleich zwischen Bund und Laendern auf Grundlage von Erhebungsverfahren",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "LUFTVERKEHR_UNZUSTAENDIG": {
+      "de": "Art. 87d GG: Luftverkehrsverwaltung in bundeseigener Verwaltung, Private moeglich",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "MANDAT_GEBUNDEN": {
+      "de": "Art. 38 Abs. 1 S. 2 GG: Vertreter des ganzen Volkes, an Auftraege nicht gebunden",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "MARKTUEBERWACHUNG_UNZUSTAENDIG": {
+      "de": "Art. 70 AI Act: Benennung und Befugnisse der Marktueberwachung",
+      "en": "",
+      "kind": "ki",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "MATERIE_NICHT_BENANNT": {
+      "de": "Art. 73 GG: abschliessender Katalog der ausschliesslichen Gesetzgebung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "MATERIE_NICHT_IM_KONKURRIERENDEN_KATALOG": {
+      "de": "Art. 74 GG: Katalog der konkurrierenden Gesetzgebung, Abs. 1 Nr. 1-33",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "MENSCHENUNWUERDIGE_BEHANDLUNG": {
+      "de": "Art. 3 EMRK: absolute Garantie, keine Abwaegung, kein Rechtfertigungsgrund",
+      "en": "",
+      "kind": "emrk",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NEBENTAETIGKEIT_UNZULAESSIG": {
+      "de": "Art. 66 GG: weder andere besoldete Stelle noch gewerbliche Taetigkeit ohne Zustimmung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NICHT_ENTSCHEIDUNGSERHEBLICH": {
+      "de": "Art. 100 Abs. 1 GG: Entscheidungserheblichkeit nicht dargelegt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NICHT_ERHEBLICH": {
+      "de": "die Frage ist nicht entscheidungserheblich",
+      "en": "the question is not decisive for the outcome",
+      "kind": "verfahren"
+    },
+    "NICHT_IM_AUSSCHLIESSLICHEN_KATALOG": {
+      "de": "Art. 71/73 GG: Materie faellt nicht unter die ausschliessliche Gesetzgebung des Bundes",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NICHT_WAHLBAR": {
+      "de": "Art. 54 Abs. 1 GG: wahlberechtigt zum Bundestag und mindestens 40 Jahre alt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NICHT_ZUSTANDE_GEKOMMEN": {
+      "de": "Art. 77/78 GG: Zustandekommen nicht belegt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTBEFUGNISSE_AUSSERHALB_DES_VERTEIDIGUNGSFALLS": {
+      "de": "Art. 53a Abs. 1 S. 2 GG: Notbefugnisse nur bei Feststellung des Verteidigungsfalls",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTENBANK_NICHT_UNABHAENGIG": {
+      "de": "Art. 88 S. 2 GG: Weisungsabhaengigkeit der Bundesbank",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTENBANK_NICHT_WEISUNGSFREI": {
+      "de": "Art. 88 GG: Bundesbank als Waehrungs- und Notenbank, Unabhaengigkeit gesetzlich ausgestaltet",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTLAGENHILFE_OHNE_FESTSTELLUNG": {
+      "de": "Art. 104b Abs. 1 S. 5 GG: Notlagenbedingte Finanzhilfen erfordern Feststellung",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTLAGENKREDIT_OHNE_TILGUNG": {
+      "de": "Art. 104d GG: Tilgungsplan bei notlagenbedingter Kreditaufnahme",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "NOTVERORDNUNG_NICHT_GEDECKT": {
+      "de": "Art. 80a Abs. 1 GG: Anwendung setzt Verteidigungsfall voraus",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "OEFFENTLICHKEIT_UNRECHTMAESSIG_AUSGESCHLOSSEN": {
+      "de": "Art. 42 Abs. 1 GG: Sitzungen oeffentlich, Ausschluss auf Antrag und Beschluss",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PARTEIENUNRECHT": {
+      "de": "Art. 21 Abs. 1 GG: Gruendung frei, gleiche Behandlung; Verbot nur durch das BVerfG",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PERSONALVERTEILUNG_VERLETZT": {
+      "de": "Art. 36 Abs. 1 GG: Personal der Bundesbehoerden aus allen Laendern, angemessen verteilt",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PETITION_NICHT_BEFASST": {
+      "de": "Art. 45c GG: Petitionsausschuss entscheidet ueber Befassung",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PETITION_NICHT_BESCHIEDEN": {
+      "de": "Art. 45c GG: Petitionsausschuss, Berichtspflicht an den Bundestag",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PRIVATSCHULE_NICHT_GENEHMIGT": {
+      "de": "Art. 7 Abs. 4/5 GG: Genehmigung, wirtschaftliche und rechtliche Stellung der Lehrkraefte",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "PROCEDURAL_DEADLINE_BREACH": {
+      "de": "eine gesetzliche Verfahrensfrist ist überschritten",
+      "en": "a statutory procedural deadline has been exceeded",
+      "kind": "verfahren"
+    },
+    "PRUEFUNGSUMFANG_FEHLT": {
+      "de": "Art. 114 Abs. 2 GG: Gegenstand der Pruefung nicht bestimmt",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "QUALIFIZIERTE_SCHRANKE_FEHLT": {
+      "de": "Art. 11 Abs. 2 GG: nur zur Abwehr von Gefahren fuer die freiheitliche demokratische Grundordnung",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Der Code traegt in mehreren Modulen verschiedene Texte; der Modultext bleibt maszgeblich. Hier steht der erste belegte Text."
+    },
+    "RANGKOLLISION_NICHT_AUFGELOEST": {
+      "de": "Art. 31 GG: Bundesrecht bricht Landesrecht",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RECHNUNGSPRUEFUNG_UNTERLASSEN": {
+      "de": "Art. 114 Abs. 1 GG: Pruefung der Rechnung und Wirtschaftlichkeit",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RECHTSPRECHUNG_NICHT_BEI_RICHTERN": {
+      "de": "Art. 92 GG: rechtsprechende Gewalt ist den Richtern anvertraut",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RECHTSWEG_NICHT_ERSCHOEPFT": {
+      "de": "Art. 35 Abs. 1 EMRK: Zulaessigkeit nur nach Erschoepfung",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RECHTSWEG_VERSCHLOSSEN": {
+      "de": "Art. 19 Abs. 4 GG / § 42 VwGO: Anfechtung nicht eroeffnet",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RELIGIONSUNTERRICHT_FEHLT": {
+      "de": "Art. 7 Abs. 1/3 GG: ordentliches Lehrfach, Befreiung auf Antrag, keine Benachteiligung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "REPRESSION_WEGEN_PETITION": {
+      "de": "Art. 17 GG: niemand darf wegen der Erhebung einer Petition Nachteile erleiden",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "REQUIRE_FAILED": {
+      "de": "eine Voraussetzung ist nicht erfüllt",
+      "en": "a precondition is not satisfied",
+      "kind": "general"
+    },
+    "RESORTZUSTAENDIGKEIT_VERTEIDIGUNG_FEHLT": {
+      "de": "Art. 65a GG: Befehls- und Kommandogewalt ueber die Streitkraefte beim Bundesminister fuer Verteidigung",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RESSORTPRINZIP_VERLETZT": {
+      "de": "Art. 65 S. 2 GG: Ressortfuehrung in eigener Verantwortung, Richtlinien im Streitfall",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RICHTERSTELLUNG_VERSCHLECHTERT": {
+      "de": "Art. 98 GG: Rechtsstellung der Richter, Versetzung nur durch richterliche Entscheidung",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RICHTERVORBEHALT_AUSGEHOEHLT": {
+      "de": "Art. 115e GG: Bundesverfassungsgericht und Gerichte bleiben bestehen",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RICHTLINIENKOMPETENZ_VERLETZT": {
+      "de": "Art. 62 GG: Bundesregierung aus Kanzler und Ministern",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RISIKOKLASSE_UNBESTIMMT": {
+      "de": "Art. 6 AI Act: Hochrisiko nach Anhang III oder Sicherheitskomponente",
+      "en": "",
+      "kind": "ki",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RISIKOMANAGEMENT_FEHLT": {
+      "de": "Art. 9 AI Act: kontinuierlicher, iterativer Prozess",
+      "en": "",
+      "kind": "ki",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "RUECKNAHME_ERMESSENSAUSFALL": {
+      "de": "§ 48 VwVfG: Ruecknahme im Ermessen, Vertrauensschutz zu pruefen",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SCHRANKEN_VERLETZT": {
+      "de": "Art. 52 Abs. 1 GRCh: gesetzlich vorgesehen, Wesensgehalt, Verhaeltnismaessigkeit",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SCHRANKE_FEHLT": {
+      "de": "Vorbehaltstyp einfacher Vorbehalt / Inhaltsbestimmung (Art. 14 Abs. 1 S. 2): Eingriff ohne tragende Schranke",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Der Code traegt in mehreren Modulen verschiedene Texte; der Modultext bleibt maszgeblich. Hier steht der erste belegte Text."
+    },
+    "SCHUTZBEREICH_NICHT_EROEFFNET": {
+      "de": "der Schutzbereich des Grundrechts ist nicht eröffnet",
+      "en": "the scope of protection of the fundamental right is not opened",
+      "kind": "grundrecht"
+    },
+    "SELBSTVERWALTUNG_AUSGEHOEHLT": {
+      "de": "Art. 28 Abs. 2 GG: Gemeinden haben das Recht, Angelegenheiten der oertlichen Gemeinschaft selbst zu regeln",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SELBSTVERWALTUNG_BEEINTRAECHTIGT": {
+      "de": "Art. 28 Abs. 2 GG: Aufgaben der oertlichen Gemeinschaft sind abwaegungspflichtig",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SOFORTVOLLZUG_UNGERECHTFERTIGT": {
+      "de": "§ 80 VwGO: Widerspruch und Anfechtungsklage haben aufschiebende Wirkung",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SOLIDARBEITRAG_UNBESTIMMT": {
+      "de": "Art. 106a GG: abweichende Ertragshoheit fuer den Laenderanteil am Solidarbeitrag",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SOZIALISIERUNG_OHNE_ENTGELTREGELUNG": {
+      "de": "Art. 15 GG: Ueberfuehrung in Gemeineigentum nur durch Gesetz, Entschaedigung geregelt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SOZIALVERSICHERUNG_UNTER_FEHLENDER_AUFSICHT": {
+      "de": "Art. 87 Abs. 2 GG: bundesunmittelbare Traeger unterliegen der Rechtsaufsicht",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "SPERRWIRKUNG_VERLETZT": {
+      "de": "Art. 72 Abs. 1 GG: Landesrecht ist gesperrt, solange der Bund von seiner Kompetenz Gebrauch gemacht hat",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STAATSZIEL_UMWELT_VERNACHLAESSIGT": {
+      "de": "Art. 20a GG: Schutz der natuerlichen Lebensgrundlagen als Staatsziel",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STABILITAETSRAT_FEHLT": {
+      "de": "Art. 109a GG: Stabilititaetsrat und Fruehwarnsystem, Beratung des Bundestages",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STELLVERTRETUNG_UNGEKLAERT": {
+      "de": "Art. 69 Abs. 1 GG: Stellvertreter des Bundeskanzlers, Amtsdauer",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STEP_BUDGET_INVALID": {
+      "de": "Schrittschranke der bewachten Rekursion ist ungültig",
+      "en": "step budget of the guarded recursion is invalid",
+      "kind": "stability"
+    },
+    "STEUERKOMPETENZ_VERLETZT": {
+      "de": "Art. 105 GG: ausschliessliche, konkurrierende und Landeskompetenz sind getrennt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STIMMENGEWICHTUNG_FALSCH": {
+      "de": "Art. 51 Abs. 2/3 GG: mindestens drei Stimmen je Land, einheitliche Abgabe",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "STREITKRAEFTE_OHNE_GRUNDLAGE": {
+      "de": "Art. 87a GG: Aufstellung nur zur Verteidigung, zahlenmaessig begrenzt, Haushaltsplan",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "TELEKOMMUNIKATION_UNZUSTAENDIG": {
+      "de": "Art. 87f GG: Bundesverwaltung fuer Telekommunikationsdienste, Privatisierung mit Regulierung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "TODESSTRAFE_VERHAENGT": {
+      "de": "Art. 102 GG: die Todesstrafe ist abgeschafft",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "TYPE_B_ARTIFACT_REJECTED": {
+      "de": "Superposition eines Artefakts statt einer Abwägung; Type-B wird nicht zugelassen",
+      "en": "superposition of an artefact rather than a deliberation; Type B is rejected",
+      "kind": "reasoning"
+    },
+    "UEBERPLANMAESSIGE_AUSGABE": {
+      "de": "Art. 112 GG: Zustimmung des Finanzministers, Unterrichtung des Bundestages",
+      "en": "",
+      "kind": "haushalt",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "UEBERZEUGUNG_FEHLT": {
+      "de": "Art. 100 Abs. 1 GG: blosse Zweifel genuegen nicht",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "UNABHAENGIGKEIT_BEEINTRAECHTIGT": {
+      "de": "Art. 97 GG: Richter sind nur dem Gesetz unterworfen; keine Weisung im Einzelfall",
+      "en": "",
+      "kind": "kontrolle",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "UNGUARDED_SELF_REFERENCE": {
+      "de": "unbewachte Selbstreferenz; die Regel verweist ohne Anker und Schrittschranke auf sich selbst",
+      "en": "unguarded self-reference; the rule refers to itself without anchor and step bound",
+      "kind": "stability"
+    },
+    "UNMITIGATED_FALLACY_GATE": {
+      "de": "nicht mitigierter Fehlschluss; die Begründung stützt sich auf eine ungeprüfte Prämisse",
+      "en": "unmitigated fallacy; the reasoning rests on an unchecked premise",
+      "kind": "reasoning"
+    },
+    "UNTERSUCHUNGSAUSSCHUSS_UNWIRKSAM": {
+      "de": "Art. 44 Abs. 1 GG: Einsetzung auf Antrag eines Viertels der Mitglieder",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "UNVERHAELTNISMAESSIG": {
+      "de": "Schranken-Schranke: eine der vier Stufen traegt nicht",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "UNZUSTAENDIGE_VERWALTUNG": {
+      "de": "Art. 30 GG: Ausuebung staatlicher Befugnisse ist grundsaetzlich Sache der Laender",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERBOTENE_KI_PRAKTIK": {
+      "de": "Art. 5 AI Act: verbotene Praktiken sind nicht durch Bedingungen heilbar",
+      "en": "",
+      "kind": "ki",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERFAHRENSART_UNKLAR": {
+      "de": "Art. 77 GG: Zustimmungs- und Einspruchsgesetz sind verschiedene Verfahren; die Zuordnung fehlt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERFAHRENSORDNUNG_VERLETZT": {
+      "de": "Art. 52 GG: Geschaeftsordnung, Vorsitz, Einberufung, Beschlussfassung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERFAHREN_UNFAIR": {
+      "de": "Art. 6 Abs. 1 EMRK: Waffengleichheit, Oeffentlichkeit, angemessene Frist",
+      "en": "",
+      "kind": "emrk",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERFASSUNGSAENDERUNG_UNZULAESSIG": {
+      "de": "Art. 79 Abs. 1/2 GG: ausdrueckliche Textaenderung, 2/3-Mehrheit; Abs. 3 unantastbar",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERKUENDUNG_FEHLERHAFT": {
+      "de": "Art. 82 GG: Ausfertigung, Verkuendung im Bundesgesetzblatt, Inkrafttreten",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERKUENDUNG_FEHLT": {
+      "de": "Art. 82 Abs. 1 GG: Ausfertigung oder Verkuendung im Bundesgesetzblatt fehlt",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERMUTUNG_STATT_TATSACHE": {
+      "de": "eine Verdachtshypothese wurde als Tatsachenfeststellung behandelt",
+      "en": "a suspicion was treated as an established fact",
+      "kind": "verfahren"
+    },
+    "VERSAMMLUNGSFREIHEIT_NICHT_GEGEBEN": {
+      "de": "Art. 8 GG: Versammlungen unter freiem Himmel duerfen beschraenkt werden",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERSTOSS_GEGEN_BUNDESTREUE": {
+      "de": "Art. 37 GG: Bundeszwang als letztes Mittel, Treuepflicht zuerst",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERSTOSS_GEGEN_GUTE_VERWALTUNG": {
+      "de": "Art. 41 GRCh: Recht auf gute Verwaltung, Begruendungspflicht, Akteneinsicht",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTEIDIGUNGSFALL_NICHT_FESTGESTELLT": {
+      "de": "Art. 115a Abs. 1 GG: Feststellung durch Bundestag und Bundesrat mit 2/3-Mehrheit",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTRAG_OHNE_ZUSTIMMUNGSGESETZ": {
+      "de": "Art. 59 Abs. 2 GG: Vertraege, die Bundesgesetze aendern, beduerfen der Zustimmung",
+      "en": "",
+      "kind": "europa",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTRAUENSFRAGE_VERFAHRENSFEHLER": {
+      "de": "Art. 68 GG: Antrag, Frist, Aufloesungsentscheidung",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTRAUENSSCHUTZ_VERLETZT": {
+      "de": "§ 48/49 VwVfG: Abwaegung des Vertrauensschutzes fehlt",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTRETUNG_NICHT_GEREGELT": {
+      "de": "Art. 55 GG: keine andere besoldete Stelle, keine gewerbliche Taetigkeit",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERTRETUNG_UNGEKLAERT": {
+      "de": "Art. 57 GG: Vertretung durch den Praesidenten des Bundesrates",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERWALTUNGSAKT_NICHTIG": {
+      "de": "§ 44 VwVfG: Nichtigkeit bei besonders schweren Fehlern",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERWIRKUNG_OHNE_BVERFG": {
+      "de": "Art. 18 S. 2 GG: die Verwirkung wird nur durch das BVerfG ausgesprochen",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VERWIRKUNG_UNBEGRENZT": {
+      "de": "Art. 18 S. 3 GG: Verwirkung auf bestimmte Dauer oder auf ein engeres Sachgebiet",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "VOELKERRECHT_VERLETZT": {
+      "de": "Art. 25 GG: allgemeine Regeln des Voelkerrechts sind Bestandteil des Bundesrechts, Vorrang vor Gesetzen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAECHTERAMT_UEBERSCHRITTEN": {
+      "de": "Art. 6 Abs. 2 S. 2 GG: staatliches Waechteramt nur bei Versagen der Eltern",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAHLGREMIUM_FALSCH": {
+      "de": "Art. 54 Abs. 1 GG: Wahl durch die Bundesversammlung, nicht durch den Bundestag allein",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAHLPERIODE_NICHT_GEREGELT": {
+      "de": "Art. 115h Abs. 2 GG: Neuwahl spaetestens sechs Monate nach Ende des Verteidigungsfalls",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAHLPERIODE_UEBERSCHRITTEN": {
+      "de": "Art. 39 GG: vier Jahre, Neuwahl, Zusammenkommen nach 30 Tagen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAHLPERIODE_UNGEKLAERT": {
+      "de": "Art. 115h GG: Wahlperiode des Bundestages und Amtsdauer des Praesidenten",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WAHLPRUEFUNG_VERFAHRENSFEHLER": {
+      "de": "Art. 41 GG: Pruefung durch den Bundestag, Beschwerde zum BVerfG",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WASSERSTRASSEN_UNZUSTAENDIG": {
+      "de": "Art. 89 GG: Verwaltung der Bundeswasserstrassen",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WEHRDIENST_IM_VERTEIDIGUNGSFALL_UNZULAESSIG": {
+      "de": "Art. 17a Abs. 1 GG: Beschraenkung von Grundrechten im Verteidigungsfall durch Gesetz",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WEHRPFLICHT_OHNE_GRUNDLAGE": {
+      "de": "Art. 12a Abs. 1 GG: Maenner koennen zum Dienst in Streitkraeften verpflichtet werden",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WEISUNGSBINDUNG_VERLETZT": {
+      "de": "Art. 85 GG: Auftragsverwaltung unter Weisung der zustaendigen Bundesbehoerde",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WEISUNGSRECHT_UNBEGRENZT": {
+      "de": "Art. 115f GG: Weisungsrecht des Bundes gegenueber Laendern und Behoerden",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WESENSGEHALT_VERLETZT": {
+      "de": "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Der Code traegt in mehreren Modulen verschiedene Texte; der Modultext bleibt maszgeblich. Hier steht der erste belegte Text."
+    },
+    "WICK_DAMPING_INVALID": {
+      "de": "Dämpfungsparameter der Wick-Kontraktion ist nicht positiv",
+      "en": "damping parameter of the Wick contraction is not positive",
+      "kind": "stability"
+    },
+    "WIDERRUF_OHNE_ABWAEGUNG": {
+      "de": "§ 49 VwVfG: Widerruf nur bei gesetzlich benannten Gruenden",
+      "en": "",
+      "kind": "exekutive",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "WILLKUERLICHE_DIFFERENZIERUNG": {
+      "de": "Art. 3 Abs. 1 GG: keine Differenzierung ohne sachlichen Grund",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZITIERGEBOT_VERLETZT": {
+      "de": "Art. 19 Abs. 1 S. 2 GG: das einschraenkende Gesetz muss das Grundrecht unter Angabe des Artikels nennen",
+      "en": "",
+      "kind": "grundrecht",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZIVILE_VERWALTUNG_DURCHBROCHEN": {
+      "de": "Art. 87b Abs. 1 GG: eigene Bundesverwaltung fuer Personal und Beschaffung",
+      "en": "",
+      "kind": "allgemein",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZUSAMMENSETZUNG_BVERFG_FEHLERHAFT": {
+      "de": "Art. 94 Abs. 1 GG: je zur Haelfte von Bundestag und Bundesrat gewaehlt, nicht aus den Organen",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZUSAMMENSETZUNG_FALSCH": {
+      "de": "Art. 53a Abs. 1 GG: zwei Drittel Bundestag, ein Drittel Bundesrat",
+      "en": "",
+      "kind": "foederation",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZUSTAENDIGKEIT_KATASTROPHENFALL_UNKLAR": {
+      "de": "Art. 91 GG: Bundeswehr und Kraefte bei Naturkatastrophe und schwerem Unglueckfall",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZUSTAENDIGKEIT_UMGANGEN": {
+      "de": "Art. 95 Abs. 1 GG: oberste Gerichtshoefe fuer ordentliche, Verwaltungs-, Finanz-, Arbeits- und Sozialgerichtsbarkeit",
+      "en": "",
+      "kind": "judikative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    },
+    "ZUSTIMMUNG_DES_BUNDESRATES_FEHLT": {
+      "de": "Art. 113 GG: Gesetze mit Ausgabenwirkung beduerfen der Zustimmung des Bundesrates",
+      "en": "",
+      "kind": "legislative",
+      "note": "Aus dem Modultext abgeleitet (corpus/build_error_registry.py)."
+    }
+  }
+}

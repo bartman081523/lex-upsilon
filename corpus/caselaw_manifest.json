@@ -1,0 +1,187 @@
+{
+  "generated_at_utc": "2026-12-10T01:08:10.720676+00:00",
+  "raw_sources": {
+    "old_401853": {
+      "url": "https://de.openlegaldata.io/api/cases/401853/",
+      "path": "raw/caselaw/old_401853.json",
+      "bytes": 26201,
+      "sha256": "b3b087f502a6e80db008cef6feed0e62c8ccde31af9042f442b76b98edc80cb4"
+    },
+    "old_402072": {
+      "url": "https://de.openlegaldata.io/api/cases/402072/",
+      "path": "raw/caselaw/old_402072.json",
+      "bytes": 13884,
+      "sha256": "5487760bcb903f37a679c5337b6e6a28463f24d32d4ad8ad01a7b16af7ee76e5"
+    },
+    "old_340894": {
+      "url": "https://de.openlegaldata.io/api/cases/340894/",
+      "path": "raw/caselaw/old_340894.json",
+      "bytes": 105744,
+      "sha256": "cfde6e5cccc69d3978533cc2d411590f928c25a79ca249bfefe207ceca9bb93f"
+    },
+    "old_481891": {
+      "url": "https://de.openlegaldata.io/api/cases/481891/",
+      "path": "raw/caselaw/old_481891.json",
+      "bytes": 39766,
+      "sha256": "750187c2b2b40172be340986d6cc596ff5a3f4096390523288d6cdee394e49da"
+    },
+    "old_64761": {
+      "url": "https://de.openlegaldata.io/api/cases/64761/",
+      "path": "raw/caselaw/old_64761.json",
+      "bytes": 14464,
+      "sha256": "5de00c36c90f2dc22f345675e9e2780c7194365d13cb6b7db3f106a835603709"
+    },
+    "old_61013": {
+      "url": "https://de.openlegaldata.io/api/cases/61013/",
+      "path": "raw/caselaw/old_61013.json",
+      "bytes": 16125,
+      "sha256": "3df5542d27a9cfc81f182f0cecd28ead132968264c967f78f707eb0c7adf9285"
+    },
+    "old_63948": {
+      "url": "https://de.openlegaldata.io/api/cases/63948/",
+      "path": "raw/caselaw/old_63948.json",
+      "bytes": 111398,
+      "sha256": "9798082fbb721dd28b6eb50aab8daf65ce97fe04ec74e02ae6a5fe0ff2bd0f55"
+    },
+    "old_215860": {
+      "url": "https://de.openlegaldata.io/api/cases/215860/",
+      "path": "raw/caselaw/old_215860.json",
+      "bytes": 165004,
+      "sha256": "01bb405c8ba12a0b2d0d9921f43d3dfc6976bfeb21194857d429cd2502a4ff18"
+    },
+    "old_325800": {
+      "url": "https://de.openlegaldata.io/api/cases/325800/",
+      "path": "raw/caselaw/old_325800.json",
+      "bytes": 50791,
+      "sha256": "31b19ceca98879dfb899881eeefcdeb6c05d12b01cc1b7f115106325c9de79e6"
+    },
+    "old_85013": {
+      "url": "https://de.openlegaldata.io/api/cases/85013/",
+      "path": "raw/caselaw/old_85013.json",
+      "bytes": 41216,
+      "sha256": "8b65bcfad8a759ad5c40186669c0e382c2bca5c9f90b002d6a4ddb8a81bff303"
+    },
+    "old_87332": {
+      "url": "https://de.openlegaldata.io/api/cases/87332/",
+      "path": "raw/caselaw/old_87332.json",
+      "bytes": 34492,
+      "sha256": "7b09ae27e5663c6ca00f8907beac687ff04b592026e4e8d6aeb99aba8de63a6c"
+    },
+    "old_522942": {
+      "url": "https://de.openlegaldata.io/api/cases/522942/",
+      "path": "raw/caselaw/old_522942.json",
+      "bytes": 57073,
+      "sha256": "3645fb101b97f7af5a14aed579f2cfa210b26b2e50f6f964a601a382b6572b0e"
+    },
+    "old_525450": {
+      "url": "https://de.openlegaldata.io/api/cases/525450/",
+      "path": "raw/caselaw/old_525450.json",
+      "bytes": 51357,
+      "sha256": "89631bc55e8a5e1aba8ba5975ba3e73eb8d4fae1fb255af1d6a5dbf98f78f9f7"
+    },
+    "old_60578": {
+      "url": "https://de.openlegaldata.io/api/cases/60578/",
+      "path": "raw/caselaw/old_60578.json",
+      "bytes": 30372,
+      "sha256": "7eb19b23aada2bc18a981884126ee115c289a69bfb8b71ea31220603aa77b86c"
+    },
+    "old_93618": {
+      "url": "https://de.openlegaldata.io/api/cases/93618/",
+      "path": "raw/caselaw/old_93618.json",
+      "bytes": 44615,
+      "sha256": "366a41ca561a845ce17718fa144355dcdbec5c22a785355d023750324cef3a6d"
+    },
+    "old_68108": {
+      "url": "https://de.openlegaldata.io/api/cases/68108/",
+      "path": "raw/caselaw/old_68108.json",
+      "bytes": 52739,
+      "sha256": "cae8b351c35acc76964dd589753b75a3d19e423bac77032ff50081f0aa086b6a"
+    },
+    "old_522513": {
+      "url": "https://de.openlegaldata.io/api/cases/522513/",
+      "path": "raw/caselaw/old_522513.json",
+      "bytes": 80708,
+      "sha256": "db1e813d3cda92e0c384aeed207800937953d3c3a63e625be8d60ce3d585a3f6"
+    },
+    "old_418583": {
+      "url": "https://de.openlegaldata.io/api/cases/418583/",
+      "path": "raw/caselaw/old_418583.json",
+      "bytes": 96904,
+      "sha256": "617fa52a3cdd5d1f83b9701e7911826e59f32dd678cc427a45173ce10357b476"
+    },
+    "old_342168": {
+      "url": "https://de.openlegaldata.io/api/cases/342168/",
+      "path": "raw/caselaw/old_342168.json",
+      "bytes": 19019,
+      "sha256": "98db429c1f0d1c828680820ddcf43860031db7e989e4332d06ac34528025dcac"
+    },
+    "old_428065": {
+      "url": "https://de.openlegaldata.io/api/cases/428065/",
+      "path": "raw/caselaw/old_428065.json",
+      "bytes": 9767,
+      "sha256": "ef6b1d0bd9e35d7b1d0ceadf04fe624daca8ec6a7ba8193542882c555e9f23ed"
+    },
+    "old_368407": {
+      "url": "https://de.openlegaldata.io/api/cases/368407/",
+      "path": "raw/caselaw/old_368407.json",
+      "bytes": 8865,
+      "sha256": "52bd2887aa35ec9035bdef86b0ea06aefd95bfd37c36ed37537c70ca18bebeff"
+    },
+    "rii_bverwg_9_b_3_09": {
+      "url": "https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-JURE100054597.zip",
+      "path": "raw/caselaw/rii_bverwg_9_b_3_09.zip",
+      "bytes": 3367,
+      "sha256": "f6ae2f516c8e0783729f7c26dfa03545ffa3534ed5fcc0bed25d390495e25732"
+    },
+    "rii_bgh_ix_zb_72_08": {
+      "url": "https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-JURE100055033.zip",
+      "path": "raw/caselaw/rii_bgh_ix_zb_72_08.zip",
+      "bytes": 2839,
+      "sha256": "ca286575e85f5dd9f6a8c26f5ac9e9bffd07d85f83f827fde9a6af6279718d0f"
+    },
+    "rii_bgh_ix_zb_76_09": {
+      "url": "https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-JURE100055035.zip",
+      "path": "raw/caselaw/rii_bgh_ix_zb_76_09.zip",
+      "bytes": 2906,
+      "sha256": "cf4f1452633e084572dbbf146fc067c5241b1a7f1f20f7041b2ccf2259431d5b"
+    }
+  },
+  "normalized_caselaw_json": {
+    "bverfg": {
+      "path": "caselaw_json/bverfg.json",
+      "instrument_id": "BVerfG_Rechtsprechung",
+      "abbreviation": "BVerfG",
+      "total_cases": 9,
+      "sha256": "73d9c35a8c54bf36fd4e7e097f1d7801fba99cdbd3d105e59d0a2f5d460ddcf8"
+    },
+    "bgh": {
+      "path": "caselaw_json/bgh.json",
+      "instrument_id": "BGH_Rechtsprechung",
+      "abbreviation": "BGH",
+      "total_cases": 3,
+      "sha256": "c348a831c01d1b190544510379d10a73542739c9b383b41c28da3d54bcc4338e"
+    },
+    "bverwg_bsg": {
+      "path": "caselaw_json/bverwg_bsg.json",
+      "instrument_id": "BVerwG_BSG_Rechtsprechung",
+      "abbreviation": "BVerwG/BSG",
+      "total_cases": 4,
+      "sha256": "578274e411767e550c4ee2286c994443fd69acd8d4f812b365a10bd8b5f8bf46"
+    },
+    "appellate_ai_fam": {
+      "path": "caselaw_json/appellate_ai_fam.json",
+      "instrument_id": "EuGH_OVG_OLG_Rechtsprechung",
+      "abbreviation": "EuGH/OVG/OLG",
+      "total_cases": 5,
+      "sha256": "329ef25384ef83f9b12c151eedc431d5ffba5b759002abb8fe821e40189ac936"
+    },
+    "bmj_rii_official": {
+      "path": "caselaw_json/bmj_rii_official.json",
+      "instrument_id": "BMJ_RII_XML_Rechtsprechung",
+      "abbreviation": "BMJ-RII",
+      "total_cases": 3,
+      "sha256": "6b87d0a7d12cd788cc6cde28c63354879196510c2162a7951d2b5d9ed2104a5b"
+    }
+  },
+  "total_decisions_all_buckets": 24
+}

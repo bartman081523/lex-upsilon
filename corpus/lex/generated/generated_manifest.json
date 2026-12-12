@@ -1,0 +1,655 @@
+{
+  "schema": "norm_rule_schema.json",
+  "schema_sha256": "d3124a5c75f0f80e3cd4abf0d9e2316c4ee162933534e010073801a4d7717b67",
+  "schema_version": "1.0.0",
+  "total_modules": 45,
+  "total_stages": 282,
+  "total_target_norms": 192,
+  "modules": {
+    "auswaertige_gewalt": {
+      "path": "lex/generated/auswaertige_gewalt.p2law",
+      "sha256": "83ae2b6a1e822493542d75902ce17ab71a5d8953ad7c6e8362f21b3b8c6e5247",
+      "bytes": 4089,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_24",
+        "GG_Art_26",
+        "GG_Art_32",
+        "GG_Art_59",
+        "GG_Art_25"
+      ],
+      "priorities": 0
+    },
+    "bund_laender_verhaeltnis": {
+      "path": "lex/generated/bund_laender_verhaeltnis.p2law",
+      "sha256": "abaf63da64f48ab52555b894cf16fa33515952a2b9db8db36bd7cfdf8bc97dda",
+      "bytes": 4729,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_21",
+        "GG_Art_23",
+        "GG_Art_29",
+        "GG_Art_32",
+        "GG_Art_33",
+        "GG_Art_35",
+        "GG_Art_37"
+      ],
+      "priorities": 0
+    },
+    "bundespraesident": {
+      "path": "lex/generated/bundespraesident.p2law",
+      "sha256": "c9c8be401edaa397521189baa6eaffa2bbd9883fc8d7480aec8d7c0ed01fa639",
+      "bytes": 4349,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_54",
+        "GG_Art_55",
+        "GG_Art_56",
+        "GG_Art_58",
+        "GG_Art_59",
+        "GG_Art_60",
+        "GG_Art_61"
+      ],
+      "priorities": 0
+    },
+    "bundesrat_foederation": {
+      "path": "lex/generated/bundesrat_foederation.p2law",
+      "sha256": "714d14c36c75ed6269178b2e0e0f650053df1f581a0b2f8921bd77350656fa49",
+      "bytes": 5783,
+      "stages": 8,
+      "target_norms": [
+        "GG_Art_50",
+        "GG_Art_51",
+        "GG_Art_52",
+        "GG_Art_53",
+        "GG_Art_28",
+        "GG_Art_30",
+        "GG_Art_83",
+        "GG_Art_84",
+        "GG_Art_85"
+      ],
+      "priorities": 0
+    },
+    "bundesregierung": {
+      "path": "lex/generated/bundesregierung.p2law",
+      "sha256": "bfc841337b562c193ea59960924d964944dcfcfebae6b98d6e3bbaa40b9ab9e8",
+      "bytes": 5465,
+      "stages": 8,
+      "target_norms": [
+        "GG_Art_62",
+        "GG_Art_63",
+        "GG_Art_64",
+        "GG_Art_65",
+        "GG_Art_66",
+        "GG_Art_67",
+        "GG_Art_68",
+        "GG_Art_61"
+      ],
+      "priorities": 0
+    },
+    "bundestag_verfahren": {
+      "path": "lex/generated/bundestag_verfahren.p2law",
+      "sha256": "8a386be05d0604be8603d5ef5c643d85c8fbc1ffb361a384cbc3a783804dd082",
+      "bytes": 4675,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_39",
+        "GG_Art_40",
+        "GG_Art_42",
+        "GG_Art_43",
+        "GG_Art_44",
+        "GG_Art_45",
+        "GG_Art_45a",
+        "GG_Art_45b",
+        "GG_Art_45d",
+        "GG_Art_45c"
+      ],
+      "priorities": 0
+    },
+    "bundesverwaltung": {
+      "path": "lex/generated/bundesverwaltung.p2law",
+      "sha256": "96bb9ddde8c3807b51db907c7c673b4d40f81bce3fd6f6b1c7e754d08686b47a",
+      "bytes": 6196,
+      "stages": 8,
+      "target_norms": [
+        "GG_Art_86",
+        "GG_Art_87",
+        "GG_Art_87a",
+        "GG_Art_87d",
+        "GG_Art_88",
+        "GG_Art_89",
+        "GG_Art_87f",
+        "GG_Art_90",
+        "GG_Art_83"
+      ],
+      "priorities": 0
+    },
+    "datenschutz_aufsicht": {
+      "path": "lex/generated/datenschutz_aufsicht.p2law",
+      "sha256": "931ac54655579b1145cf50e4cc75d4bc3786197bf5c41ffc34c50a85ebb946c9",
+      "bytes": 5140,
+      "stages": 7,
+      "target_norms": [
+        "DSGVO_Art_6",
+        "DSGVO_Art_22",
+        "DSGVO_Art_35",
+        "DSGVO_Art_57",
+        "DSGVO_Art_58",
+        "DSGVO_Art_77",
+        "DSGVO_Art_83"
+      ],
+      "priorities": 0
+    },
+    "emrk_garantien": {
+      "path": "lex/generated/emrk_garantien.p2law",
+      "sha256": "016911c4ed24096267c17960b3420c52787a7bb0e50b65fe931a113a462df8af",
+      "bytes": 3754,
+      "stages": 5,
+      "target_norms": [
+        "EMRK_Art_3",
+        "EMRK_Art_6",
+        "EMRK_Art_8",
+        "EMRK_Art_13",
+        "EMRK_Art_35"
+      ],
+      "priorities": 0
+    },
+    "finanzhilfen_stabilitaet": {
+      "path": "lex/generated/finanzhilfen_stabilitaet.p2law",
+      "sha256": "27fb6fd59e4277a2f9ef48bb261c43cd7a8464e491039a6f5a88d16746ce91a3",
+      "bytes": 4029,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_104b",
+        "GG_Art_104c",
+        "GG_Art_104d",
+        "GG_Art_106a",
+        "GG_Art_106b",
+        "GG_Art_109a"
+      ],
+      "priorities": 0
+    },
+    "finanzverfassung": {
+      "path": "lex/generated/finanzverfassung.p2law",
+      "sha256": "1441b01fbd841184c02ce502f137939de018988fe2d95532cf0926a5c2d95260",
+      "bytes": 7700,
+      "stages": 11,
+      "target_norms": [
+        "GG_Art_104a",
+        "GG_Art_105",
+        "GG_Art_106",
+        "GG_Art_107",
+        "GG_Art_108",
+        "GG_Art_111",
+        "GG_Art_113",
+        "GG_Art_106b",
+        "GG_Art_109",
+        "GG_Art_104d"
+      ],
+      "priorities": 0
+    },
+    "gemeinsamer_ausschuss": {
+      "path": "lex/generated/gemeinsamer_ausschuss.p2law",
+      "sha256": "ca2f9168157c66f04fc370100d23d64075dbf7733f0404451fc4a4ce47048e59",
+      "bytes": 1829,
+      "stages": 2,
+      "target_norms": [
+        "GG_Art_53a"
+      ],
+      "priorities": 0
+    },
+    "gemeinschaftsaufgaben": {
+      "path": "lex/generated/gemeinschaftsaufgaben.p2law",
+      "sha256": "4c86f93b0d6060165ed7e53ee1ef27a045aeedca565b65b734410f101bf7490e",
+      "bytes": 4425,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_91a",
+        "GG_Art_91b",
+        "GG_Art_91c",
+        "GG_Art_91d",
+        "GG_Art_91e"
+      ],
+      "priorities": 0
+    },
+    "gerichtsverfassung": {
+      "path": "lex/generated/gerichtsverfassung.p2law",
+      "sha256": "f0f083935fe904807cb85a4b2256a15272226c717aef266289622aaa7f109d8f",
+      "bytes": 4746,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_94",
+        "GG_Art_95",
+        "GG_Art_96",
+        "GG_Art_98",
+        "GG_Art_99",
+        "GG_Art_102",
+        "GG_Art_93"
+      ],
+      "priorities": 0
+    },
+    "gesetzgebung_rest": {
+      "path": "lex/generated/gesetzgebung_rest.p2law",
+      "sha256": "cdf59d21a877e412921e9e78eb295d04a9b5933d692ce25a68ccf2d954bb2ce0",
+      "bytes": 1774,
+      "stages": 2,
+      "target_norms": [
+        "GG_Art_80a"
+      ],
+      "priorities": 0
+    },
+    "gesetzgebungsabschluss": {
+      "path": "lex/generated/gesetzgebungsabschluss.p2law",
+      "sha256": "fa2434514ae1cd9f962fad7bb78547765d99a06191c7337dc378c451d374f4fc",
+      "bytes": 3167,
+      "stages": 4,
+      "target_norms": [
+        "GG_Art_79",
+        "GG_Art_81",
+        "GG_Art_82"
+      ],
+      "priorities": 0
+    },
+    "gesetzgebungskompetenz": {
+      "path": "lex/generated/gesetzgebungskompetenz.p2law",
+      "sha256": "7543830cde8b6abd1b9fbe73d29e078278db6011b3065d2719144663316e8463",
+      "bytes": 5029,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_70",
+        "GG_Art_71",
+        "GG_Art_72",
+        "GG_Art_73",
+        "GG_Art_74",
+        "GG_Art_31"
+      ],
+      "priorities": 0
+    },
+    "gr_beruf_eigentum": {
+      "path": "lex/generated/gr_beruf_eigentum.p2law",
+      "sha256": "1fb078a125de758116ea52181f3806fd88ccbee173f10424fc887a5bc70df781",
+      "bytes": 5333,
+      "stages": 9,
+      "target_norms": [
+        "GG_Art_12",
+        "GG_Art_14",
+        "GG_Art_15",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_ehe_familie_schule": {
+      "path": "lex/generated/gr_ehe_familie_schule.p2law",
+      "sha256": "194e2df2a02b89bdca9d8a3b4d9a2acc460fcaccaaa7e50113b7cd9f14cf6f24",
+      "bytes": 5145,
+      "stages": 9,
+      "target_norms": [
+        "GG_Art_6",
+        "GG_Art_7",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_fernmeldegeheimnis": {
+      "path": "lex/generated/gr_fernmeldegeheimnis.p2law",
+      "sha256": "c34f513b4143bbef84289d63cd43373e0997c659280a78c038ccddff81a82587",
+      "bytes": 3558,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_10",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_glaubens_gewissensfreiheit": {
+      "path": "lex/generated/gr_glaubens_gewissensfreiheit.p2law",
+      "sha256": "91aae1b6586cbd9741c696f21e6f6a6cec0a43563e5565d11e575a28258cf94c",
+      "bytes": 3233,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_4",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_gleichheit": {
+      "path": "lex/generated/gr_gleichheit.p2law",
+      "sha256": "827a1eae9ff6c5db578582f6a81e43e8551f7747bca175f04321e410e64c8e3f",
+      "bytes": 2803,
+      "stages": 4,
+      "target_norms": [
+        "GG_Art_3",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_kommunikation_versammlung": {
+      "path": "lex/generated/gr_kommunikation_versammlung.p2law",
+      "sha256": "95cb6da14df147d853b6b75605d67f02b1d4c26e4c469a87ad92a95d797a85d8",
+      "bytes": 3892,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_5",
+        "GG_Art_8",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_kunst_wissenschaft_umwelt": {
+      "path": "lex/generated/gr_kunst_wissenschaft_umwelt.p2law",
+      "sha256": "634222654d43311c1dbe11b112783df392cc0e41390050741801131bb261aaf7",
+      "bytes": 4351,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_5",
+        "GG_Art_20a",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_menschenwuerde_freie_entfaltung": {
+      "path": "lex/generated/gr_menschenwuerde_freie_entfaltung.p2law",
+      "sha256": "6e65ca09a771bf6aa00db25d57d77d427348e244431e16e202712eab9f29c770",
+      "bytes": 3480,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_1",
+        "GG_Art_2",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_petition": {
+      "path": "lex/generated/gr_petition.p2law",
+      "sha256": "499acf6a9d405aaa2e745a1c7a7cfa5586f9eb85fc21310ceec19f57eef70e88",
+      "bytes": 2539,
+      "stages": 3,
+      "target_norms": [
+        "GG_Art_17",
+        "GG_Art_19",
+        "GG_Art_45c"
+      ],
+      "priorities": 0
+    },
+    "gr_staatsangehoerigkeit_asyl": {
+      "path": "lex/generated/gr_staatsangehoerigkeit_asyl.p2law",
+      "sha256": "1da5f37d48e6d1f8ee442454eab4b2f347ab59bb563da9c9c10d1929c3245df5",
+      "bytes": 4233,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_16",
+        "GG_Art_16a",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_vereinigung_freizuegigkeit": {
+      "path": "lex/generated/gr_vereinigung_freizuegigkeit.p2law",
+      "sha256": "c048260f0715208602af658aff7df96fac84c14ac968797908aef225d4e945a2",
+      "bytes": 4330,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_9",
+        "GG_Art_11",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_wehrpflicht_verwirkung": {
+      "path": "lex/generated/gr_wehrpflicht_verwirkung.p2law",
+      "sha256": "8913a0d660f6d094e76fa9e5aeb35bced33e811e039f042e96867e7cf6f350b6",
+      "bytes": 4244,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_12a",
+        "GG_Art_17a",
+        "GG_Art_18",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "gr_wohnung": {
+      "path": "lex/generated/gr_wohnung.p2law",
+      "sha256": "c27adf1a416197d84c3b64a125d6932df47f2d4402a4769235a45a0579c77ac5",
+      "bytes": 3958,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_13",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "grundrechte_charta": {
+      "path": "lex/generated/grundrechte_charta.p2law",
+      "sha256": "ce3883871dd5d5320396af4f61aeeaa5896c8d740073d8457289bf97ae6130e7",
+      "bytes": 4672,
+      "stages": 6,
+      "target_norms": [
+        "GRCH_Art_7",
+        "GRCH_Art_8",
+        "GRCH_Art_21",
+        "GRCH_Art_41",
+        "GRCH_Art_47",
+        "GRCH_Art_52",
+        "GRCH_Art_51"
+      ],
+      "priorities": 0
+    },
+    "haushalt_finanzkontrolle": {
+      "path": "lex/generated/haushalt_finanzkontrolle.p2law",
+      "sha256": "2793c69789d4e2c41883385abddc6c29f46bc65613c515669ba3bf592da32e1a",
+      "bytes": 3881,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_109",
+        "GG_Art_110",
+        "GG_Art_112",
+        "GG_Art_114",
+        "GG_Art_115"
+      ],
+      "priorities": 0
+    },
+    "ki_aufsicht": {
+      "path": "lex/generated/ki_aufsicht.p2law",
+      "sha256": "3b29b0af2184db4ff2efc5001cd143274e59745521e08fef07ebc74377db8c54",
+      "bytes": 4337,
+      "stages": 6,
+      "target_norms": [
+        "EU_AI_ACT_Art_5",
+        "EU_AI_ACT_Art_6",
+        "EU_AI_ACT_Art_9",
+        "EU_AI_ACT_Art_14",
+        "EU_AI_ACT_Art_70",
+        "EU_AI_ACT_Art_74"
+      ],
+      "priorities": 0
+    },
+    "kontrolle_rechnungshof": {
+      "path": "lex/generated/kontrolle_rechnungshof.p2law",
+      "sha256": "b2b233bf7f64db031adf53366f03fe4ca568c28394a240b700f0249ea5680be9",
+      "bytes": 3465,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_114",
+        "GG_Art_88",
+        "GG_Art_20",
+        "GG_Art_19"
+      ],
+      "priorities": 0
+    },
+    "legislative_verfahren": {
+      "path": "lex/generated/legislative_verfahren.p2law",
+      "sha256": "2d85bf66ecf222d0c3fb81b3b1f355f11b6c27af59b961b88e592c4aee07ed1b",
+      "bytes": 4896,
+      "stages": 6,
+      "target_norms": [
+        "GG_Art_76",
+        "GG_Art_77",
+        "GG_Art_78",
+        "GG_Art_80",
+        "GG_Art_82",
+        "GG_Art_50",
+        "GG_Art_70"
+      ],
+      "priorities": 1
+    },
+    "normenkontrolle_art100": {
+      "path": "lex/generated/normenkontrolle_art100.p2law",
+      "sha256": "c68b791664bfc9f338aba39e9a4bddeb6861d6f3b55605d6ea03b2b615623ccc",
+      "bytes": 3431,
+      "stages": 5,
+      "target_norms": [
+        "GG_Art_100",
+        "GG_Art_93",
+        "BVERFGG_Sec_31",
+        "GG_Art_20"
+      ],
+      "priorities": 0
+    },
+    "parlamentsrechte": {
+      "path": "lex/generated/parlamentsrechte.p2law",
+      "sha256": "616c306fe3f7c8c6edb941d24dbebbdca53d888ce8450e0566e2f81aea722558",
+      "bytes": 8984,
+      "stages": 14,
+      "target_norms": [
+        "GG_Art_38",
+        "GG_Art_46",
+        "GG_Art_47",
+        "GG_Art_48",
+        "GG_Art_44",
+        "GG_Art_45c",
+        "GG_Art_41",
+        "GG_Art_40",
+        "GG_Art_42",
+        "GG_Art_43",
+        "GG_Art_45a",
+        "GG_Art_45b",
+        "GG_Art_45d"
+      ],
+      "priorities": 0
+    },
+    "rechtsprechungsgarantien": {
+      "path": "lex/generated/rechtsprechungsgarantien.p2law",
+      "sha256": "c274b365802091ed4ac844dcca3efab3665fee0099517a0e6440bd42d973c685",
+      "bytes": 5671,
+      "stages": 8,
+      "target_norms": [
+        "GG_Art_92",
+        "GG_Art_97",
+        "GG_Art_101",
+        "GG_Art_103",
+        "GG_Art_104",
+        "GG_Art_19",
+        "GG_Art_94"
+      ],
+      "priorities": 0
+    },
+    "regierung_stellvertretung": {
+      "path": "lex/generated/regierung_stellvertretung.p2law",
+      "sha256": "a655974855af12f346a306ce193b653647c2727f3d2875ac7b0c5fad076d3e90",
+      "bytes": 2027,
+      "stages": 2,
+      "target_norms": [
+        "GG_Art_65a",
+        "GG_Art_69"
+      ],
+      "priorities": 0
+    },
+    "staatshaftung": {
+      "path": "lex/generated/staatshaftung.p2law",
+      "sha256": "c9c60071d51ff4ce26a58f5be4666f62f70d2e6e413c4a1e90423ef921743534",
+      "bytes": 2676,
+      "stages": 4,
+      "target_norms": [
+        "GG_Art_34"
+      ],
+      "priorities": 0
+    },
+    "verfassungsorgane_rest": {
+      "path": "lex/generated/verfassungsorgane_rest.p2law",
+      "sha256": "4e16dc096e3a8058d60bd151be7cd6b3d2514d988d2a0e6a24668435470a0397",
+      "bytes": 3236,
+      "stages": 4,
+      "target_norms": [
+        "GG_Art_22",
+        "GG_Art_27",
+        "GG_Art_36",
+        "GG_Art_57"
+      ],
+      "priorities": 0
+    },
+    "verteidigungsfall": {
+      "path": "lex/generated/verteidigungsfall.p2law",
+      "sha256": "10a83a41bc319f4aeb8cd48afd497acebdc6e2052acd309e21e352b9a57c9c0e",
+      "bytes": 9528,
+      "stages": 15,
+      "target_norms": [
+        "GG_Art_115a",
+        "GG_Art_115b",
+        "GG_Art_115c",
+        "GG_Art_115d",
+        "GG_Art_115e",
+        "GG_Art_115f",
+        "GG_Art_115g",
+        "GG_Art_115h",
+        "GG_Art_115i",
+        "GG_Art_115k",
+        "GG_Art_115l"
+      ],
+      "priorities": 0
+    },
+    "verwaltung_verkehr_finanz": {
+      "path": "lex/generated/verwaltung_verkehr_finanz.p2law",
+      "sha256": "aba6101ea623939092cf66365227d29b819e3f63e9412b3e075f1deedd385b34",
+      "bytes": 5618,
+      "stages": 7,
+      "target_norms": [
+        "GG_Art_87b",
+        "GG_Art_87c",
+        "GG_Art_87e",
+        "GG_Art_87f",
+        "GG_Art_90",
+        "GG_Art_91",
+        "GG_Art_87d",
+        "GG_Art_89",
+        "GG_Art_28"
+      ],
+      "priorities": 0
+    },
+    "verwaltungsakt": {
+      "path": "lex/generated/verwaltungsakt.p2law",
+      "sha256": "e69e6bb4a0cc1b8275e560b65648539e16bf855ee6fe8406b2133b6003576dab",
+      "bytes": 4721,
+      "stages": 6,
+      "target_norms": [
+        "VWVFG_Sec_35",
+        "VWVFG_Sec_37",
+        "VWVFG_Sec_39",
+        "VWVFG_Sec_40",
+        "VWVFG_Sec_48",
+        "VWVFG_Sec_49",
+        "VWGO_Sec_42",
+        "VWGO_Sec_80"
+      ],
+      "priorities": 0
+    },
+    "verwaltungsverfahren": {
+      "path": "lex/generated/verwaltungsverfahren.p2law",
+      "sha256": "1e30df057a2ea57beff070a3e0d960d9e07698e02e8063a66157f2f404a9823b",
+      "bytes": 5481,
+      "stages": 7,
+      "target_norms": [
+        "VWVFG_Sec_28",
+        "VWVFG_Sec_41",
+        "VWVFG_Sec_43",
+        "VWVFG_Sec_44",
+        "VWVFG_Sec_48",
+        "VWVFG_Sec_49",
+        "VWGO_Sec_80",
+        "VWGO_Sec_123",
+        "VWVFG_Sec_37"
+      ],
+      "priorities": 0
+    }
+  }
+}

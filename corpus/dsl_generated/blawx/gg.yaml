@@ -1,0 +1,630 @@
+- model: blawx.ruledoc
+  pk: 1
+  fields:
+    ruledoc_name: Grundgesetz für die Bundesrepublik Deutschland (GG)
+    rule_text: "Grundgesetz für die Bundesrepublik Deutschland (GG)\nArt 1. (1) Die\
+      \ Würde des Menschen ist unantastbar. Sie zu achten und zu schützen ist Verpflichtung\
+      \ aller staatlichen Gewalt. (2) Das Deutsche Volk bekennt sich darum zu unverletzlichen\
+      \ und unveräußerlichen Menschenrechten als Grundlage jeder mensc\nArt 2. (1)\
+      \ Jeder hat das Recht auf die freie Entfaltung seiner Persönlichkeit, soweit\
+      \ er nicht die Rechte anderer verletzt und nicht gegen die verfassungsmäßige\
+      \ Ordnung oder das Sittengesetz verstößt. (2) Jeder hat das Recht auf Leben\
+      \ und körperli\nArt 3. (1) Alle Menschen sind vor dem Gesetz gleich. (2) Männer\
+      \ und Frauen sind gleichberechtigt. Der Staat fördert die tatsächliche Durchsetzung\
+      \ der Gleichberechtigung von Frauen und Männern und wirkt auf die Beseitigung\
+      \ bestehender Nachteile hin\nArt 4. (1) Die Freiheit des Glaubens, des Gewissens\
+      \ und die Freiheit des religiösen und weltanschaulichen Bekenntnisses sind unverletzlich.\
+      \ (2) Die ungestörte Religionsausübung wird gewährleistet. (3) Niemand darf\
+      \ gegen sein Gewissen zum Kriegsdie\nArt 5. (1) Jeder hat das Recht, seine Meinung\
+      \ in Wort, Schrift und Bild frei zu äußern und zu verbreiten und sich aus allgemein\
+      \ zugänglichen Quellen ungehindert zu unterrichten. Die Pressefreiheit und die\
+      \ Freiheit der Berichterstattung durch Rundf\nArt 6. (1) Ehe und Familie stehen\
+      \ unter dem besonderen Schutze der staatlichen Ordnung. (2) Pflege und Erziehung\
+      \ der Kinder sind das natürliche Recht der Eltern und die zuvörderst ihnen obliegende\
+      \ Pflicht. Über ihre Betätigung wacht die staatliche\nArt 7. (1) Das gesamte\
+      \ Schulwesen steht unter der Aufsicht des Staates. (2) Die Erziehungsberechtigten\
+      \ haben das Recht, über die Teilnahme des Kindes am Religionsunterricht zu bestimmen.\
+      \ (3) Der Religionsunterricht ist in den öffentlichen Schulen \nArt 8. (1) Alle\
+      \ Deutschen haben das Recht, sich ohne Anmeldung oder Erlaubnis friedlich und\
+      \ ohne Waffen zu versammeln. (2) Für Versammlungen unter freiem Himmel kann\
+      \ dieses Recht durch Gesetz oder auf Grund eines Gesetzes beschränkt werden.\n\
+      Art 9. (1) Alle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden.\
+      \ (2) Vereinigungen, deren Zwecke oder deren Tätigkeit den Strafgesetzen zuwiderlaufen\
+      \ oder die sich gegen die verfassungsmäßige Ordnung oder gegen den Gedanken\
+      \ der Völ\nArt 10. (1) Das Briefgeheimnis sowie das Post- und Fernmeldegeheimnis\
+      \ sind unverletzlich. (2) Beschränkungen dürfen nur auf Grund eines Gesetzes\
+      \ angeordnet werden. Dient die Beschränkung dem Schutze der freiheitlichen demokratischen\
+      \ Grundordnung od\nArt 11. (1) Alle Deutschen genießen Freizügigkeit im ganzen\
+      \ Bundesgebiet. (2) Dieses Recht darf nur durch Gesetz oder auf Grund eines\
+      \ Gesetzes und nur für die Fälle eingeschränkt werden, in denen eine ausreichende\
+      \ Lebensgrundlage nicht vorhanden is\nArt 12. (1) Alle Deutschen haben das Recht,\
+      \ Beruf, Arbeitsplatz und Ausbildungsstätte frei zu wählen. Die Berufsausübung\
+      \ kann durch Gesetz oder auf Grund eines Gesetzes geregelt werden. (2) Niemand\
+      \ darf zu einer bestimmten Arbeit gezwungen werden, \nArt 12a. (1) Männer können\
+      \ vom vollendeten achtzehnten Lebensjahr an zum Dienst in den Streitkräften,\
+      \ im Bundesgrenzschutz oder in einem Zivilschutzverband verpflichtet werden.\
+      \ (2) Wer aus Gewissensgründen den Kriegsdienst mit der Waffe verweigert, \n\
+      Art 13. (1) Die Wohnung ist unverletzlich. (2) Durchsuchungen dürfen nur durch\
+      \ den Richter, bei Gefahr im Verzuge auch durch die in den Gesetzen vorgesehenen\
+      \ anderen Organe angeordnet und nur in der dort vorgeschriebenen Form durchgeführt\
+      \ werden. (\nArt 14. (1) Das Eigentum und das Erbrecht werden gewährleistet.\
+      \ Inhalt und Schranken werden durch die Gesetze bestimmt. (2) Eigentum verpflichtet.\
+      \ Sein Gebrauch soll zugleich dem Wohle der Allgemeinheit dienen. (3) Eine Enteignung\
+      \ ist nur zum Wohle\nArt 15. Grund und Boden, Naturschätze und Produktionsmittel\
+      \ können zum Zwecke der Vergesellschaftung durch ein Gesetz, das Art und Ausmaß\
+      \ der Entschädigung regelt, in Gemeineigentum oder in andere Formen der Gemeinwirtschaft\
+      \ überführt werden. Für d\nArt 16. (1) Die deutsche Staatsangehörigkeit darf\
+      \ nicht entzogen werden. Der Verlust der Staatsangehörigkeit darf nur auf Grund\
+      \ eines Gesetzes und gegen den Willen des Betroffenen nur dann eintreten, wenn\
+      \ der Betroffene dadurch nicht staatenlos wir\nArt 16a. (1) Politisch Verfolgte\
+      \ genießen Asylrecht. (2) Auf Absatz 1 kann sich nicht berufen, wer aus einem\
+      \ Mitgliedstaat der Europäischen Gemeinschaften oder aus einem anderen Drittstaat\
+      \ einreist, in dem die Anwendung des Abkommens über die Rechts\nArt 17. Jedermann\
+      \ hat das Recht, sich einzeln oder in Gemeinschaft mit anderen schriftlich mit\
+      \ Bitten oder Beschwerden an die zuständigen Stellen und an die Volksvertretung\
+      \ zu wenden.\nArt 17a. (1) Gesetze über Wehrdienst und Ersatzdienst können bestimmen,\
+      \ daß für die Angehörigen der Streitkräfte und des Ersatzdienstes während der\
+      \ Zeit des Wehr- oder Ersatzdienstes das Grundrecht, seine Meinung in Wort,\
+      \ Schrift und Bild frei zu äu\nArt 18. Wer die Freiheit der Meinungsäußerung,\
+      \ insbesondere die Pressefreiheit (Artikel 5 Abs. 1), die Lehrfreiheit (Artikel\
+      \ 5 Abs. 3), die Versammlungsfreiheit (Artikel 8), die Vereinigungsfreiheit\
+      \ (Artikel 9), das Brief-, Post- und Fernmeldegehei\nArt 19. (1) Soweit nach\
+      \ diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes\
+      \ eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den\
+      \ Einzelfall gelten. Außerdem muß das Gesetz das Grundrecht unter Angabe de\n\
+      Art 20. (1) Die Bundesrepublik Deutschland ist ein demokratischer und sozialer\
+      \ Bundesstaat. (2) Alle Staatsgewalt geht vom Volke aus. Sie wird vom Volke\
+      \ in Wahlen und Abstimmungen und durch besondere Organe der Gesetzgebung, der\
+      \ vollziehenden Gewal\nArt 20a. Der Staat schützt auch in Verantwortung für\
+      \ die künftigen Generationen die natürlichen Lebensgrundlagen und die Tiere\
+      \ im Rahmen der verfassungsmäßigen Ordnung durch die Gesetzgebung und nach Maßgabe\
+      \ von Gesetz und Recht durch die vollziehen\nArt 21. (1) Die Parteien wirken\
+      \ bei der politischen Willensbildung des Volkes mit. Ihre Gründung ist frei.\
+      \ Ihre innere Ordnung muß demokratischen Grundsätzen entsprechen. Sie müssen\
+      \ über die Herkunft und Verwendung ihrer Mittel sowie über ihr Vermö\nArt 22.\
+      \ (1) Die Hauptstadt der Bundesrepublik Deutschland ist Berlin. Die Repräsentation\
+      \ des Gesamtstaates in der Hauptstadt ist Aufgabe des Bundes. Das Nähere wird\
+      \ durch Bundesgesetz geregelt. (2) Die Bundesflagge ist schwarz-rot-gold.\n\
+      Art 23. (1) Zur Verwirklichung eines vereinten Europas wirkt die Bundesrepublik\
+      \ Deutschland bei der Entwicklung der Europäischen Union mit, die demokratischen,\
+      \ rechtsstaatlichen, sozialen und föderativen Grundsätzen und dem Grundsatz\
+      \ der Subsidiari\nArt 24. (1) Der Bund kann durch Gesetz Hoheitsrechte auf zwischenstaatliche\
+      \ Einrichtungen übertragen. (1a) Soweit die Länder für die Ausübung der staatlichen\
+      \ Befugnisse und die Erfüllung der staatlichen Aufgaben zuständig sind, können\
+      \ sie mit Zusti\nArt 25. Die allgemeinen Regeln des Völkerrechtes sind Bestandteil\
+      \ des Bundesrechtes. Sie gehen den Gesetzen vor und erzeugen Rechte und Pflichten\
+      \ unmittelbar für die Bewohner des Bundesgebietes.\nArt 26. (1) Handlungen,\
+      \ die geeignet sind und in der Absicht vorgenommen werden, das friedliche Zusammenleben\
+      \ der Völker zu stören, insbesondere die Führung eines Angriffskrieges vorzubereiten,\
+      \ sind verfassungswidrig. Sie sind unter Strafe zu stell\nArt 27. Alle deutschen\
+      \ Kauffahrteischiffe bilden eine einheitliche Handelsflotte.\nArt 28. (1) Die\
+      \ verfassungsmäßige Ordnung in den Ländern muß den Grundsätzen des republikanischen,\
+      \ demokratischen und sozialen Rechtsstaates im Sinne dieses Grundgesetzes entsprechen.\
+      \ In den Ländern, Kreisen und Gemeinden muß das Volk eine Vertretu\nArt 29.\
+      \ (1) Das Bundesgebiet kann neu gegliedert werden, um zu gewährleisten, daß\
+      \ die Länder nach Größe und Leistungsfähigkeit die ihnen obliegenden Aufgaben\
+      \ wirksam erfüllen können. Dabei sind die landsmannschaftliche Verbundenheit,\
+      \ die geschichtl\nArt 30. Die Ausübung der staatlichen Befugnisse und die Erfüllung\
+      \ der staatlichen Aufgaben ist Sache der Länder, soweit dieses Grundgesetz keine\
+      \ andere Regelung trifft oder zuläßt.\nArt 31. Bundesrecht bricht Landesrecht.\n\
+      Art 32. (1) Die Pflege der Beziehungen zu auswärtigen Staaten ist Sache des\
+      \ Bundes. (2) Vor dem Abschlusse eines Vertrages, der die besonderen Verhältnisse\
+      \ eines Landes berührt, ist das Land rechtzeitig zu hören. (3) Soweit die Länder\
+      \ für die Geset\nArt 33. (1) Jeder Deutsche hat in jedem Lande die gleichen\
+      \ staatsbürgerlichen Rechte und Pflichten. (2) Jeder Deutsche hat nach seiner\
+      \ Eignung, Befähigung und fachlichen Leistung gleichen Zugang zu jedem öffentlichen\
+      \ Amte. (3) Der Genuß bürgerliche\nArt 34. Verletzt jemand in Ausübung eines\
+      \ ihm anvertrauten öffentlichen Amtes die ihm einem Dritten gegenüber obliegende\
+      \ Amtspflicht, so trifft die Verantwortlichkeit grundsätzlich den Staat oder\
+      \ die Körperschaft, in deren Dienst er steht. Bei Vors\nArt 35. (1) Alle Behörden\
+      \ des Bundes und der Länder leisten sich gegenseitig Rechts- und Amtshilfe.\
+      \ (2) Zur Aufrechterhaltung oder Wiederherstellung der öffentlichen Sicherheit\
+      \ oder Ordnung kann ein Land in Fällen von besonderer Bedeutung Kräfte un\n\
+      Art 36. (1) Bei den obersten Bundesbehörden sind Beamte aus allen Ländern in\
+      \ angemessenem Verhältnis zu verwenden. Die bei den übrigen Bundesbehörden beschäftigten\
+      \ Personen sollen in der Regel aus dem Lande genommen werden, in dem sie tätig\
+      \ sind. (\nArt 37. (1) Wenn ein Land die ihm nach dem Grundgesetze oder einem\
+      \ anderen Bundesgesetze obliegenden Bundespflichten nicht erfüllt, kann die\
+      \ Bundesregierung mit Zustimmung des Bundesrates die notwendigen Maßnahmen treffen,\
+      \ um das Land im Wege des B\nArt 38. (1) Die Abgeordneten des Deutschen Bundestages\
+      \ werden in allgemeiner, unmittelbarer, freier, gleicher und geheimer Wahl gewählt.\
+      \ Sie sind Vertreter des ganzen Volkes, an Aufträge und Weisungen nicht gebunden\
+      \ und nur ihrem Gewissen unterworf\nArt 39. (1) Der Bundestag wird vorbehaltlich\
+      \ der nachfolgenden Bestimmungen auf vier Jahre gewählt. Seine Wahlperiode endet\
+      \ mit dem Zusammentritt eines neuen Bundestages. Die Neuwahl findet frühestens\
+      \ sechsundvierzig, spätestens achtundvierzig Mona\nArt 40. (1) Der Bundestag\
+      \ wählt seinen Präsidenten, dessen Stellvertreter und die Schriftführer. Er\
+      \ gibt sich eine Geschäftsordnung. (2) Der Präsident übt das Hausrecht und die\
+      \ Polizeigewalt im Gebäude des Bundestages aus. Ohne seine Genehmigung da\n\
+      Art 41. (1) Die Wahlprüfung ist Sache des Bundestages. Er entscheidet auch,\
+      \ ob ein Abgeordneter des Bundestages die Mitgliedschaft verloren hat. (2) Gegen\
+      \ die Entscheidung des Bundestages ist die Beschwerde an das Bundesverfassungsgericht\
+      \ zulässig.\nArt 42. (1) Der Bundestag verhandelt öffentlich. Auf Antrag eines\
+      \ Zehntels seiner Mitglieder oder auf Antrag der Bundesregierung kann mit Zweidrittelmehrheit\
+      \ die Öffentlichkeit ausgeschlossen werden. Über den Antrag wird in nichtöffentlicher\
+      \ Sitzun\nArt 43. (1) Der Bundestag und seine Ausschüsse können die Anwesenheit\
+      \ jedes Mitgliedes der Bundesregierung verlangen. (2) Die Mitglieder des Bundesrates\
+      \ und der Bundesregierung sowie ihre Beauftragten haben zu allen Sitzungen des\
+      \ Bundestages und se\nArt 44. (1) Der Bundestag hat das Recht und auf Antrag\
+      \ eines Viertels seiner Mitglieder die Pflicht, einen Untersuchungsausschuß\
+      \ einzusetzen, der in öffentlicher Verhandlung die erforderlichen Beweise erhebt.\
+      \ Die Öffentlichkeit kann ausgeschlossen \nArt 45. Der Bundestag bestellt einen\
+      \ Ausschuß für die Angelegenheiten der Europäischen Union. Er kann ihn ermächtigen,\
+      \ die Rechte des Bundestages gemäß Artikel 23 gegenüber der Bundesregierung\
+      \ wahrzunehmen. Er kann ihn auch ermächtigen, die Rechte \nArt 45a. (1) Der\
+      \ Bundestag bestellt einen Ausschuß für auswärtige Angelegenheiten und einen\
+      \ Ausschuß für Verteidigung. (2) Der Ausschuß für Verteidigung hat auch die\
+      \ Rechte eines Untersuchungsausschusses. Auf Antrag eines Viertels seiner Mitglieder\
+      \ \nArt 45b. Zum Schutz der Grundrechte und als Hilfsorgan des Bundestages bei\
+      \ der Ausübung der parlamentarischen Kontrolle wird ein Wehrbeauftragter des\
+      \ Bundestages berufen. Das Nähere regelt ein Bundesgesetz.\nArt 45c. (1) Der\
+      \ Bundestag bestellt einen Petitionsausschuß, dem die Behandlung der nach Artikel\
+      \ 17 an den Bundestag gerichteten Bitten und Beschwerden obliegt. (2) Die Befugnisse\
+      \ des Ausschusses zur Überprüfung von Beschwerden regelt ein Bundesgese\nArt\
+      \ 45d. (1) Der Bundestag bestellt ein Gremium zur Kontrolle der nachrichtendienstlichen\
+      \ Tätigkeit des Bundes. (2) Das Nähere regelt ein Bundesgesetz.\nArt 46. (1)\
+      \ Ein Abgeordneter darf zu keiner Zeit wegen seiner Abstimmung oder wegen einer\
+      \ Äußerung, die er im Bundestage oder in einem seiner Ausschüsse getan hat,\
+      \ gerichtlich oder dienstlich verfolgt oder sonst außerhalb des Bundestages\
+      \ zur Verant\nArt 47. Die Abgeordneten sind berechtigt, über Personen, die ihnen\
+      \ in ihrer Eigenschaft als Abgeordnete oder denen sie in dieser Eigenschaft\
+      \ Tatsachen anvertraut haben, sowie über diese Tatsachen selbst das Zeugnis\
+      \ zu verweigern. Soweit dieses Zeug\nArt 48. (1) Wer sich um einen Sitz im Bundestage\
+      \ bewirbt, hat Anspruch auf den zur Vorbereitung seiner Wahl erforderlichen\
+      \ Urlaub. (2) Niemand darf gehindert werden, das Amt eines Abgeordneten zu übernehmen\
+      \ und auszuüben. Eine Kündigung oder Entlas\nArt 49. \nArt 50. Durch den Bundesrat\
+      \ wirken die Länder bei der Gesetzgebung und Verwaltung des Bundes und in Angelegenheiten\
+      \ der Europäischen Union mit.\nArt 51. (1) Der Bundesrat besteht aus Mitgliedern\
+      \ der Regierungen der Länder, die sie bestellen und abberufen. Sie können durch\
+      \ andere Mitglieder ihrer Regierungen vertreten werden. (2) Jedes Land hat mindestens\
+      \ drei Stimmen, Länder mit mehr als zw\nArt 52. (1) Der Bundesrat wählt seinen\
+      \ Präsidenten auf ein Jahr. (2) Der Präsident beruft den Bundesrat ein. Er hat\
+      \ ihn einzuberufen, wenn die Vertreter von mindestens zwei Ländern oder die\
+      \ Bundesregierung es verlangen. (3) Der Bundesrat faßt seine\nArt 53. Die Mitglieder\
+      \ der Bundesregierung haben das Recht und auf Verlangen die Pflicht, an den\
+      \ Verhandlungen des Bundesrates und seiner Ausschüsse teilzunehmen. Sie müssen\
+      \ jederzeit gehört werden. Der Bundesrat ist von der Bundesregierung über di\n\
+      Art 53a. (1) Der Gemeinsame Ausschuß besteht zu zwei Dritteln aus Abgeordneten\
+      \ des Bundestages, zu einem Drittel aus Mitgliedern des Bundesrates. Die Abgeordneten\
+      \ werden vom Bundestage entsprechend dem Stärkeverhältnis der Fraktionen bestimmt;\
+      \ sie d\nArt 54. (1) Der Bundespräsident wird ohne Aussprache von der Bundesversammlung\
+      \ gewählt. Wählbar ist jeder Deutsche, der das Wahlrecht zum Bundestage besitzt\
+      \ und das vierzigste Lebensjahr vollendet hat. (2) Das Amt des Bundespräsidenten\
+      \ dauert fünf \nArt 55. (1) Der Bundespräsident darf weder der Regierung noch\
+      \ einer gesetzgebenden Körperschaft des Bundes oder eines Landes angehören.\
+      \ (2) Der Bundespräsident darf kein anderes besoldetes Amt, kein Gewerbe und\
+      \ keinen Beruf ausüben und weder der Le\nArt 56. Der Bundespräsident leistet\
+      \ bei seinem Amtsantritt vor den versammelten Mitgliedern des Bundestages und\
+      \ des Bundesrates folgenden Eid: \"Ich schwöre, daß ich meine Kraft dem Wohle\
+      \ des deutschen Volkes widmen, seinen Nutzen mehren, Schaden vo\nArt 57. Die\
+      \ Befugnisse des Bundespräsidenten werden im Falle seiner Verhinderung oder\
+      \ bei vorzeitiger Erledigung des Amtes durch den Präsidenten des Bundesrates\
+      \ wahrgenommen.\nArt 58. Anordnungen und Verfügungen des Bundespräsidenten bedürfen\
+      \ zu ihrer Gültigkeit der Gegenzeichnung durch den Bundeskanzler oder durch\
+      \ den zuständigen Bundesminister. Dies gilt nicht für die Ernennung und Entlassung\
+      \ des Bundeskanzlers, die Au\nArt 59. (1) Der Bundespräsident vertritt den Bund\
+      \ völkerrechtlich. Er schließt im Namen des Bundes die Verträge mit auswärtigen\
+      \ Staaten. Er beglaubigt und empfängt die Gesandten. (2) Verträge, welche die\
+      \ politischen Beziehungen des Bundes regeln od\nArt 59a. \nArt 60. (1) Der Bundespräsident\
+      \ ernennt und entläßt die Bundesrichter, die Bundesbeamten, die Offiziere und\
+      \ Unteroffiziere, soweit gesetzlich nichts anderes bestimmt ist. (2) Er übt\
+      \ im Einzelfalle für den Bund das Begnadigungsrecht aus. (3) Er kann\nArt 61.\
+      \ (1) Der Bundestag oder der Bundesrat können den Bundespräsidenten wegen vorsätzlicher\
+      \ Verletzung des Grundgesetzes oder eines anderen Bundesgesetzes vor dem Bundesverfassungsgericht\
+      \ anklagen. Der Antrag auf Erhebung der Anklage muß von mind\nArt 62. Die Bundesregierung\
+      \ besteht aus dem Bundeskanzler und aus den Bundesministern.\nArt 63. (1) Der\
+      \ Bundeskanzler wird auf Vorschlag des Bundespräsidenten vom Bundestage ohne\
+      \ Aussprache gewählt. (2) Gewählt ist, wer die Stimmen der Mehrheit der Mitglieder\
+      \ des Bundestages auf sich vereinigt. Der Gewählte ist vom Bundespräsidenten\
+      \ z\nArt 64. (1) Die Bundesminister werden auf Vorschlag des Bundeskanzlers\
+      \ vom Bundespräsidenten ernannt und entlassen. (2) Der Bundeskanzler und die\
+      \ Bundesminister leisten bei der Amtsübernahme vor dem Bundestage den in Artikel\
+      \ 56 vorgesehenen Eid.\nArt 65. Der Bundeskanzler bestimmt die Richtlinien der\
+      \ Politik und trägt dafür die Verantwortung. Innerhalb dieser Richtlinien leitet\
+      \ jeder Bundesminister seinen Geschäftsbereich selbständig und unter eigener\
+      \ Verantwortung. Über Meinungsverschieden\nArt 65a. (1) Der Bundesminister für\
+      \ Verteidigung hat die Befehls- und Kommandogewalt über die Streitkräfte. (2)\
+      \ (weggefallen)\nArt 66. Der Bundeskanzler und die Bundesminister dürfen kein\
+      \ anderes besoldetes Amt, kein Gewerbe und keinen Beruf ausüben und weder der\
+      \ Leitung noch ohne Zustimmung des Bundestages dem Aufsichtsrate eines auf Erwerb\
+      \ gerichteten Unternehmens angehö\nArt 67. (1) Der Bundestag kann dem Bundeskanzler\
+      \ das Mißtrauen nur dadurch aussprechen, daß er mit der Mehrheit seiner Mitglieder\
+      \ einen Nachfolger wählt und den Bundespräsidenten ersucht, den Bundeskanzler\
+      \ zu entlassen. Der Bundespräsident muß dem \nArt 68. (1) Findet ein Antrag\
+      \ des Bundeskanzlers, ihm das Vertrauen auszusprechen, nicht die Zustimmung\
+      \ der Mehrheit der Mitglieder des Bundestages, so kann der Bundespräsident auf\
+      \ Vorschlag des Bundeskanzlers binnen einundzwanzig Tagen den Bundest\nArt 69.\
+      \ (1) Der Bundeskanzler ernennt einen Bundesminister zu seinem Stellvertreter.\
+      \ (2) Das Amt des Bundeskanzlers oder eines Bundesministers endigt in jedem\
+      \ Falle mit dem Zusammentritt eines neuen Bundestages, das Amt eines Bundesministers\
+      \ auch m\nArt 70. (1) Die Länder haben das Recht der Gesetzgebung, soweit dieses\
+      \ Grundgesetz nicht dem Bunde Gesetzgebungsbefugnisse verleiht. (2) Die Abgrenzung\
+      \ der Zuständigkeit zwischen Bund und Ländern bemißt sich nach den Vorschriften\
+      \ dieses Grundgesetz\nArt 71. Im Bereiche der ausschließlichen Gesetzgebung\
+      \ des Bundes haben die Länder die Befugnis zur Gesetzgebung nur, wenn und soweit\
+      \ sie hierzu in einem Bundesgesetze ausdrücklich ermächtigt werden.\nArt 72.\
+      \ (1) Im Bereich der konkurrierenden Gesetzgebung haben die Länder die Befugnis\
+      \ zur Gesetzgebung, solange und soweit der Bund von seiner Gesetzgebungszuständigkeit\
+      \ nicht durch Gesetz Gebrauch gemacht hat. (2) Auf den Gebieten des Artikels\
+      \ 74 \nArt 73. (1) Der Bund hat die ausschließliche Gesetzgebung über: 1.die\
+      \ auswärtigen Angelegenheiten sowie die Verteidigung einschließlich des Schutzes\
+      \ der Zivilbevölkerung;2.die Staatsangehörigkeit im Bunde;3.die Freizügigkeit,\
+      \ das Paßwesen, das Meld\nArt 74. (1) Die konkurrierende Gesetzgebung erstreckt\
+      \ sich auf folgende Gebiete: 1.das bürgerliche Recht, das Strafrecht, die Gerichtsverfassung,\
+      \ das gerichtliche Verfahren (ohne das Recht des Untersuchungshaftvollzugs),\
+      \ die Rechtsanwaltschaft, das\nArt 76. (1) Gesetzesvorlagen werden beim Bundestage\
+      \ durch die Bundesregierung, aus der Mitte des Bundestages oder durch den Bundesrat\
+      \ eingebracht. (2) Vorlagen der Bundesregierung sind zunächst dem Bundesrat\
+      \ zuzuleiten. Der Bundesrat ist berechtigt\nArt 77. (1) Die Bundesgesetze werden\
+      \ vom Bundestage beschlossen. Sie sind nach ihrer Annahme durch den Präsidenten\
+      \ des Bundestages unverzüglich dem Bundesrate zuzuleiten. (2) Der Bundesrat\
+      \ kann binnen drei Wochen nach Eingang des Gesetzesbeschlusse\nArt 78. Ein vom\
+      \ Bundestage beschlossenes Gesetz kommt zustande, wenn der Bundesrat zustimmt,\
+      \ den Antrag gemäß Artikel 77 Abs. 2 nicht stellt, innerhalb der Frist des Artikels\
+      \ 77 Abs. 3 keinen Einspruch einlegt oder ihn zurücknimmt oder wenn der Ein\n\
+      Art 79. (1) Das Grundgesetz kann nur durch ein Gesetz geändert werden, das den\
+      \ Wortlaut des Grundgesetzes ausdrücklich ändert oder ergänzt. Bei völkerrechtlichen\
+      \ Verträgen, die eine Friedensregelung, die Vorbereitung einer Friedensregelung\
+      \ oder den\nArt 80. (1) Durch Gesetz können die Bundesregierung, ein Bundesminister\
+      \ oder die Landesregierungen ermächtigt werden, Rechtsverordnungen zu erlassen.\
+      \ Dabei müssen Inhalt, Zweck und Ausmaß der erteilten Ermächtigung im Gesetze\
+      \ bestimmt werden. Die R\nArt 80a. (1) Ist in diesem Grundgesetz oder in einem\
+      \ Bundesgesetz über die Verteidigung einschließlich des Schutzes der Zivilbevölkerung\
+      \ bestimmt, daß Rechtsvorschriften nur nach Maßgabe dieses Artikels angewandt\
+      \ werden dürfen, so ist die Anwendung \nArt 81. (1) Wird im Falle des Artikels\
+      \ 68 der Bundestag nicht aufgelöst, so kann der Bundespräsident auf Antrag der\
+      \ Bundesregierung mit Zustimmung des Bundesrates für eine Gesetzesvorlage den\
+      \ Gesetzgebungsnotstand erklären, wenn der Bundestag sie a\nArt 82. (1) Die\
+      \ nach den Vorschriften dieses Grundgesetzes zustande gekommenen Gesetze werden\
+      \ vom Bundespräsidenten nach Gegenzeichnung ausgefertigt und im Bundesgesetzblatt\
+      \ verkündet. Das Bundesgesetzblatt kann in elektronischer Form geführt werde\n\
+      Art 83. Die Länder führen die Bundesgesetze als eigene Angelegenheit aus, soweit\
+      \ dieses Grundgesetz nichts anderes bestimmt oder zuläßt.\nArt 84. (1) Führen\
+      \ die Länder die Bundesgesetze als eigene Angelegenheit aus, so regeln sie die\
+      \ Einrichtung der Behörden und das Verwaltungsverfahren. Wenn Bundesgesetze\
+      \ etwas anderes bestimmen, können die Länder davon abweichende Regelungen treffe\n\
+      Art 85. (1) Führen die Länder die Bundesgesetze im Auftrage des Bundes aus,\
+      \ so bleibt die Einrichtung der Behörden Angelegenheit der Länder, soweit nicht\
+      \ Bundesgesetze mit Zustimmung des Bundesrates etwas anderes bestimmen. Durch\
+      \ Bundesgesetz dürfe\nArt 86. Führt der Bund die Gesetze durch bundeseigene\
+      \ Verwaltung oder durch bundesunmittelbare Körperschaften oder Anstalten des\
+      \ öffentlichen Rechtes aus, so erläßt die Bundesregierung, soweit nicht das\
+      \ Gesetz Besonderes vorschreibt, die allgemeine\nArt 87. (1) In bundeseigener\
+      \ Verwaltung mit eigenem Verwaltungsunterbau werden geführt der Auswärtige Dienst,\
+      \ die Bundesfinanzverwaltung und nach Maßgabe des Artikels 89 die Verwaltung\
+      \ der Bundeswasserstraßen und der Schiffahrt. Durch Bundesgesetz \nArt 87a.\
+      \ (1) Der Bund stellt Streitkräfte zur Verteidigung auf. Ihre zahlenmäßige Stärke\
+      \ und die Grundzüge ihrer Organisation müssen sich aus dem Haushaltsplan ergeben.\
+      \ (1a) Zur Stärkung der Bündnis- und Verteidigungsfähigkeit kann der Bund ein\
+      \ Sond\nArt 87b. (1) Die Bundeswehrverwaltung wird in bundeseigener Verwaltung\
+      \ mit eigenem Verwaltungsunterbau geführt. Sie dient den Aufgaben des Personalwesens\
+      \ und der unmittelbaren Deckung des Sachbedarfs der Streitkräfte. Aufgaben der\
+      \ Beschädigtenversor\nArt 87c. Gesetze, die auf Grund des Artikels 73 Abs. 1\
+      \ Nr. 14 ergehen, können mit Zustimmung des Bundesrates bestimmen, daß sie von\
+      \ den Ländern im Auftrage des Bundes ausgeführt werden.\nArt 87d. (1) Die Luftverkehrsverwaltung\
+      \ wird in Bundesverwaltung geführt. Aufgaben der Flugsicherung können auch durch\
+      \ ausländische Flugsicherungsorganisationen wahrgenommen werden, die nach Recht\
+      \ der Europäischen Gemeinschaft zugelassen sind. Das N\nArt 87e. (1) Die Eisenbahnverkehrsverwaltung\
+      \ für Eisenbahnen des Bundes wird in bundeseigener Verwaltung geführt. Durch\
+      \ Bundesgesetz können Aufgaben der Eisenbahnverkehrsverwaltung den Ländern als\
+      \ eigene Angelegenheit übertragen werden. (2) Der Bund\nArt 87f. (1) Nach Maßgabe\
+      \ eines Bundesgesetzes, das der Zustimmung des Bundesrates bedarf, gewährleistet\
+      \ der Bund im Bereich des Postwesens und der Telekommunikation flächendeckend\
+      \ angemessene und ausreichende Dienstleistungen. (2) Dienstleistungen \nArt\
+      \ 88. Der Bund errichtet eine Währungs- und Notenbank als Bundesbank. Ihre Aufgaben\
+      \ und Befugnisse können im Rahmen der Europäischen Union der Europäischen Zentralbank\
+      \ übertragen werden, die unabhängig ist und dem vorrangigen Ziel der Sicherung\
+      \ d\nArt 89. (1) Der Bund ist Eigentümer der bisherigen Reichswasserstraßen.\
+      \ (2) Der Bund verwaltet die Bundeswasserstraßen durch eigene Behörden. Er nimmt\
+      \ die über den Bereich eines Landes hinausgehenden staatlichen Aufgaben der\
+      \ Binnenschiffahrt und di\nArt 90. (1) Der Bund bleibt Eigentümer der Bundesautobahnen\
+      \ und sonstigen Bundesstraßen des Fernverkehrs. Das Eigentum ist unveräußerlich.\
+      \ (2) Die Verwaltung der Bundesautobahnen wird in Bundesverwaltung geführt.\
+      \ Der Bund kann sich zur Erledigung s\nArt 91. (1) Zur Abwehr einer drohenden\
+      \ Gefahr für den Bestand oder die freiheitliche demokratische Grundordnung des\
+      \ Bundes oder eines Landes kann ein Land Polizeikräfte anderer Länder sowie\
+      \ Kräfte und Einrichtungen anderer Verwaltungen und des Bund\nArt 91a. (1) Der\
+      \ Bund wirkt auf folgenden Gebieten bei der Erfüllung von Aufgaben der Länder\
+      \ mit, wenn diese Aufgaben für die Gesamtheit bedeutsam sind und die Mitwirkung\
+      \ des Bundes zur Verbesserung der Lebensverhältnisse erforderlich ist (Gemeinsch\n\
+      Art 91b. (1) Bund und Länder können auf Grund von Vereinbarungen in Fällen überregionaler\
+      \ Bedeutung bei der Förderung von Wissenschaft, Forschung und Lehre zusammenwirken.\
+      \ Vereinbarungen, die im Schwerpunkt Hochschulen betreffen, bedürfen der Zustim\n\
+      Art 91c. (1) Bund und Länder können bei der Planung, der Errichtung und dem\
+      \ Betrieb der für ihre Aufgabenerfüllung benötigten informationstechnischen\
+      \ Systeme zusammenwirken. (2) Bund und Länder können auf Grund von Vereinbarungen\
+      \ die für die Kommuni\nArt 91d. Bund und Länder können zur Feststellung und\
+      \ Förderung der Leistungsfähigkeit ihrer Verwaltungen Vergleichsstudien durchführen\
+      \ und die Ergebnisse veröffentlichen.\nArt 91e. (1) Bei der Ausführung von Bundesgesetzen\
+      \ auf dem Gebiet der Grundsicherung für Arbeitsuchende wirken Bund und Länder\
+      \ oder die nach Landesrecht zuständigen Gemeinden und Gemeindeverbände in der\
+      \ Regel in gemeinsamen Einrichtungen zusammen. (\nArt 92. Die rechtsprechende\
+      \ Gewalt ist den Richtern anvertraut; sie wird durch das Bundesverfassungsgericht,\
+      \ durch die in diesem Grundgesetze vorgesehenen Bundesgerichte und durch die\
+      \ Gerichte der Länder ausgeübt.\nArt 93. (1) Das Bundesverfassungsgericht ist\
+      \ ein allen übrigen Verfassungsorganen gegenüber selbständiger und unabhängiger\
+      \ Gerichtshof des Bundes. (2) Das Bundesverfassungsgericht besteht aus Bundesrichtern\
+      \ und anderen Mitgliedern; es gliedert sich\nArt 94. (1) Das Bundesverfassungsgericht\
+      \ entscheidet: 1.über die Auslegung dieses Grundgesetzes aus Anlass von Streitigkeiten\
+      \ über den Umfang der Rechte und Pflichten eines obersten Bundesorgans oder\
+      \ anderer Beteiligter, die durch dieses Grundgeset\nArt 95. (1) Für die Gebiete\
+      \ der ordentlichen, der Verwaltungs-, der Finanz-, der Arbeits- und der Sozialgerichtsbarkeit\
+      \ errichtet der Bund als oberste Gerichtshöfe den Bundesgerichtshof, das Bundesverwaltungsgericht,\
+      \ den Bundesfinanzhof, das Bundes\nArt 96. (1) Der Bund kann für Angelegenheiten\
+      \ des gewerblichen Rechtsschutzes ein Bundesgericht errichten. (2) Der Bund\
+      \ kann Wehrstrafgerichte für die Streitkräfte als Bundesgerichte errichten.\
+      \ Sie können die Strafgerichtsbarkeit nur im Verteidigun\nArt 97. (1) Die Richter\
+      \ sind unabhängig und nur dem Gesetze unterworfen. (2) Die hauptamtlich und\
+      \ planmäßig endgültig angestellten Richter können wider ihren Willen nur kraft\
+      \ richterlicher Entscheidung und nur aus Gründen und unter den Formen, welc\n\
+      Art 98. (1) Die Rechtsstellung der Bundesrichter ist durch besonderes Bundesgesetz\
+      \ zu regeln. (2) Wenn ein Bundesrichter im Amte oder außerhalb des Amtes gegen\
+      \ die Grundsätze des Grundgesetzes oder gegen die verfassungsmäßige Ordnung\
+      \ eines Landes v\nArt 99. Dem Bundesverfassungsgerichte kann durch Landesgesetz\
+      \ die Entscheidung von Verfassungsstreitigkeiten innerhalb eines Landes, den\
+      \ in Artikel 95 Abs. 1 genannten obersten Gerichtshöfen für den letzten Rechtszug\
+      \ die Entscheidung in solchen Sac\nArt 100. (1) Hält ein Gericht ein Gesetz,\
+      \ auf dessen Gültigkeit es bei der Entscheidung ankommt, für verfassungswidrig,\
+      \ so ist das Verfahren auszusetzen und, wenn es sich um die Verletzung der Verfassung\
+      \ eines Landes handelt, die Entscheidung des fü\nArt 101. (1) Ausnahmegerichte\
+      \ sind unzulässig. Niemand darf seinem gesetzlichen Richter entzogen werden.\
+      \ (2) Gerichte für besondere Sachgebiete können nur durch Gesetz errichtet werden.\n\
+      Art 102. Die Todesstrafe ist abgeschafft.\nArt 103. (1) Vor Gericht hat jedermann\
+      \ Anspruch auf rechtliches Gehör. (2) Eine Tat kann nur bestraft werden, wenn\
+      \ die Strafbarkeit gesetzlich bestimmt war, bevor die Tat begangen wurde. (3)\
+      \ Niemand darf wegen derselben Tat auf Grund der allgemeinen\nArt 104. (1) Die\
+      \ Freiheit der Person kann nur auf Grund eines förmlichen Gesetzes und nur unter\
+      \ Beachtung der darin vorgeschriebenen Formen beschränkt werden. Festgehaltene\
+      \ Personen dürfen weder seelisch noch körperlich mißhandelt werden. (2) Über\
+      \ d\nArt 104a. (1) Der Bund und die Länder tragen gesondert die Ausgaben, die\
+      \ sich aus der Wahrnehmung ihrer Aufgaben ergeben, soweit dieses Grundgesetz\
+      \ nichts anderes bestimmt. (2) Handeln die Länder im Auftrage des Bundes, trägt\
+      \ der Bund die sich daraus\nArt 104b. (1) Der Bund kann, soweit dieses Grundgesetz\
+      \ ihm Gesetzgebungsbefugnisse verleiht, den Ländern Finanzhilfen für besonders\
+      \ bedeutsame Investitionen der Länder und der Gemeinden (Gemeindeverbände) gewähren,\
+      \ die 1.zur Abwehr einer Störung des \nArt 104c. Der Bund kann den Ländern Finanzhilfen\
+      \ für gesamtstaatlich bedeutsame Investitionen sowie besondere, mit diesen unmittelbar\
+      \ verbundene, befristete Ausgaben der Länder und Gemeinden (Gemeindeverbände)\
+      \ zur Steigerung der Leistungsfähigkeit de\nArt 104d. Der Bund kann den Ländern\
+      \ Finanzhilfen für gesamtstaatlich bedeutsame Investitionen der Länder und Gemeinden\
+      \ (Gemeindeverbände) im Bereich des sozialen Wohnungsbaus gewähren. Artikel\
+      \ 104b Absatz 2 Satz 1 bis 5 sowie Absatz 3 gilt entspreche\nArt 105. (1) Der\
+      \ Bund hat die ausschließliche Gesetzgebung über die Zölle und Finanzmonopole.\
+      \ (2) Der Bund hat die konkurrierende Gesetzgebung über die Grundsteuer. Er\
+      \ hat die konkurrierende Gesetzgebung über die übrigen Steuern, wenn ihm das\
+      \ Aufkom\nArt 106. (1) Der Ertrag der Finanzmonopole und das Aufkommen der folgenden\
+      \ Steuern stehen dem Bund zu: 1.die Zölle,2.die Verbrauchsteuern, soweit sie\
+      \ nicht nach Absatz 2 den Ländern, nach Absatz 3 Bund und Ländern gemeinsam\
+      \ oder nach Absatz 6 den Ge\nArt 106a. Den Ländern steht ab 1. Januar 1996 für\
+      \ den öffentlichen Personennahverkehr ein Betrag aus dem Steueraufkommen des\
+      \ Bundes zu. Das Nähere regelt ein Bundesgesetz, das der Zustimmung des Bundesrates\
+      \ bedarf. Der Betrag nach Satz 1 bleibt bei d\nArt 106b. Den Ländern steht ab\
+      \ dem 1. Juli 2009 infolge der Übertragung der Kraftfahrzeugsteuer auf den Bund\
+      \ ein Betrag aus dem Steueraufkommen des Bundes zu. Das Nähere regelt ein Bundesgesetz,\
+      \ das der Zustimmung des Bundesrates bedarf.\nArt 107. (1) Das Aufkommen der\
+      \ Landessteuern und der Länderanteil am Aufkommen der Einkommensteuer und der\
+      \ Körperschaftsteuer stehen den einzelnen Ländern insoweit zu, als die Steuern\
+      \ von den Finanzbehörden in ihrem Gebiet vereinnahmt werden (örtlic\nArt 108.\
+      \ (1) Zölle, Finanzmonopole, die bundesgesetzlich geregelten Verbrauchsteuern\
+      \ einschließlich der Einfuhrumsatzsteuer, die Kraftfahrzeugsteuer und sonstige\
+      \ auf motorisierte Verkehrsmittel bezogene Verkehrsteuern ab dem 1. Juli 2009\
+      \ sowie die A\nArt 109. (1) Bund und Länder sind in ihrer Haushaltswirtschaft\
+      \ selbständig und voneinander unabhängig. (2) Bund und Länder erfüllen gemeinsam\
+      \ die Verpflichtungen der Bundesrepublik Deutschland aus Rechtsakten der Europäischen\
+      \ Gemeinschaft auf Grund \nArt 109a. (1) Zur Vermeidung von Haushaltsnotlagen\
+      \ regelt ein Bundesgesetz, das der Zustimmung des Bundesrates bedarf, 1.die\
+      \ fortlaufende Überwachung der Haushaltswirtschaft von Bund und Ländern durch\
+      \ ein gemeinsames Gremium (Stabilitätsrat),2.die Vo\nArt 110. (1) Alle Einnahmen\
+      \ und Ausgaben des Bundes sind in den Haushaltsplan einzustellen; bei Bundesbetrieben\
+      \ und bei Sondervermögen brauchen nur die Zuführungen oder die Ablieferungen\
+      \ eingestellt zu werden. Der Haushaltsplan ist in Einnahme und A\nArt 111. (1)\
+      \ Ist bis zum Schluß eines Rechnungsjahres der Haushaltsplan für das folgende\
+      \ Jahr nicht durch Gesetz festgestellt, so ist bis zu seinem Inkrafttreten die\
+      \ Bundesregierung ermächtigt, alle Ausgaben zu leisten, die nötig sind, a)um\
+      \ gesetzli\nArt 112. Überplanmäßige und außerplanmäßige Ausgaben bedürfen der\
+      \ Zustimmung des Bundesministers der Finanzen. Sie darf nur im Falle eines unvorhergesehenen\
+      \ und unabweisbaren Bedürfnisses erteilt werden. Näheres kann durch Bundesgesetz\
+      \ bestimmt werd\nArt 113. (1) Gesetze, welche die von der Bundesregierung vorgeschlagenen\
+      \ Ausgaben des Haushaltsplanes erhöhen oder neue Ausgaben in sich schließen\
+      \ oder für die Zukunft mit sich bringen, bedürfen der Zustimmung der Bundesregierung.\
+      \ Das gleiche gilt f\nArt 114. (1) Der Bundesminister der Finanzen hat dem Bundestage\
+      \ und dem Bundesrate über alle Einnahmen und Ausgaben sowie über das Vermögen\
+      \ und die Schulden im Laufe des nächsten Rechnungsjahres zur Entlastung der\
+      \ Bundesregierung Rechnung zu legen. \nArt 115. (1) Die Aufnahme von Krediten\
+      \ sowie die Übernahme von Bürgschaften, Garantien oder sonstigen Gewährleistungen,\
+      \ die zu Ausgaben in künftigen Rechnungsjahren führen können, bedürfen einer\
+      \ der Höhe nach bestimmten oder bestimmbaren Ermächtigun\nArt 115a. (1) Die\
+      \ Feststellung, daß das Bundesgebiet mit Waffengewalt angegriffen wird oder\
+      \ ein solcher Angriff unmittelbar droht (Verteidigungsfall), trifft der Bundestag\
+      \ mit Zustimmung des Bundesrates. Die Feststellung erfolgt auf Antrag der Bundes\n\
+      Art 115b. Mit der Verkündung des Verteidigungsfalles geht die Befehls- und Kommandogewalt\
+      \ über die Streitkräfte auf den Bundeskanzler über.\nArt 115c. (1) Der Bund\
+      \ hat für den Verteidigungsfall das Recht der konkurrierenden Gesetzgebung auch\
+      \ auf den Sachgebieten, die zur Gesetzgebungszuständigkeit der Länder gehören.\
+      \ Diese Gesetze bedürfen der Zustimmung des Bundesrates. (2) Soweit es die\n\
+      Art 115d. (1) Für die Gesetzgebung des Bundes gilt im Verteidigungsfalle abweichend\
+      \ von Artikel 76 Abs. 2, Artikel 77 Abs. 1 Satz 2 und Abs. 2 bis 4, Artikel\
+      \ 78 und Artikel 82 Abs. 1 die Regelung der Absätze 2 und 3. (2) Gesetzesvorlagen\
+      \ der Bundesre\nArt 115e. (1) Stellt der Gemeinsame Ausschuß im Verteidigungsfalle\
+      \ mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen, mindestens mit\
+      \ der Mehrheit seiner Mitglieder fest, daß dem rechtzeitigen Zusammentritt des\
+      \ Bundestages unüberwindliche H\nArt 115f. (1) Die Bundesregierung kann im Verteidigungsfalle,\
+      \ soweit es die Verhältnisse erfordern, 1.den Bundesgrenzschutz im gesamten\
+      \ Bundesgebiete einsetzen;2.außer der Bundesverwaltung auch den Landesregierungen\
+      \ und, wenn sie es für dringlich era\nArt 115g. Die verfassungsmäßige Stellung\
+      \ und die Erfüllung der verfassungsmäßigen Aufgaben des Bundesverfassungsgerichtes\
+      \ und seiner Richter dürfen nicht beeinträchtigt werden. Das Gesetz über das\
+      \ Bundesverfassungsgericht darf durch ein Gesetz des Ge\nArt 115h. (1) Während\
+      \ des Verteidigungsfalles ablaufende Wahlperioden des Bundestages oder der Volksvertretungen\
+      \ der Länder enden sechs Monate nach Beendigung des Verteidigungsfalles. Die\
+      \ im Verteidigungsfalle ablaufende Amtszeit des Bundespräsidente\nArt 115i.\
+      \ (1) Sind die zuständigen Bundesorgane außerstande, die notwendigen Maßnahmen\
+      \ zur Abwehr der Gefahr zu treffen, und erfordert die Lage unabweisbar ein sofortiges\
+      \ selbständiges Handeln in einzelnen Teilen des Bundesgebietes, so sind die\
+      \ Lande\nArt 115k. (1) Für die Dauer ihrer Anwendbarkeit setzen Gesetze nach\
+      \ den Artikeln 115c, 115e und 115g und Rechtsverordnungen, die auf Grund solcher\
+      \ Gesetze ergehen, entgegenstehendes Recht außer Anwendung. Dies gilt nicht\
+      \ gegenüber früherem Recht, das\nArt 115l. (1) Der Bundestag kann jederzeit\
+      \ mit Zustimmung des Bundesrates Gesetze des Gemeinsamen Ausschusses aufheben.\
+      \ Der Bundesrat kann verlangen, daß der Bundestag hierüber beschließt. Sonstige\
+      \ zur Abwehr der Gefahr getroffene Maßnahmen des Gemei\nArt 116. (1) Deutscher\
+      \ im Sinne dieses Grundgesetzes ist vorbehaltlich anderweitiger gesetzlicher\
+      \ Regelung, wer die deutsche Staatsangehörigkeit besitzt oder als Flüchtling\
+      \ oder Vertriebener deutscher Volkszugehörigkeit oder als dessen Ehegatte oder\n\
+      Art 117. (1) Das dem Artikel 3 Abs. 2 entgegenstehende Recht bleibt bis zu seiner\
+      \ Anpassung an diese Bestimmung des Grundgesetzes in Kraft, jedoch nicht länger\
+      \ als bis zum 31. März 1953. (2) Gesetze, die das Recht der Freizügigkeit mit\
+      \ Rücksicht auf\nArt 118. Die Neugliederung in dem die Länder Baden, Württemberg-Baden\
+      \ und Württemberg-Hohenzollern umfassenden Gebiete kann abweichend von den Vorschriften\
+      \ des Artikels 29 durch Vereinbarung der beteiligten Länder erfolgen. Kommt\
+      \ eine Vereinbarung n\nArt 118a. Die Neugliederung in dem die Länder Berlin\
+      \ und Brandenburg umfassenden Gebiet kann abweichend von den Vorschriften des\
+      \ Artikels 29 unter Beteiligung ihrer Wahlberechtigten durch Vereinbarung beider\
+      \ Länder erfolgen.\nArt 119. In Angelegenheiten der Flüchtlinge und Vertriebenen,\
+      \ insbesondere zu ihrer Verteilung auf die Länder, kann bis zu einer bundesgesetzlichen\
+      \ Regelung die Bundesregierung mit Zustimmung des Bundesrates Verordnungen mit\
+      \ Gesetzeskraft erlassen. \nArt 120. (1) Der Bund trägt die Aufwendungen für\
+      \ Besatzungskosten und die sonstigen inneren und äußeren Kriegsfolgelasten nach\
+      \ näherer Bestimmung von Bundesgesetzen. Soweit diese Kriegsfolgelasten bis\
+      \ zum 1. Oktober 1969 durch Bundesgesetze geregelt\nArt 120a. (1) Die Gesetze,\
+      \ die der Durchführung des Lastenausgleichs dienen, können mit Zustimmung des\
+      \ Bundesrates bestimmen, daß sie auf dem Gebiete der Ausgleichsleistungen teils\
+      \ durch den Bund, teils im Auftrage des Bundes durch die Länder ausgefü\nArt\
+      \ 121. Mehrheit der Mitglieder des Bundestages und der Bundesversammlung im\
+      \ Sinne dieses Grundgesetzes ist die Mehrheit ihrer gesetzlichen Mitgliederzahl.\n\
+      Art 122. (1) Vom Zusammentritt des Bundestages an werden die Gesetze ausschließlich\
+      \ von den in diesem Grundgesetze anerkannten gesetzgebenden Gewalten beschlossen.\
+      \ (2) Gesetzgebende und bei der Gesetzgebung beratend mitwirkende Körperschaften,\
+      \ deren\nArt 123. (1) Recht aus der Zeit vor dem Zusammentritt des Bundestages\
+      \ gilt fort, soweit es dem Grundgesetze nicht widerspricht. (2) Die vom Deutschen\
+      \ Reich abgeschlossenen Staatsverträge, die sich auf Gegenstände beziehen, für\
+      \ die nach diesem Grundg\nArt 124. Recht, das Gegenstände der ausschließlichen\
+      \ Gesetzgebung des Bundes betrifft, wird innerhalb seines Geltungsbereiches\
+      \ Bundesrecht.\nArt 125. Recht, das Gegenstände der konkurrierenden Gesetzgebung\
+      \ des Bundes betrifft, wird innerhalb seines Geltungsbereiches Bundesrecht,\
+      \ 1.soweit es innerhalb einer oder mehrerer Besatzungszonen einheitlich gilt,2.soweit\
+      \ es sich um Recht handelt, \nArt 125a. (1) Recht, das als Bundesrecht erlassen\
+      \ worden ist, aber wegen der Änderung des Artikels 74 Abs. 1, der Einfügung\
+      \ des Artikels 84 Abs. 1 Satz 7, des Artikels 85 Abs. 1 Satz 2 oder des Artikels\
+      \ 105 Abs. 2a Satz 2 oder wegen der Aufhebung der\nArt 125b. (1) Recht, das\
+      \ auf Grund des Artikels 75 in der bis zum 1. September 2006 geltenden Fassung\
+      \ erlassen worden ist und das auch nach diesem Zeitpunkt als Bundesrecht erlassen\
+      \ werden könnte, gilt als Bundesrecht fort. Befugnisse und Verpflichtu\nArt\
+      \ 125c. (1) Recht, das auf Grund des Artikels 91a Abs. 2 in Verbindung mit Abs.\
+      \ 1 Nr. 1 in der bis zum 1. September 2006 geltenden Fassung erlassen worden\
+      \ ist, gilt bis zum 31. Dezember 2006 fort. (2) Die nach Artikel 104a Abs. 4\
+      \ in der bis zum 1. \nArt 126. Meinungsverschiedenheiten über das Fortgelten\
+      \ von Recht als Bundesrecht entscheidet das Bundesverfassungsgericht.\nArt 127.\
+      \ Die Bundesregierung kann mit Zustimmung der Regierungen der beteiligten Länder\
+      \ Recht der Verwaltung des Vereinigten Wirtschaftsgebietes, soweit es nach Artikel\
+      \ 124 oder 125 als Bundesrecht fortgilt, innerhalb eines Jahres nach Verkündung\
+      \ di\nArt 128. Soweit fortgeltendes Recht Weisungsrechte im Sinne des Artikels\
+      \ 84 Abs. 5 vorsieht, bleiben sie bis zu einer anderweitigen gesetzlichen Regelung\
+      \ bestehen.\nArt 129. (1) Soweit in Rechtsvorschriften, die als Bundesrecht\
+      \ fortgelten, eine Ermächtigung zum Erlasse von Rechtsverordnungen oder allgemeinen\
+      \ Verwaltungsvorschriften sowie zur Vornahme von Verwaltungsakten enthalten\
+      \ ist, geht sie auf die nunmehr \nArt 130. (1) Verwaltungsorgane und sonstige\
+      \ der öffentlichen Verwaltung oder Rechtspflege dienende Einrichtungen, die\
+      \ nicht auf Landesrecht oder Staatsverträgen zwischen Ländern beruhen, sowie\
+      \ die Betriebsvereinigung der südwestdeutschen Eisenbahnen\nArt 131. Die Rechtsverhältnisse\
+      \ von Personen einschließlich der Flüchtlinge und Vertriebenen, die am 8. Mai\
+      \ 1945 im öffentlichen Dienste standen, aus anderen als beamten- oder tarifrechtlichen\
+      \ Gründen ausgeschieden sind und bisher nicht oder nicht i\nArt 132. (1) Beamte\
+      \ und Richter, die im Zeitpunkte des Inkrafttretens dieses Grundgesetzes auf\
+      \ Lebenszeit angestellt sind, können binnen sechs Monaten nach dem ersten Zusammentritt\
+      \ des Bundestages in den Ruhestand oder Wartestand oder in ein Amt mit\nArt\
+      \ 133. Der Bund tritt in die Rechte und Pflichten der Verwaltung des Vereinigten\
+      \ Wirtschaftsgebietes ein.\nArt 134. (1) Das Vermögen des Reiches wird grundsätzlich\
+      \ Bundesvermögen. (2) Soweit es nach seiner ursprünglichen Zweckbestimmung überwiegend\
+      \ für Verwaltungsaufgaben bestimmt war, die nach diesem Grundgesetze nicht Verwaltungsaufgaben\
+      \ des Bundes sin\nArt 135. (1) Hat sich nach dem 8. Mai 1945 bis zum Inkrafttreten\
+      \ dieses Grundgesetzes die Landeszugehörigkeit eines Gebietes geändert, so steht\
+      \ in diesem Gebiete das Vermögen des Landes, dem das Gebiet angehört hat, dem\
+      \ Lande zu, dem es jetzt angehö\nArt 135a. (1) Durch die in Artikel 134 Abs.\
+      \ 4 und Artikel 135 Abs. 5 vorbehaltene Gesetzgebung des Bundes kann auch bestimmt\
+      \ werden, daß nicht oder nicht in voller Höhe zu erfüllen sind 1.Verbindlichkeiten\
+      \ des Reiches sowie Verbindlichkeiten des ehem\nArt 136. (1) Der Bundesrat tritt\
+      \ erstmalig am Tage des ersten Zusammentrittes des Bundestages zusammen. (2)\
+      \ Bis zur Wahl des ersten Bundespräsidenten werden dessen Befugnisse von dem\
+      \ Präsidenten des Bundesrates ausgeübt. Das Recht der Auflösung des \nArt 137.\
+      \ (1) Die Wählbarkeit von Beamten, Angestellten des öffentlichen Dienstes, Berufssoldaten,\
+      \ freiwilligen Soldaten auf Zeit und Richtern im Bund, in den Ländern und den\
+      \ Gemeinden kann gesetzlich beschränkt werden. (2) Für die Wahl des ersten Bu\n\
+      Art 138. Änderungen der Einrichtungen des jetzt bestehenden Notariats in den\
+      \ Ländern Baden, Bayern, Württemberg-Baden und Württemberg-Hohenzollern bedürfen\
+      \ der Zustimmung der Regierungen dieser Länder.\nArt 139. Die zur \"Befreiung\
+      \ des deutschen Volkes vom Nationalsozialismus und Militarismus\" erlassenen\
+      \ Rechtsvorschriften werden von den Bestimmungen dieses Grundgesetzes nicht\
+      \ berührt.\nArt 140. Die Bestimmungen der Artikel 136, 137, 138, 139 und 141\
+      \ der deutschen Verfassung vom 11. August 1919 sind Bestandteil dieses Grundgesetzes.\n\
+      Art 141. Artikel 7 Abs. 3 Satz 1 findet keine Anwendung in einem Lande, in dem\
+      \ am 1. Januar 1949 eine andere landesrechtliche Regelung bestand.\nArt 142.\
+      \ Ungeachtet der Vorschrift des Artikels 31 bleiben Bestimmungen der Landesverfassungen\
+      \ auch insoweit in Kraft, als sie in Übereinstimmung mit den Artikeln 1 bis\
+      \ 18 dieses Grundgesetzes Grundrechte gewährleisten.\nArt 142a. \nArt 143. (1)\
+      \ Recht in dem in Artikel 3 des Einigungsvertrags genannten Gebiet kann längstens\
+      \ bis zum 31. Dezember 1992 von Bestimmungen dieses Grundgesetzes abweichen,\
+      \ soweit und solange infolge der unterschiedlichen Verhältnisse die völlige\
+      \ Anpassu\nArt 143a. (1) Der Bund hat die ausschließliche Gesetzgebung über\
+      \ alle Angelegenheiten, die sich aus der Umwandlung der in bundeseigener Verwaltung\
+      \ geführten Bundeseisenbahnen in Wirtschaftsunternehmen ergeben. Artikel 87e\
+      \ Abs. 5 findet entsprechende \nArt 143b. (1) Das Sondervermögen Deutsche Bundespost\
+      \ wird nach Maßgabe eines Bundesgesetzes in Unternehmen privater Rechtsform\
+      \ umgewandelt. Der Bund hat die ausschließliche Gesetzgebung über alle sich\
+      \ hieraus ergebenden Angelegenheiten. (2) Die vor d\nArt 143c. (1) Den Ländern\
+      \ stehen ab dem 1. Januar 2007 bis zum 31. Dezember 2019 für den durch die Abschaffung\
+      \ der Gemeinschaftsaufgaben Ausbau und Neubau von Hochschulen einschließlich\
+      \ Hochschulkliniken und Bildungsplanung sowie für den durch die Ab\nArt 143d.\
+      \ (1) Artikel 109 und 115 in der bis zum 31. Juli 2009 geltenden Fassung sind\
+      \ letztmals auf das Haushaltsjahr 2010 anzuwenden. Artikel 109 und 115 in der\
+      \ ab dem 1. August 2009 geltenden Fassung sind erstmals für das Haushaltsjahr\
+      \ 2011 anzuwen\nArt 143e. (1) Die Bundesautobahnen werden abweichend von Artikel\
+      \ 90 Absatz 2 längstens bis zum 31. Dezember 2020 in Auftragsverwaltung durch\
+      \ die Länder oder die nach Landesrecht zuständigen Selbstverwaltungskörperschaften\
+      \ geführt. Der Bund regelt die\nArt 143f. Artikel 143d, das Gesetz über den\
+      \ Finanzausgleich zwischen Bund und Ländern sowie sonstige auf der Grundlage\
+      \ von Artikel 107 Absatz 2 in seiner ab dem 1. Januar 2020 geltenden Fassung\
+      \ erlassene Gesetze treten außer Kraft, wenn nach dem 31. \nArt 143g. Für die\
+      \ Regelung der Steuerertragsverteilung, des Länderfinanzausgleichs und der Bundesergänzungszuweisungen\
+      \ bis zum 31. Dezember 2019 ist Artikel 107 in seiner bis zum Inkrafttreten\
+      \ des Gesetzes zur Änderung des Grundgesetzes vom 13. Juli \nArt 143h. (1) Der\
+      \ Bund kann ein Sondervermögen mit eigener Kreditermächtigung für zusätzliche\
+      \ Investitionen in die Infrastruktur und für zusätzliche Investitionen zur Erreichung\
+      \ der Klimaneutralität bis zum Jahr 2045 mit einem Volumen von bis zu 500 \n\
+      Art 144. (1) Dieses Grundgesetz bedarf der Annahme durch die Volksvertretungen\
+      \ in zwei Dritteln der deutschen Länder, in denen es zunächst gelten soll. (2)\
+      \ Soweit die Anwendung dieses Grundgesetzes in einem der in Artikel 23 aufgeführten\
+      \ Länder oder\nArt 145. (1) Der Parlamentarische Rat stellt in öffentlicher\
+      \ Sitzung unter Mitwirkung der Abgeordneten Groß-Berlins die Annahme dieses\
+      \ Grundgesetzes fest, fertigt es aus und verkündet es. (2) Dieses Grundgesetz\
+      \ tritt mit Ablauf des Tages der Verkünd\nArt 146. Dieses Grundgesetz, das nach\
+      \ Vollendung der Einheit und Freiheit Deutschlands für das gesamte deutsche\
+      \ Volk gilt, verliert seine Gültigkeit an dem Tage, an dem eine Verfassung in\
+      \ Kraft tritt, die von dem deutschen Volke in freier Entscheidu"
+    scasp_encoding: ''
+- model: blawx.workspace
+  pk: 1
+  fields:
+    ruledoc: 1
+    workspace_name: sec_1_section
+    xml_content: ''
+    scasp_encoding: 'blawx_category(ai_system).
+
+      blawx_attribute(ai_system, gg_compliant, boolean).
+
+      according_to(sec_1_section, gg_compliant, X) :- ai_system(X), dignity_respected(X).
+
+      blawx_defeated(sec_1_section, gg_compliant, X) :- holds(sec_2_section, -gg_compliant,
+      X).
+
+      holds(sec_1_section, gg_compliant, X) :- according_to(sec_1_section, gg_compliant,
+      X), not blawx_defeated(sec_1_section, gg_compliant, X).
+
+      gg_compliant(X) :- holds(sec_1_section, gg_compliant, X).
+
+      according_to(sec_2_section, -gg_compliant, X) :- ai_system(X), discriminatory_bias(X).
+
+      holds(sec_2_section, -gg_compliant, X) :- according_to(sec_2_section, -gg_compliant,
+      X), not blawx_defeated(sec_2_section, -gg_compliant, X).
+
+      -gg_compliant(X) :- holds(sec_2_section, -gg_compliant, X).'

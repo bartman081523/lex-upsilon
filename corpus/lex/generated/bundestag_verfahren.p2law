@@ -1,0 +1,74 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "bundestag_verfahren", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ BundestagVerfahren @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 39 GG" : "[Auszug] (1) Der Bundestag wird vorbehaltlich der nachfolgenden Bestimmungen auf vier Jahre gewählt. Seine Wahlperiode endet mit dem Zusammentritt eines neuen Bundestages. …";
+    law "Art. 40 GG" : "[Auszug] (1) Der Bundestag wählt seinen Präsidenten, dessen Stellvertreter und die Schriftführer. Er gibt sich eine Geschäftsordnung. …";
+    law "Art. 42 GG" : "[Auszug] (1) Der Bundestag verhandelt öffentlich. Auf Antrag eines Zehntels seiner Mitglieder oder auf Antrag der Bundesregierung kann mit Zweidrittelmehrheit die Öffentlichkeit ausgeschlossen …";
+    law "Art. 43 GG" : "[Auszug] (1) Der Bundestag und seine Ausschüsse können die Anwesenheit jedes Mitgliedes der Bundesregierung verlangen. …";
+    law "Art. 44 GG" : "[Auszug] (1) Der Bundestag hat das Recht und auf Antrag eines Viertels seiner Mitglieder die Pflicht, einen Untersuchungsausschuß einzusetzen, …";
+    law "Art. 45 GG" : "[Auszug] Der Bundestag bestellt einen Ausschuß für die Angelegenheiten der Europäischen Union. Er kann ihn ermächtigen, …";
+    law "Art. 45a GG" : "[Auszug] (1) Der Bundestag bestellt einen Ausschuß für auswärtige Angelegenheiten und einen Ausschuß für Verteidigung. …";
+    law "Art. 45b GG" : "[Auszug] Zum Schutz der Grundrechte und als Hilfsorgan des Bundestages bei der Ausübung der parlamentarischen Kontrolle wird ein Wehrbeauftragter des Bundestages berufen. …";
+    law "Art. 45d GG" : "[Auszug] (1) Der Bundestag bestellt ein Gremium zur Kontrolle der nachrichtendienstlichen Tätigkeit des Bundes. (2) Das Nähere regelt ein Bundesgesetz.";
+    law "Art. 45c GG" : "[Auszug] (1) Der Bundestag bestellt einen Petitionsausschuß, dem die Behandlung der nach Artikel 17 an den Bundestag gerichteten Bitten und Beschwerden obliegt. …";
+
+    ::normanker() : Bool ↦ {
+        // Bundestagsverfahren: Wahlperiode, Praesident, Ausschuesse, Berichte (Art. 39-45d GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_39", "GG_Art_40", "GG_Art_42", "GG_Art_43", "GG_Art_44", "GG_Art_45", "GG_Art_45a", "GG_Art_45b", "GG_Art_45d", "GG_Art_45c"];
+        return true;
+    }
+
+    ::wahlperiode() : Bool stage 0 ↦ {
+        // Die Wahlperiode ist beachtet und Verlaengerung begruendet (GG_Art_39)
+        ⊢ ℧.evidence.wahlperiode_beachtet else ⊥(WAHLPERIODE_UEBERSCHRITTEN, "Art. 39 GG: vier Jahre, Neuwahl, Zusammenkommen nach 30 Tagen");
+        ℧.trace.wahlperiode ⇾ true;
+        return true;
+    }
+
+    ::oeffentlichkeit_der_sitzung() : Bool stage 1 ↦ {
+        // Die Sitzungen sind oeffentlich oder die Ausschliessung ist beschlossen (GG_Art_42)
+        ⊢ ℧.evidence.oeffentlichkeit_gewahrt else ⊥(OEFFENTLICHKEIT_UNRECHTMAESSIG_AUSGESCHLOSSEN, "Art. 42 Abs. 1 GG: Sitzungen oeffentlich, Ausschluss auf Antrag und Beschluss");
+        ℧.trace.oeffentlichkeit_der_sitzung ⇾ true;
+        return true;
+    }
+
+    ::ausschuesse() : Bool stage 2 ↦ {
+        // Die Ausschuesse sind nach der Geschaeftsordnung gebildet (GG_Art_45)
+        ⊢ ℧.evidence.ausschuesse_ordnungsgemaess_gebildet else ⊥(AUSSCHUSS_FEHLERHAFT, "Art. 45 GG: Ausschuesse zur Vorbereitung, Wehrausschuss in eigener Zustaendigkeit");
+        ℧.trace.ausschuesse ⇾ true;
+        return true;
+    }
+
+    ::eu_ausschuss() : Bool stage 3 ↦ {
+        // Bei EU-Vorlagen ist der zustaendige Ausschuss befasst (GG_Art_45)
+        ⊢ ℧.evidence.eu_ausschuss_befasst else ⊥(EU_VORLAGE_NICHT_BEFASST, "Art. 45 GG: Ausschuss fuer die Angelegenheiten der Europaeischen Union");
+        ℧.trace.eu_ausschuss ⇾ true;
+        return true;
+    }
+
+    ::berichte_petitionen() : Bool stage 4 ↦ {
+        // Die Berichtspflicht aus dem Petitionsausschuss ist eingehalten (GG_Art_45c)
+        ⊢ ℧.evidence.berichtspflicht_eingehalten else ⊥(BERICHTSPFLICHT_VERLETZT, "Art. 45c GG: Befugnis, Berichte zu Beratungen zu verlangen");
+        ℧.trace.berichte_petitionen ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        wahlperiode,
+        oeffentlichkeit_der_sitzung,
+        ausschuesse,
+        eu_ausschuss,
+        berichte_petitionen
+    }
+}

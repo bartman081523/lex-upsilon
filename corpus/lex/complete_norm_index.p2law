@@ -1,0 +1,56 @@
+℧ CompleteNormIndex @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::complete_catalog() : Lex stage 0 ↦ {
+        return {
+            total_instruments: 12,
+            total_norms: 1996,
+            core_articles: 530,
+            statutory_sections: 1466,
+            upstream_dsl_modules: 32,
+            eu_ai_act_schema_sha256: "748971489a0eba4fc139fb09be4c2b7af2410a9a178e5553cc7285b20b0708c5",
+            eu_ai_act_coverage_sha256: "f07c4efcb7fab397ff04cc2db31aba82faebf4841ffa3e6d42dfc1c2ec5926d4",
+            instruments: {
+            GG: { slug: "gg", abbr: "GG", norms: 201, json_sha256: "082e0d11b43c4b0fe26ff3a11e944b8063c4ab71cd6be8c0bab3dc951397a217", lex_module: "instruments/gg.p2law" },
+            CRPD: { slug: "crpd", abbr: "UN-BRK", norms: 50, json_sha256: "dff6b7030d246d3263148abb04660fc5c9845a783abeb19795d6dce68f225294", lex_module: "instruments/crpd.p2law" },
+            CRC: { slug: "crc", abbr: "UN-KRK", norms: 54, json_sha256: "6ed1d583bc71927a67325ec0c34cdeea7d3183380293a465cb9435c84e2ada88", lex_module: "instruments/crc.p2law" },
+            UDHR: { slug: "udhr", abbr: "AEMR", norms: 30, json_sha256: "0240d2496660952c381e34ddcfc8943d9254f3a73742472110bfe0dd3994ea63", lex_module: "instruments/udhr.p2law" },
+            UN_CHARTER: { slug: "un-charter", abbr: "UN-Charta", norms: 111, json_sha256: "b435f850925f5348f8dbd0a073d78c14e1253f2af83247c0b2aef3f9cee7960b", lex_module: "instruments/un_charter.p2law" },
+            ICCPR: { slug: "iccpr", abbr: "IPbpR", norms: 53, json_sha256: "a567a128006cd76324955762022dde7ca66c952a04a430c5f9e98c784ed028f6", lex_module: "instruments/iccpr.p2law" },
+            ICESCR: { slug: "icescr", abbr: "IPwskR", norms: 31, json_sha256: "be82e38299854596e4b0a5f1ca525721089c669259f7b12c339b85eff7fdf114", lex_module: "instruments/icescr.p2law" },
+            SGB_VIII: { slug: "sgb_8", abbr: "SGB VIII", norms: 166, json_sha256: "1f3994dea4e4a2cfa75bf343abfa596daa92f64d3f149a5f4bf81ca424701e73", lex_module: "instruments/sgb_8.p2law" },
+            FAMFG: { slug: "famfg", abbr: "FamFG", norms: 529, json_sha256: "c5ef1e0aa2dacda67712171081c3ca67d71379e3aac6b4b20501ed2004446561", lex_module: "instruments/famfg.p2law" },
+            BGB_FAM: { slug: "bgb_fam", abbr: "BGB Buch 4", norms: 491, json_sha256: "9313086d133f6d46f5e4aa26689502d2067d6e4d13e487fda5d7ab15e7b57c98", lex_module: "instruments/bgb_fam.p2law" },
+            SGB_IX: { slug: "sgb_9", abbr: "SGB IX", norms: 249, json_sha256: "05e6642b957ab4853c63da62fcf44719d827f61ba67a8d914305043cefae2599", lex_module: "instruments/sgb_9.p2law" },
+            BGG: { slug: "bgg", abbr: "BGG", norms: 31, json_sha256: "0ff5662c1d3d4bcf62b7927cb322318747c1c3971c9ebdd54c036062500c6ae6", lex_module: "instruments/bgg.p2law" }
+            }
+        };
+    }
+
+    ::anchor_hierarchy() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.separation_of_powers_intact else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 20 Abs. 2 S. 2 GG / Art. 92 GG violated");
+        ℧.trace.hierarchy_ok ⇾ true;
+        return true;
+    }
+
+    pipeline { embedded_check, complete_catalog, anchor_hierarchy }
+}

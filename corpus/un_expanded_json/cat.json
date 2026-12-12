@@ -1,0 +1,502 @@
+{
+  "instrument_id": "CAT",
+  "abbreviation": "CAT",
+  "title_de": "Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe",
+  "title_en": "Convention against Torture",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/cat.json",
+    "retrieved_utc": "2026-12-11T06:06:26+00:00",
+    "raw_file": "raw/un_expanded/cat.json",
+    "raw_sha256": "e70cf6190709dbad4c532156269a55af433771fdeebce48f8bd3911c65fe793b",
+    "raw_bytes": 55063,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 33,
+  "articles": [
+    {
+      "id": "CAT_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. For the purposes of this Convention, the term \"torture\"means any act by which severe pain or suffering, whether physicalor mental, is intentionally inflicted on a person for such purposesas obtaining from him or a third person information or a confession,punishing him for an act he or a third person has committed oris suspected of having committed, or intimidating or coercinghim or a third person, or for any reason based on discriminationof any kind, when such pain or suffering is inflicted by or atthe instigation of or with the consent or acquiescence of a publicofficial or other person acting in an official capacity. It doesnot include pain or suffering arising only from, inherent inor incidental to lawful sanctions.",
+        "2. This article is without prejudice to any internationalinstrument or national legislation which does or may containprovisions of wider application."
+      ],
+      "text": "1. For the purposes of this Convention, the term \"torture\"means any act by which severe pain or suffering, whether physicalor mental, is intentionally inflicted on a person for such purposesas obtaining from him or a third person information or a confession,punishing him for an act he or a third person has committed oris suspected of having committed, or intimidating or coercinghim or a third person, or for any reason based on discriminationof any kind, when such pain or suffering is inflicted by or atthe instigation of or with the consent or acquiescence of a publicofficial or other person acting in an official capacity. It doesnot include pain or suffering arising only from, inherent inor incidental to lawful sanctions.\n2. This article is without prejudice to any internationalinstrument or national legislation which does or may containprovisions of wider application.",
+      "text_en": "1. For the purposes of this Convention, the term \"torture\"means any act by which severe pain or suffering, whether physicalor mental, is intentionally inflicted on a person for such purposesas obtaining from him or a third person information or a confession,punishing him for an act he or a third person has committed oris suspected of having committed, or intimidating or coercinghim or a third person, or for any reason based on discriminationof any kind, when such pain or suffering is inflicted by or atthe instigation of or with the consent or acquiescence of a publicofficial or other person acting in an official capacity. It doesnot include pain or suffering arising only from, inherent inor incidental to lawful sanctions.\n2. This article is without prejudice to any internationalinstrument or national legislation which does or may containprovisions of wider application."
+    },
+    {
+      "id": "CAT_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall take effective legislative, administrative,judicial or other measures to prevent acts of torture in anyterritory under its jurisdiction.",
+        "2. No exceptional circumstances whatsoever, whether a stateof war or a threat of war, internal political instability orany other public emergency, may be invoked as a justificationof torture.",
+        "3. An order from a superior officer or a public authoritymay not be invoked as a justification of torture."
+      ],
+      "text": "1. Each State Party shall take effective legislative, administrative,judicial or other measures to prevent acts of torture in anyterritory under its jurisdiction.\n2. No exceptional circumstances whatsoever, whether a stateof war or a threat of war, internal political instability orany other public emergency, may be invoked as a justificationof torture.\n3. An order from a superior officer or a public authoritymay not be invoked as a justification of torture.",
+      "text_en": "1. Each State Party shall take effective legislative, administrative,judicial or other measures to prevent acts of torture in anyterritory under its jurisdiction.\n2. No exceptional circumstances whatsoever, whether a stateof war or a threat of war, internal political instability orany other public emergency, may be invoked as a justificationof torture.\n3. An order from a superior officer or a public authoritymay not be invoked as a justification of torture."
+    },
+    {
+      "id": "CAT_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. No State Party shall expel, return (\"refouler\")or extradite a person to another State where there are substantialgrounds for believing that he would be in danger of being subjectedto torture.",
+        "2. For the purpose of determining whether there are such grounds,the competent authorities shall take into account all relevantconsiderations including, where applicable, the existence inthe State concerned of a consistent pattern of gross, flagrantor mass violations of human rights."
+      ],
+      "text": "1. No State Party shall expel, return (\"refouler\")or extradite a person to another State where there are substantialgrounds for believing that he would be in danger of being subjectedto torture.\n2. For the purpose of determining whether there are such grounds,the competent authorities shall take into account all relevantconsiderations including, where applicable, the existence inthe State concerned of a consistent pattern of gross, flagrantor mass violations of human rights.",
+      "text_en": "1. No State Party shall expel, return (\"refouler\")or extradite a person to another State where there are substantialgrounds for believing that he would be in danger of being subjectedto torture.\n2. For the purpose of determining whether there are such grounds,the competent authorities shall take into account all relevantconsiderations including, where applicable, the existence inthe State concerned of a consistent pattern of gross, flagrantor mass violations of human rights."
+    },
+    {
+      "id": "CAT_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall ensure that all acts of tortureare offences under its criminal law. The same shall apply toan attempt to commit torture and to an act by any person whichconstitutes complicity or participation in torture.",
+        "2. Each State Party shall make these offences punishable byappropriate penalties which take into account their grave nature."
+      ],
+      "text": "1. Each State Party shall ensure that all acts of tortureare offences under its criminal law. The same shall apply toan attempt to commit torture and to an act by any person whichconstitutes complicity or participation in torture.\n2. Each State Party shall make these offences punishable byappropriate penalties which take into account their grave nature.",
+      "text_en": "1. Each State Party shall ensure that all acts of tortureare offences under its criminal law. The same shall apply toan attempt to commit torture and to an act by any person whichconstitutes complicity or participation in torture.\n2. Each State Party shall make these offences punishable byappropriate penalties which take into account their grave nature."
+    },
+    {
+      "id": "CAT_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall take such measures as may be necessaryto establish its jurisdiction over the offences referred to inarticle 4 in the following cases:(a) When the offences are committed in any territory underits jurisdiction or on board a ship or aircraft registered inthat State;(b) When the alleged offender is a national of that State;(c) When the victim is a national of that State if that Stateconsiders it appropriate.",
+        "2. Each State Party shall likewise take such measures as maybe necessary to establish its jurisdiction over such offencesin cases where the alleged offender is present in any territoryunder its jurisdiction and it does not extradite him pursuantto article 8 to any of the States mentioned in paragraph 1 ofthis article.",
+        "3. This Convention does not exclude any criminal jurisdictionexercised in accordance with internal law."
+      ],
+      "text": "1. Each State Party shall take such measures as may be necessaryto establish its jurisdiction over the offences referred to inarticle 4 in the following cases:(a) When the offences are committed in any territory underits jurisdiction or on board a ship or aircraft registered inthat State;(b) When the alleged offender is a national of that State;(c) When the victim is a national of that State if that Stateconsiders it appropriate.\n2. Each State Party shall likewise take such measures as maybe necessary to establish its jurisdiction over such offencesin cases where the alleged offender is present in any territoryunder its jurisdiction and it does not extradite him pursuantto article 8 to any of the States mentioned in paragraph 1 ofthis article.\n3. This Convention does not exclude any criminal jurisdictionexercised in accordance with internal law.",
+      "text_en": "1. Each State Party shall take such measures as may be necessaryto establish its jurisdiction over the offences referred to inarticle 4 in the following cases:(a) When the offences are committed in any territory underits jurisdiction or on board a ship or aircraft registered inthat State;(b) When the alleged offender is a national of that State;(c) When the victim is a national of that State if that Stateconsiders it appropriate.\n2. Each State Party shall likewise take such measures as maybe necessary to establish its jurisdiction over such offencesin cases where the alleged offender is present in any territoryunder its jurisdiction and it does not extradite him pursuantto article 8 to any of the States mentioned in paragraph 1 ofthis article.\n3. This Convention does not exclude any criminal jurisdictionexercised in accordance with internal law."
+    },
+    {
+      "id": "CAT_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Upon being satisfied, after an examination of informationavailable to it, that the circumstances so warrant, any StateParty in whose territory a person alleged to have committed anyoffence referred to in article 4 is present shall take him intocustody or take other legal measures to ensure his presence.The custody and other legal measures shall be as provided inthe law of that State but may be continued only for such timeas is necessary to enable any criminal or extradition proceedingsto be instituted.",
+        "2. Such State shall immediately make a preliminary inquiryinto the facts.",
+        "3. Any person in custody pursuant to paragraph 1 of this articleshall be assisted in communicating immediately with the nearestappropriate representative of the State of which he is a national,or, if he is a stateless person, with the representative of theState where he usually resides.",
+        "4. When a State, pursuant to this article, has taken a personinto custody, it shall immediately notify the States referredto in article 5, paragraph 1, of the fact that such person isin custody and of the circumstances which warrant his detention.The State which makes the preliminary inquiry contemplated inparagraph 2 of this article shall promptly report its findingsto the said States and shall indicate whether it intends to exercisejurisdiction."
+      ],
+      "text": "1. Upon being satisfied, after an examination of informationavailable to it, that the circumstances so warrant, any StateParty in whose territory a person alleged to have committed anyoffence referred to in article 4 is present shall take him intocustody or take other legal measures to ensure his presence.The custody and other legal measures shall be as provided inthe law of that State but may be continued only for such timeas is necessary to enable any criminal or extradition proceedingsto be instituted.\n2. Such State shall immediately make a preliminary inquiryinto the facts.\n3. Any person in custody pursuant to paragraph 1 of this articleshall be assisted in communicating immediately with the nearestappropriate representative of the State of which he is a national,or, if he is a stateless person, with the representative of theState where he usually resides.\n4. When a State, pursuant to this article, has taken a personinto custody, it shall immediately notify the States referredto in article 5, paragraph 1, of the fact that such person isin custody and of the circumstances which warrant his detention.The State which makes the preliminary inquiry contemplated inparagraph 2 of this article shall promptly report its findingsto the said States and shall indicate whether it intends to exercisejurisdiction.",
+      "text_en": "1. Upon being satisfied, after an examination of informationavailable to it, that the circumstances so warrant, any StateParty in whose territory a person alleged to have committed anyoffence referred to in article 4 is present shall take him intocustody or take other legal measures to ensure his presence.The custody and other legal measures shall be as provided inthe law of that State but may be continued only for such timeas is necessary to enable any criminal or extradition proceedingsto be instituted.\n2. Such State shall immediately make a preliminary inquiryinto the facts.\n3. Any person in custody pursuant to paragraph 1 of this articleshall be assisted in communicating immediately with the nearestappropriate representative of the State of which he is a national,or, if he is a stateless person, with the representative of theState where he usually resides.\n4. When a State, pursuant to this article, has taken a personinto custody, it shall immediately notify the States referredto in article 5, paragraph 1, of the fact that such person isin custody and of the circumstances which warrant his detention.The State which makes the preliminary inquiry contemplated inparagraph 2 of this article shall promptly report its findingsto the said States and shall indicate whether it intends to exercisejurisdiction."
+    },
+    {
+      "id": "CAT_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The State Party in the territory under whose jurisdictiona person alleged to have committed any offence referred to inarticle 4 is found shall in the cases contemplated in article5, if it does not extradite him, submit the case to its competentauthorities for the purpose of prosecution.",
+        "2. These authorities shall take their decision in the samemanner as in the case of any ordinary offence of a serious natureunder the law of that State. In the cases referred to in article5, paragraph 2, the standards of evidence required for prosecutionand conviction shall in no way be less stringent than those whichapply in the cases referred to in article 5, paragraph 1.",
+        "3. Any person regarding whom proceedings are brought in connectionwith any of the offences referred to in article 4 shall be guaranteedfair treatment at all stages of the proceedings."
+      ],
+      "text": "1. The State Party in the territory under whose jurisdictiona person alleged to have committed any offence referred to inarticle 4 is found shall in the cases contemplated in article5, if it does not extradite him, submit the case to its competentauthorities for the purpose of prosecution.\n2. These authorities shall take their decision in the samemanner as in the case of any ordinary offence of a serious natureunder the law of that State. In the cases referred to in article5, paragraph 2, the standards of evidence required for prosecutionand conviction shall in no way be less stringent than those whichapply in the cases referred to in article 5, paragraph 1.\n3. Any person regarding whom proceedings are brought in connectionwith any of the offences referred to in article 4 shall be guaranteedfair treatment at all stages of the proceedings.",
+      "text_en": "1. The State Party in the territory under whose jurisdictiona person alleged to have committed any offence referred to inarticle 4 is found shall in the cases contemplated in article5, if it does not extradite him, submit the case to its competentauthorities for the purpose of prosecution.\n2. These authorities shall take their decision in the samemanner as in the case of any ordinary offence of a serious natureunder the law of that State. In the cases referred to in article5, paragraph 2, the standards of evidence required for prosecutionand conviction shall in no way be less stringent than those whichapply in the cases referred to in article 5, paragraph 1.\n3. Any person regarding whom proceedings are brought in connectionwith any of the offences referred to in article 4 shall be guaranteedfair treatment at all stages of the proceedings."
+    },
+    {
+      "id": "CAT_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The offences referred to in article 4 shall be deemed tobe included as extraditable offences in any extradition treatyexisting between States Parties. States Parties undertake toinclude such offences as extraditable offences in every extraditiontreaty to be concluded between them.",
+        "2. If a State Party which makes extradition conditional onthe existence of a treaty receives a request for extraditionfrom another. State Party with which it has no extradition treaty,it may consider this Convention as the legal basis for extraditionin respect of such offences. Extradition shall be subject tothe other conditions provided by the law of the requested State.",
+        "3. States Parties which do not make extradition conditionalon the existence of a treaty shall recognize such offences asextraditable offences between themselves subject to the conditionsprovided by the law of the requested State.",
+        "4. Such offences shall be treated, for the purpose of extraditionbetween States Parties, as if they had been committed not onlyin the place in which they occurred but also in the territoriesof the States required to establish their jurisdiction in accordancewith article 5, paragraph 1."
+      ],
+      "text": "1. The offences referred to in article 4 shall be deemed tobe included as extraditable offences in any extradition treatyexisting between States Parties. States Parties undertake toinclude such offences as extraditable offences in every extraditiontreaty to be concluded between them.\n2. If a State Party which makes extradition conditional onthe existence of a treaty receives a request for extraditionfrom another. State Party with which it has no extradition treaty,it may consider this Convention as the legal basis for extraditionin respect of such offences. Extradition shall be subject tothe other conditions provided by the law of the requested State.\n3. States Parties which do not make extradition conditionalon the existence of a treaty shall recognize such offences asextraditable offences between themselves subject to the conditionsprovided by the law of the requested State.\n4. Such offences shall be treated, for the purpose of extraditionbetween States Parties, as if they had been committed not onlyin the place in which they occurred but also in the territoriesof the States required to establish their jurisdiction in accordancewith article 5, paragraph 1.",
+      "text_en": "1. The offences referred to in article 4 shall be deemed tobe included as extraditable offences in any extradition treatyexisting between States Parties. States Parties undertake toinclude such offences as extraditable offences in every extraditiontreaty to be concluded between them.\n2. If a State Party which makes extradition conditional onthe existence of a treaty receives a request for extraditionfrom another. State Party with which it has no extradition treaty,it may consider this Convention as the legal basis for extraditionin respect of such offences. Extradition shall be subject tothe other conditions provided by the law of the requested State.\n3. States Parties which do not make extradition conditionalon the existence of a treaty shall recognize such offences asextraditable offences between themselves subject to the conditionsprovided by the law of the requested State.\n4. Such offences shall be treated, for the purpose of extraditionbetween States Parties, as if they had been committed not onlyin the place in which they occurred but also in the territoriesof the States required to establish their jurisdiction in accordancewith article 5, paragraph 1."
+    },
+    {
+      "id": "CAT_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. States Parties shall afford one another the greatest measureof assistance in connection with criminal proceedings broughtin respect of any of the offences referred to in article 4, includingthe supply of all evidence at their disposal necessary for theproceedings.",
+        "2. States Parties shall carry out their obligations underparagraph I of this article in conformity with any treaties onmutual judicial assistance that may exist between them."
+      ],
+      "text": "1. States Parties shall afford one another the greatest measureof assistance in connection with criminal proceedings broughtin respect of any of the offences referred to in article 4, includingthe supply of all evidence at their disposal necessary for theproceedings.\n2. States Parties shall carry out their obligations underparagraph I of this article in conformity with any treaties onmutual judicial assistance that may exist between them.",
+      "text_en": "1. States Parties shall afford one another the greatest measureof assistance in connection with criminal proceedings broughtin respect of any of the offences referred to in article 4, includingthe supply of all evidence at their disposal necessary for theproceedings.\n2. States Parties shall carry out their obligations underparagraph I of this article in conformity with any treaties onmutual judicial assistance that may exist between them."
+    },
+    {
+      "id": "CAT_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall ensure that education and informationregarding the prohibition against torture are fully includedin the training of law enforcement personnel, civil or military,medical personnel, public officials and other persons who maybe involved in the custody, interrogation or treatment of anyindividual subjected to any form of arrest, detention or imprisonment.",
+        "2. Each State Party shall include this prohibition in therules or instructions issued in regard to the duties and functionsof any such person."
+      ],
+      "text": "1. Each State Party shall ensure that education and informationregarding the prohibition against torture are fully includedin the training of law enforcement personnel, civil or military,medical personnel, public officials and other persons who maybe involved in the custody, interrogation or treatment of anyindividual subjected to any form of arrest, detention or imprisonment.\n2. Each State Party shall include this prohibition in therules or instructions issued in regard to the duties and functionsof any such person.",
+      "text_en": "1. Each State Party shall ensure that education and informationregarding the prohibition against torture are fully includedin the training of law enforcement personnel, civil or military,medical personnel, public officials and other persons who maybe involved in the custody, interrogation or treatment of anyindividual subjected to any form of arrest, detention or imprisonment.\n2. Each State Party shall include this prohibition in therules or instructions issued in regard to the duties and functionsof any such person."
+    },
+    {
+      "id": "CAT_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Each State Party shall keep under systematic review interrogationrules, instructions, methods and practices as well as arrangementsfor the custody and treatment of persons subjected to any formof arrest, detention or imprisonment in any territory under itsjurisdiction, with a view to preventing any cases of torture."
+      ],
+      "text": "Each State Party shall keep under systematic review interrogationrules, instructions, methods and practices as well as arrangementsfor the custody and treatment of persons subjected to any formof arrest, detention or imprisonment in any territory under itsjurisdiction, with a view to preventing any cases of torture.",
+      "text_en": "Each State Party shall keep under systematic review interrogationrules, instructions, methods and practices as well as arrangementsfor the custody and treatment of persons subjected to any formof arrest, detention or imprisonment in any territory under itsjurisdiction, with a view to preventing any cases of torture."
+    },
+    {
+      "id": "CAT_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Each State Party shall ensure that its competent authoritiesproceed to a prompt and impartial investigation, wherever thereis reasonable ground to believe that an act of torture has beencommitted in any territory under its jurisdiction."
+      ],
+      "text": "Each State Party shall ensure that its competent authoritiesproceed to a prompt and impartial investigation, wherever thereis reasonable ground to believe that an act of torture has beencommitted in any territory under its jurisdiction.",
+      "text_en": "Each State Party shall ensure that its competent authoritiesproceed to a prompt and impartial investigation, wherever thereis reasonable ground to believe that an act of torture has beencommitted in any territory under its jurisdiction."
+    },
+    {
+      "id": "CAT_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Each State Party shall ensure that any individual who allegeshe has been subjected to torture in any territory under its jurisdictionhas the right to complain to, and to have his case promptly andimpartially examined by, its competent authorities. Steps shallbe taken to ensure that the complainant and witnesses are protectedagainst all ill-treatment or intimidation as a consequence ofhis complaint or any evidence given."
+      ],
+      "text": "Each State Party shall ensure that any individual who allegeshe has been subjected to torture in any territory under its jurisdictionhas the right to complain to, and to have his case promptly andimpartially examined by, its competent authorities. Steps shallbe taken to ensure that the complainant and witnesses are protectedagainst all ill-treatment or intimidation as a consequence ofhis complaint or any evidence given.",
+      "text_en": "Each State Party shall ensure that any individual who allegeshe has been subjected to torture in any territory under its jurisdictionhas the right to complain to, and to have his case promptly andimpartially examined by, its competent authorities. Steps shallbe taken to ensure that the complainant and witnesses are protectedagainst all ill-treatment or intimidation as a consequence ofhis complaint or any evidence given."
+    },
+    {
+      "id": "CAT_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall ensure in its legal system thatthe victim of an act of torture obtains redress and has an enforceableright to fair and adequate compensation, including the meansfor as full rehabilitation as possible. In the event of the deathof the victim as a result of an act of torture, his dependantsshall be entitled to compensation.",
+        "2. Nothing in this article shall affect any right of the victimor other persons to compensation which may exist under nationallaw."
+      ],
+      "text": "1. Each State Party shall ensure in its legal system thatthe victim of an act of torture obtains redress and has an enforceableright to fair and adequate compensation, including the meansfor as full rehabilitation as possible. In the event of the deathof the victim as a result of an act of torture, his dependantsshall be entitled to compensation.\n2. Nothing in this article shall affect any right of the victimor other persons to compensation which may exist under nationallaw.",
+      "text_en": "1. Each State Party shall ensure in its legal system thatthe victim of an act of torture obtains redress and has an enforceableright to fair and adequate compensation, including the meansfor as full rehabilitation as possible. In the event of the deathof the victim as a result of an act of torture, his dependantsshall be entitled to compensation.\n2. Nothing in this article shall affect any right of the victimor other persons to compensation which may exist under nationallaw."
+    },
+    {
+      "id": "CAT_Art_15",
+      "label": "Artikel 15",
+      "article_number": "15",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Each State Party shall ensure that any statement which isestablished to have been made as a result of torture shall notbe invoked as evidence in any proceedings, except against a personaccused of torture as evidence that the statement was made."
+      ],
+      "text": "Each State Party shall ensure that any statement which isestablished to have been made as a result of torture shall notbe invoked as evidence in any proceedings, except against a personaccused of torture as evidence that the statement was made.",
+      "text_en": "Each State Party shall ensure that any statement which isestablished to have been made as a result of torture shall notbe invoked as evidence in any proceedings, except against a personaccused of torture as evidence that the statement was made."
+    },
+    {
+      "id": "CAT_Art_16",
+      "label": "Artikel 16",
+      "article_number": "16",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State Party shall undertake to prevent in any territoryunder its jurisdiction other acts of cruel, inhuman or degradingtreatment or punishment which do not amount to torture as definedin article 1, when such acts are committed by or at the instigationof or with the consent or acquiescence of a public official orother person acting in an official capacity. In particular, theobligations contained in articles 10, 11, 12 and 13 shall applywith the substitution for references to torture of referencesto other forms of cruel, inhuman or degrading treatment or punishment.",
+        "2. The provisions of this Convention are without prejudiceto the provisions of any other international instrument or nationallaw which prohibits cruel, inhuman or degrading treatment orpunishment or which relates to extradition or expulsion."
+      ],
+      "text": "1. Each State Party shall undertake to prevent in any territoryunder its jurisdiction other acts of cruel, inhuman or degradingtreatment or punishment which do not amount to torture as definedin article 1, when such acts are committed by or at the instigationof or with the consent or acquiescence of a public official orother person acting in an official capacity. In particular, theobligations contained in articles 10, 11, 12 and 13 shall applywith the substitution for references to torture of referencesto other forms of cruel, inhuman or degrading treatment or punishment.\n2. The provisions of this Convention are without prejudiceto the provisions of any other international instrument or nationallaw which prohibits cruel, inhuman or degrading treatment orpunishment or which relates to extradition or expulsion.",
+      "text_en": "1. Each State Party shall undertake to prevent in any territoryunder its jurisdiction other acts of cruel, inhuman or degradingtreatment or punishment which do not amount to torture as definedin article 1, when such acts are committed by or at the instigationof or with the consent or acquiescence of a public official orother person acting in an official capacity. In particular, theobligations contained in articles 10, 11, 12 and 13 shall applywith the substitution for references to torture of referencesto other forms of cruel, inhuman or degrading treatment or punishment.\n2. The provisions of this Convention are without prejudiceto the provisions of any other international instrument or nationallaw which prohibits cruel, inhuman or degrading treatment orpunishment or which relates to extradition or expulsion."
+    },
+    {
+      "id": "CAT_Art_17",
+      "label": "Artikel 17",
+      "article_number": "17",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. There shall be established a Committee against Torture(hereinafter referred to as the Committee) which shall carryout the functions hereinafter provided. The Committee shall consistof ten experts of high moral standing and recognized competencein the field of human rights, who shall serve in their personalcapacity. The experts shall be elected by the States Parties,consideration being given to equitable geographical distributionand to the usefulness of the participation of some persons havinglegal experience.",
+        "2. The members of the Committee shall be elected by secretballot from a list of persons nominated by States Parties. EachState Party may nominate one person from among its own nationals.States Parties shall bear in mind the usefulness of nominatingpersons who are also members of the Human Rights Committee establishedunder the International Covenant on Civil and Political Rightsand who are willing to serve on the Committee against Torture.",
+        "3. Elections of the members of the Committee shall be heldat biennial meetings of States Parties convened by the Secretary-Generalof the United Nations. At those meetings, for which two thirdsof the States Parties shall constitute a quorum, the personselected to the Committee shall be those who obtain the largestnumber of votes and an absolute majority of the votes of therepresentatives of States Parties present and voting.",
+        "4. The initial election shall be held no later than six monthsafter the date of the entry into force of this Convention. At.Ieast four months before the date of each election, the Secretary-Generalof the United Nations shall address a letter to the States Partiesinviting them to submit their nominations within three months.The Secretary-General shall prepare a list in alphabetical orderof all persons thus nominated, indicating the States Partieswhich have nominated them, and shall submit it to the StatesParties.",
+        "5. The members of the Committee shall be elected for a termof four years. They shall be eligible for re-election if renominated.However, the term of five ofthe members elected at the firstelection shall expire at the end oftwo years; immediately afterthe first election the names of these five members shall be chosenby lot by the chairman of the meeting referred to in paragraph3 of this anicle.",
+        "6. If a member of the Committee dies or resigns or for anyother cause can no longer perform his Committee duties, the StateParty which nominated him shall appoint another expert from amongits nationals to serve for the remainder of his term, subjectto the approval of the majority of the States Parties. The approvalshall be considered given unless half or more of the States Partiesrespond negatively within six weeks after having been informedby the Secretary-General of the United Nations of the proposedappointment.",
+        "7. States Parties shall be responsible for the expenses ofthe members of the Committee while they are in performance ofCommittee duties."
+      ],
+      "text": "1. There shall be established a Committee against Torture(hereinafter referred to as the Committee) which shall carryout the functions hereinafter provided. The Committee shall consistof ten experts of high moral standing and recognized competencein the field of human rights, who shall serve in their personalcapacity. The experts shall be elected by the States Parties,consideration being given to equitable geographical distributionand to the usefulness of the participation of some persons havinglegal experience.\n2. The members of the Committee shall be elected by secretballot from a list of persons nominated by States Parties. EachState Party may nominate one person from among its own nationals.States Parties shall bear in mind the usefulness of nominatingpersons who are also members of the Human Rights Committee establishedunder the International Covenant on Civil and Political Rightsand who are willing to serve on the Committee against Torture.\n3. Elections of the members of the Committee shall be heldat biennial meetings of States Parties convened by the Secretary-Generalof the United Nations. At those meetings, for which two thirdsof the States Parties shall constitute a quorum, the personselected to the Committee shall be those who obtain the largestnumber of votes and an absolute majority of the votes of therepresentatives of States Parties present and voting.\n4. The initial election shall be held no later than six monthsafter the date of the entry into force of this Convention. At.Ieast four months before the date of each election, the Secretary-Generalof the United Nations shall address a letter to the States Partiesinviting them to submit their nominations within three months.The Secretary-General shall prepare a list in alphabetical orderof all persons thus nominated, indicating the States Partieswhich have nominated them, and shall submit it to the StatesParties.\n5. The members of the Committee shall be elected for a termof four years. They shall be eligible for re-election if renominated.However, the term of five ofthe members elected at the firstelection shall expire at the end oftwo years; immediately afterthe first election the names of these five members shall be chosenby lot by the chairman of the meeting referred to in paragraph3 of this anicle.\n6. If a member of the Committee dies or resigns or for anyother cause can no longer perform his Committee duties, the StateParty which nominated him shall appoint another expert from amongits nationals to serve for the remainder of his term, subjectto the approval of the majority of the States Parties. The approvalshall be considered given unless half or more of the States Partiesrespond negatively within six weeks after having been informedby the Secretary-General of the United Nations of the proposedappointment.\n7. States Parties shall be responsible for the expenses ofthe members of the Committee while they are in performance ofCommittee duties.",
+      "text_en": "1. There shall be established a Committee against Torture(hereinafter referred to as the Committee) which shall carryout the functions hereinafter provided. The Committee shall consistof ten experts of high moral standing and recognized competencein the field of human rights, who shall serve in their personalcapacity. The experts shall be elected by the States Parties,consideration being given to equitable geographical distributionand to the usefulness of the participation of some persons havinglegal experience.\n2. The members of the Committee shall be elected by secretballot from a list of persons nominated by States Parties. EachState Party may nominate one person from among its own nationals.States Parties shall bear in mind the usefulness of nominatingpersons who are also members of the Human Rights Committee establishedunder the International Covenant on Civil and Political Rightsand who are willing to serve on the Committee against Torture.\n3. Elections of the members of the Committee shall be heldat biennial meetings of States Parties convened by the Secretary-Generalof the United Nations. At those meetings, for which two thirdsof the States Parties shall constitute a quorum, the personselected to the Committee shall be those who obtain the largestnumber of votes and an absolute majority of the votes of therepresentatives of States Parties present and voting.\n4. The initial election shall be held no later than six monthsafter the date of the entry into force of this Convention. At.Ieast four months before the date of each election, the Secretary-Generalof the United Nations shall address a letter to the States Partiesinviting them to submit their nominations within three months.The Secretary-General shall prepare a list in alphabetical orderof all persons thus nominated, indicating the States Partieswhich have nominated them, and shall submit it to the StatesParties.\n5. The members of the Committee shall be elected for a termof four years. They shall be eligible for re-election if renominated.However, the term of five ofthe members elected at the firstelection shall expire at the end oftwo years; immediately afterthe first election the names of these five members shall be chosenby lot by the chairman of the meeting referred to in paragraph3 of this anicle.\n6. If a member of the Committee dies or resigns or for anyother cause can no longer perform his Committee duties, the StateParty which nominated him shall appoint another expert from amongits nationals to serve for the remainder of his term, subjectto the approval of the majority of the States Parties. The approvalshall be considered given unless half or more of the States Partiesrespond negatively within six weeks after having been informedby the Secretary-General of the United Nations of the proposedappointment.\n7. States Parties shall be responsible for the expenses ofthe members of the Committee while they are in performance ofCommittee duties."
+    },
+    {
+      "id": "CAT_Art_18",
+      "label": "Artikel 18",
+      "article_number": "18",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The Committee shall elect its officers for a term of twoyears. They may be re-elected.",
+        "2. The Committee shall establish its own rules of procedure,but these rules shall provide, inter alia, that:(a) Six members shall constitute a quorum;(b) Decisions of the Committee shall be made by a majorityvote of the members present.",
+        "3. The Secretary-General of the United Nations shall providethe necessary staff and facilities for the effective performanceof the functions of the Committee under this Convention.",
+        "4. The Secretary-General of the United Nations shall convenethe initial meeting of the Committee. After its initial meeting,the Committee shall meet at such times as shall be provided inits rules of procedure.",
+        "5. The States Parties shall be responsible for expenses incurredin connection with the holding of meetings of the States Partiesand of the Committee, including reimbursement to the United Nationsfor any expenses, such as the cost of staff and facilities, incurredby the United Nations pursuant to paragraph 3 of this article."
+      ],
+      "text": "1. The Committee shall elect its officers for a term of twoyears. They may be re-elected.\n2. The Committee shall establish its own rules of procedure,but these rules shall provide, inter alia, that:(a) Six members shall constitute a quorum;(b) Decisions of the Committee shall be made by a majorityvote of the members present.\n3. The Secretary-General of the United Nations shall providethe necessary staff and facilities for the effective performanceof the functions of the Committee under this Convention.\n4. The Secretary-General of the United Nations shall convenethe initial meeting of the Committee. After its initial meeting,the Committee shall meet at such times as shall be provided inits rules of procedure.\n5. The States Parties shall be responsible for expenses incurredin connection with the holding of meetings of the States Partiesand of the Committee, including reimbursement to the United Nationsfor any expenses, such as the cost of staff and facilities, incurredby the United Nations pursuant to paragraph 3 of this article.",
+      "text_en": "1. The Committee shall elect its officers for a term of twoyears. They may be re-elected.\n2. The Committee shall establish its own rules of procedure,but these rules shall provide, inter alia, that:(a) Six members shall constitute a quorum;(b) Decisions of the Committee shall be made by a majorityvote of the members present.\n3. The Secretary-General of the United Nations shall providethe necessary staff and facilities for the effective performanceof the functions of the Committee under this Convention.\n4. The Secretary-General of the United Nations shall convenethe initial meeting of the Committee. After its initial meeting,the Committee shall meet at such times as shall be provided inits rules of procedure.\n5. The States Parties shall be responsible for expenses incurredin connection with the holding of meetings of the States Partiesand of the Committee, including reimbursement to the United Nationsfor any expenses, such as the cost of staff and facilities, incurredby the United Nations pursuant to paragraph 3 of this article."
+    },
+    {
+      "id": "CAT_Art_19",
+      "label": "Artikel 19",
+      "article_number": "19",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The States Parties shall submit to the Committee, throughthe Secretary-General of the United Nations, reports on the measuresthey have taken to give effect to their undertakings under thisConvention, within one year after the entry into force of theConvention for the State Party concerned. Thereafter the StatesParties shall submit supplementary reports every four years onany new measures taken and such other reports as the Committeemay request.",
+        "2. The Secretary-General of the United Nations shall transmitthe reports to all States Parties.",
+        "3. Each report shall be considered by the Committee whichmay make such general comments on the report as it may considerappropriate and shall forward these to the State Party concerned.That State Party may respond with any observations it choosesto the Committee.",
+        "4. The Committee may, at its discretion, decide to includeany comments made by it in accordance with paragraph 3 of thisarticle, together with the observations thereon received fromthe State Party concerned, in its annual report made in accordancewith article 24. If so requested by the State Party concerned,the Committee may also include a copy of the report submittedunder paragraph I of this article."
+      ],
+      "text": "1. The States Parties shall submit to the Committee, throughthe Secretary-General of the United Nations, reports on the measuresthey have taken to give effect to their undertakings under thisConvention, within one year after the entry into force of theConvention for the State Party concerned. Thereafter the StatesParties shall submit supplementary reports every four years onany new measures taken and such other reports as the Committeemay request.\n2. The Secretary-General of the United Nations shall transmitthe reports to all States Parties.\n3. Each report shall be considered by the Committee whichmay make such general comments on the report as it may considerappropriate and shall forward these to the State Party concerned.That State Party may respond with any observations it choosesto the Committee.\n4. The Committee may, at its discretion, decide to includeany comments made by it in accordance with paragraph 3 of thisarticle, together with the observations thereon received fromthe State Party concerned, in its annual report made in accordancewith article 24. If so requested by the State Party concerned,the Committee may also include a copy of the report submittedunder paragraph I of this article.",
+      "text_en": "1. The States Parties shall submit to the Committee, throughthe Secretary-General of the United Nations, reports on the measuresthey have taken to give effect to their undertakings under thisConvention, within one year after the entry into force of theConvention for the State Party concerned. Thereafter the StatesParties shall submit supplementary reports every four years onany new measures taken and such other reports as the Committeemay request.\n2. The Secretary-General of the United Nations shall transmitthe reports to all States Parties.\n3. Each report shall be considered by the Committee whichmay make such general comments on the report as it may considerappropriate and shall forward these to the State Party concerned.That State Party may respond with any observations it choosesto the Committee.\n4. The Committee may, at its discretion, decide to includeany comments made by it in accordance with paragraph 3 of thisarticle, together with the observations thereon received fromthe State Party concerned, in its annual report made in accordancewith article 24. If so requested by the State Party concerned,the Committee may also include a copy of the report submittedunder paragraph I of this article."
+    },
+    {
+      "id": "CAT_Art_20",
+      "label": "Artikel 20",
+      "article_number": "20",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. If the Committee receives reliable information which appearsto it to contain well-founded indications that torture is beingsystematically practised in the territory of a State Party, theCommittee shall invite that State Party to co-operate in theexamination of the information and to this end to submit observationswith regard to the information concerned.",
+        "2. Taking into account any observations which may have beensubmitted by the State Party concerned, as well as any otherrelevant information available to it, the Committee may, if itdecides that this is warranted, designate one or more of itsmembers to make a confidential inquiry and to report to the Committeeurgently.",
+        "3. If an inquiry is made in accordance with paragraph 2 ofthis article, the Committee shall seek the co-operation of theState Party concerned. In agreement with that State Party, suchan inquiry may include a visit to its territory.",
+        "4. After examining the findings of its member or members submittedin accordance with paragraph 2 of this article, the Commissionshall transmit these findings to the State Party concerned togetherwith any comments or suggestions which seem appropriate in viewof the situation.",
+        "5. All the proceedings of the Committee referred to in paragraphsI to 4 of this article shall be confidential, and at all stagesof the proceedings the co-operation of the State Party shallbe sought. After such proceedings have been completed with regardto an inquiry made in accordance with paragraph 2, the Committeemay, after consultations with the State Party concerned, decideto include a summary account of the results of the proceedingsin its annual report made in accordance with article 24."
+      ],
+      "text": "1. If the Committee receives reliable information which appearsto it to contain well-founded indications that torture is beingsystematically practised in the territory of a State Party, theCommittee shall invite that State Party to co-operate in theexamination of the information and to this end to submit observationswith regard to the information concerned.\n2. Taking into account any observations which may have beensubmitted by the State Party concerned, as well as any otherrelevant information available to it, the Committee may, if itdecides that this is warranted, designate one or more of itsmembers to make a confidential inquiry and to report to the Committeeurgently.\n3. If an inquiry is made in accordance with paragraph 2 ofthis article, the Committee shall seek the co-operation of theState Party concerned. In agreement with that State Party, suchan inquiry may include a visit to its territory.\n4. After examining the findings of its member or members submittedin accordance with paragraph 2 of this article, the Commissionshall transmit these findings to the State Party concerned togetherwith any comments or suggestions which seem appropriate in viewof the situation.\n5. All the proceedings of the Committee referred to in paragraphsI to 4 of this article shall be confidential, and at all stagesof the proceedings the co-operation of the State Party shallbe sought. After such proceedings have been completed with regardto an inquiry made in accordance with paragraph 2, the Committeemay, after consultations with the State Party concerned, decideto include a summary account of the results of the proceedingsin its annual report made in accordance with article 24.",
+      "text_en": "1. If the Committee receives reliable information which appearsto it to contain well-founded indications that torture is beingsystematically practised in the territory of a State Party, theCommittee shall invite that State Party to co-operate in theexamination of the information and to this end to submit observationswith regard to the information concerned.\n2. Taking into account any observations which may have beensubmitted by the State Party concerned, as well as any otherrelevant information available to it, the Committee may, if itdecides that this is warranted, designate one or more of itsmembers to make a confidential inquiry and to report to the Committeeurgently.\n3. If an inquiry is made in accordance with paragraph 2 ofthis article, the Committee shall seek the co-operation of theState Party concerned. In agreement with that State Party, suchan inquiry may include a visit to its territory.\n4. After examining the findings of its member or members submittedin accordance with paragraph 2 of this article, the Commissionshall transmit these findings to the State Party concerned togetherwith any comments or suggestions which seem appropriate in viewof the situation.\n5. All the proceedings of the Committee referred to in paragraphsI to 4 of this article shall be confidential, and at all stagesof the proceedings the co-operation of the State Party shallbe sought. After such proceedings have been completed with regardto an inquiry made in accordance with paragraph 2, the Committeemay, after consultations with the State Party concerned, decideto include a summary account of the results of the proceedingsin its annual report made in accordance with article 24."
+    },
+    {
+      "id": "CAT_Art_21",
+      "label": "Artikel 21",
+      "article_number": "21",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications to the effect that a StateParty claims that another State Party is not fulfilling its obligationsunder this Convention. Such communications may be received andconsidered according to the procedures laid down in this articleonly if submitted by a State Party which has made a declarationrecognizing in regard to itself the competence of the Committee.No communication shall be dealt with by the Committee under thisarticle if it concerns a State Party which has not made sucha declaration. Communications received under this article shallbe dealt with in accordance with the following procedure;(a) If a State Party considers that another State Party is not givingeffect to the provisions of this Convention, it may, by written communication,bring the matter to the attention of that State Party. Within three monthsafter the receipt of the communication the receiving State shall affordthe State which sent the communication an explanation or any other statementin writing clarifying the matter, which should include, to the extent possibleand pertinent, reference to domestic procedures and remedies taken, pendingor available in the matter;(b) If the matter is not adjusted to the satisfaction of both StatesParties concerned within six months after the receipt by the receiving Stateof the initial communication, either State shall have the right to referthe matter to the Committee, by notice given to the Committee and to theother State;(c) The Committee shall deal with a matter referred to it underthis article only after it has ascertained that all domestic remedies havebeen invoked and exhausted in the matter, in conformity with the generallyrecognized principles of international law. This shall not be the rule wherethe application of the remedies is unreasonably prolonged or is unlikelyto bring effective relief to the person who is the victim of the violationof this Convention;(d) The Committee shall hold closed meetings when examining communicationsunder this article;(e) Subject to the provisions of subparagraph (c), the Committeeshall make available its good offices to the States Parties concerned witha view to a friendly solution of the matter on the basis of respect forthe obligations provided for in this Convention. For this purpose, the Committeemay, when appropriate, set up an ad hoc conciliation commission;(f) In any matter referred to it under this article, the Committeemay call upon the States Parties concerned, referred to in subparagraph(b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b),shall have the right to be represented when the matter is being consideredby the Committee and to make submissions orally and/or in writing;(h) The Committee shall, within twelve months after the date ofreceipt of notice under subparagraph (b), submit a report:(i) If a solution within the terms of subparagraph (e) isreached, the Committee shall confine its report to a brief statementof the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (e) isnot reached, the Committee shall confine its report to a briefstatement of the facts; the written submissions and record ofthe oral submissions made by the States Parties concerned shallbe attached to the report. In every matter, the report shallbe communicated to the States Parties concerned.",
+        "2. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by any State Party shall be received underthis article after the notification of withdrawal of the declarationhas been received by the Secretary-General, unless the StateParty concerned has made a new declaration."
+      ],
+      "text": "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications to the effect that a StateParty claims that another State Party is not fulfilling its obligationsunder this Convention. Such communications may be received andconsidered according to the procedures laid down in this articleonly if submitted by a State Party which has made a declarationrecognizing in regard to itself the competence of the Committee.No communication shall be dealt with by the Committee under thisarticle if it concerns a State Party which has not made sucha declaration. Communications received under this article shallbe dealt with in accordance with the following procedure;(a) If a State Party considers that another State Party is not givingeffect to the provisions of this Convention, it may, by written communication,bring the matter to the attention of that State Party. Within three monthsafter the receipt of the communication the receiving State shall affordthe State which sent the communication an explanation or any other statementin writing clarifying the matter, which should include, to the extent possibleand pertinent, reference to domestic procedures and remedies taken, pendingor available in the matter;(b) If the matter is not adjusted to the satisfaction of both StatesParties concerned within six months after the receipt by the receiving Stateof the initial communication, either State shall have the right to referthe matter to the Committee, by notice given to the Committee and to theother State;(c) The Committee shall deal with a matter referred to it underthis article only after it has ascertained that all domestic remedies havebeen invoked and exhausted in the matter, in conformity with the generallyrecognized principles of international law. This shall not be the rule wherethe application of the remedies is unreasonably prolonged or is unlikelyto bring effective relief to the person who is the victim of the violationof this Convention;(d) The Committee shall hold closed meetings when examining communicationsunder this article;(e) Subject to the provisions of subparagraph (c), the Committeeshall make available its good offices to the States Parties concerned witha view to a friendly solution of the matter on the basis of respect forthe obligations provided for in this Convention. For this purpose, the Committeemay, when appropriate, set up an ad hoc conciliation commission;(f) In any matter referred to it under this article, the Committeemay call upon the States Parties concerned, referred to in subparagraph(b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b),shall have the right to be represented when the matter is being consideredby the Committee and to make submissions orally and/or in writing;(h) The Committee shall, within twelve months after the date ofreceipt of notice under subparagraph (b), submit a report:(i) If a solution within the terms of subparagraph (e) isreached, the Committee shall confine its report to a brief statementof the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (e) isnot reached, the Committee shall confine its report to a briefstatement of the facts; the written submissions and record ofthe oral submissions made by the States Parties concerned shallbe attached to the report. In every matter, the report shallbe communicated to the States Parties concerned.\n2. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by any State Party shall be received underthis article after the notification of withdrawal of the declarationhas been received by the Secretary-General, unless the StateParty concerned has made a new declaration.",
+      "text_en": "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications to the effect that a StateParty claims that another State Party is not fulfilling its obligationsunder this Convention. Such communications may be received andconsidered according to the procedures laid down in this articleonly if submitted by a State Party which has made a declarationrecognizing in regard to itself the competence of the Committee.No communication shall be dealt with by the Committee under thisarticle if it concerns a State Party which has not made sucha declaration. Communications received under this article shallbe dealt with in accordance with the following procedure;(a) If a State Party considers that another State Party is not givingeffect to the provisions of this Convention, it may, by written communication,bring the matter to the attention of that State Party. Within three monthsafter the receipt of the communication the receiving State shall affordthe State which sent the communication an explanation or any other statementin writing clarifying the matter, which should include, to the extent possibleand pertinent, reference to domestic procedures and remedies taken, pendingor available in the matter;(b) If the matter is not adjusted to the satisfaction of both StatesParties concerned within six months after the receipt by the receiving Stateof the initial communication, either State shall have the right to referthe matter to the Committee, by notice given to the Committee and to theother State;(c) The Committee shall deal with a matter referred to it underthis article only after it has ascertained that all domestic remedies havebeen invoked and exhausted in the matter, in conformity with the generallyrecognized principles of international law. This shall not be the rule wherethe application of the remedies is unreasonably prolonged or is unlikelyto bring effective relief to the person who is the victim of the violationof this Convention;(d) The Committee shall hold closed meetings when examining communicationsunder this article;(e) Subject to the provisions of subparagraph (c), the Committeeshall make available its good offices to the States Parties concerned witha view to a friendly solution of the matter on the basis of respect forthe obligations provided for in this Convention. For this purpose, the Committeemay, when appropriate, set up an ad hoc conciliation commission;(f) In any matter referred to it under this article, the Committeemay call upon the States Parties concerned, referred to in subparagraph(b), to supply any relevant information;(g) The States Parties concerned, referred to in subparagraph (b),shall have the right to be represented when the matter is being consideredby the Committee and to make submissions orally and/or in writing;(h) The Committee shall, within twelve months after the date ofreceipt of notice under subparagraph (b), submit a report:(i) If a solution within the terms of subparagraph (e) isreached, the Committee shall confine its report to a brief statementof the facts and of the solution reached;(ii) If a solution within the terms of subparagraph (e) isnot reached, the Committee shall confine its report to a briefstatement of the facts; the written submissions and record ofthe oral submissions made by the States Parties concerned shallbe attached to the report. In every matter, the report shallbe communicated to the States Parties concerned.\n2. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by any State Party shall be received underthis article after the notification of withdrawal of the declarationhas been received by the Secretary-General, unless the StateParty concerned has made a new declaration."
+    },
+    {
+      "id": "CAT_Art_22",
+      "label": "Artikel 22",
+      "article_number": "22",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications from or on behalf of individualssubject to its jurisdiction who claim to be victims of a violationby a State Party of the provisions of the Convention. No communicationshall be received by the Committee if it concerns a State Partywhich has not made such a declaration.",
+        "2. The Committee shall consider inadmissible any communicationunder this article which is anonymous or which it considers tobe an abuse of the right of submission of such communicationsor to be incompatible with the provisions of this Convention.",
+        "3. Subject to the provisions of paragraph 2, the Committeeshall bring any communications submitted to it under this articleto the attention of the State Party to this Convention whichhas made a declaration under paragraph I and is alleged to beviolating any provisions of the Convention. Within six months,the receiving State shall submit to the Committee written explanationsor statements clarifying the matter and the remedy, if any, thatmay have been taken by that State.",
+        "4. The Committee shall consider communications received underthis article in the light of all information made available toit by or on behalf of the individual and by the State Party concerned.",
+        "5. The Committee shall not consider any communications froman individual under this article unless it has ascertained that:(a) The same matter has not been, and is not being, examinedunder another procedure of international investigation or settlement;(b) The individual has exhausted all available domestic remedies;this shall not be the rule where the application of the remediesis unreasonably prolonged or is unlikely to bring effective reliefto the person who is the victim of the violation of this Convention.",
+        "6. The Committee shall hold closed meetings when examiningcommunications under this article.",
+        "7. The Committee shall forward its views to the State Partyconcerned and to the individual.",
+        "8. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by or on behalf of an individual shallbe received under this article after the notification of withdrawalof the declaration has been received by the Secretary General,unless the State Party has made a new declaration."
+      ],
+      "text": "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications from or on behalf of individualssubject to its jurisdiction who claim to be victims of a violationby a State Party of the provisions of the Convention. No communicationshall be received by the Committee if it concerns a State Partywhich has not made such a declaration.\n2. The Committee shall consider inadmissible any communicationunder this article which is anonymous or which it considers tobe an abuse of the right of submission of such communicationsor to be incompatible with the provisions of this Convention.\n3. Subject to the provisions of paragraph 2, the Committeeshall bring any communications submitted to it under this articleto the attention of the State Party to this Convention whichhas made a declaration under paragraph I and is alleged to beviolating any provisions of the Convention. Within six months,the receiving State shall submit to the Committee written explanationsor statements clarifying the matter and the remedy, if any, thatmay have been taken by that State.\n4. The Committee shall consider communications received underthis article in the light of all information made available toit by or on behalf of the individual and by the State Party concerned.\n5. The Committee shall not consider any communications froman individual under this article unless it has ascertained that:(a) The same matter has not been, and is not being, examinedunder another procedure of international investigation or settlement;(b) The individual has exhausted all available domestic remedies;this shall not be the rule where the application of the remediesis unreasonably prolonged or is unlikely to bring effective reliefto the person who is the victim of the violation of this Convention.\n6. The Committee shall hold closed meetings when examiningcommunications under this article.\n7. The Committee shall forward its views to the State Partyconcerned and to the individual.\n8. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by or on behalf of an individual shallbe received under this article after the notification of withdrawalof the declaration has been received by the Secretary General,unless the State Party has made a new declaration.",
+      "text_en": "1. A State Party to this Convention may at any time declareunder this article that it recognizes the competence of the Committeeto receive and consider communications from or on behalf of individualssubject to its jurisdiction who claim to be victims of a violationby a State Party of the provisions of the Convention. No communicationshall be received by the Committee if it concerns a State Partywhich has not made such a declaration.\n2. The Committee shall consider inadmissible any communicationunder this article which is anonymous or which it considers tobe an abuse of the right of submission of such communicationsor to be incompatible with the provisions of this Convention.\n3. Subject to the provisions of paragraph 2, the Committeeshall bring any communications submitted to it under this articleto the attention of the State Party to this Convention whichhas made a declaration under paragraph I and is alleged to beviolating any provisions of the Convention. Within six months,the receiving State shall submit to the Committee written explanationsor statements clarifying the matter and the remedy, if any, thatmay have been taken by that State.\n4. The Committee shall consider communications received underthis article in the light of all information made available toit by or on behalf of the individual and by the State Party concerned.\n5. The Committee shall not consider any communications froman individual under this article unless it has ascertained that:(a) The same matter has not been, and is not being, examinedunder another procedure of international investigation or settlement;(b) The individual has exhausted all available domestic remedies;this shall not be the rule where the application of the remediesis unreasonably prolonged or is unlikely to bring effective reliefto the person who is the victim of the violation of this Convention.\n6. The Committee shall hold closed meetings when examiningcommunications under this article.\n7. The Committee shall forward its views to the State Partyconcerned and to the individual.\n8. The provisions of this article shall come into force whenfive States Parties to this Convention have made declarationsunder paragraph 1 of this article. Such declarations shall bedeposited by the States Parties with the Secretary-General ofthe United Nations, who shall transmit copies thereof to theother States Parties. A declaration may be withdrawn at any timeby notification to the Secretary-General. Such a withdrawal shallnot prejudice the consideration of any matter which is the subjectof a communication already transmitted under this article; nofurther communication by or on behalf of an individual shallbe received under this article after the notification of withdrawalof the declaration has been received by the Secretary General,unless the State Party has made a new declaration."
+    },
+    {
+      "id": "CAT_Art_23",
+      "label": "Artikel 23",
+      "article_number": "23",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The members of the Committee and of the ad hoc conciliation commissions whichmay be appointed under article 21, paragraph I (e), shall be entitledto the facilities, privileges and immunities of experts on mission for theUnited Nations as laid down in the relevant sections of the Convention onthe Privileges and Immunities of the United Nations."
+      ],
+      "text": "The members of the Committee and of the ad hoc conciliation commissions whichmay be appointed under article 21, paragraph I (e), shall be entitledto the facilities, privileges and immunities of experts on mission for theUnited Nations as laid down in the relevant sections of the Convention onthe Privileges and Immunities of the United Nations.",
+      "text_en": "The members of the Committee and of the ad hoc conciliation commissions whichmay be appointed under article 21, paragraph I (e), shall be entitledto the facilities, privileges and immunities of experts on mission for theUnited Nations as laid down in the relevant sections of the Convention onthe Privileges and Immunities of the United Nations."
+    },
+    {
+      "id": "CAT_Art_24",
+      "label": "Artikel 24",
+      "article_number": "24",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Committee shall submit an annual report on its activitiesunder this Convention to the States Parties and to the GeneralAssembly of the United Nations."
+      ],
+      "text": "The Committee shall submit an annual report on its activitiesunder this Convention to the States Parties and to the GeneralAssembly of the United Nations.",
+      "text_en": "The Committee shall submit an annual report on its activitiesunder this Convention to the States Parties and to the GeneralAssembly of the United Nations."
+    },
+    {
+      "id": "CAT_Art_25",
+      "label": "Artikel 25",
+      "article_number": "25",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. This Convention is open for signature by all States. 2.This Convention is subject to ratification. Instruments of ratificationshall be deposited with the Secretary-General of the United Nations."
+      ],
+      "text": "1. This Convention is open for signature by all States. 2.This Convention is subject to ratification. Instruments of ratificationshall be deposited with the Secretary-General of the United Nations.",
+      "text_en": "1. This Convention is open for signature by all States. 2.This Convention is subject to ratification. Instruments of ratificationshall be deposited with the Secretary-General of the United Nations."
+    },
+    {
+      "id": "CAT_Art_26",
+      "label": "Artikel 26",
+      "article_number": "26",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "This Convention is open to accession by all States. Accessionshall be effected by the deposit of an instrument of accessionwith the SecretaryGeneral of the United Nations."
+      ],
+      "text": "This Convention is open to accession by all States. Accessionshall be effected by the deposit of an instrument of accessionwith the SecretaryGeneral of the United Nations.",
+      "text_en": "This Convention is open to accession by all States. Accessionshall be effected by the deposit of an instrument of accessionwith the SecretaryGeneral of the United Nations."
+    },
+    {
+      "id": "CAT_Art_27",
+      "label": "Artikel 27",
+      "article_number": "27",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. This Convention shall enter into force on the thirtiethday after the date of the deposit with the Secretary-Generalof the United Nations of the twentieth instrument of ratificationor accession.",
+        "2. For each State ratifying this Convention or acceding toit after the deposit of the twentieth instrument of ratificationor accession, the Convention shall enter into force on the thirtiethday after the date of the deposit of its own instrument of ratificationor accession."
+      ],
+      "text": "1. This Convention shall enter into force on the thirtiethday after the date of the deposit with the Secretary-Generalof the United Nations of the twentieth instrument of ratificationor accession.\n2. For each State ratifying this Convention or acceding toit after the deposit of the twentieth instrument of ratificationor accession, the Convention shall enter into force on the thirtiethday after the date of the deposit of its own instrument of ratificationor accession.",
+      "text_en": "1. This Convention shall enter into force on the thirtiethday after the date of the deposit with the Secretary-Generalof the United Nations of the twentieth instrument of ratificationor accession.\n2. For each State ratifying this Convention or acceding toit after the deposit of the twentieth instrument of ratificationor accession, the Convention shall enter into force on the thirtiethday after the date of the deposit of its own instrument of ratificationor accession."
+    },
+    {
+      "id": "CAT_Art_28",
+      "label": "Artikel 28",
+      "article_number": "28",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot recognize the competence of the Committee provided for inarticle 20.",
+        "2. Any State Party having made a reservation in accordancewith paragraph I of this article may, at any time, withdraw thisreservation by notification to the Secretary-General of the UnitedNations."
+      ],
+      "text": "1. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot recognize the competence of the Committee provided for inarticle 20.\n2. Any State Party having made a reservation in accordancewith paragraph I of this article may, at any time, withdraw thisreservation by notification to the Secretary-General of the UnitedNations.",
+      "text_en": "1. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot recognize the competence of the Committee provided for inarticle 20.\n2. Any State Party having made a reservation in accordancewith paragraph I of this article may, at any time, withdraw thisreservation by notification to the Secretary-General of the UnitedNations."
+    },
+    {
+      "id": "CAT_Art_29",
+      "label": "Artikel 29",
+      "article_number": "29",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1 . Any State Party to this Convention may propose an amendmentand file it with the Secretary-General of the United Nations.The Secretary General shall thereupon communicate the proposedamendment to the States Parties with a request that they notifyhim whether they favour a conference of States Parties for thepurpose of considering and voting upon the proposal. In the eventthat within four months from the date of such communication atleast one third of the States Parties favours such a conference,the Secretary General shall convene the conference under theauspices of the United Nations. Any amendment adopted by a majorityof the States Parties present and voting at the conference shallbe submitted by the Secretary-General to all the States Partiesfor acceptance.",
+        "2. An amendment adopted in accordance with paragraph I ofthis article shall enter into force when two thirds of the StatesParties to this Convention have notified the Secretary-Generalof the United Nations that they have accepted it in accordancewith their respective constitutional processes.",
+        "3. When amendments enter into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of this Conventionand any earlier amendments which they have accepted."
+      ],
+      "text": "1 . Any State Party to this Convention may propose an amendmentand file it with the Secretary-General of the United Nations.The Secretary General shall thereupon communicate the proposedamendment to the States Parties with a request that they notifyhim whether they favour a conference of States Parties for thepurpose of considering and voting upon the proposal. In the eventthat within four months from the date of such communication atleast one third of the States Parties favours such a conference,the Secretary General shall convene the conference under theauspices of the United Nations. Any amendment adopted by a majorityof the States Parties present and voting at the conference shallbe submitted by the Secretary-General to all the States Partiesfor acceptance.\n2. An amendment adopted in accordance with paragraph I ofthis article shall enter into force when two thirds of the StatesParties to this Convention have notified the Secretary-Generalof the United Nations that they have accepted it in accordancewith their respective constitutional processes.\n3. When amendments enter into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of this Conventionand any earlier amendments which they have accepted.",
+      "text_en": "1 . Any State Party to this Convention may propose an amendmentand file it with the Secretary-General of the United Nations.The Secretary General shall thereupon communicate the proposedamendment to the States Parties with a request that they notifyhim whether they favour a conference of States Parties for thepurpose of considering and voting upon the proposal. In the eventthat within four months from the date of such communication atleast one third of the States Parties favours such a conference,the Secretary General shall convene the conference under theauspices of the United Nations. Any amendment adopted by a majorityof the States Parties present and voting at the conference shallbe submitted by the Secretary-General to all the States Partiesfor acceptance.\n2. An amendment adopted in accordance with paragraph I ofthis article shall enter into force when two thirds of the StatesParties to this Convention have notified the Secretary-Generalof the United Nations that they have accepted it in accordancewith their respective constitutional processes.\n3. When amendments enter into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of this Conventionand any earlier amendments which they have accepted."
+    },
+    {
+      "id": "CAT_Art_30",
+      "label": "Artikel 30",
+      "article_number": "30",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Any dispute between two or more States Parties concerningthe interpretation or application of this Convention which cannotbe settled through negotiation shall, at the request of one ofthem, be submitted to arbitration. If within six months fromthc date of the request for arbitration the Parties are unableto agree on the organization of the arbitration, any one of thoseParties may refer the dispute to the International Court of Justiceby request in conformity with the Statute of the Court.",
+        "2. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot consider itself bound by paragraph I of this article. Theother States Parties shall not be bound by paragraph I of thisarticle with respect to any State Party having made such a reservation.",
+        "3. Any State Party having made a reservation in accordancewith paragraph 2 of this article may at any time withdraw thisreservation by notification to the Secretary-General of the UnitedNations."
+      ],
+      "text": "1. Any dispute between two or more States Parties concerningthe interpretation or application of this Convention which cannotbe settled through negotiation shall, at the request of one ofthem, be submitted to arbitration. If within six months fromthc date of the request for arbitration the Parties are unableto agree on the organization of the arbitration, any one of thoseParties may refer the dispute to the International Court of Justiceby request in conformity with the Statute of the Court.\n2. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot consider itself bound by paragraph I of this article. Theother States Parties shall not be bound by paragraph I of thisarticle with respect to any State Party having made such a reservation.\n3. Any State Party having made a reservation in accordancewith paragraph 2 of this article may at any time withdraw thisreservation by notification to the Secretary-General of the UnitedNations.",
+      "text_en": "1. Any dispute between two or more States Parties concerningthe interpretation or application of this Convention which cannotbe settled through negotiation shall, at the request of one ofthem, be submitted to arbitration. If within six months fromthc date of the request for arbitration the Parties are unableto agree on the organization of the arbitration, any one of thoseParties may refer the dispute to the International Court of Justiceby request in conformity with the Statute of the Court.\n2. Each State may, at the time of signature or ratificationof this Convention or accession thereto, declare that it doesnot consider itself bound by paragraph I of this article. Theother States Parties shall not be bound by paragraph I of thisarticle with respect to any State Party having made such a reservation.\n3. Any State Party having made a reservation in accordancewith paragraph 2 of this article may at any time withdraw thisreservation by notification to the Secretary-General of the UnitedNations."
+    },
+    {
+      "id": "CAT_Art_31",
+      "label": "Artikel 31",
+      "article_number": "31",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. A State Party may denounce this Convention by written notificationto the Secretary-General of the United Nations. Denunciationbecomes effective one year after the date of receipt of the notificationby the Secretary-General .",
+        "2. Such a denunciation shall not have the effect of releasingthe State Party from its obligations under this Convention inregard to any act or omission which occurs prior to the dateat which the denunciation becomes effective, nor shall denunciationprejudice in any way the continued consideration of any matterwhich is already under consideration by the Committee prior tothe date at which the denunciation becomes effective.",
+        "3. Following the date at which the denunciation of a StateParty becomes effective, the Committee shall not commence considerationof any new matter regarding that State."
+      ],
+      "text": "1. A State Party may denounce this Convention by written notificationto the Secretary-General of the United Nations. Denunciationbecomes effective one year after the date of receipt of the notificationby the Secretary-General .\n2. Such a denunciation shall not have the effect of releasingthe State Party from its obligations under this Convention inregard to any act or omission which occurs prior to the dateat which the denunciation becomes effective, nor shall denunciationprejudice in any way the continued consideration of any matterwhich is already under consideration by the Committee prior tothe date at which the denunciation becomes effective.\n3. Following the date at which the denunciation of a StateParty becomes effective, the Committee shall not commence considerationof any new matter regarding that State.",
+      "text_en": "1. A State Party may denounce this Convention by written notificationto the Secretary-General of the United Nations. Denunciationbecomes effective one year after the date of receipt of the notificationby the Secretary-General .\n2. Such a denunciation shall not have the effect of releasingthe State Party from its obligations under this Convention inregard to any act or omission which occurs prior to the dateat which the denunciation becomes effective, nor shall denunciationprejudice in any way the continued consideration of any matterwhich is already under consideration by the Committee prior tothe date at which the denunciation becomes effective.\n3. Following the date at which the denunciation of a StateParty becomes effective, the Committee shall not commence considerationof any new matter regarding that State."
+    },
+    {
+      "id": "CAT_Art_32",
+      "label": "Artikel 32",
+      "article_number": "32",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Secretary-General of the United Nations shall inform allStates Members of the United Nations and all States which havesigned this Convention or acceded to it of the following:(a) Signatures, ratifications and accessions under articles25 and 26;(b) The date of entry into force of this Convention underarticle 27 and the date of the entry into force of any amendmentsunder article 29;(c) Denunciations under article 31."
+      ],
+      "text": "The Secretary-General of the United Nations shall inform allStates Members of the United Nations and all States which havesigned this Convention or acceded to it of the following:(a) Signatures, ratifications and accessions under articles25 and 26;(b) The date of entry into force of this Convention underarticle 27 and the date of the entry into force of any amendmentsunder article 29;(c) Denunciations under article 31.",
+      "text_en": "The Secretary-General of the United Nations shall inform allStates Members of the United Nations and all States which havesigned this Convention or acceded to it of the following:(a) Signatures, ratifications and accessions under articles25 and 26;(b) The date of entry into force of this Convention underarticle 27 and the date of the entry into force of any amendmentsunder article 29;(c) Denunciations under article 31."
+    },
+    {
+      "id": "CAT_Art_33",
+      "label": "Artikel 33",
+      "article_number": "33",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. This Convention, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited with the Secretary-General of the United Nations.",
+        "2. The Secretary-General of the United Nations shall transmitcertified copies of this Convention to all States."
+      ],
+      "text": "1. This Convention, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited with the Secretary-General of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of this Convention to all States.",
+      "text_en": "1. This Convention, of which the Arabic, Chinese, English,French, Russian and Spanish texts are equally authentic, shallbe deposited with the Secretary-General of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of this Convention to all States."
+    }
+  ]
+}

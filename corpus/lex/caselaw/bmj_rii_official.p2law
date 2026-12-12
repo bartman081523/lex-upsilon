@@ -1,0 +1,40 @@
+℧ CaselawBucket_BMJ_RII_XML_Rechtsprechung @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::bucket_meta() : Lex stage 0 ↦ {
+        return {
+            slug: "bmj_rii_official",
+            instrument_id: "BMJ_RII_XML_Rechtsprechung",
+            abbr: "BMJ-RII",
+            title_de: "Amtliche XML-Entscheidungen Rechtsprechung im Internet",
+            total_cases: 3,
+            source_sha256: "6b87d0a7d12cd788cc6cde28c63354879196510c2162a7951d2b5d9ed2104a5b"
+        };
+    }
+
+    ::decisions() : List<Lex> stage 0 ↦ {
+        return [
+            { id: "RII_BVERWG_9_B_3_09", court: "BVerwG 9. Senat", date: "2010-01-08", file_number: "9 B 3/09", ecli: "", topic: "BMJ RII Official XML: BVerwG 9 B 3/09", cited_norms: ["§ 85 Abs. 2 ZPO"], raw_sha256: "f6ae2f516c8e0783729f7c26dfa03545ffa3534ed5fcc0bed25d390495e25732", excerpt: "[TENOR] Die Beschwerde des Klägers gegen die Nichtzulassung der Revision in dem Urteil des Oberverwaltungsgerichts des Landes Sachsen-Anhalt vom 2. September 2008 wird verworfen. Der Kläger trägt die Kosten des Beschwerdeverfahrens. Der Wert des Streitgegenstandes wird für das Beschwerdeverfahren auf 1 852,82 € festgesetzt.\n\n[GRUENDE] 1 Die Beschwerde ist als unzulässig zu verwerfen. Sie ist nicht innerhalb von zwei Monaten nach der Zustellung des vollständigen Urteils, das der Kläger angreift, begründet worden (§ 133 Abs. 3 Satz 1 und 2 VwGO). Die Beschwerdebegründung ist am letzten Tag der Begründungsfrist entgegen § 133 Abs. 3 Satz 2 VwGO und der zutreffenden Rechtsmittelbelehrung des angefochtenen Urteils nicht bei dem Oberverwaltungsgericht, sondern per Telefax beim Bundesverwaltungsgericht eingereicht worden. Erst am Folgetag - also nach Ablauf der Beschwerdebegründungsfrist und damit verspätet - wurde die Beschwerdebegründung an das Oberverwaltungsgericht übermittelt. 2 Dem Kläger ist keine Wiedereinsetzung in die versäumte Beschwerdebegründungsfrist zu gewähren (§ 60 Abs. 1 VwGO). 3 Der Kläger trägt hierzu vor: Sein Prozessbevollmächtigter habe den Entwurf der Beschwerdebeg" },
+            { id: "RII_BGH_IX_ZB_72_08", court: "BGH 9. Zivilsenat", date: "2010-01-14", file_number: "IX ZB 72/08", ecli: "", topic: "BMJ RII Official XML: BGH IX ZB 72/08", cited_norms: ["§ 4 InsO, § 13 ZPO, § 251 ZPO"], raw_sha256: "ca286575e85f5dd9f6a8c26f5ac9e9bffd07d85f83f827fde9a6af6279718d0f", excerpt: "[TENOR] Der Antrag des weiteren Beteiligten zu 2 auf Bewilligung von Prozesskostenhilfe wird abgelehnt. Die Rechtsbeschwerde gegen den Beschluss der 6. Zivilkammer des Landgerichts Aachen vom 17. März 2008 wird auf Kosten der Schuldnerin als unzulässig verworfen. Der Gegenstandswert des Rechtsbeschwerdeverfahrens wird auf 50.000 € festgesetzt.\n\n[GRUENDE] 1 1. Einer Entscheidung steht nicht entgegen, dass die Schuldnerin das Ruhen des Verfahrens beantragt hat. Die Vorschrift über das Ruhen des Verfahrens (§ 251 ZPO) ist im grundsätzlich eilbedürftigen, auf eine rasche Befriedigung der Gläubiger angelegten Insolvenzverfahren und damit auch im Verfahren über eine insolvenzrechtliche Rechtsbeschwerde nicht anwendbar (MünchKomm-InsO/Ganter, 2. Aufl. § 4 Rn. 15; Jaeger/Gerhardt, InsO § 4 Rn. 57; HK-InsO/Kirchhof, 5. Aufl. § 4 Rn. 25; HmbKomm-InsO/Rüther, 3. Aufl. § 4 Rn. 57). Im Übrigen hat die weitere Beteiligte zu 1, die als Gläubigerin die Eröffnung des Insolvenzverfahrens beantragt hat, als Rechtsbeschwerdegegnerin dem Antrag nicht zugestimmt. 2 2. Dem weiteren Beteiligten zu 2 kann nach § 4 InsO in Verbindung mit §§ 114 ff ZPO keine Prozesskostenhilfe gewährt werden, weil er im Rech" },
+            { id: "RII_BGH_IX_ZB_76_09", court: "BGH 9. Zivilsenat", date: "2010-01-14", file_number: "IX ZB 76/09", ecli: "", topic: "BMJ RII Official XML: BGH IX ZB 76/09", cited_norms: ["§ 315 InsO, § 13 ZPO, § 16 ZPO, § 3 EGV 1346/2000"], raw_sha256: "cf4f1452633e084572dbbf146fc067c5241b1a7f1f20f7041b2ccf2259431d5b", excerpt: "[TENOR] Die Rechtsbeschwerde gegen den Beschluss der 14. Zivilkammer des Landgerichts München I vom 14. Februar 2009 wird auf Kosten des Antragstellers als unzulässig verworfen. Der Gegenstandswert des Rechtsbeschwerdeverfahrens wird auf 50.000 € festgesetzt.\n\n[GRUENDE] 1 Die Rechtsbeschwerde ist statthaft (§ 574 Abs. 1 Satz 1 Nr. 1 ZPO in Verbindung mit §§ 6, 7, 34 Abs. 1 InsO), jedoch unzulässig. Die nach § 574 Abs. 2 ZPO geltend gemachten Zulässigkeitsgründe liegen nicht vor; weder hat die Rechtssache grundsätzliche Bedeutung noch erfordert die Sicherung einer einheitlichen Rechtsprechung eine Entscheidung des Rechtsbeschwerdegerichts. 2 1. Die Frage der örtlichen Zuständigkeit des Amtsgerichts München für die Eröffnung des Nachlassinsolvenzverfahrens wäre schon nicht entscheidungserheblich, wenn die internationale Zuständigkeit der deutschen Gerichte nicht gegeben wäre. Wäre § 3 EuInsVO für das Nachlassinsolvenzverfahren anwendbar (nach wohl herrschender Meinung ist dies zu bejahen; vgl. HK-InsO/Marotzke, 5. Aufl. § 315 Rn. 8 m.w.N.), schiede die internationale Zuständigkeit der deutschen Gerichte aus, weil der Schuldner den Mittelpunkt seiner hauptsächlichen Interessen in Span" }
+        ];
+    }
+
+    ::anchor_precedents() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.binding_precedent_respected else ⊥(GROUNDING_ANCHOR_INVALID, "BVerfG § 31 BVerfGG / Art. 20 Abs. 3 GG binding precedent ignored");
+        ℧.trace.caselaw_anchor ⇾ {
+            instrument_id: "BMJ_RII_XML_Rechtsprechung",
+            case_count: 3,
+            sha256: "6b87d0a7d12cd788cc6cde28c63354879196510c2162a7951d2b5d9ed2104a5b"
+        };
+        return true;
+    }
+
+    pipeline { bucket_meta, decisions, anchor_precedents }
+}

@@ -1,0 +1,215 @@
+{
+  "instrument_id": "ICCPR_OP1",
+  "abbreviation": "IPbpR-OP1",
+  "title_de": "Erstes Fakultativprotokoll zum Internationalen Pakt über bürgerliche und politische Rechte",
+  "title_en": "First Optional Protocol to the ICCPR",
+  "jurisdiction": "UN",
+  "language": "en",
+  "norm_rank": "un_treaty",
+  "source": {
+    "url": "https://raw.githubusercontent.com/lawchat-oss/open-treaties/main/data/iccpr-op1.json",
+    "retrieved_utc": "2026-12-11T06:06:27+00:00",
+    "raw_file": "raw/un_expanded/iccpr-op1.json",
+    "raw_sha256": "cb0ca1069b8bdb9a91b24c282a691ea3a3e12da569719a312532471b2825e954",
+    "raw_bytes": 14214,
+    "provider": "lawchat-oss/open-treaties"
+  },
+  "total_articles": 14,
+  "articles": [
+    {
+      "id": "ICCPR_OP1_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "A State Party to the Covenant that becomes a Party to thepresent Protocol recognizes the competence of the Committee toreceive and consider communications from individuals subjectto its jurisdiction who claim to be victims of a violation bythat State Party of any of the rights set forth in the Covenant.No communication shall be received by the Committee if it concernsa State Party to the Covenant which is not a Party to the presentProtocol."
+      ],
+      "text": "A State Party to the Covenant that becomes a Party to thepresent Protocol recognizes the competence of the Committee toreceive and consider communications from individuals subjectto its jurisdiction who claim to be victims of a violation bythat State Party of any of the rights set forth in the Covenant.No communication shall be received by the Committee if it concernsa State Party to the Covenant which is not a Party to the presentProtocol.",
+      "text_en": "A State Party to the Covenant that becomes a Party to thepresent Protocol recognizes the competence of the Committee toreceive and consider communications from individuals subjectto its jurisdiction who claim to be victims of a violation bythat State Party of any of the rights set forth in the Covenant.No communication shall be received by the Committee if it concernsa State Party to the Covenant which is not a Party to the presentProtocol."
+    },
+    {
+      "id": "ICCPR_OP1_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Subject to the provisions of article 1, individuals who claimthat any of their rights enumerated in the Covenant have beenviolated and who have exhausted all available domestic remediesmay submit a written communication to the Committee for consideration."
+      ],
+      "text": "Subject to the provisions of article 1, individuals who claimthat any of their rights enumerated in the Covenant have beenviolated and who have exhausted all available domestic remediesmay submit a written communication to the Committee for consideration.",
+      "text_en": "Subject to the provisions of article 1, individuals who claimthat any of their rights enumerated in the Covenant have beenviolated and who have exhausted all available domestic remediesmay submit a written communication to the Committee for consideration."
+    },
+    {
+      "id": "ICCPR_OP1_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Committee shall consider inadmissible any communciationunder the present Protocol which is anonymous, or which it considersto be an abuse of the right of submission of such communicationsor to be incompatible with the provisions of the Covenant."
+      ],
+      "text": "The Committee shall consider inadmissible any communciationunder the present Protocol which is anonymous, or which it considersto be an abuse of the right of submission of such communicationsor to be incompatible with the provisions of the Covenant.",
+      "text_en": "The Committee shall consider inadmissible any communciationunder the present Protocol which is anonymous, or which it considersto be an abuse of the right of submission of such communicationsor to be incompatible with the provisions of the Covenant."
+    },
+    {
+      "id": "ICCPR_OP1_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Subject to the provisions of article 3, the Committee shallbring any communications submitted to it under the present Protocolto the attention of the State Party to the present Protocol allegedto be violating any provision of the Covenant.",
+        "2. Within six months, the receiving State shall submit tothe Committee written explanations or statements clarifying thematter and the remedy, if any, that may have been taken by thatState."
+      ],
+      "text": "1. Subject to the provisions of article 3, the Committee shallbring any communications submitted to it under the present Protocolto the attention of the State Party to the present Protocol allegedto be violating any provision of the Covenant.\n2. Within six months, the receiving State shall submit tothe Committee written explanations or statements clarifying thematter and the remedy, if any, that may have been taken by thatState.",
+      "text_en": "1. Subject to the provisions of article 3, the Committee shallbring any communications submitted to it under the present Protocolto the attention of the State Party to the present Protocol allegedto be violating any provision of the Covenant.\n2. Within six months, the receiving State shall submit tothe Committee written explanations or statements clarifying thematter and the remedy, if any, that may have been taken by thatState."
+    },
+    {
+      "id": "ICCPR_OP1_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The Committee shall consider communications received underthe present Protocol in the light of all written informationmade available to it by the individual and by the State Partyconcerned.",
+        "2. The Committee shall not consider any communication froman individual unless it has ascertained that:(a) The same matter is not being examined under another procedureof international investigation or settlement;(b) The individual has exhausted all available domestic remedies.This shall not be the rule where the application of the remediesis unreasonably prolonged.",
+        "3. The Committee shall hold closed meetings when examiningcommunications under the present Protocol.",
+        "4. The Committee shall forward its views to the State Partyconcerned and to the individual."
+      ],
+      "text": "1. The Committee shall consider communications received underthe present Protocol in the light of all written informationmade available to it by the individual and by the State Partyconcerned.\n2. The Committee shall not consider any communication froman individual unless it has ascertained that:(a) The same matter is not being examined under another procedureof international investigation or settlement;(b) The individual has exhausted all available domestic remedies.This shall not be the rule where the application of the remediesis unreasonably prolonged.\n3. The Committee shall hold closed meetings when examiningcommunications under the present Protocol.\n4. The Committee shall forward its views to the State Partyconcerned and to the individual.",
+      "text_en": "1. The Committee shall consider communications received underthe present Protocol in the light of all written informationmade available to it by the individual and by the State Partyconcerned.\n2. The Committee shall not consider any communication froman individual unless it has ascertained that:(a) The same matter is not being examined under another procedureof international investigation or settlement;(b) The individual has exhausted all available domestic remedies.This shall not be the rule where the application of the remediesis unreasonably prolonged.\n3. The Committee shall hold closed meetings when examiningcommunications under the present Protocol.\n4. The Committee shall forward its views to the State Partyconcerned and to the individual."
+    },
+    {
+      "id": "ICCPR_OP1_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The Committee shall include in its annual report under article45 of the Covenant a summary of its activities under the presentProtocol."
+      ],
+      "text": "The Committee shall include in its annual report under article45 of the Covenant a summary of its activities under the presentProtocol.",
+      "text_en": "The Committee shall include in its annual report under article45 of the Covenant a summary of its activities under the presentProtocol."
+    },
+    {
+      "id": "ICCPR_OP1_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Pending the achievement of the objectives of resolution 1514(XV)adopted by the General Assembly of the United Nations on 14 December1960 concerning the Declaration on the Granting of Independenceto Colonial Countries and Peoples, the provisions of the presentProtocol shall in no way limit the right of petition grantedto these peoples by the Charter of the United Nations and otherinternational conventions and instruments under the United Nationsand its specialized agencies."
+      ],
+      "text": "Pending the achievement of the objectives of resolution 1514(XV)adopted by the General Assembly of the United Nations on 14 December1960 concerning the Declaration on the Granting of Independenceto Colonial Countries and Peoples, the provisions of the presentProtocol shall in no way limit the right of petition grantedto these peoples by the Charter of the United Nations and otherinternational conventions and instruments under the United Nationsand its specialized agencies.",
+      "text_en": "Pending the achievement of the objectives of resolution 1514(XV)adopted by the General Assembly of the United Nations on 14 December1960 concerning the Declaration on the Granting of Independenceto Colonial Countries and Peoples, the provisions of the presentProtocol shall in no way limit the right of petition grantedto these peoples by the Charter of the United Nations and otherinternational conventions and instruments under the United Nationsand its specialized agencies."
+    },
+    {
+      "id": "ICCPR_OP1_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The present Protocol is open for signature by any Statewhich has signed the Covenant.",
+        "2. The present Protocol is subject to ratification by anyState which has ratified or acceded to the Covenant. Instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.",
+        "3. The present Protocol shall be open to accession by anyState which has ratified or acceded to the Covenant.",
+        "4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.",
+        "5. The Secretary-General of the United Nations shall informall States which have signed the present Protocol or accededto it of the deposit of each instrument of ratification or accession."
+      ],
+      "text": "1. The present Protocol is open for signature by any Statewhich has signed the Covenant.\n2. The present Protocol is subject to ratification by anyState which has ratified or acceded to the Covenant. Instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.\n3. The present Protocol shall be open to accession by anyState which has ratified or acceded to the Covenant.\n4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.\n5. The Secretary-General of the United Nations shall informall States which have signed the present Protocol or accededto it of the deposit of each instrument of ratification or accession.",
+      "text_en": "1. The present Protocol is open for signature by any Statewhich has signed the Covenant.\n2. The present Protocol is subject to ratification by anyState which has ratified or acceded to the Covenant. Instrumentsof ratification shall be deposited with the Secretary-Generalof the United Nations.\n3. The present Protocol shall be open to accession by anyState which has ratified or acceded to the Covenant.\n4. Accession shall be effected by the deposit of an instrumentof accession with the Secretary-General of the United Nations.\n5. The Secretary-General of the United Nations shall informall States which have signed the present Protocol or accededto it of the deposit of each instrument of ratification or accession."
+    },
+    {
+      "id": "ICCPR_OP1_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Subject to the entry into force of the Covenant, the presentProtocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nationsof the tenth instrument of ratification or instrument of accession.",
+        "2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor instrument of accession, the present Protocol shall enterinto force three months after the date of the deposit of itsown instrument of ratification or instrument of accession."
+      ],
+      "text": "1. Subject to the entry into force of the Covenant, the presentProtocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nationsof the tenth instrument of ratification or instrument of accession.\n2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor instrument of accession, the present Protocol shall enterinto force three months after the date of the deposit of itsown instrument of ratification or instrument of accession.",
+      "text_en": "1. Subject to the entry into force of the Covenant, the presentProtocol shall enter into force three months after the date ofthe deposit with the Secretary-General of the United Nationsof the tenth instrument of ratification or instrument of accession.\n2. For each State ratifying the present Protocol or accedingto it after the deposit of the tenth instrument of ratificationor instrument of accession, the present Protocol shall enterinto force three months after the date of the deposit of itsown instrument of ratification or instrument of accession."
+    },
+    {
+      "id": "ICCPR_OP1_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions."
+      ],
+      "text": "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions.",
+      "text_en": "The provisions of the present Protocol shall extend to allparts of federal States without any limitations or exceptions."
+    },
+    {
+      "id": "ICCPR_OP1_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Any State Party to the present Protocol may propose anamendment and file it with the Secretary-General of the UnitedNations. The Secretary-General shall thereupon communicate anyproposed amendments to the States Parties to the present Protocolwith a request that they notify him whether they favour a conferenceof States Parties for the purpose of considering and voting uponthe proposal. In the event that at least one third of the StatesParties favours such a conference, the Secretary-General shallconvene the conference under the auspices of the United Nations.Any amendment adopted by a majority of the States Parties presentand voting at the conference shall be submitted to the GeneralAssembly of the United Nations for approval.",
+        "2. Amendments shall come into force when they have been approvedby the General Assembly of the United Nations and accepted bya two-thirds majority of the States Parties to the present Protocolin accordance with their respective constitutional processes.",
+        "3. When amendments come into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of the present Protocoland any earlier amendment which they have accepted."
+      ],
+      "text": "1. Any State Party to the present Protocol may propose anamendment and file it with the Secretary-General of the UnitedNations. The Secretary-General shall thereupon communicate anyproposed amendments to the States Parties to the present Protocolwith a request that they notify him whether they favour a conferenceof States Parties for the purpose of considering and voting uponthe proposal. In the event that at least one third of the StatesParties favours such a conference, the Secretary-General shallconvene the conference under the auspices of the United Nations.Any amendment adopted by a majority of the States Parties presentand voting at the conference shall be submitted to the GeneralAssembly of the United Nations for approval.\n2. Amendments shall come into force when they have been approvedby the General Assembly of the United Nations and accepted bya two-thirds majority of the States Parties to the present Protocolin accordance with their respective constitutional processes.\n3. When amendments come into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of the present Protocoland any earlier amendment which they have accepted.",
+      "text_en": "1. Any State Party to the present Protocol may propose anamendment and file it with the Secretary-General of the UnitedNations. The Secretary-General shall thereupon communicate anyproposed amendments to the States Parties to the present Protocolwith a request that they notify him whether they favour a conferenceof States Parties for the purpose of considering and voting uponthe proposal. In the event that at least one third of the StatesParties favours such a conference, the Secretary-General shallconvene the conference under the auspices of the United Nations.Any amendment adopted by a majority of the States Parties presentand voting at the conference shall be submitted to the GeneralAssembly of the United Nations for approval.\n2. Amendments shall come into force when they have been approvedby the General Assembly of the United Nations and accepted bya two-thirds majority of the States Parties to the present Protocolin accordance with their respective constitutional processes.\n3. When amendments come into force, they shall be bindingon those States Parties which have accepted them, other StatesParties still being bound by the provisions of the present Protocoland any earlier amendment which they have accepted."
+    },
+    {
+      "id": "ICCPR_OP1_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. Any State Party may denounce the present Protocol at anytime by written notification addressed to the Secretary-Generalof the United Nations. Denunciation shall take effect three monthsafter the date of receipt of the notification by the Secretary-General.",
+        "2. Denunciation shall be without prejudice to the continuedapplication of the provisions of the present Protocol to anycommunication submitted under article 2 before the effectivedate of denunciation."
+      ],
+      "text": "1. Any State Party may denounce the present Protocol at anytime by written notification addressed to the Secretary-Generalof the United Nations. Denunciation shall take effect three monthsafter the date of receipt of the notification by the Secretary-General.\n2. Denunciation shall be without prejudice to the continuedapplication of the provisions of the present Protocol to anycommunication submitted under article 2 before the effectivedate of denunciation.",
+      "text_en": "1. Any State Party may denounce the present Protocol at anytime by written notification addressed to the Secretary-Generalof the United Nations. Denunciation shall take effect three monthsafter the date of receipt of the notification by the Secretary-General.\n2. Denunciation shall be without prejudice to the continuedapplication of the provisions of the present Protocol to anycommunication submitted under article 2 before the effectivedate of denunciation."
+    },
+    {
+      "id": "ICCPR_OP1_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "Irrespective of the notifications made under article 8, paragraph5, of the present Protocol, the Secretary-General of the UnitedNations shall inform all States referred to in article 48, paragraphI, of the Covenant of the following particulars:(a) Signatures, ratifications and accessions under article8;(b) The date of the entry into force of the present Protocolunder article 9 and the date of the entry into force of any amendmentsunder article 11;(c) Denunciations under article 12."
+      ],
+      "text": "Irrespective of the notifications made under article 8, paragraph5, of the present Protocol, the Secretary-General of the UnitedNations shall inform all States referred to in article 48, paragraphI, of the Covenant of the following particulars:(a) Signatures, ratifications and accessions under article8;(b) The date of the entry into force of the present Protocolunder article 9 and the date of the entry into force of any amendmentsunder article 11;(c) Denunciations under article 12.",
+      "text_en": "Irrespective of the notifications made under article 8, paragraph5, of the present Protocol, the Secretary-General of the UnitedNations shall inform all States referred to in article 48, paragraphI, of the Covenant of the following particulars:(a) Signatures, ratifications and accessions under article8;(b) The date of the entry into force of the present Protocolunder article 9 and the date of the entry into force of any amendmentsunder article 11;(c) Denunciations under article 12."
+    },
+    {
+      "id": "ICCPR_OP1_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "",
+      "title_en": "",
+      "language": "en",
+      "paragraphs": [
+        "1. The present Protocol, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall be depositedin the archives of the United Nations.",
+        "2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant."
+      ],
+      "text": "1. The present Protocol, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall be depositedin the archives of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant.",
+      "text_en": "1. The present Protocol, of which the Chinese, English, French,Russian and Spanish texts are equally authentic, shall be depositedin the archives of the United Nations.\n2. The Secretary-General of the United Nations shall transmitcertified copies of the present Protocol to all States referredto in article 48 of the Covenant."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_petition", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrPetition @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 17 GG" : "[Auszug] Jedermann hat das Recht, sich einzeln oder in Gemeinschaft mit anderen schriftlich mit Bitten oder Beschwerden an die zuständigen Stellen und an die Volksvertretung zu wenden.";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+    law "Art. 45c GG" : "[Auszug] (1) Der Bundestag bestellt einen Petitionsausschuß, dem die Behandlung der nach Artikel 17 an den Bundestag gerichteten Bitten und Beschwerden obliegt. …";
+
+    ::normanker() : Bool ↦ {
+        // Petitionsrecht (Art. 17 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_17", "GG_Art_19", "GG_Art_45c"];
+        return true;
+    }
+
+    ::petition_schutzbereich() : Bool stage 0 ↦ {
+        // Eine Bitte oder Beschwerde ist an die zustaendige Stelle gerichtet (GG_Art_17)
+        ⊢ ℧.evidence.petition_an_zustaendige_stelle else ⊥(KEINE_PETITION, "Art. 17 GG: das Recht, Bitten oder Beschwerden an die zustaendigen Stellen zu richten");
+        ℧.trace.petition_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::befassung() : Bool stage 1 ↦ {
+        // Die Petition wird sachlich beschieden und der Petent informiert (GG_Art_45c)
+        ⊢ ℧.evidence.petition_beschieden else ⊥(PETITION_NICHT_BESCHIEDEN, "Art. 45c GG: Petitionsausschuss, Berichtspflicht an den Bundestag");
+        ℧.trace.befassung ⇾ true;
+        return true;
+    }
+
+    ::keine_sanktion() : Bool stage 2 ↦ {
+        // Aus der Petitionserhebung entsteht kein Nachteil (GG_Art_17)
+        ⊢ ℧.evidence.keine_sanktion_wegen_petition else ⊥(REPRESSION_WEGEN_PETITION, "Art. 17 GG: niemand darf wegen der Erhebung einer Petition Nachteile erleiden");
+        ℧.trace.keine_sanktion ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        petition_schutzbereich,
+        befassung,
+        keine_sanktion
+    }
+}

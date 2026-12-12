@@ -1,0 +1,67 @@
+{
+  "instruments": [
+    {
+      "slug": "gg",
+      "instrument_id": "GG",
+      "abbreviation": "GG",
+      "title_de": "Grundgesetz für die Bundesrepublik Deutschland",
+      "title_en": "Basic Law for the Federal Republic of Germany",
+      "total_articles": 201,
+      "json_file": "gg.json"
+    },
+    {
+      "slug": "crpd",
+      "instrument_id": "CRPD",
+      "abbreviation": "UN-BRK",
+      "title_de": "Übereinkommen über die Rechte von Menschen mit Behinderungen",
+      "title_en": "Convention on the Rights of Persons with Disabilities",
+      "total_articles": 50,
+      "json_file": "crpd.json"
+    },
+    {
+      "slug": "crc",
+      "instrument_id": "CRC",
+      "abbreviation": "UN-KRK",
+      "title_de": "Übereinkommen über die Rechte des Kindes",
+      "title_en": "Convention on the Rights of the Child",
+      "total_articles": 54,
+      "json_file": "crc.json"
+    },
+    {
+      "slug": "udhr",
+      "instrument_id": "UDHR",
+      "abbreviation": "AEMR",
+      "title_de": "Allgemeine Erklärung der Menschenrechte",
+      "title_en": "Universal Declaration of Human Rights",
+      "total_articles": 30,
+      "json_file": "udhr.json"
+    },
+    {
+      "slug": "un-charter",
+      "instrument_id": "UN_CHARTER",
+      "abbreviation": "UN-Charta",
+      "title_de": "Charta der Vereinten Nationen",
+      "title_en": "Charter of the United Nations",
+      "total_articles": 111,
+      "json_file": "un-charter.json"
+    },
+    {
+      "slug": "iccpr",
+      "instrument_id": "ICCPR",
+      "abbreviation": "IPbpR",
+      "title_de": "Internationaler Pakt über bürgerliche und politische Rechte",
+      "title_en": "International Covenant on Civil and Political Rights",
+      "total_articles": 53,
+      "json_file": "iccpr.json"
+    },
+    {
+      "slug": "icescr",
+      "instrument_id": "ICESCR",
+      "abbreviation": "IPwskR",
+      "title_de": "Internationaler Pakt über wirtschaftliche, soziale und kulturelle Rechte",
+      "title_en": "International Covenant on Economic, Social and Cultural Rights",
+      "total_articles": 31,
+      "json_file": "icescr.json"
+    }
+  ]
+}

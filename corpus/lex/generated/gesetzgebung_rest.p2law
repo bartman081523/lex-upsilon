@@ -1,0 +1,41 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gesetzgebung_rest", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GesetzgebungRest @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 80a GG" : "[Auszug] (1) Ist in diesem Grundgesetz oder in einem Bundesgesetz über die Verteidigung einschließlich des Schutzes der Zivilbevölkerung bestimmt, …";
+
+    ::normanker() : Bool ↦ {
+        // Ausschussverfahren und Notverordnung nach Art. 80a GG
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_80a"];
+        return true;
+    }
+
+    ::notverordnung_feststellung() : Bool stage 0 ↦ {
+        // Bei Anwendung auf den Verteidigungsfall ist der Stand des Bundesrechts bestimmt (GG_Art_80a)
+        ⊢ ℧.evidence.anwendungsfall_festgestellt else ⊥(NOTVERORDNUNG_NICHT_GEDECKT, "Art. 80a Abs. 1 GG: Anwendung setzt Verteidigungsfall voraus");
+        ℧.trace.notverordnung_feststellung ⇾ true;
+        return true;
+    }
+
+    ::zustimmung_bundesrat() : Bool stage 1 ↦ {
+        // Rechtsverordnungen nach Art. 80a beduerfen der Zustimmung des Bundesrates (GG_Art_80a)
+        ⊢ ℧.evidence.bundesrat_hat_zugestimmt else ⊥(BUNDESRAT_ZUSTIMMUNG_FEHLT, "Art. 80a Abs. 1 S. 2 GG: Zustimmung des Bundesrates erforderlich");
+        ℧.trace.zustimmung_bundesrat ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        notverordnung_feststellung,
+        zustimmung_bundesrat
+    }
+}

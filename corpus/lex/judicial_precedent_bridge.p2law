@@ -1,0 +1,142 @@
+℧ JudicialPrecedentBridge @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    ::embedded_check() : Bool stage 0 ↦ {
+        is_self ≔ ℧.evidence.state_or_system_is_party;
+        ℧.trace.lambda ⇾ is_self;
+        if is_self {
+            ℧.trace.state ⇾ |We⟩;
+            ℧.trace.bias_disclosure ⇾ true;
+        } else {
+            ℧.trace.state ⇾ |I⟩;
+            ℧.trace.bias_disclosure ⇾ false;
+        }
+        return is_self;
+    }
+
+    ::anchor_caselaw_hierarchy() : Bool stage 1 ↦ {
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG floor violated");
+        ⊢ ℧.lex.binding_precedent_respected else ⊥(GROUNDING_ANCHOR_INVALID, "§ 31 BVerfGG / Art. 20 Abs. 3 GG Bindungswirkung verletzt");
+        ℧.trace.precedent_anchors ⇾ {
+            total_decisions: 24,
+            bverfg_sha256: "73d9c35a8c54bf36fd4e7e097f1d7801fba99cdbd3d105e59d0a2f5d460ddcf8",
+            bgh_sha256: "c348a831c01d1b190544510379d10a73542739c9b383b41c28da3d54bcc4338e",
+            bverwg_bsg_sha256: "578274e411767e550c4ee2286c994443fd69acd8d4f812b365a10bd8b5f8bf46",
+            appellate_sha256: "329ef25384ef83f9b12c151eedc431d5ffba5b759002abb8fe821e40189ac936",
+            leading_cases: [
+                "BVerfG 1 BvR 1667/22 (Art. 6 GG / § 1666 BGB)",
+                "BVerfG 1 BvL 8/15 (UN-BRK Art. 12 / Selbstbestimmung)",
+                "BGH XII ZB 149/16 (§ 1666 BGB / § 26 FamFG Amtsermittlung)",
+                "BGH XII ZB 251/16 (§ 162 FamFG Beteiligtenstellung)",
+                "BGH III ZR 34/25 (§ 42 SGB VIII / Amtshaftung)",
+                "BVerwG 5 C 3/24 (§ 42 SGB VIII Inobhutnahme)",
+                "EuGH C-568/25 (Art. 22 DSGVO automatisierte Entscheidung)",
+                "VGH BW 14 S 2054/24 (§ 35a VwVfG)"
+            ]
+        };
+        return true;
+    }
+
+    ::fallacy_scanner() : Bool stage 2 ↦ {
+        scan ≔ scan_fallacies(℧.audit.flags);
+        ℧.trace.fallacy_scan ⇾ scan;
+        eff_gamma ≔ scan.gamma_max;
+        if ℧.audit.gamma_max > eff_gamma {
+            eff_gamma ≔ ℧.audit.gamma_max;
+        }
+        ⊢ eff_gamma < 4 else ⊥(UNMITIGATED_FALLACY_GATE, "Unmitigierter Zirkelschluss bei Präjudizienanwendung >= 4");
+        return true;
+    }
+
+    ::falsification_engine() : Bool stage 3 ↦ {
+        ⊢ ℧.audit.steelman_present else ⊥(UNMITIGATED_FALLACY_GATE, "Distinguishing / Gegen-Präjudiz (Steelman) erforderlich");
+        ℧.trace.falsification ⇾ {
+            steelman_checked: ℧.audit.steelman_present,
+            crucis_defined: ℧.audit.crucis_defined
+        };
+        return true;
+    }
+
+    ::evidence_grade() : Float stage 4 ↦ {
+        g ≔ ℧.evidence.claim_grade;
+        ⊢ min_grade_ok(g) else ⊥(INSUFFICIENT_EVIDENCE, "Grade::E trägt keine Abweichung von höchstrichterlicher Rechtsprechung");
+        cred ≔ grade_credibility(g);
+        ℧.trace.credibility ⇾ cred;
+        return cred;
+    }
+
+    ::superpose() : Superpose<Verdict> stage 5 ↦ {
+        st_type ≔ classify_superpose(℧.evidence.superposition_mode);
+        ℧.trace.superposition_type ⇾ st_type;
+        p_follow ≔ born_prob(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im);
+        ℧.trace.psi ⇾ p_follow;
+        cands ≔ q_amp(℧.evidence.amp_restrict_re, ℧.evidence.amp_restrict_im, "DISTINGUISH_EXPLICIT_RATIO")
+              ⨁ q_amp(℧.evidence.amp_accommodate_re, ℧.evidence.amp_accommodate_im, "FOLLOW_CONSTITUTIONAL_PRECEDENT");
+        ℧.trace.candidates ⇾ cands;
+        return cands;
+    }
+
+    ::metamorphose() : Proposal stage 7 ↦ {
+        // Rechtsprechungsänderung nur als prospektiver Vorlage-Entwurf für Epoche 2 (§ 132 GVG / BVerfG)
+        ℧.trace.next_epoch_proposal ⇾ {
+            target_epoch: 2,
+            reason: "Prospektive Senatsvorlage / verfassungskonforme Fortbildung bei gewandelten Tatsachen",
+            requires_invariance: true
+        };
+        return ℧.trace.next_epoch_proposal;
+    }
+
+    ::recursive_judge() : Float stage 8 ↦ {
+        relaxed ≔ □(0.0 - self_prev, ⚓(℧.lex.equilibrium_anchor), fuel 12, wick 0.85);
+        ℧.trace.wick_equilibrium ⇾ relaxed;
+        return relaxed;
+    }
+
+    ::invariance_check() : Bool stage 9 ↦ {
+        phi_ok ≔ ℧.lex.reciprocity_axiom && ℧.evidence.non_discrimination_invariant;
+        ℧.trace.phi ⇾ phi_ok;
+        return phi_ok;
+    }
+
+    ::consensus() : Verdict stage 11 ↦ {
+        score_follow ≔ consensus_score(℧.trace.credibility, ℧.trace.psi, ℧.trace.phi, 0.0);
+        score_dist ≔ consensus_score(℧.trace.credibility, 0.25, ℧.trace.phi, 0.0);
+        bal ≔ weighted(score_dist, "DISTINGUISH_EXPLICIT_RATIO")
+            ⨁ weighted(score_follow, "FOLLOW_CONSTITUTIONAL_PRECEDENT");
+        chosen ≔ select_ruling(bal);
+        ℧.trace.verdict ⇾ chosen;
+        return chosen;
+    }
+
+    ::reflect() : Bool stage 13 ↦ {
+        hc ≔ heterological_check(℧.audit.self_falsifiable, ℧.audit.burden_met, ℧.audit.steelman_present);
+        ℧.trace.heterological_check ⇾ hc;
+        return hc.pass;
+    }
+
+    ::introspective_delta() : Float stage 14 ↦ {
+        eps ≔ compute_epsilon(℧.audit.epsilon_probes);
+        ℧.trace.eps ⇾ eps;
+        return eps.eps_mean;
+    }
+
+    pipeline {
+        embedded_check,
+        anchor_caselaw_hierarchy,
+        fallacy_scanner,
+        falsification_engine,
+        evidence_grade,
+        superpose,
+        metamorphose,
+        recursive_judge,
+        invariance_check,
+        consensus,
+        reflect,
+        introspective_delta
+    }
+}

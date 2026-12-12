@@ -1,0 +1,106 @@
+(* ============================================================================
+   LEX-℧ (p2-stable Dialect) — Formal LL(1)/PEG-Unambiguous EBNF Grammar
+   Version: 1.0.0
+   Canonicalization: Bijective ASCII <-> Unicode lexical mapping
+   ============================================================================ *)
+
+program         := construct_decl ;
+
+construct_decl  := ("construct" | "℧") IDENT version_clause "{" block_list "}" ;
+version_clause  := "@" STRING_LIT ("epoch" INT_LIT)? ;
+
+block_list      := block+ ;
+block           := strata_block
+                 | module_decl
+                 | pipeline_decl ;
+
+(* --- Four Disjoint Typed Strata (State Space) --- *)
+strata_block    := "strata" "{" stratum_entry* "}" ;
+stratum_entry   := stratum_name ":" type_expr ("frozen" | "append_only" | "epistemic" | "trace") ";" ;
+stratum_name    := "lex" | "evidence" | "audit" | "trace" ;
+
+(* --- Typed, Non-Overloaded p2-stable Modules --- *)
+module_decl     := "::" IDENT "(" param_list? ")" ":" type_expr stage_tag? ("=>" | "↦") "{" stmt_list "}" ;
+stage_tag       := "stage" INT_LIT ;
+param_list      := param ("," param)* ;
+param           := IDENT ":" type_expr ;
+
+(* --- Deterministic Pipeline Order --- *)
+pipeline_decl   := "pipeline" "{" IDENT ("," IDENT)* "}" ;
+
+(* --- Statements (Strict Separation of Binding vs Effect-Emit) --- *)
+stmt_list       := stmt* ;
+stmt            := let_stmt
+                 | emit_stmt
+                 | require_stmt
+                 | if_stmt
+                 | default_scope_stmt
+                 | return_stmt ;
+
+let_stmt        := IDENT (":=" | "≔") expr ";" ;
+emit_stmt       := target_path ("~>" | "⇾") expr ";" ;
+target_path     := ("℧" | "U") "." IDENT ("." IDENT)* ;
+
+require_stmt    := ("require" | "⊢") expr ("else" error_expr)? ";" ;
+if_stmt         := "if" expr "{" stmt_list "}" ("else" "{" stmt_list "}")? ;
+return_stmt     := "return" expr ";" ;
+
+(* --- Catala-style Prioritised Defaults (base / exception) ---
+   `exception "e" base "b"` overrides branch "b" whenever "e" is active,
+   independent of whether "b" is active. `exception "e"` without a `base`
+   clause is the wildcard form and overrides every default branch. A scope
+   with no active branch is DEFAULT_GAP; two surviving branches without a
+   priority relation are DEFAULT_CONFLICT — never guessed. *)
+default_scope_stmt := "default_scope" IDENT "{" default_branch+ "}" ;
+default_branch  := (("base" STRING_LIT)
+                  | ("exception" STRING_LIT ("base" STRING_LIT)?))
+                   "when" expr ("↦" | "=>") expr ";" ;
+
+(* --- Expressions with Unambiguous Precedence --- *)
+expr            := impl_expr ;
+impl_expr       := or_expr (("->" | "→" | "->s" | "→ₛ") or_expr)* ;
+or_expr         := and_expr (("||" | "∨") and_expr)* ;
+and_expr        := cmp_expr (("&&" | "∧") cmp_expr)* ;
+cmp_expr        := sup_expr (("==" | "!=" | "<=" | ">=" | "<" | ">") sup_expr)* ;
+sup_expr        := add_expr (("(+)" | "⨁") add_expr)* ;
+add_expr        := mul_expr (("+" | "-") mul_expr)* ;
+mul_expr        := unary_expr (("*" | "/" | "compose" | "∘") unary_expr)* ;
+unary_expr      := ("!" | "¬") unary_expr
+                 | modal_expr ;
+
+(* --- Guarded Recursion, Well-Founded Grounding & Wick-Rotated Contraction --- *)
+modal_expr      := ("box" | "□") "(" expr "," ("anchor" | "⚓") "(" expr ")" ("," "fuel" INT_LIT)? ("," "wick" FLOAT_LIT)? ")"
+                 | primary ;
+
+primary         := literal
+                 | call_expr
+                 | record_lit
+                 | list_lit
+                 | path_expr
+                 | "(" expr ")" ;
+
+call_expr       := IDENT "(" arg_list? ")" ;
+arg_list        := expr ("," expr)* ;
+
+record_lit      := "{" (field_init ("," field_init)* ","?)? "}" ;
+field_init      := IDENT ":" expr ;
+
+list_lit        := "[" (expr ("," expr)* ","?)? "]" ;
+path_expr       := (("℧" | "U") | IDENT) ("." IDENT)* ;
+
+(* --- Types & Error Algebra --- *)
+type_expr       := "Type" | "Bool" | "Int" | "Float" | "String"
+                 | "Lex" | "Evidence" | "Grade" | "FallacyVec"
+                 | "Verdict" | "Proposal" | "State" | "Bottom" | "⊥"
+                 | "Box" "<" type_expr ">"
+                 | "Superpose" "<" type_expr ">"
+                 | "Balance" "<" type_expr ">"
+                 | "List" "<" type_expr ">"
+                 | "Map" "<" type_expr "," type_expr ">" ;
+
+error_expr      := ("⊥" | "BOTTOM") "(" IDENT ("," STRING_LIT)? ")" ;
+
+literal         := INT_LIT | FLOAT_LIT | STRING_LIT | BOOL_LIT | GRADE_LIT | KET_LIT ;
+BOOL_LIT        := "true" | "false" ;
+GRADE_LIT       := "Grade" "::" ("A" | "B" | "C" | "D" | "E") ;
+KET_LIT         := "|" IDENT "⟩" | "|" IDENT ">" ;

@@ -1,0 +1,232 @@
+{
+  "generated_utc": "2026-12-11T04:12:20+00:00",
+  "provider": "Bundesministerium der Justiz — gesetze-im-internet.de",
+  "total_instruments": 16,
+  "total_articles": 3479,
+  "normalized_json": {
+    "bdsg_2018": {
+      "instrument_id": "BDSG",
+      "abbreviation": "BDSG",
+      "title_de": "Bundesdatenschutzgesetz",
+      "path": "de_social_privacy_json/bdsg_2018.json",
+      "sha256": "efb7402689f520c911750c24fb56ba5c034eb747c525356b245544e645ef4f26",
+      "total_articles": 87,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/bdsg_2018/xml.zip",
+        "raw_sha256": "a253f5ff772886c08b2fdeb3a06c1b06951ab618d7fa6601678f021e24a7f69d",
+        "raw_bytes": 46658,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "ttdsg": {
+      "instrument_id": "TDDDG",
+      "abbreviation": "TDDDG",
+      "title_de": "Telekommunikation-Digitale-Dienste-Datenschutz-Gesetz",
+      "path": "de_social_privacy_json/ttdsg.json",
+      "sha256": "56ff3b3b571d17189915947b45f9184acfe146a1298f91e87d9aa3a31d5166f3",
+      "total_articles": 32,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/ttdsg/xml.zip",
+        "raw_sha256": "b083465d46526c00db1c0d677ccd623885ef01e57639e2a5aa3a3d6f9deecbdc",
+        "raw_bytes": 22482,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "ifg": {
+      "instrument_id": "IFG",
+      "abbreviation": "IFG",
+      "title_de": "Informationsfreiheitsgesetz",
+      "path": "de_social_privacy_json/ifg.json",
+      "sha256": "46633ca2f314333024fa7f1c27687088fc7f51c2a6f08ff877fb64e5aa20bf89",
+      "total_articles": 15,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/ifg/xml.zip",
+        "raw_sha256": "1c25e07d23d7c539745068da0569f5314c15c8d44ec2f0152ae2f454fa3bb435",
+        "raw_bytes": 5258,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "vwvfg": {
+      "instrument_id": "VWVFG",
+      "abbreviation": "VwVfG",
+      "title_de": "Verwaltungsverfahrensgesetz",
+      "path": "de_social_privacy_json/vwvfg.json",
+      "sha256": "17f0f3aa7ff85676ee3940831bdc1f13918ad27fd343d8c47ec8d5c1a280f36c",
+      "total_articles": 130,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/vwvfg/xml.zip",
+        "raw_sha256": "85e84dff23fb3492a94e522c5313cebbcd859ab8d313027a6d8b1d996367a1c5",
+        "raw_bytes": 43418,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "vwgo": {
+      "instrument_id": "VWGO",
+      "abbreviation": "VwGO",
+      "title_de": "Verwaltungsgerichtsordnung",
+      "path": "de_social_privacy_json/vwgo.json",
+      "sha256": "b2a480ec4c2aaa58fd13dde1bd5161098f8aec0b5081a1e76f0bab139e62fe54",
+      "total_articles": 213,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/vwgo/xml.zip",
+        "raw_sha256": "3dee2ecc48c09f677de95b67d95d14202ea7f0d8204d8059314b77da6cf55118",
+        "raw_bytes": 50016,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgg": {
+      "instrument_id": "SGG",
+      "abbreviation": "SGG",
+      "title_de": "Sozialgerichtsgesetz",
+      "path": "de_social_privacy_json/sgg.json",
+      "sha256": "2d4b7d1f7c9a27d57cb5a3681ecfce978ba9cf6ca94c1bcbc3aa952ce74a92b1",
+      "total_articles": 221,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgg/xml.zip",
+        "raw_sha256": "ebed0d28c7dfe9ae26e8d139249d5faac021a74953f4ec203a0c0209761695d1",
+        "raw_bytes": 52550,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_2": {
+      "instrument_id": "SGB_II",
+      "abbreviation": "SGB II",
+      "title_de": "Sozialgesetzbuch Zweites Buch — Grundsicherung für Arbeitsuchende",
+      "path": "de_social_privacy_json/sgb_2.json",
+      "sha256": "e5f4eed586e39b7a46d2fd1c64c78732549b394c1f9f7a08ba741b07f1a0991d",
+      "total_articles": 156,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_2/xml.zip",
+        "raw_sha256": "5b4508356a3b015af95a9648c732ed50ecda55da95c513607c5f130d33923c78",
+        "raw_bytes": 76376,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_3": {
+      "instrument_id": "SGB_III",
+      "abbreviation": "SGB III",
+      "title_de": "Sozialgesetzbuch Drittes Buch — Arbeitsförderung",
+      "path": "de_social_privacy_json/sgb_3.json",
+      "sha256": "6e6697a331444ecfcb8521167b9fabeaaa957a862ffc555d29c624235ed7689d",
+      "total_articles": 396,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_3/xml.zip",
+        "raw_sha256": "1d9f9e33dc71b2b053273efe762eabdadcdcfa6c1ae6f1aa253fee38ecbb423b",
+        "raw_bytes": 145961,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_4": {
+      "instrument_id": "SGB_IV",
+      "abbreviation": "SGB IV",
+      "title_de": "Sozialgesetzbuch Viertes Buch — Gemeinsame Vorschriften für die Sozialversicherung",
+      "path": "de_social_privacy_json/sgb_4.json",
+      "sha256": "086d67867e657b574d2244fd86e4916747657639abb9a3322232cc3e9f6282bc",
+      "total_articles": 210,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_4/xml.zip",
+        "raw_sha256": "c0dbda08d0c7f045077cc3c66b39003c850db217731b3b7120f7d0ec3f960d33",
+        "raw_bytes": 123168,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_5": {
+      "instrument_id": "SGB_V",
+      "abbreviation": "SGB V",
+      "title_de": "Sozialgesetzbuch Fünftes Buch — Gesetzliche Krankenversicherung",
+      "path": "de_social_privacy_json/sgb_5.json",
+      "sha256": "39bde5347e984b3411ceddea4227786dc6066297df2c5cdff81340c84c413531",
+      "total_articles": 694,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_5/xml.zip",
+        "raw_sha256": "0cb8ffc61a4e97fdf2b342a4c3af43b968585f884cf95bf92d6861e109c99f34",
+        "raw_bytes": 623761,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_6": {
+      "instrument_id": "SGB_VI",
+      "abbreviation": "SGB VI",
+      "title_de": "Sozialgesetzbuch Sechstes Buch — Gesetzliche Rentenversicherung",
+      "path": "de_social_privacy_json/sgb_6.json",
+      "sha256": "d37659d02a0ca1d2443701a748d336ffae3000c948ab3bd25cfd8bb65a7bc179",
+      "total_articles": 476,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_6/xml.zip",
+        "raw_sha256": "ed5a38c23dd86b590fb112c3ddb5a0d7d30a588336352779e9ffaee8b75de7e0",
+        "raw_bytes": 267985,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_7": {
+      "instrument_id": "SGB_VII",
+      "abbreviation": "SGB VII",
+      "title_de": "Sozialgesetzbuch Siebtes Buch — Gesetzliche Unfallversicherung",
+      "path": "de_social_privacy_json/sgb_7.json",
+      "sha256": "ff1b5543cb0a5a65167218a9b8337fdcc7546d0b3238b520a1be26b588592a48",
+      "total_articles": 251,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_7/xml.zip",
+        "raw_sha256": "ed0a8758bdc585785327f8b7739386a9c9861e9adb20535b57c34bfdea1402b3",
+        "raw_bytes": 102021,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_10": {
+      "instrument_id": "SGB_X",
+      "abbreviation": "SGB X",
+      "title_de": "Sozialgesetzbuch Zehntes Buch — Sozialverwaltungsverfahren und Sozialdatenschutz",
+      "path": "de_social_privacy_json/sgb_10.json",
+      "sha256": "aeb918df185b52d7987da930edd89d4c006ead5963b69d8607a3e466f91bdfef",
+      "total_articles": 135,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_10/xml.zip",
+        "raw_sha256": "292ef507a408a47db579e29d1970fa40b9d71fcc221f6957d57400f3e077b934",
+        "raw_bytes": 61099,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_11": {
+      "instrument_id": "SGB_XI",
+      "abbreviation": "SGB XI",
+      "title_de": "Sozialgesetzbuch Elftes Buch — Soziale Pflegeversicherung",
+      "path": "de_social_privacy_json/sgb_11.json",
+      "sha256": "4412594740b486c0f56c10f206ee707bbdd0059f7c383b70fd537bcce6a08f9a",
+      "total_articles": 238,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_11/xml.zip",
+        "raw_sha256": "6845aec3a1fe8ff6ee7c73754883d17a17fc89c60caba5634c0783ac81fa929d",
+        "raw_bytes": 197813,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "sgb_12": {
+      "instrument_id": "SGB_XII",
+      "abbreviation": "SGB XII",
+      "title_de": "Sozialgesetzbuch Zwölftes Buch — Sozialhilfe",
+      "path": "de_social_privacy_json/sgb_12.json",
+      "sha256": "ed5d699067b581ec4181cfea8ae1d23066261109a6473a0647bc9c2cef1c088f",
+      "total_articles": 194,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/sgb_12/xml.zip",
+        "raw_sha256": "2af1dd7703c7566537d4de0f6c3e5b55e8cadf0de8ecd40fb833afb1e56d893b",
+        "raw_bytes": 85383,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    },
+    "asylblg": {
+      "instrument_id": "ASYLBLG",
+      "abbreviation": "AsylbLG",
+      "title_de": "Asylbewerberleistungsgesetz",
+      "path": "de_social_privacy_json/asylblg.json",
+      "sha256": "65a4ff081c0aad29fc15c3bbd42b553196fade5bb3ce1f9b989980d88e03d2f7",
+      "total_articles": 31,
+      "source": {
+        "url": "https://www.gesetze-im-internet.de/asylblg/xml.zip",
+        "raw_sha256": "3c16594adb1c47bb69411f2aa1ef80e4c9a39308352b91ec8fa939d9ee75f427",
+        "raw_bytes": 17994,
+        "provider": "Bundesministerium der Justiz — gesetze-im-internet.de (gii-norm XML)"
+      }
+    }
+  }
+}

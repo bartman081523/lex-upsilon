@@ -1,0 +1,83 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "gr_staatsangehoerigkeit_asyl", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ GrStaatsangehoerigkeitAsyl @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 16 GG" : "[Auszug] (1) Die deutsche Staatsangehörigkeit darf nicht entzogen werden. Der Verlust der Staatsangehörigkeit darf nur auf Grund eines Gesetzes und gegen den Willen des Betroffenen nur dann …";
+    law "Art. 16a GG" : "[Auszug] (1) Politisch Verfolgte genießen Asylrecht. (2) Auf Absatz 1 kann sich nicht berufen, wer aus einem Mitgliedstaat der Europäischen Gemeinschaften oder aus einem anderen Drittstaat einreist, …";
+    law "Art. 19 GG" : "[Auszug] (1) Soweit nach diesem Grundgesetz ein Grundrecht durch Gesetz oder auf Grund eines Gesetzes eingeschränkt werden kann, muß das Gesetz allgemein und nicht nur für den Einzelfall gelten. …";
+
+    ::normanker() : Bool ↦ {
+        // Staatsangehoerigkeit, Auslieferung und Asyl (Art. 16, 16a GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_16", "GG_Art_16a", "GG_Art_19"];
+        return true;
+    }
+
+    ::ausbuergerung() : Bool stage 0 ↦ {
+        // Die Staatsangehoerigkeit wird entzogen oder der Verlust tritt ein (GG_Art_16)
+        ⊢ ℧.evidence.staatsangehoerigkeit_betroffen else ⊥(AUSBUERGERUNG_UNZULAESSIG, "Art. 16 Abs. 1 GG: die Staatsangehoerigkeit darf nicht entzogen werden");
+        ℧.trace.ausbuergerung ⇾ true;
+        return true;
+    }
+
+    ::auslieferung() : Bool stage 1 ↦ {
+        // Eine Auslieferung an das Ausland ist ausgeschlossen oder gesetzlich zugelassen (GG_Art_16)
+        ⊢ ℧.evidence.auslieferung_zulaessig else ⊥(AUSLIEFERUNG_VERBOTEN, "Art. 16 Abs. 2 GG: kein Deutscher darf an das Ausland ausgeliefert werden");
+        ℧.trace.auslieferung ⇾ true;
+        return true;
+    }
+
+    ::asyl_schutzbereich() : Bool stage 2 ↦ {
+        // Politisch Verfolgte geniessen Asylrecht oder eine gleichwertige Schutzform (GG_Art_16a)
+        ⊢ ℧.evidence.asyl_oder_gleichwertiger_schutz else ⊥(ASYLRECHT_NICHT_GEWAEHRT, "Art. 16a Abs. 1 GG: politisch Verfolgte geniessen Asylrecht");
+        ℧.trace.asyl_schutzbereich ⇾ true;
+        return true;
+    }
+
+    ::eingriff() : Bool stage 1 ↦ {
+        // Staatliches Handeln verkuerzt das Schutzgut final und unmittelbar (GG_Art_16a)
+        ⊢ ℧.evidence.eingriff_final_und_unmittelbar else ⊥(KEIN_EINGRIFF, "Ohne Eingriff ist die Grundrechtspruefung nicht anwendbar");
+        ℧.trace.eingriff ⇾ true;
+        return true;
+    }
+
+    ::schranke() : Bool stage 2 ↦ {
+        // Die Schranke ist vorhanden (einfacher Vorbehalt mit qualifizierten Ausnahmen (Art. 16a Abs. 2-4)) (GG_Art_16a)
+        ⊢ ℧.evidence.schranke_vorhanden else ⊥(SCHRANKE_FEHLT, "Vorbehaltstyp einfacher Vorbehalt mit qualifizierten Ausnahmen (Art. 16a Abs. 2-4): Eingriff ohne tragende Schranke");
+        ℧.trace.schranke ⇾ true;
+        return true;
+    }
+
+    ::schranken_schranke() : Bool stage 3 ↦ {
+        // Die Schranke ist verhaeltnismaessig: legitimer Zweck, geeignet, erforderlich, angemessen (GG_Art_16a)
+        ⊢ ℧.evidence.schranke_verhaeltnismaessig else ⊥(UNVERHAELTNISMAESSIG, "Schranken-Schranke: eine der vier Stufen traegt nicht");
+        ℧.trace.schranken_schranke ⇾ true;
+        return true;
+    }
+
+    ::wesensgehalt() : Bool stage 4 ↦ {
+        // Der Wesensgehalt des Grundrechts ist unangetastet (GG_Art_19)
+        ⊢ ℧.evidence.wesensgehalt_unangetastet else ⊥(WESENSGEHALT_VERLETZT, "Art. 19 Abs. 2 GG: der Wesensgehalt darf in keinem Fall angetastet werden");
+        ℧.trace.wesensgehalt ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        ausbuergerung,
+        auslieferung,
+        asyl_schutzbereich,
+        eingriff,
+        schranke,
+        schranken_schranke,
+        wesensgehalt
+    }
+}

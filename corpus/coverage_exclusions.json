@@ -1,0 +1,254 @@
+{
+  "version": "1.0.0",
+  "basis": "corpus/json/gg.json (201 Artikel, amtlicher Stand)",
+  "note": "Diese Datei begruendet, warum ein GG-Artikel KEINE Regelstufe traegt. Sie ist die Gegenprobe zum Abdeckungsbericht: was fehlt, fehlt hier absichtlich und mit Grund — nicht aus Versehen. Ein Artikel, der in dieser Datei steht, taucht im Bericht als NUR_TEXT auf; das ist dann eine dokumentierte Grenze, kein stilles Loch.",
+  "excluded": {
+    "GG_Art_116": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Begriffsbestimmung 'Deutscher' im Uebergangsrecht. Keine laufende Pruefungsvoraussetzung; die Staatsangehoerigkeit ist in Art. 16 GG und im StAG geregelt."
+    },
+    "GG_Art_117": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Uebergangsvorschrift zur Gleichberechtigung (Frist 31.3.1953). Historisch erledigt."
+    },
+    "GG_Art_118": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Neugliederung der Laender Baden, Wuerttemberg-Baden, Wuerttemberg-Hohenzollern. 1952 erledigt."
+    },
+    "GG_Art_118a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Neugliederung Berlin/Brandenburg. Volksentscheid 1996 gescheitert, Vorschrift gegenstandslos."
+    },
+    "GG_Art_119": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Regelung des Lastenausgleichs und der Kriegsfolgen. Durch Bundesgesetze ausgefuehrt (LAG)."
+    },
+    "GG_Art_120": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Kriegsfolgelasten und Lastenausgleich; durch einfaches Recht ausgefuehrt, keine laufende Voraussetzung."
+    },
+    "GG_Art_120a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Uebernahme der Kriegsfolgelasten durch den Bund. Historisch."
+    },
+    "GG_Art_121": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Begriffsbestimmung 'Mehrheit der Mitglieder' und 'Stimmenmehrheit'. Definitionsnorm ohne Pruefgehalt."
+    },
+    "GG_Art_122": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung bereits erlassener Gesetze. Historisch."
+    },
+    "GG_Art_123": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung des alten Rechts. Historisch."
+    },
+    "GG_Art_124": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung von Rechtsvorschriften ueber Sachgebiete der ausschliesslichen Gesetzgebung. Historisch."
+    },
+    "GG_Art_125": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung des Rechts auf Gebieten der konkurrierenden Gesetzgebung. Historisch."
+    },
+    "GG_Art_125a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung als Bundesrecht bei abweichender Gesetzgebungskompetenz. Historisch."
+    },
+    "GG_Art_125b": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung und Abloesung durch Landesrecht nach Foeederalismusreform. Historisch."
+    },
+    "GG_Art_125c": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung von Rechtsvorschriften bei abweichender Regelungsbefugnis. Historisch."
+    },
+    "GG_Art_126": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Streitigkeiten ueber die Fortgeltung als Bundesrecht. Einmaliger Zustaendigkeitsverweis."
+    },
+    "GG_Art_127": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Rechtsangleichung im Zusammenwirken von Bund und Laendern. Historisch."
+    },
+    "GG_Art_128": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Weisungsrechte gegenueber bestehenden Behoerden. Historisch."
+    },
+    "GG_Art_129": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Fortgeltung von Ermächtigungen zu Rechtsverordnungen. Historisch."
+    },
+    "GG_Art_130": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Ueberleitung bestehender Verwaltungseinrichtungen. Historisch."
+    },
+    "GG_Art_131": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Rechtsverhaeltnisse von Personen in Diensten des Reiches. Durch G131 ausgefuehrt."
+    },
+    "GG_Art_132": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Wartezeiten und Versorgungsansprueche. Historisch."
+    },
+    "GG_Art_133": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Rechtsnachfolge des Bundes in Verwaltung des Vereinigten Wirtschaftsgebietes. Historisch."
+    },
+    "GG_Art_134": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Uebernahme des Vermoegens des Reiches. Historisch."
+    },
+    "GG_Art_135": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Vermoegensuebergang bei Gebietsaenderungen. Historisch."
+    },
+    "GG_Art_135a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Auseinandersetzung ueber Vermoegenswerte bei unterschiedlicher Rechtsauffassung. Ausgelaufen."
+    },
+    "GG_Art_136": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Ansprueche aus dem Dienstverhaeltnis vor dem 8.5.1945. Historisch."
+    },
+    "GG_Art_137": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Wahlbarkeit von Beamten, Richtern und Soldaten. Historisch."
+    },
+    "GG_Art_138": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Sueddeutsche Notariate und Rechtsanwaltschaft. Historisch."
+    },
+    "GG_Art_139": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Befreiung von Nationalsozialismus und Militaerregierung. Erledigt."
+    },
+    "GG_Art_140": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "fortgeltend",
+      "reason": "Uebernahme der Artikel 136-139 und 141 der Weimarer Reichsverfassung (Religionsrecht). Gilt FORT, ist also kein Uebergangsrecht: der Artikel erklaert die WRV-Bestimmungen zum Bestandteil des Grundgesetzes. Ausgeschlossen, weil es Kirchenrecht ist, nicht Staatsorganisation — das ist eine Abgrenzungsentscheidung, keine Erledigung."
+    },
+    "GG_Art_141": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "'Bremer Klausel' zur Ausnahme vom Religionsunterricht. Laenderspezifische Sonderregel."
+    },
+    "GG_Art_142": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Grundrechte der Landesverfassungen. Kollisionsnorm ohne eigenen Pruefgehalt."
+    },
+    "GG_Art_142a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "aufgehoben",
+      "reason": "Durch Foeederalismusreform I aufgehoben (BGBl. I S. 2034). Im Korpus als (weggefallen) gefuehrt."
+    },
+    "GG_Art_143": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Rechtsangleichung in den neuen Laendern. Fristen abgelaufen."
+    },
+    "GG_Art_143a": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Bundeswasserstrassen in den neuen Laendern. Verwaltungsuebergang, erledigt."
+    },
+    "GG_Art_143b": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Bahnverkehrsverwaltung in den neuen Laendern. Erledigt."
+    },
+    "GG_Art_143c": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Kulturhoheit in den neuen Laendern. Erledigt."
+    },
+    "GG_Art_143d": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Laenderfusion Berlin-Brandenburg. Option 1999 nicht genutzt, gegenstandslos."
+    },
+    "GG_Art_143e": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Lebenspartnerschaften. Durch LPartG ausgefuehrt, Uebergangscharakter."
+    },
+    "GG_Art_143f": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Vermogensrechtliche Regelungen bei Sektoraler Neuordnung. Erledigt."
+    },
+    "GG_Art_143g": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Bundesfernstrassen in den neuen Laendern. Erledigt."
+    },
+    "GG_Art_143h": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Sonderregelung fuer die Bundesverwaltung in den neuen Laendern. Erledigt."
+    },
+    "GG_Art_144": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Ratifikation des Grundgesetzes. Historisch (1949)."
+    },
+    "GG_Art_145": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Erstmalige Wahl des Bundestages. Historisch (1949)."
+    },
+    "GG_Art_146": {
+      "section": "XI. Uebergangs- und Schlussbestimmungen",
+      "category": "uebergangsrecht",
+      "reason": "Geltungsdauer des Grundgesetzes und Verfassungsgebung. Keine Pruefungsvoraussetzung, sondern eine Zukunftsermaechtigung."
+    },
+    "GG_Art_49": {
+      "section": "III. Der Bundestag",
+      "category": "aufgehoben",
+      "reason": "Durch Foeederalismusreform I aufgehoben. Im Korpus als (weggefallen) mit leerem Text gefuehrt — keine Norm, die etwas pruefen koennte."
+    },
+    "GG_Art_59a": {
+      "section": "V. Der Bundespräsident",
+      "category": "aufgehoben",
+      "reason": "Durch Gesetz vom 6.3.1953 aufgehoben. Im Korpus als (weggefallen) gefuehrt."
+    }
+  },
+  "counts": {
+    "uebergangsrecht": 44,
+    "aufgehoben": 3,
+    "fortgeltend": 1,
+    "total": 48
+  },
+  "boundary": "Die Kategorie 'uebergangsrecht' bedeutet nicht 'unwichtig'. Art. 140 GG etwa gilt fort und uebernimmt das Staatskirchenrecht der Weimarer Verfassung. Er ist hier ausgeschlossen, weil er kein Pruefpfad im Sinne der anderen Module ist, sondern eine Rezeptionsnorm. Wer ihn pruefen will, braucht einen eigenen Pruefpfad fuer das Staatskirchenrecht — der ist nicht Teil dieses Frameworks."
+}

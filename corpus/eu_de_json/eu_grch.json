@@ -1,0 +1,622 @@
+{
+  "instrument_id": "EU_GRCH",
+  "abbreviation": "GRCh",
+  "title_de": "Charta der Grundrechte der Europäischen Union",
+  "title_en": "Charter of Fundamental Rights of the European Union",
+  "jurisdiction": "EU",
+  "language": "de",
+  "norm_rank": "eu_primary_law",
+  "celex": "12016P/TXT",
+  "source": {
+    "url": "https://publications.europa.eu/resource/oj/JOC_2016_202_R_0002",
+    "retrieved_utc": "2026-12-11T04:30:12+00:00",
+    "raw_file": "raw/eu/eu_grch.xhtml",
+    "raw_sha256": "18b17a930f1893b8ece923cbdfa930c880f465ace6cc3b818d8b561a6107c284",
+    "raw_bytes": 42349
+  },
+  "total_articles": 54,
+  "articles": [
+    {
+      "id": "GRCH_Art_1",
+      "label": "Artikel 1",
+      "article_number": "1",
+      "title_de": "Würde des Menschen",
+      "paragraphs": [
+        "Die Würde des Menschen ist unantastbar. Sie ist zu achten und zu schützen."
+      ],
+      "text_de": "Die Würde des Menschen ist unantastbar. Sie ist zu achten und zu schützen."
+    },
+    {
+      "id": "GRCH_Art_2",
+      "label": "Artikel 2",
+      "article_number": "2",
+      "title_de": "Recht auf Leben",
+      "paragraphs": [
+        "(1) Jeder Mensch hat das Recht auf Leben.",
+        "(2) Niemand darf zur Todesstrafe verurteilt oder hingerichtet werden."
+      ],
+      "text_de": "(1) Jeder Mensch hat das Recht auf Leben.\n(2) Niemand darf zur Todesstrafe verurteilt oder hingerichtet werden."
+    },
+    {
+      "id": "GRCH_Art_3",
+      "label": "Artikel 3",
+      "article_number": "3",
+      "title_de": "Recht auf Unversehrtheit",
+      "paragraphs": [
+        "(1) Jeder Mensch hat das Recht auf körperliche und geistige Unversehrtheit.",
+        "(2) Im Rahmen der Medizin und der Biologie muss insbesondere Folgendes beachtet werden:",
+        "die freie Einwilligung des Betroffenen nach vorheriger Aufklärung entsprechend den gesetzlich festgelegten Einzelheiten,",
+        "das Verbot eugenischer Praktiken, insbesondere derjenigen, welche die Selektion von Menschen zum Ziel haben,",
+        "das Verbot, den menschlichen Körper und Teile davon als solche zur Erzielung von Gewinnen zu nutzen,",
+        "das Verbot des reproduktiven Klonens von Menschen."
+      ],
+      "text_de": "(1) Jeder Mensch hat das Recht auf körperliche und geistige Unversehrtheit.\n(2) Im Rahmen der Medizin und der Biologie muss insbesondere Folgendes beachtet werden:\ndie freie Einwilligung des Betroffenen nach vorheriger Aufklärung entsprechend den gesetzlich festgelegten Einzelheiten,\ndas Verbot eugenischer Praktiken, insbesondere derjenigen, welche die Selektion von Menschen zum Ziel haben,\ndas Verbot, den menschlichen Körper und Teile davon als solche zur Erzielung von Gewinnen zu nutzen,\ndas Verbot des reproduktiven Klonens von Menschen."
+    },
+    {
+      "id": "GRCH_Art_4",
+      "label": "Artikel 4",
+      "article_number": "4",
+      "title_de": "Verbot der Folter und unmenschlicher oder erniedrigender Strafe oder Behandlung",
+      "paragraphs": [
+        "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden."
+      ],
+      "text_de": "Niemand darf der Folter oder unmenschlicher oder erniedrigender Strafe oder Behandlung unterworfen werden."
+    },
+    {
+      "id": "GRCH_Art_5",
+      "label": "Artikel 5",
+      "article_number": "5",
+      "title_de": "Verbot der Sklaverei und der Zwangsarbeit",
+      "paragraphs": [
+        "(1) Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden.",
+        "(2) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten.",
+        "(3) Menschenhandel ist verboten.",
+        "TITEL II",
+        "FREIHEITEN"
+      ],
+      "text_de": "(1) Niemand darf in Sklaverei oder Leibeigenschaft gehalten werden.\n(2) Niemand darf gezwungen werden, Zwangs- oder Pflichtarbeit zu verrichten.\n(3) Menschenhandel ist verboten.\nTITEL II\nFREIHEITEN"
+    },
+    {
+      "id": "GRCH_Art_6",
+      "label": "Artikel 6",
+      "article_number": "6",
+      "title_de": "Recht auf Freiheit und Sicherheit",
+      "paragraphs": [
+        "Jeder Mensch hat das Recht auf Freiheit und Sicherheit."
+      ],
+      "text_de": "Jeder Mensch hat das Recht auf Freiheit und Sicherheit."
+    },
+    {
+      "id": "GRCH_Art_7",
+      "label": "Artikel 7",
+      "article_number": "7",
+      "title_de": "Achtung des Privat- und Familienlebens",
+      "paragraphs": [
+        "Jede Person hat das Recht auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihrer Kommunikation."
+      ],
+      "text_de": "Jede Person hat das Recht auf Achtung ihres Privat- und Familienlebens, ihrer Wohnung sowie ihrer Kommunikation."
+    },
+    {
+      "id": "GRCH_Art_8",
+      "label": "Artikel 8",
+      "article_number": "8",
+      "title_de": "Schutz personenbezogener Daten",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht auf Schutz der sie betreffenden personenbezogenen Daten.",
+        "(2) Diese Daten dürfen nur nach Treu und Glauben für festgelegte Zwecke und mit Einwilligung der betroffenen Person oder auf einer sonstigen gesetzlich geregelten legitimen Grundlage verarbeitet werden. Jede Person hat das Recht, Auskunft über die sie betreffenden erhobenen Daten zu erhalten und die Berichtigung der Daten zu erwirken.",
+        "(3) Die Einhaltung dieser Vorschriften wird von einer unabhängigen Stelle überwacht."
+      ],
+      "text_de": "(1) Jede Person hat das Recht auf Schutz der sie betreffenden personenbezogenen Daten.\n(2) Diese Daten dürfen nur nach Treu und Glauben für festgelegte Zwecke und mit Einwilligung der betroffenen Person oder auf einer sonstigen gesetzlich geregelten legitimen Grundlage verarbeitet werden. Jede Person hat das Recht, Auskunft über die sie betreffenden erhobenen Daten zu erhalten und die Berichtigung der Daten zu erwirken.\n(3) Die Einhaltung dieser Vorschriften wird von einer unabhängigen Stelle überwacht."
+    },
+    {
+      "id": "GRCH_Art_9",
+      "label": "Artikel 9",
+      "article_number": "9",
+      "title_de": "Recht, eine Ehe einzugehen und eine Familie zu gründen",
+      "paragraphs": [
+        "Das Recht, eine Ehe einzugehen, und das Recht, eine Familie zu gründen, werden nach den einzelstaatlichen Gesetzen gewährleistet, welche die Ausübung dieser Rechte regeln."
+      ],
+      "text_de": "Das Recht, eine Ehe einzugehen, und das Recht, eine Familie zu gründen, werden nach den einzelstaatlichen Gesetzen gewährleistet, welche die Ausübung dieser Rechte regeln."
+    },
+    {
+      "id": "GRCH_Art_10",
+      "label": "Artikel 10",
+      "article_number": "10",
+      "title_de": "Gedanken-, Gewissens- und Religionsfreiheit",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht auf Gedanken-, Gewissens- und Religionsfreiheit. Dieses Recht umfasst die Freiheit, die Religion oder Weltanschauung zu wechseln, und die Freiheit, seine Religion oder Weltanschauung einzeln oder gemeinsam mit anderen öffentlich oder privat durch Gottesdienst, Unterricht, Bräuche und Riten zu bekennen.",
+        "(2) Das Recht auf Wehrdienstverweigerung aus Gewissensgründen wird nach den einzelstaatlichen Gesetzen anerkannt, welche die Ausübung dieses Rechts regeln."
+      ],
+      "text_de": "(1) Jede Person hat das Recht auf Gedanken-, Gewissens- und Religionsfreiheit. Dieses Recht umfasst die Freiheit, die Religion oder Weltanschauung zu wechseln, und die Freiheit, seine Religion oder Weltanschauung einzeln oder gemeinsam mit anderen öffentlich oder privat durch Gottesdienst, Unterricht, Bräuche und Riten zu bekennen.\n(2) Das Recht auf Wehrdienstverweigerung aus Gewissensgründen wird nach den einzelstaatlichen Gesetzen anerkannt, welche die Ausübung dieses Rechts regeln."
+    },
+    {
+      "id": "GRCH_Art_11",
+      "label": "Artikel 11",
+      "article_number": "11",
+      "title_de": "Freiheit der Meinungsäußerung und Informationsfreiheit",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht auf freie Meinungsäußerung. Dieses Recht schließt die Meinungsfreiheit und die Freiheit ein, Informationen und Ideen ohne behördliche Eingriffe und ohne Rücksicht auf Staatsgrenzen zu empfangen und weiterzugeben.",
+        "(2) Die Freiheit der Medien und ihre Pluralität werden geachtet."
+      ],
+      "text_de": "(1) Jede Person hat das Recht auf freie Meinungsäußerung. Dieses Recht schließt die Meinungsfreiheit und die Freiheit ein, Informationen und Ideen ohne behördliche Eingriffe und ohne Rücksicht auf Staatsgrenzen zu empfangen und weiterzugeben.\n(2) Die Freiheit der Medien und ihre Pluralität werden geachtet."
+    },
+    {
+      "id": "GRCH_Art_12",
+      "label": "Artikel 12",
+      "article_number": "12",
+      "title_de": "Versammlungs- und Vereinigungsfreiheit",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht, sich insbesondere im politischen, gewerkschaftlichen und zivilgesellschaftlichen Bereich auf allen Ebenen frei und friedlich mit anderen zu versammeln und frei mit anderen zusammenzuschließen, was das Recht jeder Person umfasst, zum Schutz ihrer Interessen Gewerkschaften zu gründen und Gewerkschaften beizutreten.",
+        "(2) Politische Parteien auf der Ebene der Union tragen dazu bei, den politischen Willen der Unionsbürgerinnen und Unionsbürger zum Ausdruck zu bringen."
+      ],
+      "text_de": "(1) Jede Person hat das Recht, sich insbesondere im politischen, gewerkschaftlichen und zivilgesellschaftlichen Bereich auf allen Ebenen frei und friedlich mit anderen zu versammeln und frei mit anderen zusammenzuschließen, was das Recht jeder Person umfasst, zum Schutz ihrer Interessen Gewerkschaften zu gründen und Gewerkschaften beizutreten.\n(2) Politische Parteien auf der Ebene der Union tragen dazu bei, den politischen Willen der Unionsbürgerinnen und Unionsbürger zum Ausdruck zu bringen."
+    },
+    {
+      "id": "GRCH_Art_13",
+      "label": "Artikel 13",
+      "article_number": "13",
+      "title_de": "Freiheit der Kunst und der Wissenschaft",
+      "paragraphs": [
+        "Kunst und Forschung sind frei. Die akademische Freiheit wird geachtet."
+      ],
+      "text_de": "Kunst und Forschung sind frei. Die akademische Freiheit wird geachtet."
+    },
+    {
+      "id": "GRCH_Art_14",
+      "label": "Artikel 14",
+      "article_number": "14",
+      "title_de": "Recht auf Bildung",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht auf Bildung sowie auf Zugang zur beruflichen Ausbildung und Weiterbildung.",
+        "(2) Dieses Recht umfasst die Möglichkeit, unentgeltlich am Pflichtschulunterricht teilzunehmen.",
+        "(3) Die Freiheit zur Gründung von Lehranstalten unter Achtung der demokratischen Grundsätze sowie das Recht der Eltern, die Erziehung und den Unterricht ihrer Kinder entsprechend ihren eigenen religiösen, weltanschaulichen und erzieherischen Überzeugungen sicherzustellen, werden nach den einzelstaatlichen Gesetzen geachtet, welche ihre Ausübung regeln."
+      ],
+      "text_de": "(1) Jede Person hat das Recht auf Bildung sowie auf Zugang zur beruflichen Ausbildung und Weiterbildung.\n(2) Dieses Recht umfasst die Möglichkeit, unentgeltlich am Pflichtschulunterricht teilzunehmen.\n(3) Die Freiheit zur Gründung von Lehranstalten unter Achtung der demokratischen Grundsätze sowie das Recht der Eltern, die Erziehung und den Unterricht ihrer Kinder entsprechend ihren eigenen religiösen, weltanschaulichen und erzieherischen Überzeugungen sicherzustellen, werden nach den einzelstaatlichen Gesetzen geachtet, welche ihre Ausübung regeln."
+    },
+    {
+      "id": "GRCH_Art_15",
+      "label": "Artikel 15",
+      "article_number": "15",
+      "title_de": "Berufsfreiheit und Recht zu arbeiten",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht, zu arbeiten und einen frei gewählten oder angenommenen Beruf auszuüben.",
+        "(2) Alle Unionsbürgerinnen und Unionsbürger haben die Freiheit, in jedem Mitgliedstaat Arbeit zu suchen, zu arbeiten, sich niederzulassen oder Dienstleistungen zu erbringen.",
+        "(3) Die Staatsangehörigen dritter Länder, die im Hoheitsgebiet der Mitgliedstaaten arbeiten dürfen, haben Anspruch auf Arbeitsbedingungen, die denen der Unionsbürgerinnen und Unionsbürger entsprechen."
+      ],
+      "text_de": "(1) Jede Person hat das Recht, zu arbeiten und einen frei gewählten oder angenommenen Beruf auszuüben.\n(2) Alle Unionsbürgerinnen und Unionsbürger haben die Freiheit, in jedem Mitgliedstaat Arbeit zu suchen, zu arbeiten, sich niederzulassen oder Dienstleistungen zu erbringen.\n(3) Die Staatsangehörigen dritter Länder, die im Hoheitsgebiet der Mitgliedstaaten arbeiten dürfen, haben Anspruch auf Arbeitsbedingungen, die denen der Unionsbürgerinnen und Unionsbürger entsprechen."
+    },
+    {
+      "id": "GRCH_Art_16",
+      "label": "Artikel 16",
+      "article_number": "16",
+      "title_de": "Unternehmerische Freiheit",
+      "paragraphs": [
+        "Die unternehmerische Freiheit wird nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten anerkannt."
+      ],
+      "text_de": "Die unternehmerische Freiheit wird nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten anerkannt."
+    },
+    {
+      "id": "GRCH_Art_17",
+      "label": "Artikel 17",
+      "article_number": "17",
+      "title_de": "Eigentumsrecht",
+      "paragraphs": [
+        "(1) Jede Person hat das Recht, ihr rechtmäßig erworbenes Eigentum zu besitzen, zu nutzen, darüber zu verfügen und es zu vererben. Niemandem darf sein Eigentum entzogen werden, es sei denn aus Gründen des öffentlichen Interesses in den Fällen und unter den Bedingungen, die in einem Gesetz vorgesehen sind, sowie gegen eine rechtzeitige angemessene Entschädigung für den Verlust des Eigentums. Die Nutzung des Eigentums kann gesetzlich geregelt werden, soweit dies für das Wohl der Allgemeinheit erforderlich ist.",
+        "(2) Geistiges Eigentum wird geschützt."
+      ],
+      "text_de": "(1) Jede Person hat das Recht, ihr rechtmäßig erworbenes Eigentum zu besitzen, zu nutzen, darüber zu verfügen und es zu vererben. Niemandem darf sein Eigentum entzogen werden, es sei denn aus Gründen des öffentlichen Interesses in den Fällen und unter den Bedingungen, die in einem Gesetz vorgesehen sind, sowie gegen eine rechtzeitige angemessene Entschädigung für den Verlust des Eigentums. Die Nutzung des Eigentums kann gesetzlich geregelt werden, soweit dies für das Wohl der Allgemeinheit erforderlich ist.\n(2) Geistiges Eigentum wird geschützt."
+    },
+    {
+      "id": "GRCH_Art_18",
+      "label": "Artikel 18",
+      "article_number": "18",
+      "title_de": "Asylrecht",
+      "paragraphs": [
+        "Das Recht auf Asyl wird nach Maßgabe des Genfer Abkommens vom 28. Juli 1951 und des Protokolls vom 31. Januar 1967 über die Rechtsstellung der Flüchtlinge sowie nach Maßgabe des Vertrags über die Europäische Union und des Vertrags über die Arbeitsweise der Europäischen Union (im Folgenden „die Verträge“) gewährleistet."
+      ],
+      "text_de": "Das Recht auf Asyl wird nach Maßgabe des Genfer Abkommens vom 28. Juli 1951 und des Protokolls vom 31. Januar 1967 über die Rechtsstellung der Flüchtlinge sowie nach Maßgabe des Vertrags über die Europäische Union und des Vertrags über die Arbeitsweise der Europäischen Union (im Folgenden „die Verträge“) gewährleistet."
+    },
+    {
+      "id": "GRCH_Art_19",
+      "label": "Artikel 19",
+      "article_number": "19",
+      "title_de": "Schutz bei Abschiebung, Ausweisung und Auslieferung",
+      "paragraphs": [
+        "(1) Kollektivausweisungen sind nicht zulässig.",
+        "(2) Niemand darf in einen Staat abgeschoben oder ausgewiesen oder an einen Staat ausgeliefert werden, in dem für sie oder ihn das ernsthafte Risiko der Todesstrafe, der Folter oder einer anderen unmenschlichen oder erniedrigenden Strafe oder Behandlung besteht.",
+        "TITEL III",
+        "GLEICHHEIT"
+      ],
+      "text_de": "(1) Kollektivausweisungen sind nicht zulässig.\n(2) Niemand darf in einen Staat abgeschoben oder ausgewiesen oder an einen Staat ausgeliefert werden, in dem für sie oder ihn das ernsthafte Risiko der Todesstrafe, der Folter oder einer anderen unmenschlichen oder erniedrigenden Strafe oder Behandlung besteht.\nTITEL III\nGLEICHHEIT"
+    },
+    {
+      "id": "GRCH_Art_20",
+      "label": "Artikel 20",
+      "article_number": "20",
+      "title_de": "Gleichheit vor dem Gesetz",
+      "paragraphs": [
+        "Alle Personen sind vor dem Gesetz gleich."
+      ],
+      "text_de": "Alle Personen sind vor dem Gesetz gleich."
+    },
+    {
+      "id": "GRCH_Art_21",
+      "label": "Artikel 21",
+      "article_number": "21",
+      "title_de": "Nichtdiskriminierung",
+      "paragraphs": [
+        "(1) Diskriminierungen insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Ausrichtung sind verboten.",
+        "(2) Unbeschadet besonderer Bestimmungen der Verträge ist in ihrem Anwendungsbereich jede Diskriminierung aus Gründen der Staatsangehörigkeit verboten."
+      ],
+      "text_de": "(1) Diskriminierungen insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Ausrichtung sind verboten.\n(2) Unbeschadet besonderer Bestimmungen der Verträge ist in ihrem Anwendungsbereich jede Diskriminierung aus Gründen der Staatsangehörigkeit verboten."
+    },
+    {
+      "id": "GRCH_Art_22",
+      "label": "Artikel 22",
+      "article_number": "22",
+      "title_de": "Vielfalt der Kulturen, Religionen und Sprachen",
+      "paragraphs": [
+        "Die Union achtet die Vielfalt der Kulturen, Religionen und Sprachen."
+      ],
+      "text_de": "Die Union achtet die Vielfalt der Kulturen, Religionen und Sprachen."
+    },
+    {
+      "id": "GRCH_Art_23",
+      "label": "Artikel 23",
+      "article_number": "23",
+      "title_de": "Gleichheit von Frauen und Männern",
+      "paragraphs": [
+        "Die Gleichheit von Frauen und Männern ist in allen Bereichen, einschließlich der Beschäftigung, der Arbeit und des Arbeitsentgelts, sicherzustellen.",
+        "Der Grundsatz der Gleichheit steht der Beibehaltung oder der Einführung spezifischer Vergünstigungen für das unterrepräsentierte Geschlecht nicht entgegen."
+      ],
+      "text_de": "Die Gleichheit von Frauen und Männern ist in allen Bereichen, einschließlich der Beschäftigung, der Arbeit und des Arbeitsentgelts, sicherzustellen.\nDer Grundsatz der Gleichheit steht der Beibehaltung oder der Einführung spezifischer Vergünstigungen für das unterrepräsentierte Geschlecht nicht entgegen."
+    },
+    {
+      "id": "GRCH_Art_24",
+      "label": "Artikel 24",
+      "article_number": "24",
+      "title_de": "Rechte des Kindes",
+      "paragraphs": [
+        "(1) Kinder haben Anspruch auf den Schutz und die Fürsorge, die für ihr Wohlergehen notwendig sind. Sie können ihre Meinung frei äußern. Ihre Meinung wird in den Angelegenheiten, die sie betreffen, in einer ihrem Alter und ihrem Reifegrad entsprechenden Weise berücksichtigt.",
+        "(2) Bei allen Kinder betreffenden Maßnahmen öffentlicher Stellen oder privater Einrichtungen muss das Wohl des Kindes eine vorrangige Erwägung sein.",
+        "(3) Jedes Kind hat Anspruch auf regelmäßige persönliche Beziehungen und direkte Kontakte zu beiden Elternteilen, es sei denn, dies steht seinem Wohl entgegen."
+      ],
+      "text_de": "(1) Kinder haben Anspruch auf den Schutz und die Fürsorge, die für ihr Wohlergehen notwendig sind. Sie können ihre Meinung frei äußern. Ihre Meinung wird in den Angelegenheiten, die sie betreffen, in einer ihrem Alter und ihrem Reifegrad entsprechenden Weise berücksichtigt.\n(2) Bei allen Kinder betreffenden Maßnahmen öffentlicher Stellen oder privater Einrichtungen muss das Wohl des Kindes eine vorrangige Erwägung sein.\n(3) Jedes Kind hat Anspruch auf regelmäßige persönliche Beziehungen und direkte Kontakte zu beiden Elternteilen, es sei denn, dies steht seinem Wohl entgegen."
+    },
+    {
+      "id": "GRCH_Art_25",
+      "label": "Artikel 25",
+      "article_number": "25",
+      "title_de": "Rechte älterer Menschen",
+      "paragraphs": [
+        "Die Union anerkennt und achtet das Recht älterer Menschen auf ein würdiges und unabhängiges Leben und auf Teilnahme am sozialen und kulturellen Leben."
+      ],
+      "text_de": "Die Union anerkennt und achtet das Recht älterer Menschen auf ein würdiges und unabhängiges Leben und auf Teilnahme am sozialen und kulturellen Leben."
+    },
+    {
+      "id": "GRCH_Art_26",
+      "label": "Artikel 26",
+      "article_number": "26",
+      "title_de": "Integration von Menschen mit Behinderung",
+      "paragraphs": [
+        "Die Union anerkennt und achtet den Anspruch von Menschen mit Behinderung auf Maßnahmen zur Gewährleistung ihrer Eigenständigkeit, ihrer sozialen und beruflichen Eingliederung und ihrer Teilnahme am Leben der Gemeinschaft.",
+        "TITEL IV",
+        "SOLIDARITÄT"
+      ],
+      "text_de": "Die Union anerkennt und achtet den Anspruch von Menschen mit Behinderung auf Maßnahmen zur Gewährleistung ihrer Eigenständigkeit, ihrer sozialen und beruflichen Eingliederung und ihrer Teilnahme am Leben der Gemeinschaft.\nTITEL IV\nSOLIDARITÄT"
+    },
+    {
+      "id": "GRCH_Art_27",
+      "label": "Artikel 27",
+      "article_number": "27",
+      "title_de": "Recht auf Unterrichtung und Anhörung der Arbeitnehmerinnen und Arbeitnehmer im Unternehmen",
+      "paragraphs": [
+        "Für die Arbeitnehmerinnen und Arbeitnehmer oder ihre Vertreter muss auf den geeigneten Ebenen eine rechtzeitige Unterrichtung und Anhörung in den Fällen und unter den Voraussetzungen gewährleistet sein, die nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten vorgesehen sind."
+      ],
+      "text_de": "Für die Arbeitnehmerinnen und Arbeitnehmer oder ihre Vertreter muss auf den geeigneten Ebenen eine rechtzeitige Unterrichtung und Anhörung in den Fällen und unter den Voraussetzungen gewährleistet sein, die nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten vorgesehen sind."
+    },
+    {
+      "id": "GRCH_Art_28",
+      "label": "Artikel 28",
+      "article_number": "28",
+      "title_de": "Recht auf Kollektivverhandlungen und Kollektivmaßnahmen",
+      "paragraphs": [
+        "Die Arbeitnehmerinnen und Arbeitnehmer sowie die Arbeitgeberinnen und Arbeitgeber oder ihre jeweiligen Organisationen haben nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten das Recht, Tarifverträge auf den geeigneten Ebenen auszuhandeln und zu schließen sowie bei Interessenkonflikten kollektive Maßnahmen zur Verteidigung ihrer Interessen, einschließlich Streiks, zu ergreifen."
+      ],
+      "text_de": "Die Arbeitnehmerinnen und Arbeitnehmer sowie die Arbeitgeberinnen und Arbeitgeber oder ihre jeweiligen Organisationen haben nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten das Recht, Tarifverträge auf den geeigneten Ebenen auszuhandeln und zu schließen sowie bei Interessenkonflikten kollektive Maßnahmen zur Verteidigung ihrer Interessen, einschließlich Streiks, zu ergreifen."
+    },
+    {
+      "id": "GRCH_Art_29",
+      "label": "Artikel 29",
+      "article_number": "29",
+      "title_de": "Recht auf Zugang zu einem Arbeitsvermittlungsdienst",
+      "paragraphs": [
+        "Jeder Mensch hat das Recht auf Zugang zu einem unentgeltlichen Arbeitsvermittlungsdienst."
+      ],
+      "text_de": "Jeder Mensch hat das Recht auf Zugang zu einem unentgeltlichen Arbeitsvermittlungsdienst."
+    },
+    {
+      "id": "GRCH_Art_30",
+      "label": "Artikel 30",
+      "article_number": "30",
+      "title_de": "Schutz bei ungerechtfertigter Entlassung",
+      "paragraphs": [
+        "Jede Arbeitnehmerin und jeder Arbeitnehmer hat nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten Anspruch auf Schutz vor ungerechtfertigter Entlassung."
+      ],
+      "text_de": "Jede Arbeitnehmerin und jeder Arbeitnehmer hat nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten Anspruch auf Schutz vor ungerechtfertigter Entlassung."
+    },
+    {
+      "id": "GRCH_Art_31",
+      "label": "Artikel 31",
+      "article_number": "31",
+      "title_de": "Gerechte und angemessene Arbeitsbedingungen",
+      "paragraphs": [
+        "(1) Jede Arbeitnehmerin und jeder Arbeitnehmer hat das Recht auf gesunde, sichere und würdige Arbeitsbedingungen.",
+        "(2) Jede Arbeitnehmerin und jeder Arbeitnehmer hat das Recht auf eine Begrenzung der Höchstarbeitszeit, auf tägliche und wöchentliche Ruhezeiten sowie auf bezahlten Jahresurlaub."
+      ],
+      "text_de": "(1) Jede Arbeitnehmerin und jeder Arbeitnehmer hat das Recht auf gesunde, sichere und würdige Arbeitsbedingungen.\n(2) Jede Arbeitnehmerin und jeder Arbeitnehmer hat das Recht auf eine Begrenzung der Höchstarbeitszeit, auf tägliche und wöchentliche Ruhezeiten sowie auf bezahlten Jahresurlaub."
+    },
+    {
+      "id": "GRCH_Art_32",
+      "label": "Artikel 32",
+      "article_number": "32",
+      "title_de": "Verbot der Kinderarbeit und Schutz der Jugendlichen am Arbeitsplatz",
+      "paragraphs": [
+        "Kinderarbeit ist verboten. Unbeschadet günstigerer Vorschriften für Jugendliche und abgesehen von begrenzten Ausnahmen darf das Mindestalter für den Eintritt in das Arbeitsleben das Alter, in dem die Schulpflicht endet, nicht unterschreiten.",
+        "Zur Arbeit zugelassene Jugendliche müssen ihrem Alter angepasste Arbeitsbedingungen erhalten und vor wirtschaftlicher Ausbeutung und vor jeder Arbeit geschützt werden, die ihre Sicherheit, ihre Gesundheit, ihre körperliche, geistige, sittliche oder soziale Entwicklung beeinträchtigen oder ihre Erziehung gefährden könnte."
+      ],
+      "text_de": "Kinderarbeit ist verboten. Unbeschadet günstigerer Vorschriften für Jugendliche und abgesehen von begrenzten Ausnahmen darf das Mindestalter für den Eintritt in das Arbeitsleben das Alter, in dem die Schulpflicht endet, nicht unterschreiten.\nZur Arbeit zugelassene Jugendliche müssen ihrem Alter angepasste Arbeitsbedingungen erhalten und vor wirtschaftlicher Ausbeutung und vor jeder Arbeit geschützt werden, die ihre Sicherheit, ihre Gesundheit, ihre körperliche, geistige, sittliche oder soziale Entwicklung beeinträchtigen oder ihre Erziehung gefährden könnte."
+    },
+    {
+      "id": "GRCH_Art_33",
+      "label": "Artikel 33",
+      "article_number": "33",
+      "title_de": "Familien- und Berufsleben",
+      "paragraphs": [
+        "(1) Der rechtliche, wirtschaftliche und soziale Schutz der Familie wird gewährleistet.",
+        "(2) Um Familien- und Berufsleben miteinander in Einklang bringen zu können, hat jeder Mensch das Recht auf Schutz vor Entlassung aus einem mit der Mutterschaft zusammenhängenden Grund sowie den Anspruch auf einen bezahlten Mutterschaftsurlaub und auf einen Elternurlaub nach der Geburt oder Adoption eines Kindes."
+      ],
+      "text_de": "(1) Der rechtliche, wirtschaftliche und soziale Schutz der Familie wird gewährleistet.\n(2) Um Familien- und Berufsleben miteinander in Einklang bringen zu können, hat jeder Mensch das Recht auf Schutz vor Entlassung aus einem mit der Mutterschaft zusammenhängenden Grund sowie den Anspruch auf einen bezahlten Mutterschaftsurlaub und auf einen Elternurlaub nach der Geburt oder Adoption eines Kindes."
+    },
+    {
+      "id": "GRCH_Art_34",
+      "label": "Artikel 34",
+      "article_number": "34",
+      "title_de": "Soziale Sicherheit und soziale Unterstützung",
+      "paragraphs": [
+        "(1) Die Union anerkennt und achtet das Recht auf Zugang zu den Leistungen der sozialen Sicherheit und zu den sozialen Diensten, die in Fällen wie Mutterschaft, Krankheit, Arbeitsunfall, Pflegebedürftigkeit oder im Alter sowie bei Verlust des Arbeitsplatzes Schutz gewährleisten, nach Maßgabe des Unionsrechts und der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten.",
+        "(2) Jeder Mensch, der in der Union seinen rechtmäßigen Wohnsitz hat und seinen Aufenthalt rechtmäßig wechselt, hat Anspruch auf die Leistungen der sozialen Sicherheit und die sozialen Vergünstigungen nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten.",
+        "(3) Um die soziale Ausgrenzung und die Armut zu bekämpfen, anerkennt und achtet die Union das Recht auf eine soziale Unterstützung und eine Unterstützung für die Wohnung, die allen, die nicht über ausreichende Mittel verfügen, ein menschenwürdiges Dasein sicherstellen sollen, nach Maßgabe des Unionsrechts und der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten."
+      ],
+      "text_de": "(1) Die Union anerkennt und achtet das Recht auf Zugang zu den Leistungen der sozialen Sicherheit und zu den sozialen Diensten, die in Fällen wie Mutterschaft, Krankheit, Arbeitsunfall, Pflegebedürftigkeit oder im Alter sowie bei Verlust des Arbeitsplatzes Schutz gewährleisten, nach Maßgabe des Unionsrechts und der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten.\n(2) Jeder Mensch, der in der Union seinen rechtmäßigen Wohnsitz hat und seinen Aufenthalt rechtmäßig wechselt, hat Anspruch auf die Leistungen der sozialen Sicherheit und die sozialen Vergünstigungen nach dem Unionsrecht und den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten.\n(3) Um die soziale Ausgrenzung und die Armut zu bekämpfen, anerkennt und achtet die Union das Recht auf eine soziale Unterstützung und eine Unterstützung für die Wohnung, die allen, die nicht über ausreichende Mittel verfügen, ein menschenwürdiges Dasein sicherstellen sollen, nach Maßgabe des Unionsrechts und der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten."
+    },
+    {
+      "id": "GRCH_Art_35",
+      "label": "Artikel 35",
+      "article_number": "35",
+      "title_de": "Gesundheitsschutz",
+      "paragraphs": [
+        "Jeder Mensch hat das Recht auf Zugang zur Gesundheitsvorsorge und auf ärztliche Versorgung nach Maßgabe der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten. Bei der Festlegung und Durchführung der Politik und Maßnahmen der Union in allen Bereichen wird ein hohes Gesundheitsschutzniveau sichergestellt."
+      ],
+      "text_de": "Jeder Mensch hat das Recht auf Zugang zur Gesundheitsvorsorge und auf ärztliche Versorgung nach Maßgabe der einzelstaatlichen Rechtsvorschriften und Gepflogenheiten. Bei der Festlegung und Durchführung der Politik und Maßnahmen der Union in allen Bereichen wird ein hohes Gesundheitsschutzniveau sichergestellt."
+    },
+    {
+      "id": "GRCH_Art_36",
+      "label": "Artikel 36",
+      "article_number": "36",
+      "title_de": "Zugang zu Dienstleistungen von allgemeinem wirtschaftlichen Interesse",
+      "paragraphs": [
+        "Die Union anerkennt und achtet den Zugang zu Dienstleistungen von allgemeinem wirtschaftlichen Interesse, wie er durch die einzelstaatlichen Rechtsvorschriften und Gepflogenheiten im Einklang mit den Verträgen geregelt ist, um den sozialen und territorialen Zusammenhalt der Union zu fördern."
+      ],
+      "text_de": "Die Union anerkennt und achtet den Zugang zu Dienstleistungen von allgemeinem wirtschaftlichen Interesse, wie er durch die einzelstaatlichen Rechtsvorschriften und Gepflogenheiten im Einklang mit den Verträgen geregelt ist, um den sozialen und territorialen Zusammenhalt der Union zu fördern."
+    },
+    {
+      "id": "GRCH_Art_37",
+      "label": "Artikel 37",
+      "article_number": "37",
+      "title_de": "Umweltschutz",
+      "paragraphs": [
+        "Ein hohes Umweltschutzniveau und die Verbesserung der Umweltqualität müssen in die Politik der Union einbezogen und nach dem Grundsatz der nachhaltigen Entwicklung sichergestellt werden."
+      ],
+      "text_de": "Ein hohes Umweltschutzniveau und die Verbesserung der Umweltqualität müssen in die Politik der Union einbezogen und nach dem Grundsatz der nachhaltigen Entwicklung sichergestellt werden."
+    },
+    {
+      "id": "GRCH_Art_38",
+      "label": "Artikel 38",
+      "article_number": "38",
+      "title_de": "Verbraucherschutz",
+      "paragraphs": [
+        "Die Politik der Union stellt ein hohes Verbraucherschutzniveau sicher.",
+        "TITEL V",
+        "BÜRGERRECHTE"
+      ],
+      "text_de": "Die Politik der Union stellt ein hohes Verbraucherschutzniveau sicher.\nTITEL V\nBÜRGERRECHTE"
+    },
+    {
+      "id": "GRCH_Art_39",
+      "label": "Artikel 39",
+      "article_number": "39",
+      "title_de": "Aktives und passives Wahlrecht bei den Wahlen zum Europäischen Parlament",
+      "paragraphs": [
+        "(1) Die Unionsbürgerinnen und Unionsbürger besitzen in dem Mitgliedstaat, in dem sie ihren Wohnsitz haben, das aktive und passive Wahlrecht bei den Wahlen zum Europäischen Parlament unter denselben Bedingungen wie die Angehörigen des betreffenden Mitgliedstaats.",
+        "(2) Die Mitglieder des Europäischen Parlaments werden in allgemeiner, unmittelbarer, freier und geheimer Wahl gewählt."
+      ],
+      "text_de": "(1) Die Unionsbürgerinnen und Unionsbürger besitzen in dem Mitgliedstaat, in dem sie ihren Wohnsitz haben, das aktive und passive Wahlrecht bei den Wahlen zum Europäischen Parlament unter denselben Bedingungen wie die Angehörigen des betreffenden Mitgliedstaats.\n(2) Die Mitglieder des Europäischen Parlaments werden in allgemeiner, unmittelbarer, freier und geheimer Wahl gewählt."
+    },
+    {
+      "id": "GRCH_Art_40",
+      "label": "Artikel 40",
+      "article_number": "40",
+      "title_de": "Aktives und passives Wahlrecht bei den Kommunalwahlen",
+      "paragraphs": [
+        "Die Unionsbürgerinnen und Unionsbürger besitzen in dem Mitgliedstaat, in dem sie ihren Wohnsitz haben, das aktive und passive Wahlrecht bei Kommunalwahlen unter denselben Bedingungen wie die Angehörigen des betreffenden Mitgliedstaats."
+      ],
+      "text_de": "Die Unionsbürgerinnen und Unionsbürger besitzen in dem Mitgliedstaat, in dem sie ihren Wohnsitz haben, das aktive und passive Wahlrecht bei Kommunalwahlen unter denselben Bedingungen wie die Angehörigen des betreffenden Mitgliedstaats."
+    },
+    {
+      "id": "GRCH_Art_41",
+      "label": "Artikel 41",
+      "article_number": "41",
+      "title_de": "Recht auf eine gute Verwaltung",
+      "paragraphs": [
+        "(1) Jede Person hat ein Recht darauf, dass ihre Angelegenheiten von den Organen, Einrichtungen und sonstigen Stellen der Union unparteiisch, gerecht und innerhalb einer angemessenen Frist behandelt werden.",
+        "(2) Dieses Recht umfasst insbesondere",
+        "das Recht jeder Person, gehört zu werden, bevor ihr gegenüber eine für sie nachteilige individuelle Maßnahme getroffen wird,",
+        "das Recht jeder Person auf Zugang zu den sie betreffenden Akten unter Wahrung des berechtigten Interesses der Vertraulichkeit sowie des Berufs- und Geschäftsgeheimnisses,",
+        "die Verpflichtung der Verwaltung, ihre Entscheidungen zu begründen.",
+        "(3) Jede Person hat Anspruch darauf, dass die Union den durch ihre Organe oder Bediensteten in Ausübung ihrer Amtstätigkeit verursachten Schaden nach den allgemeinen Rechtsgrundsätzen ersetzt, die den Rechtsordnungen der Mitgliedstaaten gemeinsam sind.",
+        "(4) Jede Person kann sich in einer der Sprachen der Verträge an die Organe der Union wenden und muss eine Antwort in derselben Sprache erhalten."
+      ],
+      "text_de": "(1) Jede Person hat ein Recht darauf, dass ihre Angelegenheiten von den Organen, Einrichtungen und sonstigen Stellen der Union unparteiisch, gerecht und innerhalb einer angemessenen Frist behandelt werden.\n(2) Dieses Recht umfasst insbesondere\ndas Recht jeder Person, gehört zu werden, bevor ihr gegenüber eine für sie nachteilige individuelle Maßnahme getroffen wird,\ndas Recht jeder Person auf Zugang zu den sie betreffenden Akten unter Wahrung des berechtigten Interesses der Vertraulichkeit sowie des Berufs- und Geschäftsgeheimnisses,\ndie Verpflichtung der Verwaltung, ihre Entscheidungen zu begründen.\n(3) Jede Person hat Anspruch darauf, dass die Union den durch ihre Organe oder Bediensteten in Ausübung ihrer Amtstätigkeit verursachten Schaden nach den allgemeinen Rechtsgrundsätzen ersetzt, die den Rechtsordnungen der Mitgliedstaaten gemeinsam sind.\n(4) Jede Person kann sich in einer der Sprachen der Verträge an die Organe der Union wenden und muss eine Antwort in derselben Sprache erhalten."
+    },
+    {
+      "id": "GRCH_Art_42",
+      "label": "Artikel 42",
+      "article_number": "42",
+      "title_de": "Recht auf Zugang zu Dokumenten",
+      "paragraphs": [
+        "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht auf Zugang zu den Dokumenten der Organe, Einrichtungen und sonstigen Stellen der Union, unabhängig von der Form der für diese Dokumente verwendeten Träger."
+      ],
+      "text_de": "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht auf Zugang zu den Dokumenten der Organe, Einrichtungen und sonstigen Stellen der Union, unabhängig von der Form der für diese Dokumente verwendeten Träger."
+    },
+    {
+      "id": "GRCH_Art_43",
+      "label": "Artikel 43",
+      "article_number": "43",
+      "title_de": "Der Europäische Bürgerbeauftragte",
+      "paragraphs": [
+        "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht, den Europäischen Bürgerbeauftragten im Falle von Missständen bei der Tätigkeit der Organe, Einrichtungen und sonstigen Stellen der Union, mit Ausnahme des Gerichtshofs der Europäischen Union in Ausübung seiner Rechtsprechungsbefugnisse, zu befassen."
+      ],
+      "text_de": "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht, den Europäischen Bürgerbeauftragten im Falle von Missständen bei der Tätigkeit der Organe, Einrichtungen und sonstigen Stellen der Union, mit Ausnahme des Gerichtshofs der Europäischen Union in Ausübung seiner Rechtsprechungsbefugnisse, zu befassen."
+    },
+    {
+      "id": "GRCH_Art_44",
+      "label": "Artikel 44",
+      "article_number": "44",
+      "title_de": "Petitionsrecht",
+      "paragraphs": [
+        "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht, eine Petition an das Europäische Parlament zu richten."
+      ],
+      "text_de": "Die Unionsbürgerinnen und Unionsbürger sowie jede natürliche oder juristische Person mit Wohnsitz oder satzungsmäßigem Sitz in einem Mitgliedstaat haben das Recht, eine Petition an das Europäische Parlament zu richten."
+    },
+    {
+      "id": "GRCH_Art_45",
+      "label": "Artikel 45",
+      "article_number": "45",
+      "title_de": "Freizügigkeit und Aufenthaltsfreiheit",
+      "paragraphs": [
+        "(1) Die Unionsbürgerinnen und Unionsbürger haben das Recht, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten.",
+        "(2) Staatsangehörigen von Drittländern, die sich rechtmäßig im Hoheitsgebiet eines Mitgliedstaats aufhalten, kann nach Maßgabe der Verträge Freizügigkeit und Aufenthaltsfreiheit gewährt werden."
+      ],
+      "text_de": "(1) Die Unionsbürgerinnen und Unionsbürger haben das Recht, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten.\n(2) Staatsangehörigen von Drittländern, die sich rechtmäßig im Hoheitsgebiet eines Mitgliedstaats aufhalten, kann nach Maßgabe der Verträge Freizügigkeit und Aufenthaltsfreiheit gewährt werden."
+    },
+    {
+      "id": "GRCH_Art_46",
+      "label": "Artikel 46",
+      "article_number": "46",
+      "title_de": "Diplomatischer und konsularischer Schutz",
+      "paragraphs": [
+        "Die Unionsbürgerinnen und Unionsbürger genießen im Hoheitsgebiet eines Drittlands, in dem der Mitgliedstaat, dessen Staatsangehörigkeit sie besitzen, nicht vertreten ist, den Schutz durch die diplomatischen und konsularischen Behörden eines jeden Mitgliedstaats unter denselben Bedingungen wie Staatsangehörige dieses Staates.",
+        "TITEL VI",
+        "JUSTIZIELLE RECHTE"
+      ],
+      "text_de": "Die Unionsbürgerinnen und Unionsbürger genießen im Hoheitsgebiet eines Drittlands, in dem der Mitgliedstaat, dessen Staatsangehörigkeit sie besitzen, nicht vertreten ist, den Schutz durch die diplomatischen und konsularischen Behörden eines jeden Mitgliedstaats unter denselben Bedingungen wie Staatsangehörige dieses Staates.\nTITEL VI\nJUSTIZIELLE RECHTE"
+    },
+    {
+      "id": "GRCH_Art_47",
+      "label": "Artikel 47",
+      "article_number": "47",
+      "title_de": "Recht auf einen wirksamen Rechtsbehelf und ein unparteiisches Gericht",
+      "paragraphs": [
+        "Jede Person, deren durch das Recht der Union garantierte Rechte oder Freiheiten verletzt worden sind, hat das Recht, nach Maßgabe der in diesem Artikel vorgesehenen Bedingungen bei einem Gericht einen wirksamen Rechtsbehelf einzulegen.",
+        "Jede Person hat ein Recht darauf, dass ihre Sache von einem unabhängigen, unparteiischen und zuvor durch Gesetz errichteten Gericht in einem fairen Verfahren, öffentlich und innerhalb angemessener Frist verhandelt wird. Jede Person kann sich beraten, verteidigen und vertreten lassen.",
+        "Personen, die nicht über ausreichende Mittel verfügen, wird Prozesskostenhilfe bewilligt, soweit diese Hilfe erforderlich ist, um den Zugang zu den Gerichten wirksam zu gewährleisten."
+      ],
+      "text_de": "Jede Person, deren durch das Recht der Union garantierte Rechte oder Freiheiten verletzt worden sind, hat das Recht, nach Maßgabe der in diesem Artikel vorgesehenen Bedingungen bei einem Gericht einen wirksamen Rechtsbehelf einzulegen.\nJede Person hat ein Recht darauf, dass ihre Sache von einem unabhängigen, unparteiischen und zuvor durch Gesetz errichteten Gericht in einem fairen Verfahren, öffentlich und innerhalb angemessener Frist verhandelt wird. Jede Person kann sich beraten, verteidigen und vertreten lassen.\nPersonen, die nicht über ausreichende Mittel verfügen, wird Prozesskostenhilfe bewilligt, soweit diese Hilfe erforderlich ist, um den Zugang zu den Gerichten wirksam zu gewährleisten."
+    },
+    {
+      "id": "GRCH_Art_48",
+      "label": "Artikel 48",
+      "article_number": "48",
+      "title_de": "Unschuldsvermutung und Verteidigungsrechte",
+      "paragraphs": [
+        "(1) Jeder Angeklagte gilt bis zum rechtsförmlich erbrachten Beweis seiner Schuld als unschuldig.",
+        "(2) Jedem Angeklagten wird die Achtung der Verteidigungsrechte gewährleistet."
+      ],
+      "text_de": "(1) Jeder Angeklagte gilt bis zum rechtsförmlich erbrachten Beweis seiner Schuld als unschuldig.\n(2) Jedem Angeklagten wird die Achtung der Verteidigungsrechte gewährleistet."
+    },
+    {
+      "id": "GRCH_Art_49",
+      "label": "Artikel 49",
+      "article_number": "49",
+      "title_de": "Grundsätze der Gesetzmäßigkeit und der Verhältnismäßigkeit im Zusammenhang mit Straftaten und Strafen",
+      "paragraphs": [
+        "(1) Niemand darf wegen einer Handlung oder Unterlassung verurteilt werden, die zur Zeit ihrer Begehung nach innerstaatlichem oder internationalem Recht nicht strafbar war. Es darf auch keine schwerere Strafe als die zur Zeit der Begehung angedrohte Strafe verhängt werden. Wird nach Begehung einer Straftat durch Gesetz eine mildere Strafe eingeführt, so ist diese zu verhängen.",
+        "(2) Dieser Artikel schließt nicht aus, dass eine Person wegen einer Handlung oder Unterlassung verurteilt oder bestraft wird, die zur Zeit ihrer Begehung nach den allgemeinen, von der Gesamtheit der Nationen anerkannten Grundsätzen strafbar war.",
+        "(3) Das Strafmaß darf zur Straftat nicht unverhältnismäßig sein."
+      ],
+      "text_de": "(1) Niemand darf wegen einer Handlung oder Unterlassung verurteilt werden, die zur Zeit ihrer Begehung nach innerstaatlichem oder internationalem Recht nicht strafbar war. Es darf auch keine schwerere Strafe als die zur Zeit der Begehung angedrohte Strafe verhängt werden. Wird nach Begehung einer Straftat durch Gesetz eine mildere Strafe eingeführt, so ist diese zu verhängen.\n(2) Dieser Artikel schließt nicht aus, dass eine Person wegen einer Handlung oder Unterlassung verurteilt oder bestraft wird, die zur Zeit ihrer Begehung nach den allgemeinen, von der Gesamtheit der Nationen anerkannten Grundsätzen strafbar war.\n(3) Das Strafmaß darf zur Straftat nicht unverhältnismäßig sein."
+    },
+    {
+      "id": "GRCH_Art_50",
+      "label": "Artikel 50",
+      "article_number": "50",
+      "title_de": "Recht, wegen derselben Straftat nicht zweimal strafrechtlich verfolgt oder bestraft zu werden",
+      "paragraphs": [
+        "Niemand darf wegen einer Straftat, derentwegen er bereits in der Union nach dem Gesetz rechtskräftig verurteilt oder freigesprochen worden ist, in einem Strafverfahren erneut verfolgt oder bestraft werden.",
+        "TITEL VII",
+        "ALLGEMEINE BESTIMMUNGEN ÜBER DIE AUSLEGUNG UND ANWENDUNG DER CHARTA"
+      ],
+      "text_de": "Niemand darf wegen einer Straftat, derentwegen er bereits in der Union nach dem Gesetz rechtskräftig verurteilt oder freigesprochen worden ist, in einem Strafverfahren erneut verfolgt oder bestraft werden.\nTITEL VII\nALLGEMEINE BESTIMMUNGEN ÜBER DIE AUSLEGUNG UND ANWENDUNG DER CHARTA"
+    },
+    {
+      "id": "GRCH_Art_51",
+      "label": "Artikel 51",
+      "article_number": "51",
+      "title_de": "Anwendungsbereich",
+      "paragraphs": [
+        "(1) Diese Charta gilt für die Organe, Einrichtungen und sonstigen Stellen der Union unter Wahrung des Subsidiaritätsprinzips und für die Mitgliedstaaten ausschließlich bei der Durchführung des Rechts der Union. Dementsprechend achten sie die Rechte, halten sie sich an die Grundsätze und fördern sie deren Anwendung entsprechend ihren jeweiligen Zuständigkeiten und unter Achtung der Grenzen der Zuständigkeiten, die der Union in den Verträgen übertragen werden.",
+        "(2) Diese Charta dehnt den Geltungsbereich des Unionsrechts nicht über die Zuständigkeiten der Union hinaus aus und begründet weder neue Zuständigkeiten noch neue Aufgaben für die Union, noch ändert sie die in den Verträgen festgelegten Zuständigkeiten und Aufgaben."
+      ],
+      "text_de": "(1) Diese Charta gilt für die Organe, Einrichtungen und sonstigen Stellen der Union unter Wahrung des Subsidiaritätsprinzips und für die Mitgliedstaaten ausschließlich bei der Durchführung des Rechts der Union. Dementsprechend achten sie die Rechte, halten sie sich an die Grundsätze und fördern sie deren Anwendung entsprechend ihren jeweiligen Zuständigkeiten und unter Achtung der Grenzen der Zuständigkeiten, die der Union in den Verträgen übertragen werden.\n(2) Diese Charta dehnt den Geltungsbereich des Unionsrechts nicht über die Zuständigkeiten der Union hinaus aus und begründet weder neue Zuständigkeiten noch neue Aufgaben für die Union, noch ändert sie die in den Verträgen festgelegten Zuständigkeiten und Aufgaben."
+    },
+    {
+      "id": "GRCH_Art_52",
+      "label": "Artikel 52",
+      "article_number": "52",
+      "title_de": "Tragweite und Auslegung der Rechte und Grundsätze",
+      "paragraphs": [
+        "(1) Jede Einschränkung der Ausübung der in dieser Charta anerkannten Rechte und Freiheiten muss gesetzlich vorgesehen sein und den Wesensgehalt dieser Rechte und Freiheiten achten. Unter Wahrung des Grundsatzes der Verhältnismäßigkeit dürfen Einschränkungen nur vorgenommen werden, wenn sie erforderlich sind und den von der Union anerkannten dem Gemeinwohl dienenden Zielsetzungen oder den Erfordernissen des Schutzes der Rechte und Freiheiten anderer tatsächlich entsprechen.",
+        "(2) Die Ausübung der durch diese Charta anerkannten Rechte, die in den Verträgen geregelt sind, erfolgt im Rahmen der in den Verträgen festgelegten Bedingungen und Grenzen.",
+        "(3) Soweit diese Charta Rechte enthält, die den durch die Europäische Konvention zum Schutz der Menschenrechte und Grundfreiheiten garantierten Rechten entsprechen, haben sie die gleiche Bedeutung und Tragweite, wie sie ihnen in der genannten Konvention verliehen wird. Diese Bestimmung steht dem nicht entgegen, dass das Recht der Union einen weiter gehenden Schutz gewährt.",
+        "(4) Soweit in dieser Charta Grundrechte anerkannt werden, wie sie sich aus den gemeinsamen Verfassungsüberlieferungen der Mitgliedstaaten ergeben, werden sie im Einklang mit diesen Überlieferungen ausgelegt.",
+        "(5) Die Bestimmungen dieser Charta, in denen Grundsätze festgelegt sind, können durch Akte der Gesetzgebung und der Ausführung der Organe, Einrichtungen und sonstigen Stellen der Union sowie durch Akte der Mitgliedstaaten zur Durchführung des Rechts der Union in Ausübung ihrer jeweiligen Zuständigkeiten umgesetzt werden. Sie können vor Gericht nur bei der Auslegung dieser Akte und bei Entscheidungen über deren Rechtmäßigkeit herangezogen werden.",
+        "(6) Den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten ist, wie es in dieser Charta bestimmt ist, in vollem Umfang Rechnung zu tragen.",
+        "(7) Die Erläuterungen, die als Anleitung für die Auslegung dieser Charta verfasst wurden, sind von den Gerichten der Union und der Mitgliedstaaten gebührend zu berücksichtigen."
+      ],
+      "text_de": "(1) Jede Einschränkung der Ausübung der in dieser Charta anerkannten Rechte und Freiheiten muss gesetzlich vorgesehen sein und den Wesensgehalt dieser Rechte und Freiheiten achten. Unter Wahrung des Grundsatzes der Verhältnismäßigkeit dürfen Einschränkungen nur vorgenommen werden, wenn sie erforderlich sind und den von der Union anerkannten dem Gemeinwohl dienenden Zielsetzungen oder den Erfordernissen des Schutzes der Rechte und Freiheiten anderer tatsächlich entsprechen.\n(2) Die Ausübung der durch diese Charta anerkannten Rechte, die in den Verträgen geregelt sind, erfolgt im Rahmen der in den Verträgen festgelegten Bedingungen und Grenzen.\n(3) Soweit diese Charta Rechte enthält, die den durch die Europäische Konvention zum Schutz der Menschenrechte und Grundfreiheiten garantierten Rechten entsprechen, haben sie die gleiche Bedeutung und Tragweite, wie sie ihnen in der genannten Konvention verliehen wird. Diese Bestimmung steht dem nicht entgegen, dass das Recht der Union einen weiter gehenden Schutz gewährt.\n(4) Soweit in dieser Charta Grundrechte anerkannt werden, wie sie sich aus den gemeinsamen Verfassungsüberlieferungen der Mitgliedstaaten ergeben, werden sie im Einklang mit diesen Überlieferungen ausgelegt.\n(5) Die Bestimmungen dieser Charta, in denen Grundsätze festgelegt sind, können durch Akte der Gesetzgebung und der Ausführung der Organe, Einrichtungen und sonstigen Stellen der Union sowie durch Akte der Mitgliedstaaten zur Durchführung des Rechts der Union in Ausübung ihrer jeweiligen Zuständigkeiten umgesetzt werden. Sie können vor Gericht nur bei der Auslegung dieser Akte und bei Entscheidungen über deren Rechtmäßigkeit herangezogen werden.\n(6) Den einzelstaatlichen Rechtsvorschriften und Gepflogenheiten ist, wie es in dieser Charta bestimmt ist, in vollem Umfang Rechnung zu tragen.\n(7) Die Erläuterungen, die als Anleitung für die Auslegung dieser Charta verfasst wurden, sind von den Gerichten der Union und der Mitgliedstaaten gebührend zu berücksichtigen."
+    },
+    {
+      "id": "GRCH_Art_53",
+      "label": "Artikel 53",
+      "article_number": "53",
+      "title_de": "Schutzniveau",
+      "paragraphs": [
+        "Keine Bestimmung dieser Charta ist als eine Einschränkung oder Verletzung der Menschenrechte und Grundfreiheiten auszulegen, die in dem jeweiligen Anwendungsbereich durch das Recht der Union und das Völkerrecht sowie durch die internationalen Übereinkünfte, bei denen die Union oder alle Mitgliedstaaten Vertragsparteien sind, darunter insbesondere die Europäische Konvention zum Schutz der Menschenrechte und Grundfreiheiten, sowie durch die Verfassungen der Mitgliedstaaten anerkannt werden."
+      ],
+      "text_de": "Keine Bestimmung dieser Charta ist als eine Einschränkung oder Verletzung der Menschenrechte und Grundfreiheiten auszulegen, die in dem jeweiligen Anwendungsbereich durch das Recht der Union und das Völkerrecht sowie durch die internationalen Übereinkünfte, bei denen die Union oder alle Mitgliedstaaten Vertragsparteien sind, darunter insbesondere die Europäische Konvention zum Schutz der Menschenrechte und Grundfreiheiten, sowie durch die Verfassungen der Mitgliedstaaten anerkannt werden."
+    },
+    {
+      "id": "GRCH_Art_54",
+      "label": "Artikel 54",
+      "article_number": "54",
+      "title_de": "Verbot des Missbrauchs der Rechte",
+      "paragraphs": [
+        "Keine Bestimmung dieser Charta ist so auszulegen, als begründe sie das Recht, eine Tätigkeit auszuüben oder eine Handlung vorzunehmen, die darauf abzielt, die in der Charta anerkannten Rechte und Freiheiten abzuschaffen oder sie stärker einzuschränken, als dies in der Charta vorgesehen ist.",
+        "* *",
+        "Der vorstehende Wortlaut übernimmt mit Anpassungen die am 7. Dezember 2000 proklamierte Charta und ersetzt sie ab dem Zeitpunkt des Inkrafttretens des Vertrags von Lissabon."
+      ],
+      "text_de": "Keine Bestimmung dieser Charta ist so auszulegen, als begründe sie das Recht, eine Tätigkeit auszuüben oder eine Handlung vorzunehmen, die darauf abzielt, die in der Charta anerkannten Rechte und Freiheiten abzuschaffen oder sie stärker einzuschränken, als dies in der Charta vorgesehen ist.\n* *\nDer vorstehende Wortlaut übernimmt mit Anpassungen die am 7. Dezember 2000 proklamierte Charta und ersetzt sie ab dem Zeitpunkt des Inkrafttretens des Vertrags von Lissabon."
+    }
+  ]
+}

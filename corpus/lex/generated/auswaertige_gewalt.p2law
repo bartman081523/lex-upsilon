@@ -1,0 +1,69 @@
+// ERZEUGT von corpus/compile_norm_rules.py — NICHT von Hand bearbeiten.
+// Quelle: corpus/norm_rule_schema.json (Modul "auswaertige_gewalt", Version 1.0.0)
+// Aenderung am Pruefpfad gehoert ins Schema, nicht in diese Datei.
+
+℧ AuswaertigeGewalt @ "p2-stable/1.2" epoch 1 {
+    strata {
+        lex: Lex frozen;
+        evidence: Evidence epistemic;
+        audit: FallacyVec append_only;
+        trace: State trace;
+    }
+
+    law "Art. 24 GG" : "[Auszug] (1) Der Bund kann durch Gesetz Hoheitsrechte auf zwischenstaatliche Einrichtungen übertragen. (1a) Soweit die Länder für die Ausübung der staatlichen Befugnisse und die Erfüllung der …";
+    law "Art. 26 GG" : "[Auszug] (1) Handlungen, die geeignet sind und in der Absicht vorgenommen werden, das friedliche Zusammenleben der Völker zu stören, insbesondere die Führung eines Angriffskrieges vorzubereiten, …";
+    law "Art. 32 GG" : "[Auszug] (1) Die Pflege der Beziehungen zu auswärtigen Staaten ist Sache des Bundes. (2) Vor dem Abschlusse eines Vertrages, der die besonderen Verhältnisse eines Landes berührt, …";
+    law "Art. 59 GG" : "[Auszug] (1) Der Bundespräsident vertritt den Bund völkerrechtlich. Er schließt im Namen des Bundes die Verträge mit auswärtigen Staaten. Er beglaubigt und empfängt die Gesandten. …";
+    law "Art. 25 GG" : "[Auszug] Die allgemeinen Regeln des Völkerrechtes sind Bestandteil des Bundesrechtes. Sie gehen den Gesetzen vor und erzeugen Rechte und Pflichten unmittelbar für die Bewohner des Bundesgebietes.";
+
+    ::normanker() : Bool ↦ {
+        // Auswaertige Gewalt: Vertraege, Hoheitsrechte, Kriegswaffen (Art. 24, 26, 32, 59 GG)
+        ⊢ ℧.lex.dignity_inviolable else ⊥(GROUNDING_ANCHOR_INVALID, "Art. 1 Abs. 1 GG verletzt");
+        ℧.trace.norm_anchors ⇾ ["GG_Art_24", "GG_Art_26", "GG_Art_32", "GG_Art_59", "GG_Art_25"];
+        return true;
+    }
+
+    ::hoheitsrechtsuebertragung() : Bool stage 0 ↦ {
+        // Die Uebertragung von Hoheitsrechten ist gesetzlich gedeckt (GG_Art_24)
+        ⊢ ℧.evidence.hoheitsrechtsuebertragung_gesetzlich else ⊥(HOHEITSRECHTE_OHNE_GRUNDLAGE, "Art. 24 Abs. 1 GG: Uebertragung durch Gesetz, friedenssichernde Systeme");
+        ℧.trace.hoheitsrechtsuebertragung ⇾ true;
+        return true;
+    }
+
+    ::vertragsgesetz() : Bool stage 1 ↦ {
+        // Bei voelkerrechtlichem Vertrag ist das Vertragsgesetz vorhanden (GG_Art_59)
+        ⊢ ℧.evidence.vertragsgesetz_vorhanden else ⊥(VERTRAG_OHNE_ZUSTIMMUNGSGESETZ, "Art. 59 Abs. 2 GG: Vertraege, die Bundesgesetze aendern, beduerfen der Zustimmung");
+        ℧.trace.vertragsgesetz ⇾ true;
+        return true;
+    }
+
+    ::kriegswaffenkontrolle() : Bool stage 2 ↦ {
+        // Herstellung und Handel mit Kriegswaffen sind genehmigt (GG_Art_26)
+        ⊢ ℧.evidence.kriegswaffen_kontrolliert else ⊥(KRIEGSWAFFEN_OHNE_GENEHMIGUNG, "Art. 26 Abs. 2 GG: Herstellung, Befoerderung und Handel beduerfen der Genehmigung");
+        ℧.trace.kriegswaffenkontrolle ⇾ true;
+        return true;
+    }
+
+    ::laenderbeteiligung_aussen() : Bool stage 3 ↦ {
+        // Bei Vertraegen mit Laenderwirkung ist die Beteiligung der Laender beachtet (GG_Art_32)
+        ⊢ ℧.evidence.laenderbeteiligung_beachtet else ⊥(LAENDERBETEILIGUNG_FEHLT, "Art. 32 GG: Anhoerung der Laender bei Vertraegen mit landesspezifischer Wirkung");
+        ℧.trace.laenderbeteiligung_aussen ⇾ true;
+        return true;
+    }
+
+    ::voelkerrecht_allgemein() : Bool stage 4 ↦ {
+        // Die allgemeinen Regeln des Voelkerrechts sind Bestandteil des Bundesrechts und beachtet (GG_Art_25)
+        ⊢ ℧.evidence.voelkerrecht_beachtet else ⊥(VOELKERRECHT_VERLETZT, "Art. 25 GG: allgemeine Regeln des Voelkerrechts sind Bestandteil des Bundesrechts, Vorrang vor Gesetzen");
+        ℧.trace.voelkerrecht_allgemein ⇾ true;
+        return true;
+    }
+
+    pipeline {
+        normanker,
+        hoheitsrechtsuebertragung,
+        vertragsgesetz,
+        kriegswaffenkontrolle,
+        laenderbeteiligung_aussen,
+        voelkerrecht_allgemein
+    }
+}
