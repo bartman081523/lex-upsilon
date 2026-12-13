@@ -111,8 +111,33 @@ def _extract_text(path: pathlib.Path) -> str:
     )
 
 
+def _is_working_entry(name: str) -> bool:
+    """True for entries that are working material, not filings.
+
+    A case folder collects more than filings: attachments, drive exports, the
+    text dump next to the PDF it came from. Those are marked with a leading `_`
+    or `.` by convention. Loading them would count one document twice -- once as
+    the PDF and once as its text dump -- and skew every total.
+    """
+    return name.startswith("_") or name.startswith(".")
+
+
 def load_filings(directory: Optional[pathlib.Path] = None) -> Dict[str, str]:
-    """Read every filing in `directory`, keyed by file name.
+    """Read every filing in `directory` and its subfolders, keyed by file name.
+
+    Subfolders are included because a real case is never flat: attachments sit in
+    an `Anlagen` folder, a court export in its own. Without recursion a decision
+    that arrived later and was filed in a subfolder stays invisible to every
+    engine -- the report then reviews an outdated decision without saying so.
+
+    Three rules keep the mapping a set of *filings*:
+
+      * hidden entries and entries whose name starts with `_` are working
+        material (see `_is_working_entry`);
+      * a name already present is skipped, so a collision across folders cannot
+        silently overwrite a document; the first in sorted order wins, which
+        stays deterministic;
+      * only `.md`, `.txt` and `.pdf` are read.
 
     A missing directory yields an empty mapping rather than an exception: a
     public checkout has no case documents, and every engine must be able to say
@@ -123,12 +148,18 @@ def load_filings(directory: Optional[pathlib.Path] = None) -> Dict[str, str]:
     base = pathlib.Path(directory) if directory is not None else FILINGS_DIR
     if not base.is_dir():
         return texts
-    for p in sorted(base.iterdir()):
+    for p in sorted(base.rglob("*")):
         if not p.is_file():
             continue
-        if p.suffix.lower() in (".md", ".txt", ".pdf"):
-            # Markdown write-escapes (`20\. November`) must not break date parsing
-            texts[p.name] = _extract_text(p).replace("\\", "")
+        rel = p.relative_to(base)
+        if any(_is_working_entry(part) for part in rel.parts):
+            continue
+        if p.suffix.lower() not in (".md", ".txt", ".pdf"):
+            continue
+        if p.name in texts:
+            continue
+        # Markdown write-escapes (`20\. November`) must not break date parsing
+        texts[p.name] = _extract_text(p).replace("\\", "")
     return texts
 
 

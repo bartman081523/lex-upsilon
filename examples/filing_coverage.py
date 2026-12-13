@@ -41,6 +41,7 @@ from examples.document_intake import (  # noqa: E402
     ROLE_FREMDE_EINREICHUNG,
     HistoryRegistry,
     classify_document,
+    order_decisions,
 )
 from examples.case_profile import load_profile  # noqa: E402
 from examples.filing_audit import load_filings  # noqa: E402
@@ -205,6 +206,19 @@ def run_coverage(
     if not own:
         raise RuntimeError("Keine eigene Einreichung erkannt — Coverage wäre bedeutungslos.")
 
+    # A case can collect several decisions: first instance, then appeal. They are
+    # not interchangeable. The oldest one is where a defect originates, so it keeps
+    # supplying the source span; the newest one is what now governs the case, so a
+    # point it has ruled on is no longer an open gap. Without the distinction the
+    # engine reviews an outdated decision and reports settled points as open.
+    decision_order = order_decisions({n: docs[n]["text"] for n in decision_docs})
+    under_review = decision_order[-1] if decision_order else None
+    # A decision cannot supersede itself, and with a single decision nothing is
+    # decided that was not decided before: the object under review is also the
+    # origin of the defect. So only decisions after the oldest one are candidates
+    # -- either for a mention that is worth reporting, or for a settlement.
+    later_decisions = decision_order[1:] if len(decision_order) > 1 else []
+
     gaps: Dict[str, Dict[str, Any]] = {}
     for g in catalog:
         covered_by = []
@@ -217,12 +231,60 @@ def run_coverage(
         touched_own = [n for n in own if _hits(docs[n]["text"], g["probes"])]
 
         # The decision is the object under review: it supplies the source span,
-        # it never supplies coverage.
+        # it never supplies coverage. The oldest decision that shows the point is
+        # the one that gave rise to the gap.
         source = None
-        for n in decision_docs:
+        for row in decision_order:
+            n = row["document"]
             snip = _snippet(docs[n]["text"], g["probes"])
             if snip:
-                source = {"document": n, "span": snip}
+                source = {
+                    "document": n,
+                    "span": snip,
+                    "stage": row["stage"],
+                    "date": row["date"],
+                }
+                break
+
+        # Only a decision *after* the oldest one can settle the point. This holds
+        # even when the oldest decision does not mention it at all: the defect was
+        # stated against that decision, so the appeal is the first later stage.
+
+        # A later decision *mentions* many things it never rules on: the letterhead
+        # lists every party, the reasons quote the earlier decision. A text match is
+        # therefore only a signal, never a finding. Whether a point is settled is a
+        # legal conclusion, and legal conclusions are case data -- the profile
+        # declares it in `settled_by`, the engine only checks that the declared
+        # stage exists and records the passage that supports it.
+        addressed = None
+        for row in later_decisions:
+            n = row["document"]
+            snip = _snippet(docs[n]["text"], g["probes"])
+            if snip:
+                addressed = {"document": n, "span": snip, "stage": row["stage"]}
+                break
+
+        decided_by = None
+        declaration = g.get("settled_by") or None
+        if declaration and later_decisions:
+            required_rank = int(declaration.get("stage_rank", 1))
+            # The settlement may be argued under a different provision than the one
+            # the defect was stated in: an instance cites §§ A, B, the appeal
+            # reasons from § C and never repeats A or B. The declaration can
+            # therefore name its own probes for the supporting passage.
+            evidence_probes = declaration.get("evidence_probes") or g["probes"]
+            for row in reversed(later_decisions):
+                if row["stage_rank"] < required_rank:
+                    continue
+                n = row["document"]
+                decided_by = {
+                    "document": n,
+                    "stage": row["stage"],
+                    "stage_rank": row["stage_rank"],
+                    "date": row["date"],
+                    "outcome": declaration.get("outcome"),
+                    "span": _snippet(docs[n]["text"], evidence_probes),
+                }
                 break
 
         # Where the opposing side already argues the point, our silence matters more.
@@ -240,7 +302,9 @@ def run_coverage(
                 "ALLE" if "requires_all" in g else ("PROXIMITAET" if "requires_near" in g else "ODER")
             ),
             "covered_by_own_filings": covered_by,
-            "open": not covered_by,
+            # A point a higher court has ruled on is neither open nor covered: it
+            # needs no further argument from us, and our argument did not settle it.
+            "open": not covered_by and not decided_by,
             # A trap is open by design: the filing is right NOT to argue it. Calling
             # that a gap would tell the reader to walk into it.
             "is_trap": bool(g.get("trap")),
@@ -250,12 +314,18 @@ def run_coverage(
                 else ("FALLE_BETRETEN" if g.get("trap") and covered_by
                       else ("WIDERLEGT" if g.get("resolved_negative")
                             else ("GEDECKT" if covered_by
-                                  else ("NUR_FREMD_BELEGT" if (source or opponent) else "UNGEDECKT"))))
+                                  else ("ERLEDIGT_DURCH_OBERGERICHT" if decided_by
+                                        else ("NUR_FREMD_BELEGT" if (source or opponent) else "UNGEDECKT")))))
             ),
             "resolution": g.get("resolution"),
             "evidence": {n: evidence_by[n]["evidence"] for n in covered_by},
             "touched_without_argument": [n for n in touched_own if n not in covered_by],
             "source_span_in_decision": source,
+            "decided_by": decided_by,
+            # A passage in a later decision that touches the point without settling
+            # it. Reported so a reader can see the signal and judge it, rather than
+            # have the engine turn a mention into a legal result.
+            "addressed_in_later_decision": addressed,
             "opponent_span": opponent,
             "defect_of_decision": g["defect_in_decision"],
         }
@@ -266,12 +336,17 @@ def run_coverage(
     ]
     trap_ids = [gid for gid, v in gaps.items() if v["is_trap"]]
     resolved_ids = [gid for gid, v in gaps.items() if v["status"] == "WIDERLEGT"]
-    covered_ids = [gid for gid, v in gaps.items() if not v["open"]]
+    settled_ids = [gid for gid, v in gaps.items() if v["status"] == "ERLEDIGT_DURCH_OBERGERICHT"]
+    covered_ids = [
+        gid for gid, v in gaps.items()
+        if not v["open"] and v["status"] != "ERLEDIGT_DURCH_OBERGERICHT"
+    ]
 
     report = {
         "method": {
             "coverage_credited_to": "eigene_einreichung (Antragsgegner/Beschwerdeführer)",
             "decision_role": "Objekt der Prüfung — liefert Fundstelle, keine Deckung",
+            "decision_order": "Entscheidungen nach Instanz und Datum; die älteste liefert die Fundstelle, eine spätere kann den Punkt erledigen",
             "opponent_role": "Fremdbeleg — eigene Deckung ausgeschlossen",
             "probe_semantics": "ALLE / PROXIMITAET / ODER — je nach Argumenttyp",
         },
@@ -281,9 +356,15 @@ def run_coverage(
             "beschluss": decision_docs,
             "fremde_einreichung": opponent_docs,
         },
+        # Which decision the report reviews, and which later ones were consulted.
+        # A reader must be able to see that the engine did not silently keep
+        # reviewing a superseded decision.
+        "decisions_considered": decision_order,
+        "decision_under_review": under_review,
         "gaps": gaps,
         "gaps_open": open_ids,
         "gaps_covered": covered_ids,
+        "gaps_settled_on_appeal": settled_ids,
         "traps": trap_ids,
         "resolved_negative": resolved_ids,
         "summary": {
@@ -293,6 +374,7 @@ def run_coverage(
             "gaps_total": len(catalog),
             "gaps_covered": len(covered_ids),
             "gaps_open": len(open_ids),
+            "gaps_settled_on_appeal": len(settled_ids),
             # A trap is "left alone" when nothing argues it, i.e. open is True.
             # "entered" is the opposite: some filing actually demanded it.
             "traps_correctly_left_open": len([t for t in trap_ids if gaps[t]["open"]]),
@@ -321,6 +403,8 @@ def main() -> None:
             "gaps_total": s["gaps_total"],
             "gaps_covered": s["gaps_covered"],
             "gaps_open": r["gaps_open"],
+            "gaps_settled_on_appeal": r["gaps_settled_on_appeal"],
+            "decisions_considered": r["decisions_considered"],
             "norms_unresolved": s["norms_unresolved_total"],
             "report": str(REPORT_PATH),
         },
@@ -332,11 +416,13 @@ def main() -> None:
             mark = "FALLE"
         elif g["status"] == "WIDERLEGT":
             mark = "erled"
+        elif g["status"] == "ERLEDIGT_DURCH_OBERGERICHT":
+            mark = "oberg"
         elif g["open"]:
             mark = "OFFEN"
         else:
             mark = "ok   "
-        print(f"  {mark} {gid:4} {g['status']:22} {g['title'][:58]}")
+        print(f"  {mark} {gid:4} {g['status']:26} {g['title'][:58]}")
 
 
 if __name__ == "__main__":

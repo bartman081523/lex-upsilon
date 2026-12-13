@@ -148,6 +148,23 @@ python3 -m examples.filing_coverage        # -> reports/filing_coverage_report.j
 LEX_REPORT_DIR=/tmp/x python3 -m examples.grundrechts_radar
 ```
 
+### Woher die Dokumente kommen
+
+`load_filings()` liest das Fallverzeichnis **rekursiv**. Eine Akte ist nicht
+flach: Anlagen liegen in Unterordnern, ein Gerichtsexport in seinem eigenen.
+Ohne Rekursion bliebe eine später eingegangene Entscheidung unsichtbar und der
+Bericht würde stillschweigend eine überholte Entscheidung prüfen.
+
+Zwei Arten von Einträgen sind **keine** Einreichungen und werden übersprungen:
+
+| Eintrag | Grund |
+|---|---|
+| Name beginnt mit `_` oder `.` | Arbeitsmaterial: Textdump neben dem PDF, Zwischenstand, Analyse |
+| gleicher Dateiname in zwei Ordnern | Kollision würde ein Dokument still überschreiben; der erste Treffer in sortierter Reihenfolge gilt |
+
+Wer eine PDF nach `.txt` konvertiert, legt den Dump also als `_name.txt` ab.
+Sonst zählt dieselbe Entscheidung zweimal und jede Summe im Bericht ist falsch.
+
 ---
 
 ## Profile
@@ -176,6 +193,41 @@ Ein Profil kann Punkte als `trap` markieren (nicht verfolgen, mit Begründung)
 oder als `resolved_negative` (geprüft und widerlegt). Beide erscheinen nicht als
 offene Lücke — sonst fordert der Bericht ein Rechtsmittel, das man gerade
 abwehrt.
+
+### Mehrere Entscheidungen in einem Verfahren
+
+Ein Verfahren sammelt Entscheidungen: erste Instanz, dann Rechtsmittel. Die
+Engine ordnet sie nach **Instanz und Datum** und trennt zwei Rollen:
+
+- Die **älteste** Entscheidung, die einen Punkt zeigt, liefert die Fundstelle
+  (`source_span_in_decision`) — dort entstand der Mangel.
+- Eine **spätere** Entscheidung kann den Punkt **erledigen**
+  (`ERLEDIGT_DURCH_OBERGERICHT`). Er zählt dann weder als offen noch als gedeckt:
+  er braucht keinen weiteren Vortrag, und der eigene Vortrag hat ihn nicht
+  erledigt.
+
+Ob ein Punkt erledigt ist, leitet die Engine **nicht** aus einem Texttreffer ab.
+Der Kopf einer Entscheidung nennt alle Beteiligten, die Gründe zitieren die
+Vorinstanz — ein Treffer ist ein Signal, keine rechtliche Wertung. Diese Wertung
+steht im Profil:
+
+```json
+"settled_by": {
+  "stage_rank": 3,
+  "outcome": "Vollziehung ausgesetzt; Rechtsgrundlage verworfen",
+  "evidence_probes": ["kein Instrument der inhaltlichen Umgangsregelung"]
+}
+```
+
+`stage_rank` ist die Mindestinstanz, die entschieden haben muss (1 Amts-,
+2 Land-, 3 Oberlandes-, 4 Bundesgerichtshof). `evidence_probes` ist optional und
+nennt eigene Suchmuster für die Belegstelle — nötig, wenn das Obergericht unter
+einer anderen Norm argumentiert als der Mangel. Ohne `settled_by` bleibt der
+Punkt offen; ein bloßer Treffer wird nur als `addressed_in_later_decision`
+berichtet.
+
+Der Bericht nennt unter `decisions_considered`, welche Entscheidungen er gesehen
+hat, und unter `decision_under_review`, welche er prüft.
 
 ---
 

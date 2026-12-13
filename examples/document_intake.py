@@ -113,6 +113,207 @@ class DocRole:
         }
 
 
+# ---------------------------------------------------------------------------
+# 1b. Which court, and when
+# ---------------------------------------------------------------------------
+
+# A case can collect several decisions: first instance, then appeal. Treating them
+# as interchangeable makes the engine read the *oldest* one as "the decision under
+# review" and miss that the appellate court already ruled on a point. The stage and
+# the date are what let a caller order them.
+_COURT_STAGE_PATTERNS: List[Tuple[str, str]] = [
+    # (regex, stage). Longest specific names first: "Oberlandesgericht" contains
+    # "Landgericht", so a naive search would classify an OLG decision as LG.
+    (r"\bBundesgerichtshof\b|\bBGH\b", "bundesgerichtshof"),
+    (r"\bOberlandesgericht\b|\bOLG\b", "oberlandesgericht"),
+    (r"\bLandgericht\b|\bLG\b", "landgericht"),
+    (r"\bAmtsgericht\b|\bAG\b|\bFamiliengericht\b", "amtsgericht"),
+    (r"\bVerwaltungsgericht\b|\bVG\b", "verwaltungsgericht"),
+    (r"\bOberverwaltungsgericht\b|\bOVG\b|\bVerwaltungsgerichtshof\b|\bVGH\b", "oberverwaltungsgericht"),
+    (r"\bFinanzgericht\b|\bFG\b", "finanzgericht"),
+    (r"\bSozialgericht\b|\bSG\b", "sozialgericht"),
+    (r"\bLandessozialgericht\b|\bLSG\b", "landessozialgericht"),
+    (r"\bBundessozialgericht\b|\bBSG\b", "bundessozialgericht"),
+    (r"\bBundesverwaltungsgericht\b|\bBVerwG\b", "bundesverwaltungsgericht"),
+    (r"\bBundesverfassungsgericht\b|\bBVerfG\b", "bundesverfassungsgericht"),
+]
+
+# Appeal rank: a higher number is a later stage in the same case.
+_STAGE_RANK = {
+    "amtsgericht": 1,
+    "landgericht": 2,
+    "oberlandesgericht": 3,
+    "bundesgerichtshof": 4,
+    "verwaltungsgericht": 1,
+    "oberverwaltungsgericht": 2,
+    "bundesverwaltungsgericht": 3,
+    "finanzgericht": 1,
+    "sozialgericht": 1,
+    "landessozialgericht": 2,
+    "bundessozialgericht": 3,
+    "bundesverfassungsgericht": 5,
+}
+
+_GERMAN_MONTHS = {
+    "januar": 1, "februar": 2, "märz": 3, "maerz": 3, "april": 4, "mai": 5,
+    "juni": 6, "juli": 7, "august": 8, "september": 9, "oktober": 10,
+    "november": 11, "dezember": 12,
+}
+
+# Dates as a German decision writes them: "9. Dezember 2026", "19.10.2026".
+_DATE_PATTERNS = [
+    r"\b(\d{1,2})\.\s*([A-Za-zÄÖÜäöü]{3,12})\s+(\d{4})\b",
+    r"\b(\d{1,2})\.(\d{1,2})\.(\d{4})\b",
+]
+
+# Words with which a decision states when it decided. A decision announces its own
+# date in the sentence carrying one of these, so the search anchors on them instead
+# of on a date prefix. The prefix is unreliable because a PDF page footer cuts into
+# that sentence: the footer's file number and page marker land between the judge's
+# name and the date, leaving the date without the "am" or "vom" that preceded it.
+_DECISION_VERB_ANCHORS = ("beschlossen", "für recht erkannt", "erlassen")
+
+# A date is not the decision date when the text just before it says whose birth date
+# or which hearing it is. Both stand in the same heading, ahead of the decision date,
+# and would otherwise be read as the date of the decision.
+_NON_DECISION_DATE_MARKERS = (
+    "geboren", "geb.", "geburt",
+    "verhandlung", "termin", "erörterung", "anhörung",
+)
+
+# How far before a date to look for such a marker.
+_DATE_CONTEXT_CHARS = 60
+
+# Upper bound for the letterhead search in `detect_court_stage`. The decision verb
+# is the real cut; this only keeps the search finite for documents that phrase it
+# differently ("... wird beschlossen", an order without a verb).
+_STAGE_SEARCH_CHARS = 3000
+
+
+def detect_court_stage(text: str) -> Optional[str]:
+    """Return the court stage a document names as the one that decided, or None.
+
+    The deciding court is named in the letterhead, *before* the sentence that
+    carries the decision verb ("... hat das Oberlandesgericht ... am 9. Dezember
+    2026 beschlossen:"). Every court named after that sentence is a citation: a
+    decision that quotes the Bundesgerichtshof does not become a BGH decision,
+    otherwise every instance that cites case law would rank as the highest.
+
+    The cut is therefore the first decision verb, with an upper bound as a
+    fallback for documents that phrase it differently.
+    """
+    head = text[:_STAGE_SEARCH_CHARS]
+    lowered = head.lower()
+    cut = len(head)
+    for anchor in _DECISION_VERB_ANCHORS:
+        pos = lowered.find(anchor)
+        if pos != -1:
+            cut = min(cut, pos)
+    letterhead = head[:cut]
+    for pattern, stage in _COURT_STAGE_PATTERNS:
+        if re.search(pattern, letterhead, re.IGNORECASE):
+            return stage
+    return None
+
+
+def stage_rank(stage: Optional[str]) -> int:
+    """Rank of a court stage inside one case; unknown stages rank 0."""
+    return _STAGE_RANK.get(stage or "", 0)
+
+
+def _parse_date(match: "re.Match[str]") -> Optional[str]:
+    """Turn a match of _DATE_PATTERNS into an ISO date, or None if it is no date."""
+    day = int(match.group(1))
+    if match.group(2).isdigit():
+        month = int(match.group(2))
+    else:
+        month = _GERMAN_MONTHS.get(match.group(2).lower(), 0)
+    year = int(match.group(3))
+    if not (1 <= month <= 12 and 1 <= day <= 31):
+        return None
+    return f"{year:04d}-{month:02d}-{day:02d}"
+
+
+def _is_non_decision_date(text: str, start: int) -> bool:
+    """True if the date at `start` is a birth date or a hearing date, not the decision."""
+    context = text[max(0, start - _DATE_CONTEXT_CHARS) : start].lower()
+    return any(marker in context for marker in _NON_DECISION_DATE_MARKERS)
+
+
+def _last_date_before(text: str, limit: int) -> Optional[str]:
+    """Return the last date of the heading that lies before `limit`, if any.
+
+    A decision writes its date right before the verb ("... am 9. Dezember 2026
+    beschlossen:"), so the date closest to that verb is the one to take.
+    """
+    best: Optional[Tuple[int, str]] = None
+    for pattern in _DATE_PATTERNS:
+        for m in re.finditer(pattern, text[:limit], re.IGNORECASE):
+            if _is_non_decision_date(text, m.start()):
+                continue
+            iso = _parse_date(m)
+            if iso and (best is None or m.start() > best[0]):
+                best = (m.start(), iso)
+    return best[1] if best else None
+
+
+def detect_decision_date(text: str) -> Optional[str]:
+    """Return the ISO date on which the document says it was decided.
+
+    Two paths, in this order:
+
+    1. The sentence that carries the decision verb ("... hat ... am 9. Dezember
+       2026 beschlossen:") is located, and the last date before the verb is taken.
+       This survives page footers that cut into that sentence.
+    2. If no decision verb is found, the first date of the heading that is neither
+       a birth date nor a hearing date is taken.
+
+    Both paths stay inside the first 3000 characters: dates further down are the
+    procedural history (service dates, earlier decisions) and would misorder two
+    decisions of the same case.
+    """
+    head = text[:3000]
+
+    lowered = head.lower()
+    for anchor in _DECISION_VERB_ANCHORS:
+        pos = lowered.find(anchor)
+        if pos != -1:
+            iso = _last_date_before(head, pos)
+            if iso:
+                return iso
+
+    for pattern in _DATE_PATTERNS:
+        for m in re.finditer(pattern, head, re.IGNORECASE):
+            if _is_non_decision_date(head, m.start()):
+                continue
+            iso = _parse_date(m)
+            if iso:
+                return iso
+    return None
+
+
+def order_decisions(
+    decisions: Dict[str, str],
+) -> List[Dict[str, Any]]:
+    """Order decision documents from oldest to newest instance.
+
+    Key is (stage rank, date, file name): the stage decides first because a higher
+    court is later in the same case even if a date is missing; the date orders two
+    decisions of the same court; the name makes the result deterministic.
+    """
+    rows: List[Dict[str, Any]] = []
+    for name, text in decisions.items():
+        stage = detect_court_stage(text)
+        rows.append({
+            "document": name,
+            "stage": stage,
+            "stage_rank": stage_rank(stage),
+            "date": detect_decision_date(text),
+        })
+    rows.sort(key=lambda r: (r["stage_rank"], r["date"] or "", r["document"]))
+    return rows
+
+
 def _find(text: str, patterns: List[str]) -> List[str]:
     """Return the patterns that match, with a short surrounding snippet."""
     hits: List[str] = []

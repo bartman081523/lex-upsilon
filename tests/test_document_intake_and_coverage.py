@@ -39,10 +39,15 @@ from examples.document_intake import (  # noqa: E402
     audit_beschluss,
     audit_einreichung,
     classify_document,
+    detect_court_stage,
+    detect_decision_date,
     extract_file_numbers,
     legal_history_status,
+    order_decisions,
     run_intake,
 )
+from examples.filing_audit import load_filings  # noqa: E402
+from examples.filing_coverage import run_coverage  # noqa: E402
 from examples.filing_coverage import GAPS, run_coverage  # noqa: E402
 
 CASE_DATA = case_data_present()
@@ -464,6 +469,230 @@ class TestIntakeReportCase(unittest.TestCase):
     def test_54_every_record_states_what_it_was_audited_as(self) -> None:
         for rec in self.report["records"]:
             self.assertIsNotNone(rec["audit_kind"], rec["document"])
+
+
+class TestDecisionOrder(unittest.TestCase):
+    """Ein Verfahren mit mehreren Entscheidungen ist der Normalfall.
+
+    Erstinstanzlich, dann Rechtsmittel. Die alte Engine nahm die *erste*
+    Entscheidung als Prüfobjekt und konnte deshalb einen Punkt, den das
+    Obergericht bereits beschieden hatte, weiter als offen melden. Diese Tests
+    pinnen Instanz, Datum und die daraus folgende Erledigung -- mit erfundenen
+    Dokumenten, damit sie in jedem Checkout laufen.
+    """
+
+    AG_DECISION = (
+        "Amtsgericht Musterstadt\n"
+        "Beschluss\n"
+        "In der Familiensache\n"
+        "Mustermann, geboren am 07.03.1993, Musterstraße 1\n"
+        "hat das Amtsgericht Musterstadt durch die Richterin am Amtsgericht Musterfrau "
+        "am 19.10.2026 beschlossen:\n"
+        "1. Die Maßnahme wird angeordnet.\n"
+        "Gründe:\nDie Voraussetzungen liegen vor.\n"
+        "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss findet die Beschwerde statt.\n"
+    )
+
+    OLG_DECISION = (
+        "Oberlandesgericht Musterland\n"
+        "Beschluss\n"
+        "In der Beschwerdesache\n"
+        "hat der Senat des Oberlandesgerichts Musterland am 9. Dezember 2026 beschlossen:\n"
+        "1. Die Beschwerde wird zurückgewiesen.\n"
+        "Gründe:\n"
+        "Der Bundesgerichtshof hat entschieden, dass die Maßnahme zulässig ist. "
+        "Ein Rauchverbot kommt als Auflage in Betracht.\n"
+        "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss ist kein Rechtsmittel gegeben.\n"
+    )
+
+    def test_60_two_decisions_are_ordered_by_stage(self) -> None:
+        rows = order_decisions({
+            "olg.txt": self.OLG_DECISION,
+            "ag.txt": self.AG_DECISION,
+        })
+        self.assertEqual([r["document"] for r in rows], ["ag.txt", "olg.txt"])
+        self.assertEqual([r["stage"] for r in rows], ["amtsgericht", "oberlandesgericht"])
+        self.assertLess(rows[0]["stage_rank"], rows[1]["stage_rank"])
+
+    def test_61_a_birth_date_is_not_the_decision_date(self) -> None:
+        # "geboren am 07.03.1993" steht im selben Kopf und ist kein Datum der
+        # Entscheidung. Wer das erste Datum nimmt, datiert den Beschluss 33 Jahre
+        # zu früh und ordnet ihn falsch ein.
+        self.assertEqual(detect_decision_date(self.AG_DECISION), "2026-10-19")
+        self.assertEqual(detect_decision_date(self.OLG_DECISION), "2026-12-09")
+
+    def test_62_citing_a_higher_court_does_not_change_the_stage(self) -> None:
+        # Der OLG-Beschluss zitiert den Bundesgerichtshof in den Gründen. Das macht
+        # ihn nicht zu einer BGH-Entscheidung -- sonst wäre jede Instanz, die
+        # Rechtsprechung zitiert, die höchste.
+        self.assertEqual(detect_court_stage(self.OLG_DECISION), "oberlandesgericht")
+        self.assertEqual(detect_court_stage(self.AG_DECISION), "amtsgericht")
+
+    def test_63_a_page_footer_does_not_hide_the_decision_date(self) -> None:
+        # PDF-Fußzeilen schneiden in den Entscheidungssatz: Aktenzeichen und
+        # Seitenzahl landen zwischen Richtername und Datum. Ein Suchmuster, das
+        # ein "am" unmittelbar vor dem Datum verlangt, findet hier nichts.
+        broken = self.AG_DECISION.replace(
+            "am 19.10.2026 beschlossen", "am 99 X 99/26 Seite 2 19.10.2026 beschlossen"
+        )
+        self.assertEqual(detect_decision_date(broken), "2026-10-19")
+
+
+class TestAppellateSettlement(unittest.TestCase):
+    """Ein Punkt, den das Obergericht beschieden hat, ist nicht mehr offen.
+
+    Die Engine darf das aber nicht aus einem Texttreffer schließen: der Kopf einer
+    Entscheidung nennt alle Beteiligten, die Gründe zitieren die Vorinstanz. Ob ein
+    Punkt erledigt ist, ist eine rechtliche Wertung und damit Falldatum -- das
+    Profil erklärt sie in `settled_by`.
+    """
+
+    OWN_FILING = (
+        "An das Oberlandesgericht Musterland\n"
+        "Es wird beantragt:\n1. Die Maßnahme wird aufgehoben.\n"
+        "Die Anhörung ist unterblieben; der Betroffene ist nicht angehört worden.\n"
+        "Der Antragsgegner handelt in Selbstvertretung nach § 10 Abs. 1 FamFG.\n"
+    )
+
+    GAPS = [
+        {
+            "id": "A",
+            "title": "Anhörung unterblieben",
+            "authority": "Art. 103 Abs. 1 GG",
+            "probes": [r"Anh(?:ö|oe)rung"],
+            "requires": [r"Anh(?:ö|oe)rung"],
+            "defect_in_decision": "Die Anhörung fehlt.",
+        },
+        {
+            "id": "B",
+            "title": "Punkt, den das Obergericht beschieden hat",
+            "authority": "§ 1 MusterG",
+            "probes": [r"Ortsbindung"],
+            "requires": [r"Ortsbindung"],
+            "defect_in_decision": "Die Ortsbindung fehlt.",
+            "settled_by": {"stage_rank": 3, "outcome": "aufgehoben"},
+        },
+        {
+            "id": "C",
+            "title": "Punkt, den das Obergericht nur erwähnt",
+            "authority": "§ 2 MusterG",
+            "probes": [r"Rauchverbot"],
+            "requires": [r"Rauchverbot"],
+            "defect_in_decision": "Kein Rauchverbot erwogen.",
+        },
+    ]
+
+    def _run(self, decisions: Dict[str, str]) -> Dict[str, Any]:
+        filings = dict(decisions)
+        filings["eigene.md"] = self.OWN_FILING
+        return run_coverage(filings=filings, write_reports=False, gaps=self.GAPS)
+
+    def test_70_a_declared_settlement_on_appeal_is_neither_open_nor_covered(self) -> None:
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": TestDecisionOrder.OLG_DECISION,
+        })
+        gap = report["gaps"]["B"]
+        self.assertEqual(gap["status"], "ERLEDIGT_DURCH_OBERGERICHT")
+        self.assertFalse(gap["open"])
+        self.assertNotIn("B", report["gaps_open"])
+        self.assertNotIn("B", report["gaps_covered"])
+        self.assertEqual(gap["decided_by"]["stage"], "oberlandesgericht")
+        self.assertEqual(gap["decided_by"]["outcome"], "aufgehoben")
+
+    def test_71_a_mention_in_a_later_decision_is_not_a_finding(self) -> None:
+        # Das OLG erwähnt ein Rauchverbot, ohne es zu bescheiden. Ohne
+        # `settled_by` bleibt der Punkt offen; der Fund wird nur berichtet.
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": TestDecisionOrder.OLG_DECISION,
+        })
+        gap = report["gaps"]["C"]
+        self.assertIsNone(gap["decided_by"])
+        self.assertTrue(gap["open"])
+        self.assertIn("C", report["gaps_open"])
+        self.assertIsNotNone(gap["addressed_in_later_decision"])
+
+    def test_72_with_one_decision_nothing_is_settled(self) -> None:
+        # Rückwärtskompatibilität: mit nur einer Entscheidung ist das Prüfobjekt
+        # zugleich die Quelle des Fehlers, und es gibt nichts, was erledigt wäre.
+        # Der Punkt bleibt offen -- ob er dabei eine Fundstelle hat, hängt allein
+        # davon ab, ob die Entscheidung ihn erwähnt.
+        report = self._run({"ag.txt": TestDecisionOrder.AG_DECISION})
+        self.assertEqual(report["gaps_settled_on_appeal"], [])
+        self.assertEqual(report["summary"]["gaps_settled_on_appeal"], 0)
+        gap = report["gaps"]["B"]
+        self.assertIsNone(gap["decided_by"])
+        self.assertTrue(gap["open"])
+        self.assertIn("B", report["gaps_open"])
+
+    def test_73_the_settled_bucket_completes_the_partition(self) -> None:
+        # Die fünf Buckets müssen den Katalog vollständig partitionieren, sonst
+        # verschwindet ein Punkt aus jeder Zählung.
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": TestDecisionOrder.OLG_DECISION,
+        })
+        s = report["summary"]
+        self.assertEqual(
+            s["gaps_covered"] + s["gaps_open"] + s["gaps_settled_on_appeal"]
+            + len(report["traps"]) + len(report["resolved_negative"]),
+            s["gaps_total"],
+        )
+        self.assertEqual(s["gaps_settled_on_appeal"], len(report["gaps_settled_on_appeal"]))
+
+    def test_74_the_report_names_the_decision_it_reviews(self) -> None:
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": TestDecisionOrder.OLG_DECISION,
+        })
+        self.assertEqual(report["decision_under_review"]["document"], "olg.txt")
+        self.assertEqual(
+            [r["document"] for r in report["decisions_considered"]],
+            ["ag.txt", "olg.txt"],
+        )
+
+
+class TestRecursiveFilingLoad(unittest.TestCase):
+    """Eine Fallakte ist nicht flach.
+
+    Anlagen liegen in Unterordnern, Gerichtsexporte in eigenen. Ohne Rekursion
+    bleibt eine später eingegangene Entscheidung unsichtbar, und der Bericht prüft
+    stillschweigend eine überholte Entscheidung.
+    """
+
+    def test_80_a_filing_in_a_subfolder_is_found(self) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            base = pathlib.Path(tmp)
+            (base / "oben.txt").write_text("oben", encoding="utf-8")
+            sub = base / "drive"
+            sub.mkdir()
+            (sub / "unten.txt").write_text("unten", encoding="utf-8")
+            loaded = load_filings(base)
+            self.assertIn("oben.txt", loaded)
+            self.assertIn("unten.txt", loaded)
+
+    def test_81_working_material_is_not_a_filing(self) -> None:
+        # Ein Textdump neben dem PDF, den er abbildet, ist Arbeitsmaterial. Würde
+        # er mitgeladen, zählte dieselbe Entscheidung zweimal.
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            base = pathlib.Path(tmp)
+            (base / "entscheidung.pdf.txt").write_text("dump", encoding="utf-8")
+            (base / "_dump.txt").write_text("dump", encoding="utf-8")
+            sub = base / "_zwischenstand"
+            sub.mkdir()
+            (sub / "notiz.txt").write_text("notiz", encoding="utf-8")
+            loaded = load_filings(base)
+            self.assertIn("entscheidung.pdf.txt", loaded)
+            self.assertNotIn("_dump.txt", loaded)
+            self.assertNotIn("notiz.txt", loaded)
+
+    def test_82_a_missing_directory_yields_no_filings(self) -> None:
+        self.assertEqual(load_filings(pathlib.Path("/nonexistent-lex-dir")), {})
 
 
 class TestSuiteDoesNotMutateTrackedReports(unittest.TestCase):
