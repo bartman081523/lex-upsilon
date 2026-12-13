@@ -265,13 +265,18 @@ def run_coverage(
                 break
 
         decided_by = None
-        declaration = g.get("settled_by") or None
+        # `settled_by` declares a final settlement; `regulated_by` declares a
+        # provisional regulation. Both are case data, for the same reason: whether
+        # a point is finally decided or only provisionally regulated is a legal
+        # conclusion, not a text match.
+        declaration = g.get("settled_by") or g.get("regulated_by") or None
+        declared_provisional = bool(g.get("regulated_by")) and not g.get("settled_by")
         if declaration and later_decisions:
             required_rank = int(declaration.get("stage_rank", 1))
-            # The settlement may be argued under a different provision than the one
-            # the defect was stated in: an instance cites §§ A, B, the appeal
-            # reasons from § C and never repeats A or B. The declaration can
-            # therefore name its own probes for the supporting passage.
+            # The ruling may be argued under a different provision than the one the
+            # defect was stated in: an instance cites §§ A, B, the appeal reasons
+            # from § C and never repeats A or B. The declaration can therefore name
+            # its own probes for the supporting passage.
             evidence_probes = declaration.get("evidence_probes") or g["probes"]
             for row in reversed(later_decisions):
                 if row["stage_rank"] < required_rank:
@@ -283,9 +288,19 @@ def run_coverage(
                     "stage_rank": row["stage_rank"],
                     "date": row["date"],
                     "outcome": declaration.get("outcome"),
+                    # A provisional ruling does not settle the point: it regulates
+                    # the interim state and leaves the merits to a later decision.
+                    # Either the document says so itself, or the profile declares it.
+                    "provisional": bool(row.get("provisional")) or declared_provisional,
+                    "provisional_evidence": row.get("provisional_evidence", []),
                     "span": _snippet(docs[n]["text"], evidence_probes),
                 }
                 break
+
+        # Only a *final* ruling on the appeal closes a point. A provisional one --
+        # enforcement suspended, interim regulation ordered -- keeps the point alive
+        # for the decision that still has to come.
+        settled = decided_by is not None and not decided_by["provisional"]
 
         # Where the opposing side already argues the point, our silence matters more.
         opponent = None
@@ -302,9 +317,10 @@ def run_coverage(
                 "ALLE" if "requires_all" in g else ("PROXIMITAET" if "requires_near" in g else "ODER")
             ),
             "covered_by_own_filings": covered_by,
-            # A point a higher court has ruled on is neither open nor covered: it
-            # needs no further argument from us, and our argument did not settle it.
-            "open": not covered_by and not decided_by,
+            # A point a higher court has finally ruled on is neither open nor
+            # covered: it needs no further argument from us, and our argument did
+            # not settle it. A merely provisional ruling closes nothing.
+            "open": not covered_by and not settled,
             # A trap is open by design: the filing is right NOT to argue it. Calling
             # that a gap would tell the reader to walk into it.
             "is_trap": bool(g.get("trap")),
@@ -314,8 +330,9 @@ def run_coverage(
                 else ("FALLE_BETRETEN" if g.get("trap") and covered_by
                       else ("WIDERLEGT" if g.get("resolved_negative")
                             else ("GEDECKT" if covered_by
-                                  else ("ERLEDIGT_DURCH_OBERGERICHT" if decided_by
-                                        else ("NUR_FREMD_BELEGT" if (source or opponent) else "UNGEDECKT")))))
+                                  else ("ERLEDIGT_DURCH_OBERGERICHT" if settled
+                                        else ("VORLAEUFIG_GEREGELT" if decided_by
+                                              else ("NUR_FREMD_BELEGT" if (source or opponent) else "UNGEDECKT"))))))
             ),
             "resolution": g.get("resolution"),
             "evidence": {n: evidence_by[n]["evidence"] for n in covered_by},
@@ -334,12 +351,16 @@ def run_coverage(
         gid for gid, v in gaps.items()
         if v["open"] and not v["is_trap"] and v["status"] != "WIDERLEGT"
     ]
+    # A point an appellate court has only regulated provisionally stays open for
+    # the decision still to come. It is counted in `gaps_open`, and reported
+    # separately so a reader can see *why* it is still open.
+    provisional_ids = [gid for gid, v in gaps.items() if v["status"] == "VORLAEUFIG_GEREGELT"]
     trap_ids = [gid for gid, v in gaps.items() if v["is_trap"]]
     resolved_ids = [gid for gid, v in gaps.items() if v["status"] == "WIDERLEGT"]
     settled_ids = [gid for gid, v in gaps.items() if v["status"] == "ERLEDIGT_DURCH_OBERGERICHT"]
     covered_ids = [
         gid for gid, v in gaps.items()
-        if not v["open"] and v["status"] != "ERLEDIGT_DURCH_OBERGERICHT"
+        if not v["open"] and v["status"] not in ("ERLEDIGT_DURCH_OBERGERICHT", "VORLAEUFIG_GEREGELT")
     ]
 
     report = {
@@ -347,6 +368,7 @@ def run_coverage(
             "coverage_credited_to": "eigene_einreichung (Antragsgegner/Beschwerdeführer)",
             "decision_role": "Objekt der Prüfung — liefert Fundstelle, keine Deckung",
             "decision_order": "Entscheidungen nach Instanz und Datum; die älteste liefert die Fundstelle, eine spätere kann den Punkt erledigen",
+            "provisional_ruling": "Eine vorläufige Regelung (§ 64 Abs. 3 FamFG, Aussetzung, einstweilige Anordnung) erledigt keinen Punkt — sie hält ihn für die Endentscheidung offen",
             "opponent_role": "Fremdbeleg — eigene Deckung ausgeschlossen",
             "probe_semantics": "ALLE / PROXIMITAET / ODER — je nach Argumenttyp",
         },
@@ -365,6 +387,7 @@ def run_coverage(
         "gaps_open": open_ids,
         "gaps_covered": covered_ids,
         "gaps_settled_on_appeal": settled_ids,
+        "gaps_provisionally_regulated": provisional_ids,
         "traps": trap_ids,
         "resolved_negative": resolved_ids,
         "summary": {
@@ -375,6 +398,8 @@ def run_coverage(
             "gaps_covered": len(covered_ids),
             "gaps_open": len(open_ids),
             "gaps_settled_on_appeal": len(settled_ids),
+            # Counted inside `gaps_open`: provisional regulation is not a decision.
+            "gaps_provisionally_regulated": len(provisional_ids),
             # A trap is "left alone" when nothing argues it, i.e. open is True.
             # "entered" is the opposite: some filing actually demanded it.
             "traps_correctly_left_open": len([t for t in trap_ids if gaps[t]["open"]]),
@@ -418,6 +443,8 @@ def main() -> None:
             mark = "erled"
         elif g["status"] == "ERLEDIGT_DURCH_OBERGERICHT":
             mark = "oberg"
+        elif g["status"] == "VORLAEUFIG_GEREGELT":
+            mark = "vorl "
         elif g["open"]:
             mark = "OFFEN"
         else:

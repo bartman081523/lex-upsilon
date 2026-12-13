@@ -41,6 +41,7 @@ from examples.document_intake import (  # noqa: E402
     classify_document,
     detect_court_stage,
     detect_decision_date,
+    detect_provisional_ruling,
     extract_file_numbers,
     legal_history_status,
     order_decisions,
@@ -651,6 +652,155 @@ class TestAppellateSettlement(unittest.TestCase):
             [r["document"] for r in report["decisions_considered"]],
             ["ag.txt", "olg.txt"],
         )
+
+
+class TestProvisionalRuling(unittest.TestCase):
+    """Eine vorläufige Regelung entscheidet den Fall nicht.
+
+    Das Beschwerdegericht kann nach § 64 Abs. 3 FamFG die Vollziehung aussetzen und
+    den Zwischenzustand regeln. Die Hauptsache bleibt offen. Wer das als Erledigung
+    liest, meldet einen Punkt als abgeschlossen, den niemand abgeschlossen hat --
+    und rät davon ab, ihn in der Endentscheidung noch zu verfolgen.
+    """
+
+    # Ein Beschluss, der aussetzt statt zu entscheiden. Zwei Marker, weil ein
+    # einzelner auch in einem Zitat vorkommt.
+    PROVISIONAL = (
+        "Oberlandesgericht Musterland\n"
+        "Beschluss\n"
+        "hat der Senat des Oberlandesgerichts Musterland am 9. Dezember 2026 beschlossen:\n"
+        "I. Die Vollziehung des Beschlusses wird ausgesetzt.\n"
+        "Gründe:\n"
+        "Die Entscheidung beruht auf § 64 Abs. 3 FamFG. Maßgeblich für diese vorläufige "
+        "Regelung ist, dass es an einer Rechtsgrundlage fehlt.\n"
+        "Rechtsbehelfsbelehrung:\nDer Beschluss ist mit Rechtsmitteln nicht anfechtbar.\n"
+    )
+
+    GAPS = [
+        {
+            "id": "P",
+            "title": "Punkt, den das Obergericht nur vorläufig regelt",
+            "authority": "§ 1 MusterG",
+            "probes": [r"Rechtsgrundlage"],
+            "requires": [r"Rechtsgrundlage"],
+            "defect_in_decision": "Die Rechtsgrundlage fehlt.",
+            "settled_by": {"stage_rank": 3, "outcome": "ausgesetzt"},
+        },
+    ]
+
+    def _run(self, decisions: Dict[str, str]) -> Dict[str, Any]:
+        filings = dict(decisions)
+        filings["eigene.md"] = TestAppellateSettlement.OWN_FILING
+        return run_coverage(filings=filings, write_reports=False, gaps=self.GAPS)
+
+    def test_90_a_provisional_ruling_is_detected_with_its_evidence(self) -> None:
+        result = detect_provisional_ruling(self.PROVISIONAL)
+        self.assertTrue(result["provisional"])
+        self.assertGreaterEqual(len(result["evidence"]), 2)
+
+    def test_91_a_final_decision_is_not_provisional(self) -> None:
+        self.assertFalse(detect_provisional_ruling(TestDecisionOrder.AG_DECISION)["provisional"])
+        self.assertFalse(detect_provisional_ruling(TestDecisionOrder.OLG_DECISION)["provisional"])
+
+    def test_92_a_single_marker_does_not_reclassify_a_document(self) -> None:
+        # Ein Beschluss, der eine einstweilige Anordnung nur *zitiert*, ist deshalb
+        # keine vorläufige Regelung.
+        citing = (
+            "Amtsgericht Musterstadt\nBeschluss\n"
+            "hat das Amtsgericht Musterstadt am 19.10.2026 beschlossen:\n"
+            "1. Die Maßnahme wird angeordnet.\n"
+            "Gründe:\nDer Senat hat eine einstweilige Anordnung erlassen.\n"
+            "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss findet die Beschwerde statt.\n"
+        )
+        self.assertFalse(detect_provisional_ruling(citing)["provisional"])
+
+    def test_93_a_provisional_ruling_does_not_settle_a_point(self) -> None:
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": self.PROVISIONAL,
+        })
+        gap = report["gaps"]["P"]
+        self.assertEqual(gap["status"], "VORLAEUFIG_GEREGELT")
+        self.assertTrue(gap["open"])
+        self.assertIn("P", report["gaps_open"])
+        self.assertNotIn("P", report["gaps_covered"])
+        self.assertEqual(report["gaps_settled_on_appeal"], [])
+        self.assertEqual(report["gaps_provisionally_regulated"], ["P"])
+        self.assertIsNotNone(gap["decided_by"])
+        self.assertTrue(gap["decided_by"]["provisional"])
+
+    def test_94_a_final_appellate_ruling_still_settles(self) -> None:
+        # Gegenprobe: derselbe Punkt, aber mit einer Entscheidung, die nicht
+        # vorläufig ist, muss weiterhin als erledigt gelten.
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": TestDecisionOrder.OLG_DECISION.replace(
+                "Der Bundesgerichtshof hat entschieden, dass die Maßnahme zulässig ist. ",
+                "Die Rechtsgrundlage fehlt; die Maßnahme ist aufzuheben. ",
+            ),
+        })
+        gap = report["gaps"]["P"]
+        self.assertEqual(gap["status"], "ERLEDIGT_DURCH_OBERGERICHT")
+        self.assertFalse(gap["open"])
+        self.assertEqual(report["gaps_provisionally_regulated"], [])
+
+    def test_95_the_partition_holds_with_the_provisional_bucket(self) -> None:
+        report = self._run({
+            "ag.txt": TestDecisionOrder.AG_DECISION,
+            "olg.txt": self.PROVISIONAL,
+        })
+        s = report["summary"]
+        self.assertEqual(
+            s["gaps_covered"] + s["gaps_open"] + s["gaps_settled_on_appeal"]
+            + len(report["traps"]) + len(report["resolved_negative"]),
+            s["gaps_total"],
+        )
+        # Der vorläufige Punkt steckt in gaps_open, nicht in einem eigenen Bucket.
+        self.assertEqual(s["gaps_provisionally_regulated"], 1)
+        self.assertIn("P", report["gaps_open"])
+
+    def test_96_regulated_by_marks_a_point_provisional_even_without_markers(self) -> None:
+        # Ein Beschluss, der sich selbst nicht als vorläufig bezeichnet, kann im
+        # Profil so eingeordnet werden. Sonst würde die Engine ihn als Erledigung
+        # lesen, obwohl nur der Zwischenzustand geregelt ist.
+        plain = (
+            "Oberlandesgericht Musterland\n"
+            "Beschluss\n"
+            "hat der Senat des Oberlandesgerichts Musterland am 9. Dezember 2026 beschlossen:\n"
+            "1. Die Maßnahme wird vorläufig aufgehoben.\n"
+            "Gründe:\nDie Rechtsgrundlage fehlt.\n"
+            "Rechtsbehelfsbelehrung:\nGegen diesen Beschluss ist kein Rechtsmittel gegeben.\n"
+        )
+        gap = dict(self.GAPS[0])
+        gap.pop("settled_by")
+        gap["regulated_by"] = {"stage_rank": 3, "outcome": "ausgesetzt"}
+        report = run_coverage(
+            filings={"ag.txt": TestDecisionOrder.AG_DECISION, "olg.txt": plain,
+                     "eigene.md": TestAppellateSettlement.OWN_FILING},
+            write_reports=False,
+            gaps=[gap],
+        )
+        self.assertEqual(report["gaps"]["P"]["status"], "VORLAEUFIG_GEREGELT")
+        self.assertTrue(report["gaps"]["P"]["open"])
+        self.assertEqual(report["gaps_provisionally_regulated"], ["P"])
+
+    def test_97_settled_by_still_wins_over_regulated_by(self) -> None:
+        # Wenn beide Felder stehen, gilt die endgültige Erledigung: sie ist die
+        # stärkere Aussage und darf nicht von einem Restfeld überstimmt werden.
+        gap = dict(self.GAPS[0])
+        gap["regulated_by"] = {"stage_rank": 3, "outcome": "irrelevant"}
+        report = run_coverage(
+            filings={"ag.txt": TestDecisionOrder.AG_DECISION,
+                     "olg.txt": TestDecisionOrder.OLG_DECISION.replace(
+                         "Der Bundesgerichtshof hat entschieden, dass die Maßnahme zulässig ist. ",
+                         "Die Rechtsgrundlage fehlt; die Maßnahme ist aufzuheben. ",
+                     ),
+                     "eigene.md": TestAppellateSettlement.OWN_FILING},
+            write_reports=False,
+            gaps=[gap],
+        )
+        self.assertEqual(report["gaps"]["P"]["status"], "ERLEDIGT_DURCH_OBERGERICHT")
+        self.assertFalse(report["gaps"]["P"]["open"])
 
 
 class TestRecursiveFilingLoad(unittest.TestCase):

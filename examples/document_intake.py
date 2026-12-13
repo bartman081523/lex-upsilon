@@ -189,6 +189,23 @@ _DATE_CONTEXT_CHARS = 60
 # differently ("... wird beschlossen", an order without a verb).
 _STAGE_SEARCH_CHARS = 3000
 
+# A decision can rule *provisionally*, without deciding the case. An appellate court
+# suspending enforcement under § 64 Abs. 3 FamFG does exactly that: it regulates the
+# interim state and leaves the merits for a later decision. Such a ruling settles
+# nothing -- the point is neither decided nor open in the ordinary sense. Missing
+# this distinction makes the engine report a preliminary order as a final outcome.
+_PROVISIONAL_MARKERS = (
+    r"vorl(?:ä|ae)ufige\s+(?:Regelung|Anordnung|Ma(?:ß|ss)nahme)",
+    r"einstweilige\s+Anordnung",
+    r"Aussetzung\s+der\s+Vollziehung",
+    r"bis\s+zur\s+Endentscheidung",
+    r"\b64\s+Abs\.?\s*3\s+FamFG",
+)
+
+# How much of the decision to scan for those markers: the tenor and the reasoning
+# that explains the tenor, not the whole document (a cited case may discuss them).
+_PROVISIONAL_SEARCH_CHARS = 12000
+
 
 def detect_court_stage(text: str) -> Optional[str]:
     """Return the court stage a document names as the one that decided, or None.
@@ -219,6 +236,27 @@ def detect_court_stage(text: str) -> Optional[str]:
 def stage_rank(stage: Optional[str]) -> int:
     """Rank of a court stage inside one case; unknown stages rank 0."""
     return _STAGE_RANK.get(stage or "", 0)
+
+
+def detect_provisional_ruling(text: str) -> Dict[str, Any]:
+    """Say whether a decision rules provisionally, and on what evidence.
+
+    A provisional ruling does not decide the case. The appellate court may suspend
+    enforcement under § 64 Abs. 3 FamFG and regulate the interim state; the merits
+    remain open and are decided later. Treating such a ruling as a final outcome
+    would report a point as settled that nobody has settled.
+
+    Returns `{"provisional": bool, "evidence": [marker, ...]}`. Two independent
+    markers are required, for the same reason `classify_document` requires two: a
+    single phrase also appears in a decision that merely *cites* a provisional
+    order, and one mention must not reclassify the whole document.
+    """
+    head = text[:_PROVISIONAL_SEARCH_CHARS]
+    hits: List[str] = []
+    for pattern in _PROVISIONAL_MARKERS:
+        if re.search(pattern, head, re.IGNORECASE):
+            hits.append(pattern)
+    return {"provisional": len(hits) >= 2, "evidence": hits}
 
 
 def _parse_date(match: "re.Match[str]") -> Optional[str]:
@@ -304,11 +342,16 @@ def order_decisions(
     rows: List[Dict[str, Any]] = []
     for name, text in decisions.items():
         stage = detect_court_stage(text)
+        provisional = detect_provisional_ruling(text)
         rows.append({
             "document": name,
             "stage": stage,
             "stage_rank": stage_rank(stage),
             "date": detect_decision_date(text),
+            # A provisional ruling is ordered by stage and date like any other, but
+            # it must not be mistaken for a final decision by the caller.
+            "provisional": provisional["provisional"],
+            "provisional_evidence": provisional["evidence"],
         })
     rows.sort(key=lambda r: (r["stage_rank"], r["date"] or "", r["document"]))
     return rows

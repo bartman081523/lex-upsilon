@@ -205,6 +205,8 @@ Engine ordnet sie nach **Instanz und Datum** und trennt zwei Rollen:
   (`ERLEDIGT_DURCH_OBERGERICHT`). Er zählt dann weder als offen noch als gedeckt:
   er braucht keinen weiteren Vortrag, und der eigene Vortrag hat ihn nicht
   erledigt.
+- Hat sie ihn nur **vorläufig** geregelt (`VORLAEUFIG_GEREGELT`), bleibt er
+  **offen** — siehe den nächsten Abschnitt.
 
 Ob ein Punkt erledigt ist, leitet die Engine **nicht** aus einem Texttreffer ab.
 Der Kopf einer Entscheidung nennt alle Beteiligten, die Gründe zitieren die
@@ -214,10 +216,37 @@ steht im Profil:
 ```json
 "settled_by": {
   "stage_rank": 3,
-  "outcome": "Vollziehung ausgesetzt; Rechtsgrundlage verworfen",
-  "evidence_probes": ["kein Instrument der inhaltlichen Umgangsregelung"]
+  "outcome": "Berufung zurückgewiesen",
+  "evidence_probes": ["die Beschwerde ist unbegründet"]
 }
 ```
+
+### Vorläufig ist nicht entschieden
+
+Ein Beschwerdegericht kann nach § 64 Abs. 3 FamFG die Vollziehung aussetzen und
+den Zwischenzustand regeln. Die Hauptsache bleibt offen. Wer das als Erledigung
+liest, meldet einen Punkt als abgeschlossen, den niemand abgeschlossen hat — und
+rät davon ab, ihn in der Endentscheidung weiterzuverfolgen.
+
+Die Engine erkennt eine vorläufige Regelung an **mindestens zwei** unabhängigen
+Markern (§ 64 Abs. 3 FamFG, Aussetzung der Vollziehung, einstweilige Anordnung,
+„bis zur Endentscheidung"). Zwei, weil ein einzelner Marker auch in einem
+Beschluss steht, der eine solche Regelung nur *zitiert*. Ein so erkannter Punkt
+bekommt den Status `VORLAEUFIG_GEREGELT` und bleibt **offen**.
+
+Dieselbe Wertung lässt sich im Profil festhalten, wenn der Beschluss sich nicht
+selbst als vorläufig bezeichnet:
+
+```json
+"regulated_by": {
+  "stage_rank": 3,
+  "outcome": "Vollziehung ausgesetzt",
+  "evidence_probes": ["..."]
+}
+```
+
+`regulated_by` statt `settled_by` — der Name sagt, was gilt: geregelt, nicht
+entschieden.
 
 `stage_rank` ist die Mindestinstanz, die entschieden haben muss (1 Amts-,
 2 Land-, 3 Oberlandes-, 4 Bundesgerichtshof). `evidence_probes` ist optional und
